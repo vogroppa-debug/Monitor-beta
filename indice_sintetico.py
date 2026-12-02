@@ -17,6 +17,8 @@ Reglas (acordadas con el usuario el 22-11-2026):
     * TOTALES (toneladas, puestos, pesos...): la historia de la PROPIA serie —la provincial para el
       índice provincial, la de cada departamento para el departamental—.
 - Ponderación: 1/3 por eje; dentro del eje, igual peso por SUBEJE; dentro del subeje, por indicador.
+  Excepción (02-12-2026): el eje Económico-productivo pondera por RAMA según su participación en el
+  VAB 2023 (ver RAMAS_PBG en indice_sintetico.py).
 - Base: 2022; si no hay, 2021 (un trienio que contiene el año cuenta); si tampoco, el período más
   cercano ANTERIOR a 2022 y, si no hay ninguno anterior, el primero disponible. Último dato: el último
   año completo.
@@ -36,6 +38,91 @@ ANIO_INICIO = 2018          # primer año de la línea del tablero (actualizaci�
 EJES = [(k, v["label"]) for k, v in sorted(catalog.EJES_PDES.items(), key=lambda kv: kv[1]["orden"])]
 EJE_LABEL = dict(EJES)
 DEPTOS = sorted(adapters._SOC_DEPTOS)
+
+
+# ------------------------------------------------------------------ ponderación por PBG (eje económico)
+# Pedido del usuario el 02-12-2026: en el eje Económico-productivo cada indicador pesa según la
+# participación de SU RAMA en el Valor Agregado Bruto de Salta de 2023; si una rama tiene varios
+# indicadores, su peso se reparte por igual entre ellos (no hay datos de participación dentro de la
+# rama). Las ramas sin ningún indicador quedan fuera y el resto se reescala a 100.
+# Fuente: «Cuadros_PBG_Salta (revisar).xlsx», hoja Cuadro 103 (Participación porcentual de cada rama
+# en el VAB total, años 2004/2023), transcripción del documento «Producto Bruto Geográfico» (CESS),
+# pág. 162. Columna 2023, en %; suma 100,1 por redondeo.
+EJE_PBG = "economico-productivo"
+PBG_ANIO = 2023
+RAMAS_PBG = {
+    "A": ("Agricultura, ganadería, caza y silvicultura", 11.0),
+    "C": ("Explotación de minas y canteras", 8.0),
+    "D": ("Industria manufacturera", 13.3),
+    "E": ("Electricidad, gas y agua", 1.3),
+    "F": ("Construcción", 6.1),
+    "G": ("Comercio", 13.1),
+    "H": ("Hotelería y restaurantes", 1.6),
+    "I": ("Transporte, almacenamiento y comunicaciones", 6.3),
+    "J": ("Intermediación financiera", 4.3),
+    "K": ("Servicios inmobiliarios, empresariales y de alquiler", 10.1),
+    "L": ("Administración pública y defensa", 8.8),
+    "M": ("Enseñanza", 6.7),
+    "N": ("Servicios sociales y de salud", 5.0),
+    "O": ("Servicios comunitarios, sociales y personales", 3.9),
+    "P": ("Hogares con servicio doméstico", 0.6),
+}
+# (tema, métrica) -> ramas que mide. Un indicador de varias ramas (exportaciones totales) cuenta como
+# un indicador más en cada una de ellas.
+RAMA_DE = {
+    ("agricultura", "produccion_tm"): "A",
+    ("ganaderia", "stock_bovino"): "A",
+    ("vitivinicultura", "produccion_uva"): "A",
+    ("vitivinicultura", "elaboracion_total"): "D",
+    ("produccion-energia", "prod_gas"): "C",
+    ("produccion-energia", "prod_pet"): "C",
+    ("mineria", "recaud_usd"): "C",
+    ("azucar-alcohol", "azucar_total_t"): "D",
+    ("recaudacion", "recaud_real"): "D",          # recaudación de la industria manufacturera
+    ("construccion", "superficie_m2"): "F",
+    ("cemento", "despachos_t"): "F",               # despachos a Salta: demanda de la construcción
+    ("patentamiento", "inscripciones_iniciales"): "G",
+    ("supermercados", "ventas_real"): "G",
+    ("energia-electrica", "generacion_gwh"): "E",
+    ("consumo-electrico", "consumo_mwh"): "E",
+    ("conectividad", "acc_100_hog"): "I",          # comunicaciones
+    ("financiero", "monto_real"): "J",
+    ("financiero", "pda_10m"): "J",
+    ("id-innovacion", "inv_id_real"): "K",         # I+D: división 73, dentro de la rama K
+    ("exportaciones", "fob_usd"): "ACD",           # bienes: primarios, MOA/MOI y combustibles
+}
+# Indicadores que entran al índice abiertos en una dimensión, una serie por rama. El empleo
+# registrado es del sector PRIVADO (OEDE): «Servicios» cubre H, I, J, K, M, N y O, no la
+# administración pública (L) ni el servicio doméstico (P), que tienen otro régimen.
+POR_RUBRO = {
+    ("empleo", "empleo"): ("rubro", {
+        "Agricultura, ganadería y pesca": "A",
+        "Explotación de minas y canteras": "C",
+        "Industria manufacturera": "D",
+        "Electricidad, gas y agua": "E",
+        "Construcción": "F",
+        "Comercio": "G",
+        "Servicios": "HIJKMNO",
+    }),
+}
+
+
+def variantes(tid, nombre, spec, eje):
+    """[(nombre, spec, ramas)] con que entra al índice un indicador de la tabla."""
+    if eje != EJE_PBG:
+        return [(nombre, spec, "")]
+    clave = (tid, spec["metrica"])
+    if clave in POR_RUBRO:
+        dim, mapa = POR_RUBRO[clave]
+        cuerpo, par = I._partir_nombre(nombre)
+        # El OEDE publica el rubro sólo por departamento (la fila «Salta» es el total): el provincial
+        # de cada rubro es la suma de los departamentos, como en el gráfico de empleo por rubro.
+        # Cierra con el total provincial (diferencia ≤ 0,2 %; 1,2 % en 2022).
+        fx = {k: v for k, v in (spec.get("fixed") or {}).items() if k != "departamento"}
+        return [("%s — %s%s" % (cuerpo, rub, " " + par if par else ""),
+                 dict(spec, fixed=dict(fx, **{dim: rub})), ramas)
+                for rub, ramas in mapa.items()]
+    return [(nombre, spec, RAMA_DE.get(clave, ""))]
 
 
 # ------------------------------------------------------------------ selección
@@ -194,80 +281,153 @@ def calcular(payloads, tabla, seleccion):
                                                          "(revisar el nombre en la planilla)."))
             continue
         g, f = filas[clave]
-        ficha, nombre = clave
+        ficha, nombre0 = clave
         p = payloads[f["tema_id"]]
-        spec = next(s for n, s in specs_de(f["tema_id"], p)
-                    if n == nombre and s.get("ficha", "") == ficha)
-        unidad = p["metricas"].get(spec["metrica"], {}).get("unidad", "")
-        sentido = spec.get("sentido", "mayor_mejor")
-        m = dict(nombre=nombre, ficha=ficha, eje=g["id"], subeje=f["subeje"], sentido=sentido, unidad=unidad,
-                 tasa=es_tasa(unidad), en_a=en_a, en_b=en_b, fuente=f["fuente_corta"], spec=spec)
-        if sentido == "neutro":
-            excluidos.append(dict(m, indice="ambos", motivo="Neutro: no se puede decir si subir es mejor o peor."))
-            continue
-        m["prov"] = serie_anual(p, spec)
-        m["dept"] = {d: s for d, s in ((d, serie_anual(p, s))
-                     for d, s in specs_departamentales(p, spec).items()) if s}
-
-        # Postes
-        if m["tasa"]:
-            pool = list(m["prov"].values()) + [v for s in m["dept"].values() for v in s.values()]
-            m["origen_postes"] = ("provincia y %d departamentos, todos los años" % len(m["dept"])
-                                  if m["dept"] else "serie provincial, todos los años")
-            m["postes_prov"] = postes(sentido, pool) if pool else (0, 0)
-            m["postes_dept"] = {d: m["postes_prov"] for d in m["dept"]}
-        else:
-            m["origen_postes"] = "su propia serie (total)"
-            m["postes_prov"] = postes(sentido, list(m["prov"].values())) if m["prov"] else (0, 0)
-            m["postes_dept"] = {d: postes(sentido, list(s.values())) for d, s in m["dept"].items()}
-
-        m["p_prov"] = puntos(spec, m["prov"], *m["postes_prov"])
-        if en_a and m["p_prov"] is None:
-            excluidos.append(dict(m, indice="provincial", motivo="Sin rango: el mejor y el peor valor coinciden."))
-            m["en_a"] = False
-        m["p_dept"] = {d: pt for d, pt in ((d, puntos(spec, s, *m["postes_dept"][d]))
-                       for d, s in m["dept"].items()) if pt}
-        if en_b and not m["dept"]:
-            excluidos.append(dict(m, indice="departamental",
-                                  motivo="No abre por departamento (sólo provincia o municipios)."))
-            m["en_b"] = False
-        if m["en_a"] or m["en_b"]:
-            inds.append(m)
+        spec0 = next(s for n, s in specs_de(f["tema_id"], p)
+                     if n == nombre0 and s.get("ficha", "") == ficha)
+        for nombre, spec, ramas in variantes(f["tema_id"], nombre0, spec0, g["id"]):
+            m = _medir(p, g, f, clave, nombre, spec, ramas, en_a, en_b, excluidos)
+            if m:
+                inds.append(m)
     return inds, excluidos
 
 
+def _medir(p, g, f, clave, nombre, spec, ramas, en_a, en_b, excluidos):
+    """El indicador `m` con sus series, postes y puntos; None si queda fuera (y lo anota)."""
+    ficha = clave[0]
+    unidad = p["metricas"].get(spec["metrica"], {}).get("unidad", "")
+    sentido = spec.get("sentido", "mayor_mejor")
+    m = dict(nombre=nombre, ficha=ficha, eje=g["id"], subeje=f["subeje"], sentido=sentido, unidad=unidad,
+             tasa=es_tasa(unidad), en_a=en_a, en_b=en_b, fuente=f["fuente_corta"], spec=spec,
+             ramas=ramas, clave_tabla=clave)
+    if sentido == "neutro":
+        excluidos.append(dict(m, indice="ambos", motivo="Neutro: no se puede decir si subir es mejor o peor."))
+        return None
+    if g["id"] == EJE_PBG and not ramas:
+        excluidos.append(dict(m, indice="ambos", motivo="Sin rama del PBG asignada "
+                                                        "(indice_sintetico.RAMA_DE)."))
+        return None
+    m["prov"] = serie_anual(p, spec)
+    m["dept"] = {d: s for d, s in ((d, serie_anual(p, s))
+                 for d, s in specs_departamentales(p, spec).items()) if s}
+
+    # Postes
+    if m["tasa"]:
+        pool = list(m["prov"].values()) + [v for s in m["dept"].values() for v in s.values()]
+        m["origen_postes"] = ("provincia y %d departamentos, todos los años" % len(m["dept"])
+                              if m["dept"] else "serie provincial, todos los años")
+        m["postes_prov"] = postes(sentido, pool) if pool else (0, 0)
+        m["postes_dept"] = {d: m["postes_prov"] for d in m["dept"]}
+    else:
+        m["origen_postes"] = "su propia serie (total)"
+        m["postes_prov"] = postes(sentido, list(m["prov"].values())) if m["prov"] else (0, 0)
+        m["postes_dept"] = {d: postes(sentido, list(s.values())) for d, s in m["dept"].items()}
+
+    m["p_prov"] = puntos(spec, m["prov"], *m["postes_prov"])
+    if en_a and m["p_prov"] is None:
+        excluidos.append(dict(m, indice="provincial", motivo="Sin rango: el mejor y el peor valor coinciden."))
+        m["en_a"] = False
+    m["p_dept"] = {d: pt for d, pt in ((d, puntos(spec, s, *m["postes_dept"][d]))
+                   for d, s in m["dept"].items()) if pt}
+    if en_b and not m["dept"]:
+        excluidos.append(dict(m, indice="departamental",
+                              motivo="No abre por departamento (sólo provincia o municipios)."))
+        m["en_b"] = False
+    return m if (m["en_a"] or m["en_b"]) else None
+
+
+def item(m, nb, nu):
+    """La tupla que consume `agregar`."""
+    return (m["eje"], m["subeje"], nb, nu, m["ramas"])
+
+
+def pesos_en_eje(items, pos):
+    """Peso (sin normalizar) de cada item dentro de su eje, para el valor en la posición `pos`
+    (2 = base, 3 = último); 0 si el item no tiene ese valor.
+
+    Eje ponderado por PBG: suma, sobre las ramas del item, de participación de la rama / indicadores
+    con dato en esa rama. Demás ejes: 1 / subejes con dato / indicadores con dato del subeje, que
+    da el promedio simple de los subejes. En los dos casos el eje es el promedio ponderado de sus
+    items con estos pesos (las ramas o subejes sin dato quedan fuera y el resto se reescala)."""
+    por_sub, por_rama = {}, {}
+    for it in items:
+        if it[pos] is None:
+            continue
+        por_sub[(it[0], it[1])] = por_sub.get((it[0], it[1]), 0) + 1
+        for r in it[4]:
+            por_rama[(it[0], r)] = por_rama.get((it[0], r), 0) + 1
+    subs_eje = {}
+    for (eje, _se) in por_sub:
+        subs_eje[eje] = subs_eje.get(eje, 0) + 1
+    out = []
+    for it in items:
+        eje = it[0]
+        if it[pos] is None:
+            out.append(0.0)
+        elif eje == EJE_PBG:
+            out.append(sum(RAMAS_PBG[r][1] / por_rama[(eje, r)] for r in it[4]))
+        else:
+            out.append(1.0 / subs_eje[eje] / por_sub[(eje, it[1])])
+    return out
+
+
 def agregar(items):
-    """items: [(eje, subeje, n_base, n_ult)] -> (subejes, ejes, general) con niveles base y último."""
+    """items: [(eje, subeje, n_base, n_ult, ramas)] -> (subejes, ejes, general) con niveles base y
+    último. Los subejes son el promedio ponderado de sus indicadores con los mismos pesos que el eje
+    (en los ejes sin PBG, el promedio simple) y llevan su `peso` en el eje; el eje ponderado por PBG
+    lleva además el nivel de cada rama."""
     prom = lambda xs: sum(xs) / len(xs) if xs else None    # noqa: E731
-    sub = {}
-    for eje, se, nb, nu in items:
-        d = sub.setdefault((eje, se), {"b": [], "u": []})
-        if nb is not None:
-            d["b"].append(nb)
-        if nu is not None:
-            d["u"].append(nu)
-    subejes = {k: {"b": prom(v["b"]), "u": prom(v["u"]), "n": len(v["u"])} for k, v in sub.items()}
+
+    def pond(pares):
+        pares = [(w, x) for w, x in pares if w and x is not None]
+        tw = sum(w for w, _ in pares)
+        return sum(w * x for w, x in pares) / tw if tw else None
+
+    wb, wu = pesos_en_eje(items, 2), pesos_en_eje(items, 3)
+    tot_u = {}
+    for it, w in zip(items, wu):
+        tot_u[it[0]] = tot_u.get(it[0], 0) + w
+    subejes = {}
+    for k in dict.fromkeys((it[0], it[1]) for it in items):
+        sel = [(it, b, u) for it, b, u in zip(items, wb, wu) if (it[0], it[1]) == k]
+        su = sum(u for _i, _b, u in sel)
+        subejes[k] = {"b": pond([(b, it[2]) for it, b, _u in sel]),
+                      "u": pond([(u, it[3]) for it, _b, u in sel]),
+                      "n": sum(1 for it, _b, _u in sel if it[3] is not None),
+                      "peso": su / tot_u[k[0]] if tot_u.get(k[0]) else None}
     ejes = {}
     for eje, _ in EJES:
+        sel = [(it, b, u) for it, b, u in zip(items, wb, wu) if it[0] == eje]
         ses = [v for (e, _s), v in subejes.items() if e == eje]
-        ejes[eje] = {"b": prom([v["b"] for v in ses if v["b"] is not None]),
-                     "u": prom([v["u"] for v in ses if v["u"] is not None]),
+        ejes[eje] = {"b": pond([(b, it[2]) for it, b, _u in sel]),
+                     "u": pond([(u, it[3]) for it, _b, u in sel]),
                      "n_sub": len([v for v in ses if v["u"] is not None]),
                      "n_ind": sum(v["n"] for v in ses)}
+        if eje == EJE_PBG:
+            ramas = {}
+            for it, _b, _u in sel:
+                for r in it[4]:
+                    d = ramas.setdefault(r, {"b": [], "u": []})
+                    if it[2] is not None:
+                        d["b"].append(it[2])
+                    if it[3] is not None:
+                        d["u"].append(it[3])
+            ejes[eje]["ramas"] = {r: {"b": prom(v["b"]), "u": prom(v["u"]), "n": len(v["u"])}
+                                  for r, v in sorted(ramas.items())}
     gen = {"b": prom([v["b"] for v in ejes.values() if v["b"] is not None]),
            "u": prom([v["u"] for v in ejes.values() if v["u"] is not None])}
     return subejes, ejes, gen
 
 
 def pesos_efectivos(items):
-    """Peso de cada indicador en el índice general: 1/3 × 1/subejes del eje × 1/indicadores del subeje."""
-    por_sub, por_eje = {}, {}
-    for eje, se, _nb, _nu in items:
-        por_sub[(eje, se)] = por_sub.get((eje, se), 0) + 1
-    for (eje, se) in por_sub:
-        por_eje[eje] = por_eje.get(eje, 0) + 1
-    n_ejes = len(por_eje)
-    return {(eje, se): 1.0 / n_ejes / por_eje[eje] / n for (eje, se), n in por_sub.items()}
+    """Peso de cada item en el índice general (lista alineada con `items`), según el último dato:
+    1/ejes con dato × su peso dentro del eje."""
+    w = pesos_en_eje(items, 3)
+    tot = {}
+    for it, x in zip(items, w):
+        tot[it[0]] = tot.get(it[0], 0) + x
+    n_ejes = sum(1 for v in tot.values() if v)
+    return [x / tot[it[0]] / n_ejes if tot[it[0]] else 0.0 for it, x in zip(items, w)]
 
 
 def rebase(b, u):
@@ -282,9 +442,10 @@ def _num(x):
 def resumen_portada(payloads, tabla, seleccion):
     """Lo que muestra la portada: el índice general y los tres ejes, provinciales."""
     inds, excluidos = calcular(payloads, tabla, seleccion)
-    items = [(m["eje"], m["subeje"], m["p_prov"]["n_base"], m["p_prov"]["n_ult"])
-             for m in inds if m["en_a"]]
+    prov = [m for m in inds if m["en_a"]]
+    items = [item(m, m["p_prov"]["n_base"], m["p_prov"]["n_ult"]) for m in prov]
     subejes, ejes, gen = agregar(items)
+    peso_de = {id(m): w for m, w in zip(prov, pesos_efectivos(items))}
 
     def tarjeta(label, d, n_ind=None, n_sub=None, general=False):
         cambio = (d["u"] - d["b"]) if (d["u"] is not None and d["b"] is not None) else None
@@ -295,33 +456,35 @@ def resumen_portada(payloads, tabla, seleccion):
                 "base100": _num(rebase(d["b"], d["u"])), "n_ind": n_ind, "n_sub": n_sub}
 
     # -- tablero: trayectoria anual del índice (la dibuja assets/js/indice.js, en líneas)
-    anios = list(range(ANIO_INICIO, max(m["p_prov"]["anio_ult"] for m in inds if m["en_a"]) + 1))
+    anios = list(range(ANIO_INICIO, max(m["p_prov"]["anio_ult"] for m in prov) + 1))
     orden_sub = I._orden_subejes(catalog.TAGS, catalog.SUBEJE_ORDEN)
 
     def por_anio(trays):
-        """trays: [(eje, subeje, {año: normalizado})] -> [(subejes, ejes, general)] por año."""
-        return [agregar([(e, se, t[a], t[a]) for e, se, t in trays]) for a in anios]
+        """trays: [(eje, subeje, ramas, {año: normalizado})] -> [(subejes, ejes, general)] por año."""
+        return [agregar([(e, se, t[a], t[a], rs) for e, se, rs, t in trays]) for a in anios]
 
     def col(niveles, f):
         return [_r(f(n)) for n in niveles]
 
-    trays = [(m["eje"], m["subeje"], trayectoria(m["spec"], m["prov"], *m["postes_prov"], anios=anios))
-             for m in inds if m["en_a"]]
-    niv = por_anio([t for t in trays if t[2]])
+    trays = [(m["eje"], m["subeje"], m["ramas"],
+              trayectoria(m["spec"], m["prov"], *m["postes_prov"], anios=anios)) for m in prov]
+    niv = por_anio([t for t in trays if t[3]])
     provincial = {"general": col(niv, lambda n: n[2]["u"]), "ejes": []}
     for e, lab in EJES:
         ses = sorted({se for (ee, se) in subejes if ee == e and subejes[(ee, se)]["u"] is not None},
                      key=lambda x: (orden_sub.get(x, 99), x))
         provincial["ejes"].append({
             "id": e, "label": lab, "serie": col(niv, lambda n, e=e: n[1][e]["u"]),
-            "subejes": [{"label": se, "n": subejes[(e, se)]["n"],
+            "pbg": e == EJE_PBG,
+            "subejes": [{"label": se, "n": subejes[(e, se)]["n"], "peso": _r(subejes[(e, se)]["peso"] * 100),
                          "serie": col(niv, lambda n, k=(e, se): n[0][k]["u"])} for se in ses]})
 
     departamental = []
     for d in DEPTOS:
-        tr = [(m["eje"], m["subeje"], trayectoria(m["spec"], m["dept"][d], *m["postes_dept"][d], anios=anios))
+        tr = [(m["eje"], m["subeje"], m["ramas"],
+               trayectoria(m["spec"], m["dept"][d], *m["postes_dept"][d], anios=anios))
               for m in inds if m["en_b"] and d in m["p_dept"]]
-        tr = [t for t in tr if t[2]]
+        tr = [t for t in tr if t[3]]
         if not tr:
             continue
         nd = por_anio(tr)
@@ -334,14 +497,19 @@ def resumen_portada(payloads, tabla, seleccion):
     orden_fila = {(f["ficha"], f["indicador"]): i for i, f in enumerate(f for g in tabla for f in g["filas"])}
     listado = []
     for e, lab in EJES:
-        mi = sorted((m for m in inds if m["eje"] == e), key=lambda m: orden_fila.get((m["ficha"], m["nombre"]), 9999))
+        mi = sorted((m for m in inds if m["eje"] == e), key=lambda m: orden_fila.get(m["clave_tabla"], 9999))
         ses = sorted({m["subeje"] for m in mi}, key=lambda x: (orden_sub.get(x, 99), x))
         listado.append({"label": lab, "subejes": [{"label": se, "filas": [
             {"ficha": m["ficha"], "nombre": m["nombre"], "prov": m["en_a"], "dept": m["en_b"],
              "sentido": "sube" if m["sentido"] == "mayor_mejor" else "baja",
              "base": m["p_prov"]["base_lab"] if m["en_a"] else "",
              "ult": m["p_prov"]["ult_lab"] if m["en_a"] else "",
-             "fuente": m["fuente"]} for m in mi if m["subeje"] == se]} for se in ses]})
+             "fuente": m["fuente"],
+             # peso dentro de su eje, en %, en el índice provincial
+             "peso": _r(peso_de[id(m)] * 100 * len([x for x in ejes.values() if x["u"] is not None]))
+                     if id(m) in peso_de else None,
+             "ramas": ", ".join(RAMAS_PBG[r][0] for r in m["ramas"])}
+            for m in mi if m["subeje"] == se]} for se in ses]})
 
     return {
         "listado": listado,
@@ -353,6 +521,8 @@ def resumen_portada(payloads, tabla, seleccion):
         "tablero": {
             "anios": anios,
             "anio_base": ANIO_BASE,
+            "eje_pbg": EJE_PBG,
+            "pbg_anio": PBG_ANIO,
             "ejes": [{"id": e, "label": lab} for e, lab in EJES],
             "provincial": provincial,
             "departamental": departamental,

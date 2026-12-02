@@ -123,12 +123,18 @@
       var e = D.provincial.ejes.filter(function (x) { return x.id === estado.eje; })[0];
       series = [{ name: e.label, data: e.serie, fuerte: true, color: C.ink }]
         .concat(e.subejes.map(function (s) {
-          return { name: s.label + " (" + s.n + ")", data: s.serie };
+          return { name: s.label + " (" + s.n + (e.pbg ? "; " + fmt(s.peso) + " %" : "") + ")",
+                   data: s.serie };
         }));
       titulo = "Índice provincial: eje " + e.label + " y sus subejes";
-      elNota.textContent = "La línea gruesa es el eje: el promedio de sus subejes. Entre " +
-        "paréntesis, la cantidad de indicadores de cada subeje. Un subeje con un solo indicador " +
-        "censal o de trienio queda plano entre mediciones.";
+      elNota.textContent = e.pbg
+        ? "La línea gruesa es el eje: cada indicador pesa según la participación de su rama en el " +
+          "Valor Agregado Bruto de Salta de " + D.pbg_anio + ", repartida entre los indicadores de " +
+          "la misma rama. Cada subeje es el promedio ponderado de sus indicadores; entre paréntesis, " +
+          "cuántos tiene y cuánto pesa en el eje en el último dato."
+        : "La línea gruesa es el eje: el promedio de sus subejes. Entre " +
+          "paréntesis, la cantidad de indicadores de cada subeje. Un subeje con un solo indicador " +
+          "censal o de trienio queda plano entre mediciones.";
     }
     elTitulo.textContent = titulo;
     elChart.hidden = false; elGrid.hidden = true;

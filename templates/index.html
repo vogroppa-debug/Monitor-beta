@@ -65,12 +65,13 @@
           <th scope="col">Indicador</th><th scope="col">Fuente</th>
           <th scope="col" class="c">Provincial</th><th scope="col" class="c">Departamental</th>
           <th scope="col" class="c">Mejor si</th><th scope="col" class="c">Base</th><th scope="col" class="c">Último dato</th>
+          <th scope="col" class="c">Peso en el eje</th>
         </tr></thead>
         {% for e in indice.listado %}
         <tbody>
-          <tr class="ind-lista-eje"><th colspan="7" scope="colgroup">{{ e.label }}</th></tr>
+          <tr class="ind-lista-eje"><th colspan="8" scope="colgroup">{{ e.label }}</th></tr>
           {% for se in e.subejes %}
-          <tr class="ind-lista-sub"><th colspan="7" scope="colgroup">{{ se.label }}</th></tr>
+          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">{{ se.label }}</th></tr>
           {% for f in se.filas %}
           <tr>
             <td>{% if f.ficha %}<span class="ind-lista-ficha">{{ f.ficha }}</span> {% endif %}{{ f.nombre }}</td>
@@ -80,13 +81,14 @@
             <td class="c">{% if f.sentido == 'sube' %}▲ sube{% else %}▼ baja{% endif %}</td>
             <td class="c">{{ f.base or '—' }}</td>
             <td class="c">{{ f.ult or '—' }}</td>
+            <td class="c"{% if f.ramas %} title="Rama del PBG: {{ f.ramas }}"{% endif %}>{% if f.peso is not none %}{{ ('%.1f'|format(f.peso)).replace('.', ',') }} %{% else %}—{% endif %}</td>
           </tr>
           {% endfor %}
           {% endfor %}
         </tbody>
         {% endfor %}
       </table>
-      <p class="ind-lista-nota">Base y último dato son los del índice provincial. Quedan fuera del índice:</p>
+      <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial. En el eje Económico-productivo el peso sale de la participación de la rama de cada indicador en el VAB de Salta de 2023 (pasá el mouse por el peso para ver la rama). Quedan fuera del índice:</p>
       <ul class="ind-lista-nota">
         {% for x in indice.excluidos %}<li>{{ x }}</li>{% endfor %}
       </ul>

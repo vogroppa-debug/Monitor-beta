@@ -1735,7 +1735,9 @@ TEMAS = [
              "fixed": {"nivel": "Municipio"},
              "year": "latest", "unidad": "municipios", "format": "int",
              "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Toma única",
-             "geo": "Provincia", "geo_nota": "Conteo sobre los 60 municipios de Salta",
+             # El dato se releva municipio por municipio (sitio sí/no en cada uno de los 60);
+             # el conteo es su resumen, así que la apertura es municipal.
+             "geo": "Municipio", "geo_nota": "60 municipios relevados",
              "grafico": "tra-municipios"},
         ],
         "charts": [

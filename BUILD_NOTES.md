@@ -203,8 +203,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### índice sintético
-- 55 indicadores en el índice provincial.
-- 34 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
+- 61 indicadores en el índice provincial.
+- 40 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
