@@ -28,6 +28,20 @@
   </div>
 </section>
 
+<div class="home-layout">
+<aside class="side-menu" aria-label="Secciones de la portada">
+  <p class="side-menu-title">En esta página</p>
+  <nav>
+    <ul>
+      {% if indice %}<li><a href="#como-estamos">Indicador sintético</a></li>{% endif %}
+      {% if semaforo %}<li><a href="#semaforo">Semáforo de metas</a></li>{% endif %}
+      <li><a href="#tabla-indicadores">Tabla de indicadores</a></li>
+      <li><a href="#explorar">Explorar por eje</a></li>
+    </ul>
+  </nav>
+</aside>
+<div class="home-content">
+
 <section class="wrap section" id="resultados-wrap" hidden>
   <h2 class="section-title">Resultados</h2>
   <div class="cards" id="resultados"></div>
@@ -35,7 +49,7 @@
 
 {% if indice %}
 <section class="wrap section" id="como-estamos">
-  <h2 class="section-title">¿Cómo estamos?</h2>
+  <h2 class="section-title">¿Cómo va el plan?</h2>
   <p class="section-lead">Índice sintético por ejes del PDES.</p>
 
   <div class="ind-tiles">
@@ -62,7 +76,7 @@
     <div class="ind-lista-body">
       <table class="ind-lista-tabla">
         <thead><tr>
-          <th scope="col">Indicador</th><th scope="col">Fuente</th>
+          <th scope="col">Indicador</th><th scope="col">Fuente</th><th scope="col">Actualización</th>
           <th scope="col" class="c">Provincial</th><th scope="col" class="c">Departamental</th>
           <th scope="col" class="c">Mejor si</th><th scope="col" class="c">Base</th><th scope="col" class="c">Último dato</th>
           <th scope="col" class="c">Peso en el eje</th>
@@ -76,6 +90,7 @@
           <tr>
             <td>{% if f.ficha %}<span class="ind-lista-ficha">{{ f.ficha }}</span> {% endif %}{{ f.nombre }}</td>
             <td>{{ f.fuente }}</td>
+            <td class="ind-lista-act">{{ f.actualizacion }}</td>
             <td class="c">{% if f.prov %}<span aria-label="Sí">✓</span>{% else %}<span class="ind-lista-no" aria-label="No">—</span>{% endif %}</td>
             <td class="c">{% if f.dept %}<span aria-label="Sí">✓</span>{% else %}<span class="ind-lista-no" aria-label="No">—</span>{% endif %}</td>
             <td class="c">{% if f.sentido == 'sube' %}▲ sube{% else %}▼ baja{% endif %}</td>
@@ -88,10 +103,13 @@
         </tbody>
         {% endfor %}
       </table>
+<<<<<<< HEAD
       <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial. En el eje Económico-productivo el peso sale de la participación de la rama de cada indicador en el VAB de Salta de 2023 (pasá el mouse por el peso para ver la rama). Quedan fuera del índice:</p>
       <ul class="ind-lista-nota">
         {% for x in indice.excluidos %}<li>{{ x }}</li>{% endfor %}
       </ul>
+=======
+>>>>>>> fda66da819c9865d75be317fcd734c209cffd121
     </div>
   </details>
   {% endif %}
@@ -182,6 +200,15 @@
   </div>
 </section>
 {% endif %}
+{% if semaforo %}<script>
+  /* Semáforo oculto temporalmente (presentación): reaparece solo desde el sábado 28/11/2026, 00:00 hora de Argentina.
+     Pasada esa fecha este bloque no hace nada y se puede borrar. */
+  (function () {
+    if (Date.now() >= Date.parse("2026-11-28T00:00:00-03:00")) return;
+    var s = document.getElementById("semaforo"); if (s) s.remove();
+    var a = document.querySelector('.side-menu a[href="#semaforo"]'); if (a && a.parentNode) a.parentNode.remove();
+  })();
+</script>{% endif %}
 
 <section class="wrap section" id="tabla-indicadores">
   <h2 class="section-title">Tabla de indicadores</h2>
@@ -257,6 +284,28 @@
   </div>
   {% endfor %}
 </section>
+<script>
+  /* Columnas «Línea de base» y «Meta 2030» ocultas temporalmente (presentación): reaparecen solas desde el
+     sábado 28/11/2026, 00:00 hora de Argentina. Pasada esa fecha este bloque no hace nada y se puede borrar. */
+  (function () {
+    if (Date.now() >= Date.parse("2026-11-28T00:00:00-03:00")) return;
+    document.querySelectorAll("#tabla-indicadores table.tabla-ind").forEach(function (tb) {
+      var head = tb.tHead && tb.tHead.rows[0]; if (!head) return;
+      var n = head.cells.length, idx = [];
+      Array.prototype.forEach.call(head.cells, function (c, i) {
+        if (/^\s*(Línea de base|Meta 2030)/.test(c.textContent)) idx.push(i);
+      });
+      if (!idx.length) return;
+      Array.prototype.forEach.call(tb.rows, function (r) {
+        if (r.cells.length === n) {
+          for (var k = idx.length - 1; k >= 0; k--) r.deleteCell(idx[k]);
+        } else if (r.cells.length === 1 && r.cells[0].colSpan === n) {
+          r.cells[0].colSpan = n - idx.length;
+        }
+      });
+    });
+  })();
+</script>
 
 <section class="wrap section" id="explorar">
   <h2 class="section-title">Explorar por eje del PDES</h2>
@@ -298,6 +347,9 @@
   </div>
   {% endfor %}
 </section>
+
+</div>
+</div>
 
 {% endblock %}
 {% block scripts %}
