@@ -25,6 +25,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 import catalog
 import indicadores
 import indice_sintetico
+import indice_excel
 import adapters
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -445,6 +446,13 @@ def main():
     sel_indice = os.path.join(HERE, "datos", catalog.INDICE_SELECCION)
     if catalog.MOSTRAR_INDICE_SINTETICO and os.path.exists(sel_indice):
         indice = indice_sintetico.resumen_portada(payloads, tabla_ind, sel_indice)
+        indice["ponderacion"] = indice_sintetico.PONDERACION
+        # La planilla del índice, descargable desde el vínculo «Metodología» del subtítulo. Se
+        # reescribe sólo si cambió su contenido (ver indice_excel._guardar_si_cambia).
+        xlsx = os.path.join(HERE, "descargas", "indice-sintetico.xlsx")
+        escrita = indice_excel.generar(payloads, tabla_ind, sel_indice, xlsx)[-1]
+        indice["descarga"] = {"href": "descargas/indice-sintetico.xlsx",
+                              "kb": int(round(os.path.getsize(xlsx) / 1024.0))}
         todas_notas["índice sintético"] = (
             ["%d indicadores en el índice provincial." % indice["n_indicadores"],
              "%d indicadores en el departamental; %d departamentos en el tablero, %s." % (
@@ -452,6 +460,7 @@ def main():
                  ", ".join("%s con %d ejes" % (d["depto"], d["n_ejes"])
                            for d in indice["tablero"]["departamental"] if d["n_ejes"] < 3)
                  or "todos con los 3 ejes")]
+            + ["Planilla descargas/indice-sintetico.xlsx: %s." % ("escrita" if escrita else "sin cambios")]
             + ["Fuera del índice — %s" % x for x in indice["excluidos"]])
     n_ind = sum(len(g["filas"]) for g in tabla_ind)
     todas_notas["tabla de indicadores"] = qc_fichas(tabla_ind, catalog.TAGS, catalog.SUBEJE_NUM)

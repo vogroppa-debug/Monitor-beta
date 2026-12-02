@@ -9,11 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-<<<<<<< HEAD
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1796220435">
-=======
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1795658253">
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1796225838">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -193,7 +189,7 @@
 
 <section class="wrap section" id="como-estamos">
   <h2 class="section-title">¿Cómo va el plan?</h2>
-  <p class="section-lead">Índice sintético por ejes del PDES.</p>
+  <p class="section-lead">Índice sintético por ejes del PDES. (<a href="descargas/indice-sintetico.xlsx" download="Índice sintético.xlsx" title="Descarga la planilla del índice: metodología, pesos e indicadores (Excel, 77 KB)">Metodología</a>)</p>
 
   <div class="ind-tiles">
     
@@ -229,7 +225,7 @@
 
   <div class="ind-metodo">
     <p><strong>Metodología:</strong> Los <a href="#indice-indicadores">indicadores seleccionados</a> fueron normalizados tomando el valor mínimo y máximo, y se los llevó a escala 0-100, donde 100 es el mejor valor histórico observado y 0 el peor, y se promedia.</p>
-    <p><strong>Ponderación:</strong> Los tres ejes pesan lo mismo (1/3). Dentro de cada eje, los subejes pesan lo mismo; dentro de cada subeje, los indicadores pesan lo mismo.</p>
+    <p><strong>Ponderación:</strong> Los tres ejes pesan lo mismo (1/3). En Sociocultural y en Territorio, ambiente y turismo, los subejes pesan lo mismo y, dentro de cada subeje, también los indicadores. En Económico-productivo cada indicador pesa según la participación de su rama de actividad en el Valor Agregado Bruto de Salta de 2023 (Producto Bruto Geográfico, CESS). Cuando una rama tiene más de un indicador, su peso se reparte por igual entre ellos, porque no hay datos de participación dentro de cada rama. Las ramas sin indicadores (administración pública y servicio doméstico) quedan fuera y las demás se reescalan. El empleo registrado entra abierto por rubro, cada uno en su rama, y las exportaciones totales cuentan en agro, minería e industria. El índice departamental usa los mismos pesos, porque no hay PBG por departamento. El peso de cada indicador figura en el <a href="#indice-indicadores">listado</a>.</p>
     <h3 class="ind-metodo-title">Período base y último dato</h3>
     <p><strong>Base:</strong> 2022 (censo); si la serie no lo tiene, se toma 2021; un trienio que contiene el año cuenta (2021-23 vale como 2022). Si no hay ninguno, el período más cercano anterior a 2022 (educación: 2018); y si la serie empieza después, su primer dato. El último dato es el último año completo: las series trimestrales y mensuales se llevan a año calendario, como en la frecuencia anual del sitio.</p>
   </div>
@@ -247,9 +243,9 @@
         </tr></thead>
         
         <tbody>
-          <tr class="ind-lista-eje"><th colspan="8" scope="colgroup">Sociocultural</th></tr>
+          <tr class="ind-lista-eje"><th colspan="9" scope="colgroup">Sociocultural</th></tr>
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Condiciones de vida</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Condiciones de vida</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">I.1</span> Hogares con NBI (%)</td>
@@ -276,7 +272,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Salud</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Salud</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">II.6</span> Años potenciales de vida perdidos (años c/ 100 mil hab.)</td>
@@ -351,7 +347,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Educación</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Educación</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">III.2</span> Repitencia en secundaria (%)</td>
@@ -462,7 +458,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Trabajo</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Trabajo</th></tr>
           
           <tr>
             <td>Tasa de desocupación, 18 años y más (%)</td>
@@ -489,7 +485,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Seguridad</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Seguridad</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">IV.5</span> Tasa de suicidio adolescente (10 a 19) (c/ 100 mil hab.)</td>
@@ -579,9 +575,9 @@
         </tbody>
         
         <tbody>
-          <tr class="ind-lista-eje"><th colspan="8" scope="colgroup">Económico-productivo</th></tr>
+          <tr class="ind-lista-eje"><th colspan="9" scope="colgroup">Económico-productivo</th></tr>
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Actividad y productividad</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Actividad y productividad</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">I.1</span> Producción agrícola total (toneladas)</td>
@@ -728,7 +724,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Empleo y capacidades</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Empleo y capacidades</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Agricultura, ganadería y pesca (puestos)</td>
@@ -745,6 +741,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Explotación de minas y canteras (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -756,6 +753,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Industria manufacturera (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -767,6 +765,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Electricidad, gas y agua (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -778,6 +777,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Construcción (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -789,6 +789,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Comercio (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -800,6 +801,7 @@
           <tr>
             <td><span class="ind-lista-ficha">II.1</span> Empleo registrado — Servicios (puestos)</td>
             <td>OEDE</td>
+            <td class="ind-lista-act">Trimestral</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -809,7 +811,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Inversión y financiamiento</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Inversión y financiamiento</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">III.8</span> Recaudación de la industria manufacturera (pesos constantes)</td>
@@ -860,7 +862,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Infraestructura y logística</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Infraestructura y logística</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">IV.1</span> Generación eléctrica total (GWh)</td>
@@ -899,7 +901,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Innovación y mercados</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Innovación y mercados</th></tr>
           
           <tr>
             <td><span class="ind-lista-ficha">V.1</span> Exportaciones totales (USD)</td>
@@ -929,9 +931,9 @@
         </tbody>
         
         <tbody>
-          <tr class="ind-lista-eje"><th colspan="8" scope="colgroup">Territorio, ambiente y turismo</th></tr>
+          <tr class="ind-lista-eje"><th colspan="9" scope="colgroup">Territorio, ambiente y turismo</th></tr>
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Ambiente</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Ambiente</th></tr>
           
           <tr>
             <td>Desmonte anual de bosque (ha)</td>
@@ -994,7 +996,7 @@
           </tr>
           
           
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">Turismo</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">Turismo</th></tr>
           
           <tr>
             <td>Pasajeros arribados</td>
@@ -1036,13 +1038,7 @@
         </tbody>
         
       </table>
-<<<<<<< HEAD
-      <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial. En el eje Económico-productivo el peso sale de la participación de la rama de cada indicador en el VAB de Salta de 2023 (pasá el mouse por el peso para ver la rama). Quedan fuera del índice:</p>
-      <ul class="ind-lista-nota">
-        <li>Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.</li><li>Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.</li><li>Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).</li>
-      </ul>
-=======
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
+      <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial; pasá el mouse por el peso para ver la rama.</p>
     </div>
   </details>
   
@@ -5978,19 +5974,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<<<<<<< HEAD
-<script>window.CESS_BASE = "."; window.CESS_VER = "1796220435";</script>
-<script src="./assets/js/app.js?v=1796220435"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1796225838";</script>
+<script src="./assets/js/app.js?v=1796225838"></script>
 
-<script src="./assets/js/search.js?v=1796220435"></script>
-<script src="./assets/js/indice.js?v=1796220435"></script>
-=======
-<script>window.CESS_BASE = "."; window.CESS_VER = "1795658253";</script>
-<script src="./assets/js/app.js?v=1795658253"></script>
-
-<script src="./assets/js/search.js?v=1795658253"></script>
-<script src="./assets/js/indice.js?v=1795658253"></script>
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
+<script src="./assets/js/search.js?v=1796225838"></script>
+<script src="./assets/js/indice.js?v=1796225838"></script>
 
 </body>
 </html>

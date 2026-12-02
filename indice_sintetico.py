@@ -50,6 +50,17 @@ DEPTOS = sorted(adapters._SOC_DEPTOS)
 # pág. 162. Columna 2023, en %; suma 100,1 por redondeo.
 EJE_PBG = "economico-productivo"
 PBG_ANIO = 2023
+# El texto de la ponderación, igual en la portada y en la planilla (indice_excel.py).
+PONDERACION = (
+    "Los tres ejes pesan lo mismo (1/3). En Sociocultural y en Territorio, ambiente y turismo, los "
+    "subejes pesan lo mismo y, dentro de cada subeje, también los indicadores. En Económico-productivo "
+    "cada indicador pesa según la participación de su rama de actividad en el Valor Agregado Bruto de "
+    "Salta de %d (Producto Bruto Geográfico, CESS). Cuando una rama tiene más de un indicador, su peso "
+    "se reparte por igual entre ellos, porque no hay datos de participación dentro de cada rama. Las "
+    "ramas sin indicadores (administración pública y servicio doméstico) quedan fuera y las demás se "
+    "reescalan. El empleo registrado entra abierto por rubro, cada uno en su rama, y las exportaciones "
+    "totales cuentan en agro, minería e industria. El índice departamental usa los mismos pesos, porque "
+    "no hay PBG por departamento." % PBG_ANIO)
 RAMAS_PBG = {
     "A": ("Agricultura, ganadería, caza y silvicultura", 11.0),
     "C": ("Explotación de minas y canteras", 8.0),
@@ -299,53 +310,12 @@ def calcular(payloads, tabla, seleccion):
         g, f = filas[clave]
         ficha, nombre0 = clave
         p = payloads[f["tema_id"]]
-<<<<<<< HEAD
         spec0 = next(s for n, s in specs_de(f["tema_id"], p)
                      if n == nombre0 and s.get("ficha", "") == ficha)
         for nombre, spec, ramas in variantes(f["tema_id"], nombre0, spec0, g["id"]):
             m = _medir(p, g, f, clave, nombre, spec, ramas, en_a, en_b, excluidos)
             if m:
                 inds.append(m)
-=======
-        spec = next(s for n, s in specs_de(f["tema_id"], p)
-                    if n == nombre and s.get("ficha", "") == ficha)
-        unidad = p["metricas"].get(spec["metrica"], {}).get("unidad", "")
-        sentido = spec.get("sentido", "mayor_mejor")
-        m = dict(nombre=nombre, ficha=ficha, eje=g["id"], subeje=f["subeje"], sentido=sentido, unidad=unidad,
-                 tasa=es_tasa(unidad), en_a=en_a, en_b=en_b, fuente=f["fuente_corta"], spec=spec,
-                 frecuencia=f["frecuencia"])
-        if sentido == "neutro":
-            excluidos.append(dict(m, indice="ambos", motivo="Neutro: no se puede decir si subir es mejor o peor."))
-            continue
-        m["prov"] = serie_anual(p, spec)
-        m["dept"] = {d: s for d, s in ((d, serie_anual(p, s))
-                     for d, s in specs_departamentales(p, spec).items()) if s}
-
-        # Postes
-        if m["tasa"]:
-            pool = list(m["prov"].values()) + [v for s in m["dept"].values() for v in s.values()]
-            m["origen_postes"] = ("provincia y %d departamentos, todos los años" % len(m["dept"])
-                                  if m["dept"] else "serie provincial, todos los años")
-            m["postes_prov"] = postes(sentido, pool) if pool else (0, 0)
-            m["postes_dept"] = {d: m["postes_prov"] for d in m["dept"]}
-        else:
-            m["origen_postes"] = "su propia serie (total)"
-            m["postes_prov"] = postes(sentido, list(m["prov"].values())) if m["prov"] else (0, 0)
-            m["postes_dept"] = {d: postes(sentido, list(s.values())) for d, s in m["dept"].items()}
-
-        m["p_prov"] = puntos(spec, m["prov"], *m["postes_prov"])
-        if en_a and m["p_prov"] is None:
-            excluidos.append(dict(m, indice="provincial", motivo="Sin rango: el mejor y el peor valor coinciden."))
-            m["en_a"] = False
-        m["p_dept"] = {d: pt for d, pt in ((d, puntos(spec, s, *m["postes_dept"][d]))
-                       for d, s in m["dept"].items()) if pt}
-        if en_b and not m["dept"]:
-            excluidos.append(dict(m, indice="departamental",
-                                  motivo="No abre por departamento (sólo provincia o municipios)."))
-            m["en_b"] = False
-        if m["en_a"] or m["en_b"]:
-            inds.append(m)
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
     return inds, excluidos
 
 
@@ -356,7 +326,7 @@ def _medir(p, g, f, clave, nombre, spec, ramas, en_a, en_b, excluidos):
     sentido = spec.get("sentido", "mayor_mejor")
     m = dict(nombre=nombre, ficha=ficha, eje=g["id"], subeje=f["subeje"], sentido=sentido, unidad=unidad,
              tasa=es_tasa(unidad), en_a=en_a, en_b=en_b, fuente=f["fuente_corta"], spec=spec,
-             ramas=ramas, clave_tabla=clave)
+             ramas=ramas, clave_tabla=clave, frecuencia=f["frecuencia"])
     if sentido == "neutro":
         excluidos.append(dict(m, indice="ambos", motivo="Neutro: no se puede decir si subir es mejor o peor."))
         return None
@@ -561,16 +531,12 @@ def resumen_portada(payloads, tabla, seleccion):
              "sentido": "sube" if m["sentido"] == "mayor_mejor" else "baja",
              "base": m["p_prov"]["base_lab"] if m["en_a"] else "",
              "ult": m["p_prov"]["ult_lab"] if m["en_a"] else "",
-<<<<<<< HEAD
-             "fuente": m["fuente"],
+             "fuente": m["fuente"], "actualizacion": actualizacion(m["frecuencia"]),
              # peso dentro de su eje, en %, en el índice provincial
              "peso": _r(peso_de[id(m)] * 100 * len([x for x in ejes.values() if x["u"] is not None]))
                      if id(m) in peso_de else None,
              "ramas": ", ".join(RAMAS_PBG[r][0] for r in m["ramas"])}
             for m in mi if m["subeje"] == se]} for se in ses]})
-=======
-             "fuente": m["fuente"], "actualizacion": actualizacion(m["frecuencia"])} for m in mi if m["subeje"] == se]} for se in ses]})
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
 
     return {
         "listado": listado,

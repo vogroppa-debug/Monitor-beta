@@ -50,7 +50,7 @@
 {% if indice %}
 <section class="wrap section" id="como-estamos">
   <h2 class="section-title">¿Cómo va el plan?</h2>
-  <p class="section-lead">Índice sintético por ejes del PDES.</p>
+  <p class="section-lead">Índice sintético por ejes del PDES.{% if indice.descarga %} (<a href="{{ indice.descarga.href }}" download="Índice sintético.xlsx" title="Descarga la planilla del índice: metodología, pesos e indicadores (Excel, {{ indice.descarga.kb }} KB)">Metodología</a>){% endif %}</p>
 
   <div class="ind-tiles">
     {% for t in indice.tarjetas %}
@@ -65,7 +65,7 @@
 
   <div class="ind-metodo">
     <p><strong>Metodología:</strong> Los <a href="#indice-indicadores">indicadores seleccionados</a> fueron normalizados tomando el valor mínimo y máximo, y se los llevó a escala 0-100, donde 100 es el mejor valor histórico observado y 0 el peor, y se promedia.</p>
-    <p><strong>Ponderación:</strong> Los tres ejes pesan lo mismo (1/3). Dentro de cada eje, los subejes pesan lo mismo; dentro de cada subeje, los indicadores pesan lo mismo.</p>
+    <p><strong>Ponderación:</strong> {{ indice.ponderacion }} El peso de cada indicador figura en el <a href="#indice-indicadores">listado</a>.</p>
     <h3 class="ind-metodo-title">Período base y último dato</h3>
     <p><strong>Base:</strong> 2022 (censo); si la serie no lo tiene, se toma 2021; un trienio que contiene el año cuenta (2021-23 vale como 2022). Si no hay ninguno, el período más cercano anterior a 2022 (educación: 2018); y si la serie empieza después, su primer dato. El último dato es el último año completo: las series trimestrales y mensuales se llevan a año calendario, como en la frecuencia anual del sitio.</p>
   </div>
@@ -83,9 +83,9 @@
         </tr></thead>
         {% for e in indice.listado %}
         <tbody>
-          <tr class="ind-lista-eje"><th colspan="8" scope="colgroup">{{ e.label }}</th></tr>
+          <tr class="ind-lista-eje"><th colspan="9" scope="colgroup">{{ e.label }}</th></tr>
           {% for se in e.subejes %}
-          <tr class="ind-lista-sub"><th colspan="8" scope="colgroup">{{ se.label }}</th></tr>
+          <tr class="ind-lista-sub"><th colspan="9" scope="colgroup">{{ se.label }}</th></tr>
           {% for f in se.filas %}
           <tr>
             <td>{% if f.ficha %}<span class="ind-lista-ficha">{{ f.ficha }}</span> {% endif %}{{ f.nombre }}</td>
@@ -103,13 +103,7 @@
         </tbody>
         {% endfor %}
       </table>
-<<<<<<< HEAD
-      <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial. En el eje Económico-productivo el peso sale de la participación de la rama de cada indicador en el VAB de Salta de 2023 (pasá el mouse por el peso para ver la rama). Quedan fuera del índice:</p>
-      <ul class="ind-lista-nota">
-        {% for x in indice.excluidos %}<li>{{ x }}</li>{% endfor %}
-      </ul>
-=======
->>>>>>> fda66da819c9865d75be317fcd734c209cffd121
+      <p class="ind-lista-nota">Base, último dato y peso son los del índice provincial; pasá el mouse por el peso para ver la rama.</p>
     </div>
   </details>
   {% endif %}

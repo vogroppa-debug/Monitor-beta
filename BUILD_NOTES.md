@@ -205,6 +205,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 61 indicadores en el índice provincial.
 - 40 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
