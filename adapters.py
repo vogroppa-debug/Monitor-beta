@@ -3593,6 +3593,127 @@ def emisiones_gei():
     }
 
 
+# ==========================================================================
+# TEMA — Mercado laboral según la EPH Total Urbano (terceros trimestres), a partir de
+# `actualizar_mercado_laboral_eph_tu.py`. Es el primer dato de EPH del Monitor.
+# --------------------------------------------------------------------------
+ML_METRICAS = {
+    "tasa_desocupacion": {"label": "Tasa de desocupación", "unidad": "%", "agg": "mean"},
+    "tasa_empleo": {"label": "Tasa de empleo", "unidad": "%", "agg": "mean"},
+    "tasa_actividad": {"label": "Tasa de actividad", "unidad": "%", "agg": "mean"},
+    # NO se llaman "tasa de informalidad": ese nombre designa el indicador oficial del INDEC,
+    # que mide ocupación principal informal —un concepto más amplio, que incluye cuentapropistas
+    # no registrados— y no es comparable con esto.
+    "sin_aporte_ocupados": {"label": "Asalariados sin descuento jubilatorio (sobre ocupados)",
+                            "unidad": "%", "agg": "mean"},
+    "sin_aporte_asalariados": {"label": "Asalariados sin descuento jubilatorio "
+                                        "(sobre asalariados)", "unidad": "%", "agg": "mean"},
+    "ocupados": {"label": "Ocupados", "unidad": "personas", "agg": "sum"},
+}
+ML_SRC = "Mercado_Laboral_EPH_TotalUrbano_Salta_3T.csv"
+ML_DOM_TOTAL = "Total provincia"
+ML_UNI_TOTAL = "Población total"
+# Las cuatro categorías ocupacionales del apilado, en el orden en que se leen.
+ML_CATEGORIAS = [
+    ("Asalariados", "Asalariados"),
+    ("Cuenta propia", "Cuenta propia"),
+    ("Patrones", "Patrones"),
+    ("Trabajadores familiares sin remuneración", "Trabajadores familiares"),
+]
+# Del CSV al tablero: el CSV guarda proporciones y el sitio trabaja en porcentaje.
+ML_TASAS = {
+    "Tasa de desocupación": "tasa_desocupacion",
+    "Tasa de empleo": "tasa_empleo",
+    "Tasa de actividad": "tasa_actividad",
+    "Asalariados sin descuento jubilatorio (sobre ocupados)": "sin_aporte_ocupados",
+    "Asalariados sin descuento jubilatorio (sobre asalariados)": "sin_aporte_asalariados",
+}
+
+
+def mercado_laboral():
+    """Tasas del mercado laboral de Salta por dominio y universo, terceros trimestres.
+
+    Tres dominios: el aglomerado Gran Salta, el Resto Salta —el resto urbano de la provincia, que
+    la EPH continua no releva— y el total provincial urbano. `dominio` y `universo` son
+    dimensiones propias y no el par apertura/categoría, porque son dos cortes que se combinan: el
+    dominio da las series de cada gráfico y el universo, el selector.
+    """
+    df = pd.read_csv(_src(ML_SRC), encoding="utf-8-sig")
+    df["anio"] = df["anio"].astype(int)
+    df["valor"] = pd.to_numeric(df["valor"], errors="coerce")
+
+    rows = []
+    tasas = df[df["indicador"].isin(ML_TASAS)]
+    for r in tasas.itertuples():
+        if pd.isna(r.valor):
+            continue
+        # Un decimal, que es la precision con la que el INDEC publica estas tasas: asi lo que
+        # muestran los graficos y las tarjetas coincide con el informe oficial sin que haya que
+        # explicar una diferencia de redondeo. El CSV conserva seis decimales.
+        rows.append([int(r.anio), r.dominio, r.universo, "Total", ML_TASAS[r.indicador],
+                     round(100.0 * float(r.valor), 1)])
+
+    etiquetas = dict(ML_CATEGORIAS)
+    ocup = df[df["indicador"].isin(etiquetas)]
+    for r in ocup.itertuples():
+        if pd.isna(r.valor):
+            continue
+        rows.append([int(r.anio), r.dominio, r.universo, etiquetas[r.indicador], "ocupados",
+                     int(round(float(r.valor)))])
+    # El total de ocupados va como categoría "Total", para que el apilado pueda excluirlo y para
+    # que el dato siga estando disponible sin abrir por categoría.
+    tot = df[df["indicador"] == "Ocupados"]
+    for r in tot.itertuples():
+        if pd.isna(r.valor):
+            continue
+        rows.append([int(r.anio), r.dominio, r.universo, "Total", "ocupados",
+                     int(round(float(r.valor)))])
+
+    anios = sorted({r[0] for r in rows})
+    casos_min = int(df["casos"].min())
+    notas = [
+        "mercado laboral: es la EPH TOTAL URBANO, el operativo del tercer trimestre que amplía la "
+        "muestra a las localidades de 2.000 habitantes o más. Es el único que releva el resto "
+        "urbano de la provincia (aglomerado 55); la EPH continua, con sus 31 aglomerados, sólo "
+        "tiene el Gran Salta (aglomerado 23). Hay una observación por año, no una serie "
+        "trimestral.",
+        "mercado laboral: el total provincial se cotejó contra las cifras publicadas por el "
+        "INDEC —«EPH total urbano. Principales tasas del tercer trimestre de 2025»— en las cinco "
+        "tasas que ese informe publica y los cinco años que cubre: 25 de 25 celdas exactas. El "
+        "corte entre Gran Salta y Resto Salta no lo publica el INDEC y se verificó contra la "
+        "implementación de referencia del CESS, con 900 de 900 celdas coincidentes.",
+        "mercado laboral: «asalariados sin descuento jubilatorio» NO es la tasa de informalidad "
+        "del INDEC. El indicador oficial mide ocupación principal informal, un concepto más "
+        "amplio que incluye a los cuentapropistas no registrados, y da alrededor del 43 % a nivel "
+        "nacional. Acá se mide sólo a los asalariados a los que no se les descuenta jubilación, y "
+        "se publica con los dos denominadores de uso corriente.",
+        "mercado laboral: el «total provincia» es el total URBANO. El operativo cubre localidades "
+        "de 2.000 habitantes o más, así que la población rural dispersa queda afuera de los tres "
+        "dominios.",
+        "mercado laboral: en 2020 la muestra del Resto Salta cae a la mitad —1.161 casos contra "
+        "unos 2.200 de un año normal— por las restricciones del relevamiento durante la "
+        "pandemia. Las tasas de ese año, sobre todo en los cortes por sexo y edad, son menos "
+        "precisas que las del resto de la serie. El corte más chico de todo el dataset tiene %d "
+        "casos." % casos_min,
+    ]
+
+    universos = sorted({r[2] for r in rows})
+    # "Población total" primero en el selector: es el universo por defecto de todos los gráficos.
+    universos = [ML_UNI_TOTAL] + [u for u in universos if u != ML_UNI_TOTAL]
+    return {
+        "fields": ["anio", "dominio", "universo", "categoria", "metrica", "valor"],
+        "rows": rows,
+        "dims": {
+            "anio": anios,
+            "dominio": ["Gran Salta", "Resto Salta", ML_DOM_TOTAL],
+            "universo": universos,
+            "categoria": ["Total"] + [e for _c, e in ML_CATEGORIAS],
+        },
+        "metricas": ML_METRICAS,
+        "notas": notas,
+    }
+
+
 SV_METRICAS = {
     "victimas_fatales":        {"label": "Víctimas fatales",          "unidad": "personas",
                                 "agg": "sum"},
@@ -4136,6 +4257,7 @@ ADAPTERS = {
     "obras-publicas": obras_publicas,
     "consumo-electrico": consumo_electrico,
     "emisiones-gei": emisiones_gei,
+    "mercado-laboral": mercado_laboral,
     "educacion": educacion,
     "vitivinicultura": inv,
     "produccion-energia": produccion_energia,

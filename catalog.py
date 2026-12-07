@@ -272,6 +272,7 @@ FUENTE_CORTA = {
     "Ente Regulador de los Servicios Públicos de Salta (ENRESP)": "ENRESP",
     "Inventario nacional de GEI (CMNUCC) — Subsecretaría de Ambiente":
         "Inventario GEI",
+    "Encuesta Permanente de Hogares — Total Urbano (INDEC)": "EPH Total Urbano",
 }
 
 # Índice sintético por ejes («¿Cómo va el plan?», portada, antes del semáforo). Método B: postes
@@ -3335,6 +3336,155 @@ TEMAS = [
              "sort": "desc", "unidad": "toneladas de CO2e"},
         ],
     },
+    # ======================================================================
+    {
+        "id": "mercado-laboral",
+        "ciiu": "",
+        "area": "economico",
+        "eje_pdes": "economico-productivo",
+        "title": "Mercado laboral (EPH)",
+        "resumen": (
+            "Tasas de actividad, empleo y desocupación, asalariados sin descuento jubilatorio y "
+            "ocupados por categoría ocupacional, según la Encuesta Permanente de Hogares Total "
+            "Urbano. Abre los dos dominios de la provincia por separado —el aglomerado Gran "
+            "Salta y el resto urbano— en los terceros trimestres de 2016 a 2025."
+        ),
+        "resumen_corto": "Desocupación, empleo y actividad en el Gran Salta y en el resto urbano.",
+        "advertencia": (
+            "Es la EPH Total Urbano, el operativo del tercer trimestre que amplía la muestra a "
+            "las localidades de 2.000 habitantes o más: hay una observación por año y es el único "
+            "que releva el resto urbano de la provincia. El «total provincia» es el total urbano, "
+            "así que la población rural dispersa queda afuera. En 2020 la muestra del Resto Salta "
+            "cae a la mitad por el relevamiento en pandemia. Y «asalariados sin descuento "
+            "jubilatorio» no es la tasa de informalidad del INDEC, que mide un concepto más "
+            "amplio."
+        ),
+        "frecuencia": "Anual (tercer trimestre)",
+        "fuente": "Encuesta Permanente de Hogares — Total Urbano (INDEC)",
+        "fuente_url": "https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos-6",
+        "cobertura": "2016–2025",
+        "keywords": [
+            "mercado laboral", "trabajo", "empleo", "desocupación", "desempleo", "desocupados",
+            "tasa de actividad", "tasa de empleo", "tasa de desocupación", "subocupación",
+            "informalidad", "asalariados", "trabajo no registrado", "en negro", "cuenta propia",
+            "patrones", "categoría ocupacional", "EPH", "Encuesta Permanente de Hogares",
+            "total urbano", "Gran Salta", "resto urbano", "aglomerado", "INDEC",
+        ],
+        "tags": ["empleo-capacidades"],
+        "kpis": [
+            {"label": "Tasa de desocupación",
+             "tabla_label": "Tasa de desocupación (EPH total urbano)",
+             "tabla_nota": "Desocupados sobre población económicamente activa, total urbano de "
+                           "la provincia, tercer trimestre. Cotejado contra las cifras "
+                           "publicadas por el INDEC.",
+             "metrica": "tasa_desocupacion",
+             "fixed": {"dominio": "Total provincia", "universo": "Población total",
+                       "categoria": "Total"},
+             "year": "latest", "unidad": "%", "format": "dec1", "geo": "Provincia",
+             "sentido": "menor_mejor", "grafico": "ml-desocupacion"},
+            {"label": "Asalariados sin descuento jubilatorio",
+             "tabla_label": "Asalariados sin descuento jubilatorio (sobre ocupados)",
+             "tabla_nota": "Asalariados a los que no se les descuenta jubilación, sobre el total "
+                           "de ocupados. No es la tasa de informalidad del INDEC, que mide "
+                           "ocupación principal informal, un concepto más amplio.",
+             "metrica": "sin_aporte_ocupados",
+             "fixed": {"dominio": "Total provincia", "universo": "Población total",
+                       "categoria": "Total"},
+             "year": "latest", "unidad": "%", "format": "dec1", "geo": "Provincia",
+             "sentido": "menor_mejor"},
+            {"label": "Tasa de empleo",
+             "tabla_label": "Tasa de empleo (EPH total urbano)",
+             "tabla_nota": "Ocupados sobre población total, total urbano de la provincia. "
+                           "Cotejado contra las cifras publicadas por el INDEC.",
+             "metrica": "tasa_empleo",
+             "fixed": {"dominio": "Total provincia", "universo": "Población total",
+                       "categoria": "Total"},
+             "year": "latest", "unidad": "%", "format": "dec1", "geo": "Provincia",
+             "sentido": "mayor_mejor"},
+            {"label": "Tasa de actividad",
+             "tabla_label": "Tasa de actividad (EPH total urbano)",
+             "tabla_nota": "Población económicamente activa sobre población total. Cotejado "
+                           "contra las cifras publicadas por el INDEC.",
+             "metrica": "tasa_actividad",
+             "fixed": {"dominio": "Total provincia", "universo": "Población total",
+                       "categoria": "Total"},
+             "year": "latest", "unidad": "%", "format": "dec1", "geo": "Provincia",
+             "sentido": "mayor_mejor"},
+        ],
+        "charts": [
+            {"id": "ml-desocupacion", "type": "line",
+             "title": "Tasa de desocupación",
+             "descr": "Desocupados sobre población económicamente activa. La desocupación cambió "
+                      "de lado: en 2016 era 11,7 % en el resto urbano contra 7,5 % en el Gran "
+                      "Salta, y desde 2022 las dos convergen cerca del 5 %. El selector abre la "
+                      "misma serie para mujeres, varones, jefaturas de hogar y los cortes por "
+                      "edad.",
+             "x": "anio", "seriesBy": "dominio", "metrica": "tasa_desocupacion",
+             "fixed": {"universo": "Población total", "categoria": "Total"},
+             "controls": [
+                 {"dim": "universo", "label": "Universo", "kind": "select",
+                  "default": "Población total"},
+             ],
+             "unidad": "%"},
+            {"id": "ml-informalidad", "type": "line",
+             "title": "Asalariados sin descuento jubilatorio",
+             "descr": "Asalariados a los que no se les descuenta jubilación. **No es la tasa de "
+                      "informalidad del INDEC**, que mide ocupación principal informal —un "
+                      "concepto más amplio, que incluye a los cuentapropistas no registrados— y "
+                      "ronda el 43 % nacional. El conmutador cambia el denominador: sobre el "
+                      "total de ocupados, que es como lo calcula el CESS, o sobre el total de "
+                      "asalariados, que es la lectura más literal.",
+             "x": "anio", "seriesBy": "dominio", "metrica": "sin_aporte_ocupados",
+             "fixed": {"universo": "Población total", "categoria": "Total"},
+             "controls": [
+                 {"kind": "metric", "label": "Denominador",
+                  "options": ["sin_aporte_ocupados", "sin_aporte_asalariados"]},
+                 {"dim": "universo", "label": "Universo", "kind": "select",
+                  "default": "Población total"},
+             ],
+             "unidad": "%"},
+            {"id": "ml-empleo", "type": "line",
+             "title": "Tasa de empleo",
+             "descr": "Ocupados sobre población total. Es la medida de cuánta gente efectivamente "
+                      "trabaja, no de cuánta busca: a diferencia de la desocupación, no depende "
+                      "de quién se declara buscando empleo.",
+             "x": "anio", "seriesBy": "dominio", "metrica": "tasa_empleo",
+             "fixed": {"universo": "Población total", "categoria": "Total"},
+             "controls": [
+                 {"dim": "universo", "label": "Universo", "kind": "select",
+                  "default": "Población total"},
+             ],
+             "unidad": "%"},
+            {"id": "ml-actividad", "type": "line",
+             "title": "Tasa de actividad",
+             "descr": "Población económicamente activa —ocupados más desocupados— sobre población "
+                      "total. La brecha de participación entre el aglomerado y el resto urbano es "
+                      "persistente: el Gran Salta está por encima los diez años, con un máximo de "
+                      "7,8 puntos en 2019.",
+             "x": "anio", "seriesBy": "dominio", "metrica": "tasa_actividad",
+             "fixed": {"universo": "Población total", "categoria": "Total"},
+             "controls": [
+                 {"dim": "universo", "label": "Universo", "kind": "select",
+                  "default": "Población total"},
+             ],
+             "unidad": "%"},
+            {"id": "ml-categoria", "type": "stacked-area",
+             "title": "Ocupados por categoría ocupacional",
+             "descr": "Cómo se reparten los ocupados entre asalariados, cuenta propia, patrones y "
+                      "trabajadores familiares sin remuneración. Las cuatro categorías suman el "
+                      "total de ocupados del dominio elegido. El selector cambia de dominio: el "
+                      "Gran Salta y el resto urbano tienen estructuras ocupacionales distintas.",
+             "x": "anio", "seriesBy": "categoria", "metrica": "ocupados",
+             "fixed": {"dominio": "Total provincia", "universo": "Población total"},
+             "seriesExclude": ["Total"], "stack": True,
+             "controls": [
+                 {"dim": "dominio", "label": "Dominio", "kind": "select",
+                  "default": "Total provincia"},
+             ],
+             "unidad": "personas"},
+        ],
+    },
+
 
 
 
