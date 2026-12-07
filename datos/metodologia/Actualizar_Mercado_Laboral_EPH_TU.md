@@ -1,8 +1,9 @@
 # Actualización — Mercado laboral de Salta (EPH Total Urbano, terceros trimestres)
 
 Genera `Mercado_Laboral_EPH_TotalUrbano_Salta_3T.csv`: tasas de actividad, empleo, desocupación,
-subocupación, ocupados plenos, sobreocupados y ocupados demandantes de empleo, para **Gran Salta,
-Resto Salta y el total provincial urbano**, en los **terceros trimestres de 2016 a 2025**.
+subocupación, ocupados plenos, sobreocupados y ocupados demandantes de empleo, asalariados sin
+descuento jubilatorio y ocupados por categoría ocupacional, para **Gran Salta, Resto Salta y el
+total provincial urbano**, en los **terceros trimestres de 2016 a 2025**.
 
 Qué significa cada cosa y cuáles son sus límites está en `Metodologia_Mercado_Laboral_EPH_TU.md`.
 Lo imprescindible: es la **EPH Total Urbano**, el operativo del tercer trimestre que amplía la
@@ -106,14 +107,47 @@ Opciones: `--salida DIR`, `--fuentes DIR`, `--refrescar`, `--excel RUTA`, `--det
 
 ## 4. Qué hacer con el CSV
 
-No alimenta ningún tema del sitio: es un dataset suelto, en `datos-drive/`. Si alguna vez se
-arma el tablero, el CSV ya está en formato largo y listo para un adaptador.
+Alimenta el tema **`mercado-laboral`** del sitio: cinco gráficos —tasas de desocupación, de
+asalariados sin descuento jubilatorio, de empleo y de actividad, y ocupados por categoría
+ocupacional— y cuatro indicadores de portada. Después de regenerar el CSV hay que copiarlo al
+sitio y volver a construir:
 
-Si se quisiera sumar al sitio, conviene copiar también la metodología:
+```powershell
+Copy-Item G:\Documents\CESS\Indicadores\datos-drive\Mercado_Laboral_EPH_TotalUrbano_Salta_3T.csv G:\Documents\CESS\Indicadores\sitio-indicadores\datos\ -Force
+```
+
+```powershell
+cd G:\Documents\CESS\Indicadores\sitio-indicadores
+```
+
+```powershell
+python build.py
+```
+
+Y copiar las dos metodologías, que el sitio publica junto al tema:
 
 ```powershell
 Copy-Item G:\Documents\CESS\Indicadores\datos-drive\Metodologia_Mercado_Laboral_EPH_TU.md,G:\Documents\CESS\Indicadores\datos-drive\Actualizar_Mercado_Laboral_EPH_TU.md G:\Documents\CESS\Indicadores\sitio-indicadores\datos\metodologia\ -Force
 ```
+
+## 5. Los CSV por gráfico
+
+`exportar_graficos_mercado_laboral.py` escribe en `graficos_mercado_laboral/` un archivo por
+gráfico del tablero, en formato ancho —una fila por año y una columna por serie— y con todas las
+combinaciones que los selectores permiten ver, no sólo la vista que abre por defecto. No
+recalcula nada: lee el JSON que dejó `build.py`, así que **se corre después** de construir el
+sitio.
+
+```powershell
+cd G:\Documents\CESS\Indicadores\datos-drive
+```
+
+```powershell
+python exportar_graficos_mercado_laboral.py
+```
+
+Tiene que terminar en `Sin incidencias.`, y el archivo de categorías, en `0 persona(s) de
+desvío`: es el control de que las cuatro categorías suman el total de ocupados.
 
 ## Script completo
 

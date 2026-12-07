@@ -98,7 +98,7 @@ def escribir(inds, excluidos, prov, dept, salida):
 
     # -- Resumen
     ws = wb.create_sheet("Resumen")
-    ws["A1"] = "Índice sintético por ejes del PDES — método B (postes fijos, escala 0-100)"
+    ws["A1"] = "Índice sintético por ejes del PDES — método de postes fijos, escala 0-100"
     ws["A1"].font = TITULO
     ws["A2"] = ("Nivel 0-100: 100 es el mejor valor histórico observado y 0 el peor. «Base = 100» "
                 "expresa el nivel actual relativo al del año base. Ver la hoja Metodología.")
@@ -199,17 +199,12 @@ def escribir(inds, excluidos, prov, dept, salida):
          filas, [24, 18, 22, 46, 13, 13, 11, 13, 12, 11, 13, 12],
          {5: "#,##0.00", 6: "#,##0.00", 8: "#,##0.00", 9: "0.0", 11: "#,##0.00", 12: "0.0"})
 
-    # -- Excluidos
-    hoja(wb, "Excluidos", ["Indicador", "Índice", "Motivo"],
-         [[e["nombre"], e["indice"], e["motivo"]] for e in excluidos], [52, 14, 70])
-
     # -- Metodología
     ws = wb.create_sheet("Metodología")
     texto = [
         ("Qué es", None),
-        ("Índice sintético por ejes del PDES con el método de postes fijos (el del IDH): cada "
-         "indicador se lleva a una escala de 0 a 100, donde 100 es el mejor valor histórico "
-         "observado y 0 el peor, y se promedia.", None),
+        ("Índice sintético por ejes del PDES. Cada subindicador es normalizado en una escala de 0 a 100, "
+         "donde 100 es el mejor valor histórico observado y 0 el peor, y se promedia.", None),
         ("Normalización", None),
         ("normalizado = (valor − peor) / (mejor − peor) × 100. Si menos es mejor (mortalidad, "
          "pobreza, desocupación), el mejor es el mínimo histórico; si más es mejor, el máximo. La "
@@ -218,8 +213,8 @@ def escribir(inds, excluidos, prov, dept, salida):
         ("Tasas y porcentajes: el mínimo y el máximo de todos los valores observados, en todos los años, "
          "en la provincia y en los 23 departamentos. Totales (toneladas, puestos, pesos, cabezas...): la "
          "historia de su propia serie —la provincial para el índice provincial y la de cada departamento "
-         "para el departamental—, porque mezclar escalas pondría siempre arriba al total provincial y "
-         "abajo al departamento más chico.", None),
+         "para el departamental—. Mezclar escalas pondría siempre arriba al total provincial y abajo al "
+         "departamento más chico.", None),
         ("Ponderación", None),
         (PONDERACION + " El peso efectivo de cada indicador está en la hoja Indicadores; el de "
          "cada rama, en Ramas PBG.", None),
@@ -234,10 +229,10 @@ def escribir(inds, excluidos, prov, dept, salida):
          "el departamental los que no abren por departamento. Un departamento sin dato en un indicador "
          "(no produce gas, por ejemplo) no se penaliza: el indicador no entra en su promedio.", None),
         ("Advertencias", None),
-        ("1. En lo social el índice casi no puede moverse desde 2022: los indicadores del censo, los de "
-         "trienio y los de un solo año tienen el mismo período como base y como último dato, así que su "
-         "cambio es cero hasta la próxima medición. El cambio lo explican sobre todo las series anuales "
-         "y trimestrales.", None),
+        ("1. En lo social el índice se mueve poco desde 2022, debido a que en los indicadores de "
+         "fuente censal, los definidos por trienio y los de un solo año tienen el mismo período como base"
+         " y último dato, por lo que su cambio es cero hasta la próxima medición. El cambio lo explican "
+         "sobre todo las series anuales y trimestrales.", None),
         ("2. Con postes históricos, el peor año de una serie vale 0: una serie en su mínimo (gas, "
          "petróleo, azúcar en 2025) baja su subeje aunque la caída sea moderada. Las series provinciales "
          "cortas (2020-2025) amplifican cambios chicos porque su rango es angosto.", None),
@@ -249,8 +244,6 @@ def escribir(inds, excluidos, prov, dept, salida):
         ("5. En el departamental, los totales (empleo, producción, consumo eléctrico) se miden contra la "
          "historia de cada departamento: el eje económico departamental dice si un departamento está "
          "cerca de su propio mejor momento, no si produce más que otro.", None),
-        ("6. Esta planilla acompaña la sección «¿Cómo va el plan?» del Monitor de Indicadores del CESS y "
-         "se regenera con cada actualización del sitio: sus números son los de la portada.", None),
     ]
     for t, _ in texto:
         ws.append([t])
@@ -260,7 +253,9 @@ def escribir(inds, excluidos, prov, dept, salida):
             c.font = NEGRITA
     ws.column_dimensions["A"].width = 120
 
-    orden = ["Resumen", "Metodología", "Subejes", "Ramas PBG", "Indicadores", "Departamentos", "Excluidos"]
+    # Sin hoja de excluidos: el usuario la sacó de la planilla el 07-12-2026 (los excluidos siguen en
+    # BUILD_NOTES.md, sección «índice sintético»).
+    orden = ["Resumen", "Metodología", "Subejes", "Ramas PBG", "Indicadores", "Departamentos"]
     wb._sheets = [wb[t] for t in orden]
     wb.active = 0
     return _guardar_si_cambia(wb, salida)

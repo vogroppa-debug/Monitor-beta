@@ -526,13 +526,22 @@ p { margin: 0 0 1em; }
 .ind-tile-escala { font-size: .9rem; font-weight: 600; color: var(--muted); margin-left: 3px; }
 .ind-tile-cambio { font-size: .82rem; color: var(--ink-2); margin-top: 4px !important; }
 .ind-tile-meta { font-size: .78rem; color: var(--muted); margin-top: 6px !important; }
-.ind-metodo { max-width: 86ch; margin-top: 22px; font-size: .9rem; color: var(--ink-2); }
+/* La metodología va plegada y ocupa el ancho de las tres primeras tarjetas: la misma grilla que
+   .ind-tiles, con el desplegable de la columna 1 a la 3. */
+.ind-metodo { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 16px; margin-top: 18px;
+              font-size: .9rem; color: var(--ink-2); }
+.ind-metodo-det { grid-column: 1 / 4; border: 1px solid var(--border); border-radius: var(--radius);
+                  background: var(--surface); }
+.ind-metodo-det > summary { cursor: pointer; padding: 12px 16px; font-weight: 600; color: var(--accent-600); }
+.ind-metodo-body { padding: 2px 16px 6px; }
 .ind-metodo p { margin: 0 0 10px; }
 .ind-metodo strong { color: var(--ink); }
 .ind-metodo-title { font-size: .95rem; margin: 16px 0 6px; color: var(--ink); }
 @media (max-width: 760px) {
   .ind-tiles { grid-template-columns: 1fr 1fr; }
   .ind-tile-general { grid-column: 1 / -1; }
+  .ind-metodo { grid-template-columns: 1fr; }
+  .ind-metodo-det { grid-column: 1 / -1; }
 }
 
 /* Tablero del índice (debajo de la metodología). Lo dibuja assets/js/indice.js. */
