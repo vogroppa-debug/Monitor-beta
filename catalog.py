@@ -1923,7 +1923,9 @@ TEMAS = [
         "tags": ["innovacion-mercados", "actividad-productividad"],
         "kpis": [
             {"ficha": "V.1", "label": "Exportaciones totales", "metrica": "fob_usd",
-             "fixed": {}, "year": "latest", "unidad": "USD", "format": "int"},
+             "fixed": {}, "year": "latest", "unidad": "USD", "format": "int",
+             "meta_2030": 2144000000,
+             "meta_2030_nota": "Meta del PDES 2018: 2.144 millones de dólares FOB."},
             {"ficha": "V.2", "label": "Volumen exportado", "metrica": "peso_ton",
              "fixed": {}, "year": "latest", "unidad": "toneladas", "format": "int"},
         ],

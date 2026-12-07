@@ -563,11 +563,18 @@ def _meta(v):
     de esperanza de vida de varones de 77,96 a "78,0" y mostraba el entero 4 como "4,00". Una
     meta es una cifra oficial: entera va sin decimales (10, 2.000.000) y con decimales lleva
     los suyos, hasta dos (84,14).
+
+    Desde mil millones se compacta como el último dato (`_num_dato`), para que dato y meta se
+    lean en la misma escala, pero sin redondear la cifra del plan: 2.144.000.000 -> «2,144 mil M».
     """
     if v is None or v == "":
         return ""
     if isinstance(v, str):
         return v
+    for escala, sufijo in ((1e12, "B"), (1e9, "mil M")):
+        if abs(v) >= escala:
+            txt = ("%.6f" % (v / escala)).rstrip("0").rstrip(".")
+            return txt.replace(".", ",") + " " + sufijo
     if float(v) == int(v):
         return "{:,.0f}".format(v).replace(",", ".")
     entero, _, dec = "{:,.2f}".format(v).partition(".")
