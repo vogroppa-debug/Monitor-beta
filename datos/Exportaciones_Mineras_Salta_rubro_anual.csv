@@ -1,0 +1,121 @@
+﻿anio,periodo,cobertura,provisorio,grupo_minero,rubro,valor_fob_millones_usd
+2019,2019,Anual,0,Metalíferos,Cobre,
+2020,2020,Anual,0,Metalíferos,Cobre,
+2021,2021,Anual,0,Metalíferos,Cobre,
+2022,2022,Anual,0,Metalíferos,Cobre,1.9
+2023,2023,Anual,0,Metalíferos,Cobre,5.5
+2024,2024,Anual,1,Metalíferos,Cobre,2.371
+2025,2025,Anual,1,Metalíferos,Cobre,3.9
+2026,1° Trimestre 2026,1° trimestre,1,Metalíferos,Cobre,1.1
+2019,2019,Anual,0,Metalíferos,Oro,
+2020,2020,Anual,0,Metalíferos,Oro,17.9
+2021,2021,Anual,0,Metalíferos,Oro,167.326
+2022,2022,Anual,0,Metalíferos,Oro,213.582
+2023,2023,Anual,0,Metalíferos,Oro,204.2
+2024,2024,Anual,1,Metalíferos,Oro,218.691
+2025,2025,Anual,1,Metalíferos,Oro,297.2
+2026,1° Trimestre 2026,1° trimestre,1,Metalíferos,Oro,105.8
+2019,2019,Anual,0,Metalíferos,Plomo,
+2020,2020,Anual,0,Metalíferos,Plomo,
+2021,2021,Anual,0,Metalíferos,Plomo,
+2022,2022,Anual,0,Metalíferos,Plomo,0.217
+2023,2023,Anual,0,Metalíferos,Plomo,
+2024,2024,Anual,1,Metalíferos,Plomo,0.545
+2025,2025,Anual,1,Metalíferos,Plomo,2
+2026,1° Trimestre 2026,1° trimestre,1,Metalíferos,Plomo,0.7
+2019,2019,Anual,0,No metalíferos,Bentonita,
+2020,2020,Anual,0,No metalíferos,Bentonita,
+2021,2021,Anual,0,No metalíferos,Bentonita,
+2022,2022,Anual,0,No metalíferos,Bentonita,
+2023,2023,Anual,0,No metalíferos,Bentonita,
+2024,2024,Anual,1,No metalíferos,Bentonita,
+2025,2025,Anual,1,No metalíferos,Bentonita,
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Bentonita,
+2019,2019,Anual,0,No metalíferos,Boratos,31.142
+2020,2020,Anual,0,No metalíferos,Boratos,28.648
+2021,2021,Anual,0,No metalíferos,Boratos,38.495
+2022,2022,Anual,0,No metalíferos,Boratos,48.207
+2023,2023,Anual,0,No metalíferos,Boratos,51.3
+2024,2024,Anual,1,No metalíferos,Boratos,51.833
+2025,2025,Anual,1,No metalíferos,Boratos,64.2
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Boratos,15.1
+2019,2019,Anual,0,No metalíferos,Cuarzo,
+2020,2020,Anual,0,No metalíferos,Cuarzo,
+2021,2021,Anual,0,No metalíferos,Cuarzo,
+2022,2022,Anual,0,No metalíferos,Cuarzo,0
+2023,2023,Anual,0,No metalíferos,Cuarzo,
+2024,2024,Anual,1,No metalíferos,Cuarzo,
+2025,2025,Anual,1,No metalíferos,Cuarzo,
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Cuarzo,
+2019,2019,Anual,0,No metalíferos,Demás minerales n.c.p,
+2020,2020,Anual,0,No metalíferos,Demás minerales n.c.p,0.2
+2021,2021,Anual,0,No metalíferos,Demás minerales n.c.p,0
+2022,2022,Anual,0,No metalíferos,Demás minerales n.c.p,0.5
+2023,2023,Anual,0,No metalíferos,Demás minerales n.c.p,1.4
+2024,2024,Anual,1,No metalíferos,Demás minerales n.c.p,0
+2025,2025,Anual,1,No metalíferos,Demás minerales n.c.p,0
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Demás minerales n.c.p,
+2019,2019,Anual,0,No metalíferos,Litio,18.14
+2020,2020,Anual,0,No metalíferos,Litio,18.378
+2021,2021,Anual,0,No metalíferos,Litio,21.245
+2022,2022,Anual,0,No metalíferos,Litio,31.4
+2023,2023,Anual,0,No metalíferos,Litio,41.5
+2024,2024,Anual,1,No metalíferos,Litio,41.7
+2025,2025,Anual,1,No metalíferos,Litio,134.3
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Litio,79.4
+2019,2019,Anual,0,No metalíferos,Piedras preciosas o semipreciosas,0.083
+2020,2020,Anual,0,No metalíferos,Piedras preciosas o semipreciosas,0
+2021,2021,Anual,0,No metalíferos,Piedras preciosas o semipreciosas,0.232
+2022,2022,Anual,0,No metalíferos,Piedras preciosas o semipreciosas,0.247
+2023,2023,Anual,0,No metalíferos,Piedras preciosas o semipreciosas,0.042
+2024,2024,Anual,1,No metalíferos,Piedras preciosas o semipreciosas,0.1
+2025,2025,Anual,1,No metalíferos,Piedras preciosas o semipreciosas,0.1
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Piedras preciosas o semipreciosas,0
+2019,2019,Anual,0,No metalíferos,Sal,0.009
+2020,2020,Anual,0,No metalíferos,Sal,0
+2021,2021,Anual,0,No metalíferos,Sal,0.006
+2022,2022,Anual,0,No metalíferos,Sal,0.006
+2023,2023,Anual,0,No metalíferos,Sal,0.093
+2024,2024,Anual,1,No metalíferos,Sal,0.078
+2025,2025,Anual,1,No metalíferos,Sal,0
+2026,1° Trimestre 2026,1° trimestre,1,No metalíferos,Sal,0
+2019,2019,Anual,0,Rocas de aplicación,Arcillas Dilatadas,
+2020,2020,Anual,0,Rocas de aplicación,Arcillas Dilatadas,
+2021,2021,Anual,0,Rocas de aplicación,Arcillas Dilatadas,
+2022,2022,Anual,0,Rocas de aplicación,Arcillas Dilatadas,
+2023,2023,Anual,0,Rocas de aplicación,Arcillas Dilatadas,
+2024,2024,Anual,1,Rocas de aplicación,Arcillas Dilatadas,0
+2025,2025,Anual,1,Rocas de aplicación,Arcillas Dilatadas,
+2026,1° Trimestre 2026,1° trimestre,1,Rocas de aplicación,Arcillas Dilatadas,
+2019,2019,Anual,0,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2020,2020,Anual,0,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2021,2021,Anual,0,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2022,2022,Anual,0,Rocas de aplicación,Cantos rodados y Triturados pétreos,0
+2023,2023,Anual,0,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2024,2024,Anual,1,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2025,2025,Anual,1,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2026,1° Trimestre 2026,1° trimestre,1,Rocas de aplicación,Cantos rodados y Triturados pétreos,
+2019,2019,Anual,0,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2020,2020,Anual,0,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2021,2021,Anual,0,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2022,2022,Anual,0,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",0
+2023,2023,Anual,0,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2024,2024,Anual,1,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2025,2025,Anual,1,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2026,1° Trimestre 2026,1° trimestre,1,Rocas de aplicación,"Gránulos, tasquiles y polvo de mármol y arenisca",
+2019,2019,Anual,0,Rocas de aplicación,Mármol travertino,
+2020,2020,Anual,0,Rocas de aplicación,Mármol travertino,
+2021,2021,Anual,0,Rocas de aplicación,Mármol travertino,
+2022,2022,Anual,0,Rocas de aplicación,Mármol travertino,
+2023,2023,Anual,0,Rocas de aplicación,Mármol travertino,0.104
+2024,2024,Anual,1,Rocas de aplicación,Mármol travertino,
+2025,2025,Anual,1,Rocas de aplicación,Mármol travertino,
+2026,1° Trimestre 2026,1° trimestre,1,Rocas de aplicación,Mármol travertino,
+2019,2019,Anual,0,Rocas de aplicación,Perlita,0.401
+2020,2020,Anual,0,Rocas de aplicación,Perlita,0.3
+2021,2021,Anual,0,Rocas de aplicación,Perlita,0.614
+2022,2022,Anual,0,Rocas de aplicación,Perlita,0.903
+2023,2023,Anual,0,Rocas de aplicación,Perlita,0.976
+2024,2024,Anual,1,Rocas de aplicación,Perlita,0.8
+2025,2025,Anual,1,Rocas de aplicación,Perlita,0.8
+2026,1° Trimestre 2026,1° trimestre,1,Rocas de aplicación,Perlita,0.2

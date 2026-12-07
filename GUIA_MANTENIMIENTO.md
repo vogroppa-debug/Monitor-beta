@@ -97,6 +97,7 @@ git push -u origin main
 
 1. **Actualizar las fuentes.** Bajar el archivo nuevo desde la fuente oficial o desde Drive, y reemplazar el de `datos/` con **el mismo nombre**. Si cambia el nombre, cambiarlo también en `adapters.py`.
    El procedimiento de cada dataset está en `datos/metodologia/Actualizar_*.md`.
+   Algunos datasets se elaboran con un script fuera del repositorio, en `G:\Documents\CESS\Indicadores\datos-drive\` (por ejemplo `actualizar_produccion_minera_salta.py` y `actualizar_exportaciones_mineras_salta.py`). El script deja el CSV en esa carpeta. Hay que copiarlo a `datos/` con el mismo nombre, junto con su `Metodologia_*.md` y su `Actualizar_*.md`, que van a `datos/metodologia/`.
    El IPC (base de los pesos constantes) se baja de la URL de `BUILD_NOTES.md`
    y se guarda como `datos/ipc_noa_mensual.csv`.
 
@@ -262,4 +263,5 @@ Resumen de `README.md`:
     - bioetanol: el dato de alcohol producido no es lo mismo;
     - stock caprino y porcino, faena, productividad de tabaco, vid, caña y pomelo, superficie bajo riego, empresas industriales y gasto en ciencia y tecnología por habitante.
 - **Índice sintético:** el índice no tiene meta 2030 (decisión del equipo), y su definición se discute en una reunión del CESS. No cambiar su metodología sin esa instancia.
-- **Comentarios desactualizados:** algunos comentarios de `adapters.py` y `build.py` mencionan `datos-drive/`, que ya no existe. Los datos están todos en `datos/`.
+- **`datos-drive/`:** algunos comentarios de `adapters.py` y `build.py` la mencionan como si el build la leyera. No la lee: el build lee solo `datos/`. La carpeta `G:\Documents\CESS\Indicadores\datos-drive\` sigue existiendo como área de trabajo donde se elaboran datasets nuevos (ver sección 4).
+- **Gráficos con huecos:** en un gráfico de líneas con `"huecos": True` (los de producción minera), un año sin dato queda vacío en vez de valer cero. Usarlo cuando la ausencia significa «no declarado» y no «cero».

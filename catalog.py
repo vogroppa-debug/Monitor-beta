@@ -239,8 +239,13 @@ FUENTE_CORTA = {
         "OEDE",
     "OEDE (empleo y remuneraciones) e IPC NOA — INDEC (deflactor), vía datos.gob.ar":
         "OEDE e INDEC",
-    "Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación":
+    "Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y "
+    "Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación":
         "OEDE y Minería",
+    "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras":
+        "Sec. Minería Salta",
+    "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC":
+        "Sec. Minería Salta",
     "Secretaría de Minería de la Nación (aporte tributario del sector, nacional)":
         "Sec. Minería",
     "Esquema Ahorro-Inversión-Financiamiento — Presupuesto de la Provincia de Salta":
@@ -1141,19 +1146,25 @@ TEMAS = [
         "title": "Minería",
         "resumen": (
             "Empleo minero registrado en Salta por rubro (litio, metalíferos, no metalíferos, rocas "
-            "de aplicación, servicios) y género, desde 2007; y el aporte tributario del sector minero "
-            "a nivel nacional, por empresa e impuesto, en pesos y en dólares, 2019–2023."
+            "de aplicación, servicios) y género, desde 2007; producción minera declarada por "
+            "sustancia, 2016–2025; exportaciones mineras por grupo y rubro, en dólares FOB, "
+            "2019–2025; y el aporte tributario del sector minero a nivel nacional, por empresa e "
+            "impuesto, 2019–2023."
         ),
-        "resumen_corto": "Empleo minero de Salta y aporte tributario del sector.",
-        "fuente": "Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación",
+        "resumen_corto": "Empleo, producción y exportaciones mineras de Salta, y aporte tributario del sector.",
+        "fuente": "Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y "
+                  "Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación",
         "fuente_url": "https://www.argentina.gob.ar/economia/mineria",
         "cobertura": "2007–2025",
         "keywords": [
             "minería", "litio", "metalíferos", "no metalíferos", "rocas de aplicación", "empleo minero",
             "puestos", "regalías", "recaudación", "impuestos", "canon", "exportación", "salares",
-            "puna", "género", "servicios mineros",
+            "puna", "género", "servicios mineros", "producción minera", "boratos", "oro", "plata",
+            "doré", "cobre", "carbonato de litio", "cloruro de litio", "hidróxido de litio",
+            "perlita", "áridos", "Lindero", "exportaciones mineras", "dólares FOB",
         ],
-        "tags": ["empleo-capacidades", "inversion-financiamiento"],
+        "tags": ["empleo-capacidades", "inversion-financiamiento", "actividad-productividad",
+                 "innovacion-mercados"],
         "kpis": [
             {"ficha": "II.3", "label": "Empleo minero (Salta)", "tabla_label": "Empleo minero", "metrica": "empleo_min",
              "fixed": {"grano": "trimestral", "genero": "Total", "rubro": "Total"},
@@ -1171,6 +1182,22 @@ TEMAS = [
              "tabla_nota": "Dato nacional del sector, no atribuible a Salta.",
              "metrica": "recaud_usd",
              "fixed": {}, "year": "latest", "unidad": "millones US$", "format": "int"},
+            {"label": "Exportaciones mineras (Salta)", "tabla_label": "Exportaciones mineras",
+             "subeje": "Innovación y mercados", "grafico": "min-expo-grupo",
+             "tabla_nota": "Millones de dólares FOB corrientes, fuente provincial. Incluye el oro, "
+                           "que el INDEC oculta por secreto estadístico. Cifras provisorias desde 2024.",
+             "metrica": "expo_min", "fixed": {"grano": "anual"}, "year": "latest",
+             "unidad": "millones US$", "format": "int"},
+            {"label": "Exportaciones de litio", "subeje": "Innovación y mercados",
+             "grafico": "min-expo-rubro",
+             "tabla_nota": "Millones de dólares FOB corrientes. Cifras provisorias desde 2024.",
+             "metrica": "expo_min", "fixed": {"grano": "anual", "rubro_min": "Litio"}, "year": "latest",
+             "unidad": "millones US$", "format": "int"},
+            {"label": "Producción de boratos", "subeje": "Actividad y productividad",
+             "grafico": "min-prod-nometal",
+             "tabla_nota": "Producción declarada al canon minero provincial.",
+             "metrica": "prod_tn", "fixed": {"grano": "anual", "sustancia": "Boratos"}, "year": "latest",
+             "unidad": "toneladas", "format": "int"},
         ],
         "charts": [
             {"id": "min-empleo-rubro", "type": "stacked-area",
@@ -1204,6 +1231,80 @@ TEMAS = [
              ],
              "unidad": "millones de $",
              "fuente": "Secretaría de Minería de la Nación (aporte tributario del sector, nacional)"},
+            # --- Producción declarada al canon minero: un gráfico por grupo y por unidad, porque
+            # no hay total sumable entre sustancias (toneladas, m³, m², onzas, DMT).
+            {"id": "min-prod-litio", "type": "line", "huecos": True,
+             "title": "Producción de litio declarada, según la forma mineral",
+             "descr": "Toneladas declaradas al canon minero, por forma: carbonato, cloruro, hidróxido "
+                      "y salmuera. Cuando una planta cambia la forma que declara, una serie se corta "
+                      "y empieza otra aunque la actividad siga: ninguna línea sola es «la producción "
+                      "de litio de Salta». Un año sin punto es un año sin declaración, no una "
+                      "producción nula.",
+             "x": "anio", "seriesBy": "sustancia", "metrica": "prod_tn",
+             "fixed": {"grano": "anual", "clasificacion": "Litio"},
+             "unidad": "toneladas",
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+            {"id": "min-prod-nometal", "type": "line", "huecos": True,
+             "title": "Producción de minerales no metalíferos",
+             "descr": "Toneladas declaradas al canon minero, por sustancia. Los boratos son la serie "
+                      "más larga y continua. El yeso dejó de declararse después de 2020, y la "
+                      "diatomita figura en el catálogo sin ningún dato.",
+             "x": "anio", "seriesBy": "sustancia", "metrica": "prod_tn",
+             "fixed": {"grano": "anual", "clasificacion": "No metalíferos"},
+             "unidad": "toneladas",
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+            {"id": "min-prod-metal", "type": "line", "huecos": True,
+             "title": "Producción de metalíferos",
+             "descr": "Doré de oro y plata en onzas troy y concentrado de cobre en toneladas métricas "
+                      "secas, cada uno en su unidad. El salto del doré entre 2020 y 2021 es la puesta "
+                      "en marcha del proyecto Lindero.",
+             "x": "anio", "seriesBy": "sustancia", "metrica": "prod_onzas",
+             "fixed": {"grano": "anual", "clasificacion": "Metalíferos"},
+             "controls": [
+                 {"kind": "metric", "label": "Producto", "options": ["prod_onzas", "prod_dmt"]},
+             ],
+             "unidad": "onzas troy",
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+            {"id": "min-prod-rocas", "type": "line", "huecos": True,
+             "title": "Producción de rocas de aplicación",
+             "descr": "Volumen declarado al canon minero, separado por unidad de medida: áridos, "
+                      "caliza y canto rodado en m³, arcilla en toneladas, lajas en m². Caliza y lajas "
+                      "dejaron de declararse después de 2020.",
+             "x": "anio", "seriesBy": "sustancia", "metrica": "prod_m3",
+             "fixed": {"grano": "anual", "clasificacion": "Rocas de aplicación"},
+             "controls": [
+                 {"kind": "metric", "label": "Unidad", "options": ["prod_m3", "prod_tn", "prod_m2"]},
+             ],
+             "unidad": "m³",
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+            # --- Exportaciones mineras (fuente provincial; el INDEC oculta el oro por secreto).
+            {"id": "min-expo-grupo", "type": "stacked-bar",
+             "title": "Exportaciones mineras por grupo, en dólares FOB",
+             "descr": "Millones de dólares FOB corrientes, sin deflactar. A diferencia del INDEC, esta "
+                      "serie publica el oro, que el secreto estadístico esconde en la base de "
+                      "exportaciones. Las cifras desde 2024 son provisorias. El portal publica "
+                      "también el primer trimestre de 2026, que no se grafica para no compararlo con "
+                      "años completos.",
+             "x": "anio", "seriesBy": "grupo_minero", "metrica": "expo_min",
+             "fixed": {"grano": "anual"}, "stack": True,
+             "controls": [
+                 {"kind": "mode", "label": "Medida", "default": "usd", "options": [
+                     {"value": "usd", "label": "Millones US$", "metric": "expo_min"},
+                     {"value": "pct", "label": "% del total", "metric": "expo_min", "percent": True, "unidad": "%"}]},
+             ],
+             "unidad": "millones US$",
+             "fuente": "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC"},
+            {"id": "min-expo-rubro", "type": "barh",
+             "title": "Exportaciones mineras por rubro",
+             "descr": "Rubros ordenados por valor exportado en el año elegido, en millones de dólares "
+                      "FOB. Un cero es una exportación menor a 50.000 dólares; un rubro que no "
+                      "aparece no exportó ese año.",
+             "x": "rubro_min", "seriesBy": None, "metrica": "expo_min", "fixed": {"grano": "anual"},
+             "controls": [
+                 {"dim": "anio", "label": "Año", "kind": "year"},
+             ],
+             "sort": "desc", "unidad": "millones US$",
+             "fuente": "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC"},
         ],
     },
     # ======================================================================

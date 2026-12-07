@@ -159,7 +159,7 @@
       grid: { left: 6, right: forGrid ? 8 : 18, top: forGrid ? 10 : 16, bottom: 8, containLabel: true },
       tooltip: {
         trigger: (ch.type === "barh") ? "item" : "axis",
-        valueFormatter: function (v) { return nfFull.format(v || 0); },
+        valueFormatter: function (v) { return (v == null || v === "-") ? "sin dato" : nfFull.format(v || 0); },
         backgroundColor: cssvar("--surface"), borderColor: cssvar("--border"),
         textStyle: { color: c.ink }
       },
@@ -245,9 +245,14 @@
       });
     }
 
+    // `huecos`: en líneas sin apilar, un período sin fila queda vacío en vez de valer cero
+    // (producción minera: «no declarado» no es «producción nula»).
+    var huecos = !!ch.huecos && !isBar && !stack && !pctMode;
     var series = seriesKeys.map(function (sk) {
       var arr = xs.map(function (x) {
-        var v = (res.acc[x] || {})[sk] || 0;
+        var raw = (res.acc[x] || {})[sk];
+        if (raw == null && huecos) return null;
+        var v = raw || 0;
         if (pctMode) { var t = colTot[x] || 0; v = t ? v / t * 100 : 0; }
         return round2(v);
       });
@@ -344,7 +349,7 @@
     head += "</tr></thead><tbody>";
     xs.forEach(function (x, r) {
       head += "<tr><td>" + esc(x) + "</td>";
-      series.forEach(function (s) { head += "<td>" + nfFull.format(s.data[r]) + "</td>"; });
+      series.forEach(function (s) { head += "<td>" + (s.data[r] == null ? "—" : nfFull.format(s.data[r])) + "</td>"; });
       head += "</tr>";
     });
     return head + "</tbody></table>";

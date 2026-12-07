@@ -882,7 +882,17 @@ MINERIA_METRICAS = {
     "empleo_min":  {"label": "Empleo minero",              "unidad": "puestos",       "agg": "sum"},
     "recaud_ars":  {"label": "Recaudación (millones $)",   "unidad": "millones de $", "agg": "sum"},
     "recaud_usd":  {"label": "Recaudación (millones US$)", "unidad": "millones US$",  "agg": "sum"},
+    # Producción física declarada al canon minero: una métrica por UNIDAD, porque sumar entre
+    # sustancias con unidades distintas no significa nada (Metodologia_Produccion_Minera_Salta.md).
+    "prod_tn":     {"label": "Toneladas",                     "unidad": "toneladas",      "agg": "sum"},
+    "prod_m3":     {"label": "Metros cúbicos",                "unidad": "m³",             "agg": "sum"},
+    "prod_m2":     {"label": "Metros cuadrados",              "unidad": "m²",             "agg": "sum"},
+    "prod_onzas":  {"label": "Doré de oro y plata (onzas)",   "unidad": "onzas troy",     "agg": "sum"},
+    "prod_dmt":    {"label": "Concentrado de cobre (DMT)",    "unidad": "toneladas secas", "agg": "sum"},
+    "expo_min":    {"label": "Exportaciones mineras",         "unidad": "millones US$",   "agg": "sum"},
 }
+_MIN_UNIDAD = {"tn": "prod_tn", "m3": "prod_m3", "m2": "prod_m2", "Onzas": "prod_onzas",
+               "DMT": "prod_dmt"}
 _MIN_IMP = {2: "Ganancias (sociedades)", 3: "Derechos de exportación", 4: "Seguridad social",
             5: "Créditos y débitos", 6: "Regalías y canon", 7: "Tasa ambiental"}
 
@@ -951,8 +961,27 @@ def mineria():
             if usd is not None:
                 rows.append(["anual", anio, "", "", "", empresa, label, "recaud_usd", round(float(usd), 3)])
     wb.close()
+    rows = [r + ["", "", "", ""] for r in rows]       # columnas de producción y exportación
 
-    fields = ["grano", "anio", "trimestre", "genero", "rubro", "empresa", "impuesto", "metrica", "valor"]
+    # ---- Producción minera declarada (Salta), por sustancia, 2016-2025 ----------
+    # Celda vacía = «no declarado»: no se emite fila (nunca se pasa a cero).
+    prod = pd.read_csv(_src("Produccion_Minera_Salta_sustancia_anual.csv"), encoding="utf-8-sig")
+    for d in prod.dropna(subset=["produccion"]).itertuples(index=False):
+        rows.append(["anual", int(d.anio), "", "", "", "", "", _MIN_UNIDAD[d.unidad],
+                     float(d.produccion), d.clasificacion, d.sustancia, "", ""])
+
+    # ---- Exportaciones mineras (Salta), por grupo y rubro, millones US$ FOB ------
+    # Sólo los años completos: el trimestre parcial que publica el portal no se compara con
+    # años enteros. Vacío = sin exportación (no se emite); el 0 explícito sí (< US$ 50.000).
+    expo = pd.read_csv(_src("Exportaciones_Mineras_Salta_rubro_anual.csv"), encoding="utf-8-sig")
+    expo = expo[expo["cobertura"] == "Anual"].dropna(subset=["valor_fob_millones_usd"])
+    for d in expo.itertuples(index=False):
+        rows.append(["anual", int(d.anio), "", "", "", "", "", "expo_min",
+                     float(d.valor_fob_millones_usd), "", "", d.grupo_minero, d.rubro])
+    expo_provisorio = sorted({int(a) for a in expo.loc[expo["provisorio"] == 1, "anio"]})
+
+    fields = ["grano", "anio", "trimestre", "genero", "rubro", "empresa", "impuesto", "metrica", "valor",
+              "clasificacion", "sustancia", "grupo_minero", "rubro_min"]
     anios = sorted({int(r[1]) for r in rows})
     trimestres = sorted({r[2] for r in rows if r[2]}, key=_trim_key)
     rubros = sorted({r[4] for r in rows if r[4] and r[4] != "Total"})
@@ -966,6 +995,10 @@ def mineria():
             "genero": ["Total", "Femenino", "Masculino"],
             "rubro": rubros + ["Total"],
             "empresa": empresas, "impuesto": impuestos,
+            "clasificacion": ["Litio", "Metalíferos", "No metalíferos", "Rocas de aplicación"],
+            "sustancia": sorted(prod["sustancia"].unique()),
+            "grupo_minero": ["Metalíferos", "No metalíferos", "Rocas de aplicación"],
+            "rubro_min": sorted(expo["rubro"].unique()),
         },
         "metricas": MINERIA_METRICAS,
         "trims_completos": trims_completos,
@@ -973,6 +1006,10 @@ def mineria():
             "mineria: el empleo minero es de Salta (registro mensual desde 2007, media de meses por "
             "trimestre/año). La recaudación tributaria es NACIONAL del sector (por empresa, 2019–2023), "
             "no atribuible a Salta; el total en USD se recalcula como suma de impuestos.",
+            "mineria: producción física declarada al canon minero (Secretaría de Minería y Energía "
+            "de Salta, datos abiertos), una métrica por unidad; celdas vacías = no declarado, sin "
+            "fila. Exportaciones mineras en millones US$ FOB corrientes, sólo años completos; "
+            "provisorias: %s." % ", ".join(str(a) for a in expo_provisorio),
         ],
     }
 

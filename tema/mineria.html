@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=1796676590">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=1796679445">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -157,13 +157,13 @@
     <h1>Minería</h1>
     
     <div class="tag-chips" aria-label="Ejes de desarrollo productivo">
-      <span class="tag-chip">Empleo y capacidades productivas</span><span class="tag-chip">Inversión y financiamiento</span>
+      <span class="tag-chip">Empleo y capacidades productivas</span><span class="tag-chip">Inversión y financiamiento</span><span class="tag-chip">Actividad, estructura productiva y productividad</span><span class="tag-chip">Innovación e inserción en mercados</span>
     </div>
     
-    <p class="tema-resumen">Empleo minero de Salta y aporte tributario del sector.</p>
+    <p class="tema-resumen">Empleo, producción y exportaciones mineras de Salta, y aporte tributario del sector.</p>
     
     <p class="tema-meta muted">
-      <strong>Fuente:</strong> Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación ·
+      <strong>Fuente:</strong> Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación ·
       <strong>Cobertura:</strong> 2007–2025
     </p>
   </header>
@@ -185,7 +185,7 @@
         <summary>Ver datos en tabla</summary>
         <div class="chart-table-body"></div>
       </details>
-      <p class="chart-source muted">Fuente: Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+      <p class="chart-source muted">Fuente: Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
     </article>
     
     <article class="chart-card" id="grafico-min-empleo-genero" data-chart-id="min-empleo-genero">
@@ -199,7 +199,7 @@
         <summary>Ver datos en tabla</summary>
         <div class="chart-table-body"></div>
       </details>
-      <p class="chart-source muted">Fuente: Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+      <p class="chart-source muted">Fuente: Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
     </article>
     
     <article class="chart-card" id="grafico-min-recaud-impuesto" data-chart-id="min-recaud-impuesto">
@@ -216,11 +216,95 @@
       <p class="chart-source muted">Fuente: Secretaría de Minería de la Nación (aporte tributario del sector, nacional) · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
     </article>
     
+    <article class="chart-card" id="grafico-min-prod-litio" data-chart-id="min-prod-litio">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Producción de litio declarada, según la forma mineral</h2>
+        <p class="chart-descr">Toneladas declaradas al canon minero, por forma: carbonato, cloruro, hidróxido y salmuera. Cuando una planta cambia la forma que declara, una serie se corta y empieza otra aunque la actividad siga: ninguna línea sola es «la producción de litio de Salta». Un año sin punto es un año sin declaración, no una producción nula.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Producción de litio declarada, según la forma mineral"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-min-prod-nometal" data-chart-id="min-prod-nometal">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Producción de minerales no metalíferos</h2>
+        <p class="chart-descr">Toneladas declaradas al canon minero, por sustancia. Los boratos son la serie más larga y continua. El yeso dejó de declararse después de 2020, y la diatomita figura en el catálogo sin ningún dato.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Producción de minerales no metalíferos"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-min-prod-metal" data-chart-id="min-prod-metal">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Producción de metalíferos</h2>
+        <p class="chart-descr">Doré de oro y plata en onzas troy y concentrado de cobre en toneladas métricas secas, cada uno en su unidad. El salto del doré entre 2020 y 2021 es la puesta en marcha del proyecto Lindero.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Producción de metalíferos"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-min-prod-rocas" data-chart-id="min-prod-rocas">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Producción de rocas de aplicación</h2>
+        <p class="chart-descr">Volumen declarado al canon minero, separado por unidad de medida: áridos, caliza y canto rodado en m³, arcilla en toneladas, lajas en m². Caliza y lajas dejaron de declararse después de 2020.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Producción de rocas de aplicación"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-min-expo-grupo" data-chart-id="min-expo-grupo">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Exportaciones mineras por grupo, en dólares FOB</h2>
+        <p class="chart-descr">Millones de dólares FOB corrientes, sin deflactar. A diferencia del INDEC, esta serie publica el oro, que el secreto estadístico esconde en la base de exportaciones. Las cifras desde 2024 son provisorias. El portal publica también el primer trimestre de 2026, que no se grafica para no compararlo con años completos.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Exportaciones mineras por grupo, en dólares FOB"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, en base a DGE y INDEC · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-min-expo-rubro" data-chart-id="min-expo-rubro">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Exportaciones mineras por rubro</h2>
+        <p class="chart-descr">Rubros ordenados por valor exportado en el año elegido, en millones de dólares FOB. Un cero es una exportación menor a 50.000 dólares; un rubro que no aparece no exportó ese año.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Exportaciones mineras por rubro"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: Secretaría de Minería y Energía de Salta, en base a DGE y INDEC · <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
   </section>
 
   <section class="wrap section">
     <p class="tema-source-note muted">
-      Datos oficiales de <strong>Empleo: OEDE (Min. de Trabajo). Recaudación: Secretaría de Minería de la Nación</strong>.
+      Datos oficiales de <strong>Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación</strong>.
       <a href="https://www.argentina.gob.ar/economia/mineria" target="_blank" rel="noopener">Ir a la fuente ↗</a>
     </p>
   </section>
@@ -486,10 +570,10 @@
 
 <script src="../assets/vendor/echarts.min.js"></script>
 <script src="../assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = ".."; window.CESS_VER = "1796676590";</script>
-<script src="../assets/js/app.js?v=1796676590"></script>
+<script>window.CESS_BASE = ".."; window.CESS_VER = "1796679445";</script>
+<script src="../assets/js/app.js?v=1796679445"></script>
 
-<script src="../assets/js/charts.js?v=1796676590"></script>
+<script src="../assets/js/charts.js?v=1796679445"></script>
 
 </body>
 </html>
