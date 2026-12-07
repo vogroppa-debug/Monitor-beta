@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1796673685">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1796676590">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -637,7 +637,7 @@
           <tr>
             <td><span class="ind-lista-ficha">I.10</span> Producción de gas (miles de m³)</td>
             <td>Sec. de Energía</td>
-            <td class="ind-lista-act">Trimestral</td>
+            <td class="ind-lista-act">Anual</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -649,7 +649,7 @@
           <tr>
             <td><span class="ind-lista-ficha">I.11</span> Producción de petróleo (m³)</td>
             <td>Sec. de Energía</td>
-            <td class="ind-lista-act">Trimestral</td>
+            <td class="ind-lista-act">Anual</td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c"><span aria-label="Sí">✓</span></td>
             <td class="c">▲ sube</td>
@@ -1081,7 +1081,7 @@
     
     <div class="sem-tile">
       <p class="sem-tile-label"><span class="sem-ico sem-verde" aria-hidden="true"></span>En camino</p>
-      <p class="sem-tile-valor">1</p>
+      <p class="sem-tile-valor">3</p>
       <p class="sem-tile-regla">90 % de avance o más</p>
     </div>
     
@@ -1093,13 +1093,13 @@
     
     <div class="sem-tile">
       <p class="sem-tile-label"><span class="sem-ico sem-rojo" aria-hidden="true"></span>Rezago</p>
-      <p class="sem-tile-valor">7</p>
+      <p class="sem-tile-valor">13</p>
       <p class="sem-tile-regla">menos de 70 %</p>
     </div>
     
     <div class="sem-tile">
       <p class="sem-tile-label"><span class="sem-ico sem-gris" aria-hidden="true"></span>Sin información</p>
-      <p class="sem-tile-valor">157</p>
+      <p class="sem-tile-valor">155</p>
       <p class="sem-tile-regla">falta la meta, la línea de base o el dato</p>
     </div>
     
@@ -1107,7 +1107,7 @@
 
   <p class="sem-nota muted">
     El avance mide cuánto recorrió cada indicador desde su línea de base hacia la meta 2030 del PDES, y sólo se calcula cuando tiene las tres cosas: línea de base, meta y dato.
-    Hoy eso ocurre en <strong>8 de 165</strong> indicadores; de los 157 restantes, 151 sin meta cuantificada y 6 con meta, pero sin línea de base.
+    Hoy eso ocurre en <strong>16 de 171</strong> indicadores; de los 155 restantes, 149 sin meta cuantificada y 6 con meta, pero sin línea de base.
   </p>
 
   <div class="sem-ejes">
@@ -1120,8 +1120,8 @@
     
     <div class="sem-eje">
       <span class="sem-eje-label">Económico-productivo</span>
-      <span class="sem-bar" role="img" aria-label="Económico-productivo: 0 en camino, 0 atención, 7 rezago, 56 sin información" title="En camino: 0 · Atención: 0 · Rezago: 7 · Sin información: 56"><i class="sem-seg sem-rojo" style="flex-grow: 7"></i><i class="sem-seg sem-gris" style="flex-grow: 56"></i></span>
-      <span class="sem-eje-num">7 de 63 con avance</span>
+      <span class="sem-bar" role="img" aria-label="Económico-productivo: 2 en camino, 0 atención, 13 rezago, 54 sin información" title="En camino: 2 · Atención: 0 · Rezago: 13 · Sin información: 54"><i class="sem-seg sem-verde" style="flex-grow: 2"></i><i class="sem-seg sem-rojo" style="flex-grow: 13"></i><i class="sem-seg sem-gris" style="flex-grow: 54"></i></span>
+      <span class="sem-eje-num">15 de 69 con avance</span>
     </div>
     
     <div class="sem-eje">
@@ -1143,6 +1143,16 @@
           <span class="sem-chip" title="El último dato ya cumple la meta 2030. No tiene línea de base cargada, pero no hace falta para afirmarlo."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
         </li>
         
+        <li>
+          <span class="sem-lista-nombre"><a href="./tema/agricultura.html#grafico-agri-rendimiento">Rendimiento de maíz (kg/ha)</a><small>Económico-productivo · Actividad y productividad</small></span>
+          <span class="sem-chip" title="El último dato ya cumple la meta 2030."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
+        </li>
+        
+        <li>
+          <span class="sem-lista-nombre"><a href="./tema/exportaciones.html#grafico-expo-gran-rubro">Exportaciones MOI (% del total)</a><small>Económico-productivo · Innovación y mercados</small></span>
+          <span class="sem-chip" title="El último dato ya cumple la meta 2030."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
+        </li>
+        
       </ul>
       
     </div>
@@ -1162,18 +1172,18 @@
         </li>
         
         <li>
-          <span class="sem-lista-nombre"><a href="./tema/gobierno.html#grafico-gob-ird-primario">Inversión real directa (% del gasto primario)</a><small>Económico-productivo · Inversión y financiamiento</small></span>
+          <span class="sem-lista-nombre"><a href="./tema/produccion-energia.html#grafico-prod-pet-mensual">Producción de petróleo (m³)</a><small>Económico-productivo · Actividad y productividad</small></span>
+          <span class="sem-chip" title="Recorrió el −7 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−7 %</span>
+        </li>
+        
+        <li>
+          <span class="sem-lista-nombre"><a href="./tema/exportaciones.html#grafico-expo-gran-rubro">Exportaciones MOA (% del total)</a><small>Económico-productivo · Innovación y mercados</small></span>
           <span class="sem-chip" title="Recorrió el −3 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−3 %</span>
         </li>
         
         <li>
-          <span class="sem-lista-nombre"><a href="./tema/ganaderia.html#grafico-gan-stock">Stock bovino total (cabezas)</a><small>Económico-productivo · Actividad y productividad</small></span>
-          <span class="sem-chip" title="Recorrió el −1 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−1 %</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/agricultura.html#grafico-agri-rendimiento">Rendimiento de soja (kg/ha)</a><small>Económico-productivo · Actividad y productividad</small></span>
-          <span class="sem-chip" title="Recorrió el 0 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>0 %</span>
+          <span class="sem-lista-nombre"><a href="./tema/gobierno.html#grafico-gob-ird-primario">Inversión real directa (% del gasto primario)</a><small>Económico-productivo · Inversión y financiamiento</small></span>
+          <span class="sem-chip" title="Recorrió el −3 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−3 %</span>
         </li>
         
       </ul>
@@ -2650,7 +2660,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Económico-productivo <span class="eje-count">63</span></h3>
+    <h3 class="eje-title">Económico-productivo <span class="eje-count">69</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -2809,14 +2819,14 @@
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.10</span>Producción de gas <span class="tabla-ind-par">(miles de m³)</span></a>
             </th>
             
-            <td class="tabla-ind-frec">Trimestral</td>
+            <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Energía de la Nación — datos abiertos (producción por pozo)">Sec. de Energía</abbr></td>
             <td class="tabla-ind-geo"><abbr title="Departamento: 6 departamentos con datos">Depto.</abbr></td>
-            <td class="num tabla-ind-dato">241.645</td>
-            <td class="num">2T2026</td>
-            <td class="num"><span class="tabla-ind-var down">▼ 16,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">304.604</abbr></td>
-            <td class="num"><span class="tabla-ind-vacio" title="El PDES 2024 no fija una meta cuantificada para este indicador">—</span></td>
+            <td class="num tabla-ind-dato">1.115.435</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var down">▼ 9,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.228.863</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el −2 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 5.779 millones de m³ al año. La actualización 2024 incluye el indicador pero no fija su meta.">5.779.000</abbr></td>
             
           </tr>
           
@@ -2825,14 +2835,14 @@
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.11</span>Producción de petróleo <span class="tabla-ind-par">(m³)</span></a>
             </th>
             
-            <td class="tabla-ind-frec">Trimestral</td>
+            <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Energía de la Nación — datos abiertos (producción por pozo)">Sec. de Energía</abbr></td>
             <td class="tabla-ind-geo"><abbr title="Departamento: 6 departamentos con datos">Depto.</abbr></td>
-            <td class="num tabla-ind-dato">27.394</td>
-            <td class="num">2T2026</td>
-            <td class="num"><span class="tabla-ind-var down">▼ 20,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">42.715</abbr></td>
-            <td class="num"><span class="tabla-ind-vacio" title="El PDES 2024 no fija una meta cuantificada para este indicador">—</span></td>
+            <td class="num tabla-ind-dato">130.864</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var down">▼ 20,1 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">163.704</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el −7 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 642 mil m³ al año. La actualización 2024 incluye el indicador pero no fija su meta.">642.000</abbr></td>
             
           </tr>
           
@@ -2881,6 +2891,54 @@
             <td class="num"><span class="tabla-ind-var up">▲ 35,8 %</span></td>
             <td class="num tabla-ind-meta-ini"><abbr title="Dato de 1T2024">1,36</abbr></td>
             <td class="num"><span class="tabla-ind-vacio" title="El PDES 2024 no fija una meta cuantificada para este indicador">—</span></td>
+            
+          </tr>
+          
+          <tr>
+            <th scope="row">
+              <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de maíz <span class="tabla-ind-par">(kg/ha)</span></a>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual (campaña)</td>
+            <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">6.136</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 41,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">6.136</abbr></td>
+            <td class="num"><span class="sem-ico sem-verde" role="img" aria-label="En camino" title="En camino. El último dato ya cumple la meta 2030."></span><abbr title="Meta del PDES 2018: 6,0 toneladas por hectárea. La actualización 2024 incluye el rendimiento de los cultivos pero no fija su meta.">6.000</abbr></td>
+            
+          </tr>
+          
+          <tr>
+            <th scope="row">
+              <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de poroto <span class="tabla-ind-par">(kg/ha)</span></a>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual (campaña)</td>
+            <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">1.188</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 56,3 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.188</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el 0 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 2,0 toneladas por hectárea. La actualización 2024 incluye el rendimiento de los cultivos pero no fija su meta.">2.000</abbr></td>
+            
+          </tr>
+          
+          <tr>
+            <th scope="row">
+              <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de trigo <span class="tabla-ind-par">(kg/ha)</span></a>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual (campaña)</td>
+            <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">1.359</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 28,8 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.359</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el 0 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 2,0 toneladas por hectárea. La actualización 2024 incluye el rendimiento de los cultivos pero no fija su meta.">2.000</abbr></td>
             
           </tr>
           
@@ -3132,6 +3190,22 @@
             <td class="num"><span class="tabla-ind-var down">▼ 7,0 %</span></td>
             <td class="num tabla-ind-meta-ini"><abbr title="Dato de 1T2024">6.015</abbr></td>
             <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el −23 % del camino entre la línea de base y la meta 2030."></span><abbr title="La actualización 2024 del PDES fija un crecimiento mínimo del 5 % anual; la meta lleva esa tasa a 2030 desde el promedio de 2024 (6.005 puestos).">8.047</abbr></td>
+            
+          </tr>
+          
+          <tr>
+            <th scope="row">
+              <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en agricultura, ganadería y pesca <span class="tabla-ind-par">(puestos)</span></a>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">14.265</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 0,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">14.265</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el 0 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 37.863 puestos, promedio anual de los cuatro trimestres. La actualización 2024 incluye el indicador pero no fija su meta.">37.863</abbr></td>
             
           </tr>
           
@@ -3693,6 +3767,38 @@
             
           </tr>
           
+          <tr>
+            <th scope="row">
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOA <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Provincia: Se publica sólo como total provincial">Provincia</abbr></td>
+            <td class="num tabla-ind-dato">7,60</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var down">▼ 0,4 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">7,99</abbr></td>
+            <td class="num"><span class="sem-ico sem-rojo" role="img" aria-label="Rezago" title="Rezago. Recorrió el −3 % del camino entre la línea de base y la meta 2030."></span><abbr title="Meta del PDES 2018: 20 % de las exportaciones totales. La actualización 2024 no incluye este indicador.">20</abbr></td>
+            
+          </tr>
+          
+          <tr>
+            <th scope="row">
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOI <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
+            </th>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Provincia: Se publica sólo como total provincial">Provincia</abbr></td>
+            <td class="num tabla-ind-dato">34,7</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 6,4 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">28,3</abbr></td>
+            <td class="num"><span class="sem-ico sem-verde" role="img" aria-label="En camino" title="En camino. El último dato ya cumple la meta 2030."></span><abbr title="Meta del PDES 2018: 20 % de las exportaciones totales. La actualización 2024 incluye la evolución de las exportaciones MOI pero no fija su meta.">20</abbr></td>
+            
+          </tr>
+          
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
           
@@ -4073,11 +4179,11 @@
   <p class="section-lead muted">El Plan de Desarrollo Estratégico organiza los indicadores en tres ejes y, dentro de cada uno, en subejes. Cada tarjeta resume un indicador —último valor y variación contra el período anterior— y lleva al gráfico que lo publica.</p>
 
   <div class="eje-pills" role="tablist" aria-label="Ejes del PDES">
-    <button class="eje-pill is-active" data-eje="all" role="tab" aria-selected="true">Todos <span class="eje-count">165</span></button>
+    <button class="eje-pill is-active" data-eje="all" role="tab" aria-selected="true">Todos <span class="eje-count">171</span></button>
     
     <button class="eje-pill" data-eje="sociocultural" role="tab" aria-selected="false">Sociocultural <span class="eje-count">86</span></button>
     
-    <button class="eje-pill" data-eje="economico-productivo" role="tab" aria-selected="false">Económico-productivo <span class="eje-count">63</span></button>
+    <button class="eje-pill" data-eje="economico-productivo" role="tab" aria-selected="false">Económico-productivo <span class="eje-count">69</span></button>
     
     <button class="eje-pill" data-eje="territorio-ambiente-turismo" role="tab" aria-selected="false">Territorio, ambiente y turismo <span class="eje-count">16</span></button>
     
@@ -5097,11 +5203,11 @@
   </div>
   
   <div class="eje-block" data-eje="economico-productivo" id="eje-economico-productivo">
-    <h3 class="eje-title">Económico-productivo <span class="eje-count">63</span></h3>
+    <h3 class="eje-title">Económico-productivo <span class="eje-count">69</span></h3>
     <p class="eje-descr muted">Producción, empleo, inversión y financiamiento de la economía salteña.</p>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Actividad y productividad <span class="eje-count">25</span></h4>
+      <h4 class="subeje-title">Actividad y productividad <span class="eje-count">28</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -5197,23 +5303,23 @@
         <a class="card card-ind" href="./tema/produccion-energia.html#grafico-prod-gas-mensual">
           <span class="card-area">Producción de petróleo y gas</span>
           <h5 class="card-title">Producción de gas (miles de m³)</h5>
-          <p class="card-ind-valor">241.645 miles de m³</p>
+          <p class="card-ind-valor">1.115.435 miles de m³</p>
           <p class="card-ind-var">
-            <span class="tabla-ind-var down">▼ 16,9 %</span>
-            <span class="card-ind-ref">2T2025</span>
+            <span class="tabla-ind-var down">▼ 9,2 %</span>
+            <span class="card-ind-ref">2024</span>
           </p>
-          <span class="card-meta">Trimestral · último dato 2T2026</span>
+          <span class="card-meta">Anual · último dato 2025</span>
         </a>
         
         <a class="card card-ind" href="./tema/produccion-energia.html#grafico-prod-pet-mensual">
           <span class="card-area">Producción de petróleo y gas</span>
           <h5 class="card-title">Producción de petróleo (m³)</h5>
-          <p class="card-ind-valor">27.394 m³</p>
+          <p class="card-ind-valor">130.864 m³</p>
           <p class="card-ind-var">
-            <span class="tabla-ind-var down">▼ 20,6 %</span>
-            <span class="card-ind-ref">2T2025</span>
+            <span class="tabla-ind-var down">▼ 20,1 %</span>
+            <span class="card-ind-ref">2024</span>
           </p>
-          <span class="card-meta">Trimestral · último dato 2T2026</span>
+          <span class="card-meta">Anual · último dato 2025</span>
         </a>
         
         <a class="card card-ind" href="./tema/construccion.html#grafico-constr-superficie">
@@ -5247,6 +5353,39 @@
             <span class="card-ind-ref">1T2025</span>
           </p>
           <span class="card-meta">Trimestral · último dato 1T2026</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/agricultura.html#grafico-agri-rendimiento">
+          <span class="card-area">Agricultura por departamento</span>
+          <h5 class="card-title">Rendimiento de maíz (kg/ha)</h5>
+          <p class="card-ind-valor">6.136 kg/ha</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 41,2 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual (campaña) · último dato 2024</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/agricultura.html#grafico-agri-rendimiento">
+          <span class="card-area">Agricultura por departamento</span>
+          <h5 class="card-title">Rendimiento de poroto (kg/ha)</h5>
+          <p class="card-ind-valor">1.188 kg/ha</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 56,3 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual (campaña) · último dato 2024</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/agricultura.html#grafico-agri-rendimiento">
+          <span class="card-area">Agricultura por departamento</span>
+          <h5 class="card-title">Rendimiento de trigo (kg/ha)</h5>
+          <p class="card-ind-valor">1.359 kg/ha</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 28,8 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual (campaña) · último dato 2024</span>
         </a>
         
         <a class="card card-ind" href="./tema/azucar-alcohol.html#grafico-azu-salta">
@@ -5391,7 +5530,7 @@
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Empleo y capacidades <span class="eje-count">7</span></h4>
+      <h4 class="subeje-title">Empleo y capacidades <span class="eje-count">8</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -5427,6 +5566,17 @@
             <span class="card-ind-ref">1T2025</span>
           </p>
           <span class="card-meta">Trimestral · último dato 1T2026</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/empleo.html#grafico-emp-rubro">
+          <span class="card-area">Empleo registrado y remuneraciones</span>
+          <h5 class="card-title">Empleo registrado en agricultura, ganadería y pesca (puestos)</h5>
+          <p class="card-ind-valor">14.265 puestos</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 0,2 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2024</span>
         </a>
         
         <a class="card card-ind" href="./tema/mercado-laboral.html#grafico-ml-desocupacion">
@@ -5805,7 +5955,7 @@
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Innovación y mercados <span class="eje-count">4</span></h4>
+      <h4 class="subeje-title">Innovación y mercados <span class="eje-count">6</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -5827,6 +5977,28 @@
           <p class="card-ind-valor">1.990.906 toneladas</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var up">▲ 13,7 %</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/exportaciones.html#grafico-expo-gran-rubro">
+          <span class="card-area">Exportaciones</span>
+          <h5 class="card-title">Exportaciones MOA (% del total)</h5>
+          <p class="card-ind-valor">7,60 USD</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var down">▼ 0,4 p.p.</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/exportaciones.html#grafico-expo-gran-rubro">
+          <span class="card-area">Exportaciones</span>
+          <h5 class="card-title">Exportaciones MOI (% del total)</h5>
+          <p class="card-ind-valor">34,7 USD</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 6,4 p.p.</span>
             <span class="card-ind-ref">2024</span>
           </p>
           <span class="card-meta">Anual · último dato 2025</span>
@@ -6099,11 +6271,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1796673685";</script>
-<script src="./assets/js/app.js?v=1796673685"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1796676590";</script>
+<script src="./assets/js/app.js?v=1796676590"></script>
 
-<script src="./assets/js/search.js?v=1796673685"></script>
-<script src="./assets/js/indice.js?v=1796673685"></script>
+<script src="./assets/js/search.js?v=1796676590"></script>
+<script src="./assets/js/indice.js?v=1796676590"></script>
 
 </body>
 </html>

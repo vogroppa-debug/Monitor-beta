@@ -39,6 +39,7 @@ Estos archivos los usa el equipo para trabajar, pero el build **no** los lee:
 | `Selección indicadores para Índice Sintético.xlsx` | Planilla de trabajo de la selección. Si cambia, se copia a `datos/Seleccion_indicadores_indice_sintetico.xlsx`. |
 | `Cuadros_PBG_Salta (revisar).xlsx` (Drive) | Origen de los pesos por rama del eje Económico-productivo (hoja «Cuadro 103», año 2023). Ver `RAMAS_PBG` en `indice_sintetico.py`. |
 | `Indicadores\notas-tecnicas-fuente\fichas.js` | Fuente de los códigos de ficha (I.1, II.8…). El build no la lee: los códigos están cargados a mano en `catalog.py` y en `EXTRA` de `indicadores.py`, y `qc_fichas()` los verifica en cada build. |
+| `sectores, objetivos y metas 2024.xlsx` e `Informe Final PDES 2030 - Act 2018.pdf` | Fuentes de las metas 2030: primero la actualización 2024, y si no da meta, el PDES 2018 (ver «Metas 2030» en la sección 5). Las metas se cargan a mano en `catalog.py` y en `EXTRA`. |
 | Carpetas de Google Drive (links en `README.md`) | Origen de los datasets. El build nunca va al Drive. |
 | `basurales\` | Proyecto aparte (detector de basurales). El sitio no lo usa. |
 
@@ -178,9 +179,31 @@ No cambiar el `id` de un tema salvo que se quiera cambiar la dirección de su p�
 | Nombre del indicador en la **tabla de indicadores** de la portada | mismo lugar | `tabla_label` (si falta, se usa `label`) |
 | Nota al pie del indicador en la tabla | mismo lugar | `tabla_nota` |
 | Número de ficha (I.1, II.8…) | mismo lugar | `ficha`; los indicadores extra están en `EXTRA` de `indicadores.py` |
-| Meta 2030 y su nota | mismo lugar | `meta_2030`, `meta_2030_nota` |
+| Meta 2030 y su nota | mismo lugar | `meta_2030`, `meta_2030_nota` (ver «Metas 2030» más abajo) |
+| Si subir es bueno o malo (color de la variación y del semáforo) | mismo lugar | `sentido`: `mayor_mejor`, `menor_mejor` o `neutro` |
+| Frecuencia con que la **tabla** lee el indicador, sin tocar el tablero | mismo lugar | `tabla_freq` (ver abajo) |
+| Indicador que es un % de otro corte de la misma métrica | `EXTRA` de `indicadores.py` | `pct_de` (ver abajo) |
 
 La unidad se agrega sola al nombre en la tabla, a partir de la métrica (`_nombre_con_unidad` en `indicadores.py`). No escribir la unidad a mano en `tabla_label` si ya está en la métrica.
+
+**`tabla_freq`.** La tabla de la portada calcula cada indicador con la frecuencia por defecto del primer gráfico del tema que tiene botón de frecuencia. Con `"tabla_freq": "anual"` (o cualquier otro valor de ese botón) la tabla usa otra frecuencia, pero el tablero sigue mostrando la suya. Se usa cuando la meta es anual y el tablero se lee por trimestre. Hoy lo usan:
+- producción de petróleo y de gas: la tabla muestra el total del último año completo, y el tablero sigue trimestral;
+- empleo registrado agropecuario: promedio anual, por la estacionalidad del rubro.
+
+Un año con trimestres faltantes queda afuera de la tabla hasta completarse. La columna «Frecuencia» dice entonces «Anual».
+
+**`pct_de`.** Convierte el indicador en el porcentaje que representa sobre la misma métrica con otro `fixed`. Por ejemplo, las exportaciones MOA usan `"fixed": {"gran_rubro": "Manufacturas agropecuarias (MOA)"}` y `"pct_de": {}` para dividir por el total. Va con `"unidad": "%"` y `"display": "nivel"`, así la variación se expresa en puntos porcentuales.
+
+### Metas 2030
+
+- **De dónde salen.** Primero de la actualización 2024 del capítulo económico (`G:\Documents\CESS\sectores, objetivos y metas 2024.xlsx`). Si esa actualización no da meta, o no incluye el indicador, se usa la del **PDES 2018**: tablas 1 a 3 de `Informe Final PDES 2030 - Act 2018.pdf`, págs. 537 a 547 del PDF (numeradas 20 a 30 en el informe).
+- **La nota dice cuál de las dos se usó.** Toda meta lleva su `meta_2030_nota` con la fuente, por ejemplo «Meta del PDES 2018: … La actualización 2024 incluye el indicador pero no fija su meta.».
+- **Cómo cargarla.** Como número y en la misma unidad que la métrica, nunca como texto. Por ejemplo, 3,1 t/ha va como `3100` si la métrica está en kg/ha. Si el plan fija «menos de 50 %» o «más de 20 %», se carga `50` o `20` y se declara `sentido`.
+- **Semáforo.**
+  - Avance = (último dato − línea de base) / (meta − línea de base). La línea de base es el dato de 2024 en el mismo período que el último dato.
+  - Si el último dato ya cumple la meta, el indicador va en verde aunque la línea de base también la cumpla. Para eso hace falta `sentido`.
+  - Si el último dato es de 2024, coincide con la línea de base y el avance da 0 % (pasa con los rendimientos agrícolas y el empleo agropecuario).
+- **Formato.** Desde mil millones la meta se compacta igual que el dato, sin redondear la cifra del plan: 2.144.000.000 se lee «2,144 mil M».
 
 ### Textos fijos de la portada
 
@@ -232,6 +255,11 @@ Resumen de `README.md`:
 
 - **Scripts de actualización:** `README.md` cita `scripts/salta_enacom_*.py`, pero la carpeta `scripts/` **no está en el repositorio**. Revisar `datos/metodologia/` para el procedimiento de cada dataset, o recuperar los scripts si existen en otra copia.
 - **Transparencia:** el relevamiento de transparencia municipal y provincial lo hizo el equipo con apoyo de IA, sin segundo codificador, y sus evidencias **siguen pendientes de verificación humana**. La salvedad aparece en la página del tema y debe mantenerse hasta cerrar la verificación.
-- **Metas 2030:** solo tienen serie y meta cargadas empleo minero (≥5 % anual) y generación eléctrica (5 % anual). Las demás metas porcentuales del capítulo económico 2024 no se pueden completar: la línea de base 2018 nunca se calculó.
+- **Metas 2030 pendientes:**
+  - Las metas porcentuales del capítulo económico 2024 («+X %» sobre una línea de base 2018) no se pueden completar, porque esa línea de base nunca se calculó.
+  - Del PDES 2018 quedaron sin cargar las metas que no tienen indicador en el Monitor:
+    - gastos corrientes sobre ingresos corrientes y su variación: no hay fuente;
+    - bioetanol: el dato de alcohol producido no es lo mismo;
+    - stock caprino y porcino, faena, productividad de tabaco, vid, caña y pomelo, superficie bajo riego, empresas industriales y gasto en ciencia y tecnología por habitante.
 - **Índice sintético:** el índice no tiene meta 2030 (decisión del equipo), y su definición se discute en una reunión del CESS. No cambiar su metodología sin esa instancia.
 - **Comentarios desactualizados:** algunos comentarios de `adapters.py` y `build.py` mencionan `datos-drive/`, que ya no existe. Los datos están todos en `datos/`.

@@ -52,9 +52,44 @@ EXTRA = {
     "agricultura": [
         {"ficha": "I.3", "label": "Rendimiento de soja", "metrica": "rendimiento_kgxha",
          "fixed": {"departamento": "Salta", "cultivo": "Soja"},
-         "meta_2030": 3100,
+         "meta_2030": 3100, "sentido": "mayor_mejor",
          "meta_2030_nota": "Meta del PDES 2018: 3,1 toneladas por hectárea. La actualización 2024 "
                            "incluye el rendimiento de los cultivos pero no fija su meta."},
+    ] + [
+        {"label": "Rendimiento de " + nombre, "metrica": "rendimiento_kgxha",
+         "fixed": {"departamento": "Salta", "cultivo": cultivo}, "meta_2030": meta,
+         "sentido": "mayor_mejor",
+         "meta_2030_nota": "Meta del PDES 2018: %s toneladas por hectárea. La actualización 2024 "
+                           "incluye el rendimiento de los cultivos pero no fija su meta."
+                           % ("%.1f" % (meta / 1000.0)).replace(".", ",")}
+        for nombre, cultivo, meta in (("maíz", "Maíz", 6000), ("poroto", "Poroto", 2000),
+                                      ("trigo", "Trigo", 2000))
+    ],
+    # Empleo agropecuario: suma de los departamentos (la fila provincial existe sólo para el
+    # total) y promedio ANUAL, como lo mide el PDES 2018 por la estacionalidad del rubro.
+    "empleo": [
+        {"label": "Empleo registrado agropecuario", "metrica": "empleo",
+         "tabla_label": "Empleo registrado en agricultura, ganadería y pesca",
+         "fixed": {"rubro": "Agricultura, ganadería y pesca"}, "tabla_freq": "anual",
+         "unidad": "puestos", "meta_2030": 37863, "sentido": "mayor_mejor",
+         "meta_2030_nota": "Meta del PDES 2018: 37.863 puestos, promedio anual de los cuatro "
+                           "trimestres. La actualización 2024 incluye el indicador pero no fija "
+                           "su meta."},
+    ],
+    # Participación de las manufacturas en lo exportado: cociente sobre el total del año.
+    "exportaciones": [
+        {"label": "Exportaciones %s (%% del total)" % sig, "metrica": "fob_usd",
+         "fixed": {"gran_rubro": rubro}, "pct_de": {}, "unidad": "%", "display": "nivel",
+         "sentido": "mayor_mejor", "grafico": "expo-gran-rubro", "meta_2030": 20,
+         "tabla_nota": "Valor FOB del rubro sobre el total exportado en el año. La variación va "
+                       "en puntos porcentuales.",
+         "meta_2030_nota": "Meta del PDES 2018: 20 % de las exportaciones totales. " + act}
+        for sig, rubro, act in (
+            ("MOA", "Manufacturas agropecuarias (MOA)",
+             "La actualización 2024 no incluye este indicador."),
+            ("MOI", "Manufacturas industriales (MOI)",
+             "La actualización 2024 incluye la evolución de las exportaciones MOI pero no fija "
+             "su meta."))
     ],
     "financiero": [
         {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero", "metrica": "pda_10m",
@@ -307,6 +342,13 @@ def _calcular(payload, ix, spec, freq):
         x, grano = "anio", grano_anual()
         xs, mapa = _serie(payload, ix, spec, x, grano, agg)
 
+    # `pct_de`: el indicador es el % que la serie representa sobre la misma métrica con otro
+    # `fixed` (p. ej. exportaciones MOA sobre exportaciones totales).
+    if spec.get("pct_de") is not None:
+        _, den = _serie(payload, ix, dict(spec, fixed=spec["pct_de"]), x, grano, agg)
+        mapa = {k: 100.0 * v / den[k] for k, v in mapa.items() if den.get(k)}
+        xs = [k for k in xs if k in mapa]
+
     # En anual, descartar los años finales incompletos contra el grano más fino.
     if x == "anio" and freq:
         fino = None
@@ -372,6 +414,8 @@ def _frecuencia(res, tema_id):
     Un dato de una sola toma no tiene frecuencia y acá caería en "Anual", que sugiere una serie
     que no existe. Para esos casos el KPI declara `"frecuencia": "Toma única"`.
     """
+    if res["x"] == "anio" and res["grano"] in ("trimestral", "mensual"):
+        return "Anual"          # suma por año de un grano más fino (`tabla_freq: "anual"`)
     if res["grano"]:
         return _FREC.get(res["grano"], res["grano"].capitalize())
     if res["x"] == "trimestre":
@@ -614,6 +658,8 @@ def _en_pp(spec, metricas):
     """
     if spec.get("display") != "nivel":
         return False
+    if spec.get("pct_de") is not None:      # cociente armado acá: la métrica de base no es un %
+        return True
     u = str(metricas.get(spec["metrica"], {}).get("unidad", ""))
     return u.startswith("%") or u == "p.p."
 
@@ -687,12 +733,15 @@ def _avance(spec, valor, umbrales=None):
         return gris("sin_dato")
     if meta is None:
         return gris("sin_meta")
+    # Con base también: si la base ya estaba más allá de la meta (maíz, exportaciones MOI), el
+    # denominador cambia de signo y la fórmula pintaría de rojo una meta cumplida.
+    sentido = spec.get("sentido")
+    if (sentido == "mayor_mejor" and dato >= meta) or (sentido == "menor_mejor" and dato <= meta):
+        return {"estado": "verde", "pct": 100.0, "txt": "Meta alcanzada", "clave": "alcanzada",
+                "motivo": "El último dato ya cumple la meta 2030." + (
+                    "" if base is not None else " No tiene línea de base cargada, pero no hace "
+                                                "falta para afirmarlo.")}
     if base is None:
-        sentido = spec.get("sentido")
-        if (sentido == "mayor_mejor" and dato >= meta) or (sentido == "menor_mejor" and dato <= meta):
-            return {"estado": "verde", "pct": 100.0, "txt": "Meta alcanzada", "clave": "alcanzada",
-                    "motivo": "El último dato ya cumple la meta 2030. No tiene línea de base "
-                              "cargada, pero no hace falta para afirmarlo."}
         return gris("sin_base")
     if meta == base:
         return gris("meta_igual_base")
