@@ -51,7 +51,10 @@ EXTRA = {
     ],
     "agricultura": [
         {"ficha": "I.3", "label": "Rendimiento de soja", "metrica": "rendimiento_kgxha",
-         "fixed": {"departamento": "Salta", "cultivo": "Soja"}},
+         "fixed": {"departamento": "Salta", "cultivo": "Soja"},
+         "meta_2030": 3100,
+         "meta_2030_nota": "Meta del PDES 2018: 3,1 toneladas por hectárea. La actualización 2024 "
+                           "incluye el rendimiento de los cultivos pero no fija su meta."},
     ],
     "financiero": [
         {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero", "metrica": "pda_10m",
@@ -857,7 +860,10 @@ def tabla(payloads, catalogo, ejes_pdes_meta, tags_meta, subeje_orden, ciiu_secc
         freq = _driver_freq(payload)
         specs = list(payload["kpis"]) + EXTRA.get(t["id"], [])
         for s in specs:
-            res = _calcular(payload, ix, s, freq)
+            f = freq
+            if freq and s.get("tabla_freq") in freq["map"]:
+                f = dict(freq, value=s["tabla_freq"])    # sólo la tabla; el tablero no cambia
+            res = _calcular(payload, ix, s, f)
             desag, desag_nota = _desagregacion(payload, ix, s)
             pp = _en_pp(s, payload["metricas"])
             v = res["dif"] if pp else res["pct"]

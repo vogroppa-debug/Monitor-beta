@@ -83,6 +83,10 @@ Spec de KPI (el front muestra la VARIACIÓN INTERANUAL, no el valor absoluto):
   periodos: {"2023": "2021-23"} -> cómo se muestra cada período en la tabla y en la tarjeta,
        para las series que guardan un trienio con su último año como `anio`.
   (`frecuencia` también puede ir a nivel de TEMA: vale para todos sus indicadores.)
+  tabla_freq: valor del control de frecuencia del tablero ('anual', 'trimestral'...) con que
+       se calcula ESTE indicador en la tabla maestra y su semáforo. El tablero sigue con el
+       `default` de su control. Sirve cuando la meta del plan es anual y el tablero se lee por
+       trimestre (producción de petróleo y gas). Lo aplica `indicadores.tabla`.
   frecuencia: pisa la columna "Frecuencia" de la tabla maestra, que si no se deduce de la serie.
        Para un dato de una sola toma ("Toma única"), donde el valor deducido sería "Anual" y
        sugeriría una serie que no existe.
@@ -486,10 +490,18 @@ TEMAS = [
         ],
         "tags": ["actividad-productividad", "infraestructura-logistica"],
         "kpis": [
+            # La tabla los lee por AÑO (`tabla_freq`) porque las metas del PDES 2018 son anuales;
+            # el tablero sigue por trimestre.
             {"ficha": "I.10", "label": "Producción de gas", "metrica": "prod_gas", "fixed": {"grano": "anual"},
-             "year": "latest_complete", "unidad": "miles de m³", "format": "int"},
+             "year": "latest_complete", "unidad": "miles de m³", "format": "int", "tabla_freq": "anual",
+             "meta_2030": 5779000,
+             "meta_2030_nota": "Meta del PDES 2018: 5.779 millones de m³ al año. La actualización "
+                               "2024 incluye el indicador pero no fija su meta."},
             {"ficha": "I.11", "label": "Producción de petróleo", "metrica": "prod_pet", "fixed": {"grano": "anual"},
-             "year": "latest_complete", "unidad": "m³", "format": "int"},
+             "year": "latest_complete", "unidad": "m³", "format": "int", "tabla_freq": "anual",
+             "meta_2030": 642000,
+             "meta_2030_nota": "Meta del PDES 2018: 642 mil m³ al año. La actualización 2024 "
+                               "incluye el indicador pero no fija su meta."},
             {"tipo": "oferta", "ficha": "I.12", "label": "Pozos", "tabla_label": "Pozos en producción", "metrica": "pozos", "fixed": {"grano": "anual"},
              "year": "latest_complete", "unidad": "pozos", "format": "int"},
         ],
@@ -795,12 +807,18 @@ TEMAS = [
              "tabla_nota": "Esquema AIF (DNAP). Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales.",
              "fixed": {"clasificador": "aif", "nivel": "Salta", "partida": "Gasto en personal / gasto primario"},
              "grafico": "gob-personal-primario",
-             "year": "latest", "unidad": "%", "format": "int", "display": "nivel", "sentido": "menor_mejor"},
+             "year": "latest", "unidad": "%", "format": "int", "display": "nivel", "sentido": "menor_mejor",
+             "meta_2030": 50,
+             "meta_2030_nota": "Meta del PDES 2018: menos del 50 % del gasto primario. La "
+                               "actualización 2024 no incluye este indicador."},
             {"tipo": "oferta", "label": "Inversión real directa (% del gasto primario)", "metrica": "pct_aif",
              "tabla_nota": "Esquema AIF (DNAP): obra pública y bienes de capital. La variación va en puntos porcentuales.",
              "fixed": {"clasificador": "aif", "nivel": "Salta", "partida": "Inversión real directa / gasto primario"},
              "grafico": "gob-ird-primario",
-             "year": "latest", "unidad": "%", "format": "int", "display": "nivel", "sentido": "mayor_mejor"},
+             "year": "latest", "unidad": "%", "format": "int", "display": "nivel", "sentido": "mayor_mejor",
+             "meta_2030": 20,
+             "meta_2030_nota": "Meta del PDES 2018: más del 20 % del gasto primario. La "
+                               "actualización 2024 incluye el indicador pero no fija su meta."},
             {"label": "Recursos tributarios propios (% de ingresos totales)", "metrica": "pct_aif",
              "tabla_nota": "Esquema AIF (DNAP). Grado de autonomía fiscal: recaudación provincial sobre ingresos totales. La variación va en puntos porcentuales.",
              "fixed": {"clasificador": "aif", "nivel": "Salta", "partida": "Recursos tributarios propios / ingresos totales"},
