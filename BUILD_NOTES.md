@@ -47,12 +47,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - resultado-fiscal: en la vista ACUMULADA el total enero-mes se deflacta por el índice del mes de cierre, no mes a mes. Sirve para comparar el mismo mes entre años, que es para lo que está el acumulado, pero no para comparar meses dentro de un año.
 - resultado-fiscal: `pct_gprim` expresa el resultado financiero y el primario como % del GASTO PRIMARIO (gastos totales − intereses de la deuda). Es la medida de esfuerzo fiscal que no depende de la inflación ni del tamaño nominal del presupuesto. Al ser un cociente entre dos flujos del mismo período da idéntico en pesos corrientes y constantes, así que no se duplica por moneda. En el acumulado los meses NO son comparables entre sí (enero arranca alto y el ratio baja al avanzar el año): la comparación válida es contra el mismo mes del año anterior.
 - resultado-fiscal: el informe de diciembre es el cierre anual y reexpresa el resultado del año (el flujo mensual de diciembre incorpora ajustes de cierre); 2024-12 no fue publicado.
-- monto_real: 2 valor(es) a >1000× de la mediana (mediana=3.14336e+11); revisar posible artefacto de parseo.
+- monto_real: 2 valor(es) a >1000× de la mediana (mediana=3.14085e+11); revisar posible artefacto de parseo.
+- monto_corr tiene 12 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
 ### recaudacion
 - recaudacion: Impuesto a las Actividades Económicas (Ingresos Brutos), régimen CONVENIO MULTILATERAL únicamente (no incluye contribuyentes locales/directos); por sector de actividad (CIIU). Fuente: DGR / Ministerio de Economía de Salta.
 - recaudacion: mensual desde 2021, sumada por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de julio de 2026 (la base es el último mes publicado del IPC y se mueve con él). No se emite el último período incompleto.
-- recaud_corr: 60 valor(es) a >1000× de la mediana (mediana=2.50491e+08); revisar posible artefacto de parseo.
-- recaud_real: 55 valor(es) a >1000× de la mediana (mediana=1.13564e+09); revisar posible artefacto de parseo.
+- recaud_corr: 65 valor(es) a >1000× de la mediana (mediana=2.6428e+08); revisar posible artefacto de parseo.
+- recaud_real: 60 valor(es) a >1000× de la mediana (mediana=1.1339e+09); revisar posible artefacto de parseo.
 ### ganaderia
 - ganaderia: existencias bovinas al 31/12 de cada año (MAGyP), 2012–2025; 'Salta' es el total provincial (suma de departamentos).
 - stock_bovino: 30 valor(es) a >1000× de la mediana (mediana=1993); revisar posible artefacto de parseo.
@@ -64,8 +65,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - prod_tn: 1 valor(es) a >1000× de la mediana (mediana=18016); revisar posible artefacto de parseo.
 ### financiero
 - financiero: préstamos y depósitos al sector privado (BCRA, stock a fin de trimestre, miles de $); 'Salta' es el total provincial. Los reales se deflactan por el IPC NOA del ÚLTIMO MES DEL TRIMESTRE, porque el dato es un stock a esa fecha, y quedan en pesos de julio de 2026; la base es el último mes publicado del IPC y se mueve con él. El dato anual promedia los trimestres ya deflactados.
-- financiero: inclusión financiera = puntos de acceso cada 10.000 adultos (promedio anual, suma de tipos); cobertura desde 2019.
-- monto_corr tiene 108 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
+- financiero: inclusión financiera = cajeros, sucursales y terminales de autoservicio cada 10.000 adultos (promedio anual); cobertura desde 2019. Quedan fuera los agentes (ACSF) porque el BCRA cambió su conteo en 2025-11 y la serie con agentes no es comparable. 'Salta' se calcula sobre los adultos implícitos de los departamentos (puntos / tasa), porque el BCRA no publica la tasa provincial.
+- monto_corr tiene 136 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
 ### conectividad
 - conectividad: ENACOM, accesos a internet fijo por provincia (trimestral desde 2015). La penetración por hogares se recalculó con proyecciones del Censo 2022, lo que baja los valores desde 2022; el salto de accesos de Salta entre 2025-T4 y 2026-T1 responde a cambios en la fuente.
 - conectividad: la apertura por departamento parte de la tabla de ENACOM por localidad, que solo publica el último trimestre (serie desde 2026-T2, se acumula en cada actualización); la tasa usa hogares del Censo 2022 (no comparable estrictamente con la provincial de ENACOM).
@@ -211,12 +212,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### índice sintético
-- 61 indicadores en el índice provincial.
-- 40 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: escrita.
+- 60 indicadores en el índice provincial.
+- 39 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
+- Fuera del índice — III.14 Puntos de acceso al sistema financiero (c/ 10 mil adultos) (ambos): Marcado en la selección pero no está en el sitio (revisar el nombre en la planilla).
 ### tabla de indicadores
 - 85 indicadores todavía sin ficha en las notas técnicas (muestran «—» y van al final de su subeje): Personas en hogares con NBI (%), Personas en hogares sin agua de red pública (%), Personas indígenas en hogares con NBI (%), Nacidos vivos, Defunciones, Tasa de mortalidad infantil (c/ mil nacidos vivos), Tasa de natalidad (c/ mil hab.), Tasa de mortalidad general (c/ mil hab.), Tasa de mortalidad materna (c/ 10 mil nacidos vivos), Esperanza de vida al nacer (años). Mujeres, Esperanza de vida al nacer (años). Varones, Consultas médicas por habitante, Ocupación de camas en establecimientos públicos (%), Egresos hospitalarios, Camas disponibles (promedio), Matrícula total (alumnos), Egresados de secundaria (alumnos), Repitencia en primaria (%), Sobreedad en primaria (%), Sobreedad en secundaria (%), Aprender 6.º grado, Matemática: alumnos por debajo del nivel básico (%), Alumnos de 6.º que asistieron al jardín desde sala de 3 (%), Cargos docentes, Tasa de desocupación, 18 años y más (%), Informalidad laboral, ocupados de 18 a 64 años (%), Brecha de participación varones-mujeres, 18 a 64 años (p.p.), Tasa de actividad de mujeres, 18 a 64 años (%), Tasa de actividad de varones, 18 a 64 años (%), Víctimas de homicidio doloso (c/ 100 mil hab.), Robos y tentativas de robo (c/ 100 mil hab.), Lesiones dolosas (c/ 100 mil hab.), Abusos sexuales con acceso carnal (c/ 100 mil hab.), Víctimas fatales en siniestros viales (personas), Tasa de mortalidad vial (c/ 100 mil hab.), Víctimas fatales motociclistas (personas), Rendimiento de maíz (kg/ha), Rendimiento de poroto (kg/ha), Rendimiento de trigo (kg/ha), Producción de boratos (toneladas), Azúcar producido en Salta (toneladas), Alcohol producido en Salta (m³), Caña de azúcar molida en Salta (toneladas), Cemento despachado a Salta (toneladas), Cemento despachado a granel (toneladas), Vehículos patentados (0 km), Motos patentadas (0 km), Parque automotor (automotores), Ventas de supermercados (pesos constantes), Operaciones de compra en supermercados, Empleo registrado en agricultura, ganadería y pesca (puestos), Tasa de desocupación (EPH total urbano), Asalariados sin descuento jubilatorio (sobre ocupados), Tasa de empleo (EPH total urbano), Tasa de actividad (EPH total urbano), Recursos tributarios propios (% de ingresos totales), Gasto en personal (% del gasto primario), Inversión real directa (% del gasto primario), Consumo eléctrico no residencial (MWh), Usuarios no residenciales del servicio eléctrico, Obras públicas finalizadas, Monto contratado de las obras públicas finalizadas (millones de pesos corrientes), Obras públicas finalizadas en establecimientos educativos, Accesos a internet fijo cada 100 hogares, Accesos a internet fijo, Velocidad media de bajada (Mbps), Exportaciones mineras (millones US$), Exportaciones de litio (millones US$), Exportaciones MOA (% del total), Exportaciones MOI (% del total), Transparencia del Ejecutivo provincial (índice 0-100), Municipios con sitio web oficial (de 60), Superficie de bosque nativo (ha), Desmonte anual de bosque (ha), Regeneración de bosque (ha), Bosque sobre la superficie provincial (%), Emisiones de gases de efecto invernadero (toneladas de CO2e), Emisiones de GEI sin el sector de uso de la tierra (toneladas de CO2e), Participación de Salta en las emisiones de GEI del país (%), Participación renovable en la generación (%), Pasajeros arribados, Vuelos arribados, Ocupación de habitaciones (%), Viajeros, Pernoctaciones (noches), Estadía media (noches).
 ### clase de los indicadores
@@ -235,7 +237,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto en personal (pesos constantes, jul-2026)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Recursos a municipios (pesos constantes, jul-2026)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Coparticipación a municipios (pesos constantes)
-- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Puntos de acceso al sistema financiero (c/ 10 mil adultos)
+- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Puntos de acceso al sistema financiero sin agentes (c/ 10 mil adultos)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto en personal (% del gasto primario)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Inversión real directa (% del gasto primario)
 - De oferta o proceso — Económico-productivo / Infraestructura y logística: Potencia instalada (MW)
@@ -252,18 +254,18 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `turismo`: 738 filas, cobertura 2021–2025.
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.
-- `resultado-fiscal`: 1736 filas, cobertura 2021–2026.
-- `recaudacion`: 3276 filas, cobertura 2021–2026.
+- `resultado-fiscal`: 1864 filas, cobertura 2021–2026.
+- `recaudacion`: 3384 filas, cobertura 2021–2026.
 - `ganaderia`: 3323 filas, cobertura 2012–2025.
 - `mineria`: 3204 filas, cobertura 2007–2025.
-- `financiero`: 1480 filas, cobertura 2019–2026.
+- `financiero`: 1504 filas, cobertura 2019–2026.
 - `conectividad`: 792 filas, cobertura 2015–2026.
-- `construccion`: 1682 filas, cobertura 2021–2026.
+- `construccion`: 1779 filas, cobertura 2021–2026.
 - `recursos-municipios`: 10044 filas, cobertura 2021–2026.
-- `energia-renovable`: 233 filas, cobertura 2019–2026.
+- `energia-renovable`: 237 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
 - `transparencia`: 123 filas, cobertura Toma 2026 (municipios 04-11, provincia 07-11).
-- `energia-electrica`: 233 filas, cobertura 2019–2026.
+- `energia-electrica`: 237 filas, cobertura 2019–2026.
 - `id-innovacion`: 54 filas, cobertura 2003–2024.
 - `exportaciones`: 5306 filas, cobertura 2021–2025.
 - `salud`: 652 filas, cobertura 2020–2025.

@@ -92,8 +92,8 @@ EXTRA = {
              "su meta."))
     ],
     "financiero": [
-        {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero", "metrica": "pda_10m",
-         "fixed": {"operacion": "PDA"}},
+        {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero sin agentes", "metrica": "pda_10m",
+         "fixed": {"operacion": "PDA", "departamento": "Salta"}},
     ],
     "construccion": [
         {"ficha": "I.15", "label": "Participación en la superficie nacional",

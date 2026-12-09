@@ -1020,8 +1020,10 @@ def mineria():
 FIN_METRICAS = {
     "monto_corr": {"label": "Monto (pesos corrientes)", "unidad": "pesos", "agg": "sum"},
     "monto_real": {"label": "Monto (pesos constantes)", "unidad": "pesos", "agg": "sum"},
-    "pda_10m":    {"label": "Puntos de acceso (cada 10.000 adultos)", "unidad": "PDA/10k", "agg": "mean"},
+    "pda_10m":    {"label": "Puntos de acceso sin agentes (cada 10.000 adultos)", "unidad": "PDA/10k", "agg": "mean"},
 }
+# Tipos de punto de acceso que se publican (ver financiero(): los agentes quedan fuera).
+PDA_TIPOS_SIN_AGENTES = ["ATM / ATM", "Sucursales / Branches", "TAS / Self-service terminals"]
 
 
 def financiero():
@@ -1082,15 +1084,28 @@ def financiero():
     inc = inc.dropna(subset=["nu_pda_10m", "anio"])
     inc["anio"] = inc["anio"].astype(int)
     inc["departamento"] = inc["tx_departamento"].map(norm_dept)
-    # total de puntos = suma de tipos de PDA por (anio, mes, depto); anual = media de meses
-    mensual = inc.groupby(["anio", "mes", "departamento"], as_index=False)["nu_pda_10m"].sum()
+    # Cajeros + sucursales + terminales de autoservicio, SIN agentes (ACSF): en 2025-11 el BCRA
+    # cambió el conteo de agentes (Salta: de 564 a 257 en un mes) y la serie con agentes no es
+    # comparable hasta aclararlo. No se usa el tipo "TOTAL", que los incluye. Anual = media de los
+    # meses.
+    _tipos = inc["tx_tipoPDA"].astype(str).str.strip()
+    mensual = (inc[_tipos.isin(PDA_TIPOS_SIN_AGENTES)]
+               .groupby(["anio", "mes", "departamento"], as_index=False)["nu_pda_10m"].sum())
     anual = mensual.groupby(["anio", "departamento"], as_index=False)["nu_pda_10m"].mean()
     for r in anual.itertuples(index=False):
         rows.append(["anual", int(r.anio), "", r.departamento, "PDA", "pda_10m", round(float(r.nu_pda_10m), 2)])
-    prov_inc = mensual.groupby(["anio", "mes"], as_index=False)["nu_pda_10m"].sum() \
-                      .groupby("anio", as_index=False)["nu_pda_10m"].mean()
-    for r in prov_inc.itertuples(index=False):
-        rows.append(["anual", int(r.anio), "", "Salta", "PDA", "pda_10m", round(float(r.nu_pda_10m), 2)])
+    # Salta: las tasas departamentales no se suman. La tasa provincial la calcula
+    # actualizar_bcra_puntos_acceso_salta.py (puntos / adultos implícitos); sin ese archivo no se publica.
+    _prov_pda = _drv("BCRA_IF_Salta_puntos_acceso_provincia_mensual.csv")
+    if os.path.exists(_prov_pda):
+        pv = pd.read_csv(_prov_pda, encoding="utf-8-sig")
+        pv = pv[pv["tx_tipoPDA"].astype(str).str.strip().isin(PDA_TIPOS_SIN_AGENTES)]
+        pv["nu_pda_10m"] = pd.to_numeric(pv["nu_pda_10m"], errors="coerce")
+        # mismo denominador (adultos de Salta) para todos los tipos: las tasas por tipo se suman
+        pv = pv.dropna(subset=["nu_pda_10m"]).groupby(["anio", "mes"], as_index=False)["nu_pda_10m"].sum()
+        prov_inc = pv.groupby("anio", as_index=False)["nu_pda_10m"].mean()
+        for r in prov_inc.itertuples(index=False):
+            rows.append(["anual", int(r.anio), "", "Salta", "PDA", "pda_10m", round(float(r.nu_pda_10m), 2)])
 
     fields = ["grano", "anio", "trimestre", "departamento", "operacion", "metrica", "valor"]
     deptos = [d for d in sorted({r[3] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
@@ -1112,8 +1127,11 @@ def financiero():
             "ÚLTIMO MES DEL TRIMESTRE, porque el dato es un stock a esa fecha, y quedan en pesos de "
             "%s; la base es el último mes publicado del IPC y se mueve con él. El dato anual "
             "promedia los trimestres ya deflactados." % _base_txt(True),
-            "financiero: inclusión financiera = puntos de acceso cada 10.000 adultos (promedio anual, "
-            "suma de tipos); cobertura desde 2019.",
+            "financiero: inclusión financiera = cajeros, sucursales y terminales de autoservicio cada "
+            "10.000 adultos (promedio anual); cobertura desde 2019. Quedan fuera los agentes (ACSF) "
+            "porque el BCRA cambió su conteo en 2025-11 y la serie con agentes no es comparable. "
+            "'Salta' se calcula sobre los adultos implícitos de los departamentos (puntos / tasa), "
+            "porque el BCRA no publica la tasa provincial.",
         ],
     }
 

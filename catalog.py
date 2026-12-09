@@ -1369,7 +1369,8 @@ TEMAS = [
              "sort": "desc", "unidad": "pesos"},
             {"id": "fin-inclusion", "type": "barh",
              "title": "Inclusión financiera por departamento",
-             "descr": "Puntos de acceso al sistema financiero cada 10.000 adultos, para el año seleccionado.",
+             "descr": "Cajeros, sucursales y terminales de autoservicio cada 10.000 adultos, para el año "
+                      "seleccionado. Sin agentes bancarios: el BCRA cambió su conteo en noviembre de 2025.",
              "x": "departamento", "seriesBy": None, "metrica": "pda_10m",
              "fixed": {"grano": "anual", "operacion": "PDA"},
              "controls": [{"dim": "anio", "label": "Año", "kind": "year"}],
