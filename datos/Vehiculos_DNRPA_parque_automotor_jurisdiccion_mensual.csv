@@ -201,6 +201,7 @@
 2026,8,2026-08-01,2026-08,Buenos Aires,parque_automotor,7133717
 2026,9,2026-09-01,2026-09,Buenos Aires,parque_automotor,7151045
 2026,10,2026-10-01,2026-10,Buenos Aires,parque_automotor,7167416
+2026,11,2026-11-01,2026-11,Buenos Aires,parque_automotor,7180321
 2010,1,2010-01-01,2010-01,CABA,parque_automotor,1094202
 2010,2,2010-02-01,2010-02,CABA,parque_automotor,1106044
 2010,3,2010-03-01,2010-03,CABA,parque_automotor,1113739
@@ -403,6 +404,7 @@
 2026,8,2026-08-01,2026-08,CABA,parque_automotor,1694472
 2026,9,2026-09-01,2026-09,CABA,parque_automotor,1687816
 2026,10,2026-10-01,2026-10,CABA,parque_automotor,1689139
+2026,11,2026-11-01,2026-11,CABA,parque_automotor,1692415
 2010,1,2010-01-01,2010-01,Catamarca,parque_automotor,51305
 2010,2,2010-02-01,2010-02,Catamarca,parque_automotor,51877
 2010,3,2010-03-01,2010-03,Catamarca,parque_automotor,52150
@@ -605,6 +607,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,parque_automotor,136800
 2026,9,2026-09-01,2026-09,Catamarca,parque_automotor,137253
 2026,10,2026-10-01,2026-10,Catamarca,parque_automotor,137621
+2026,11,2026-11-01,2026-11,Catamarca,parque_automotor,137912
 2010,1,2010-01-01,2010-01,Chaco,parque_automotor,127352
 2010,2,2010-02-01,2010-02,Chaco,parque_automotor,128980
 2010,3,2010-03-01,2010-03,Chaco,parque_automotor,129745
@@ -807,6 +810,7 @@
 2026,8,2026-08-01,2026-08,Chaco,parque_automotor,314462
 2026,9,2026-09-01,2026-09,Chaco,parque_automotor,315499
 2026,10,2026-10-01,2026-10,Chaco,parque_automotor,316329
+2026,11,2026-11-01,2026-11,Chaco,parque_automotor,316883
 2010,1,2010-01-01,2010-01,Chubut,parque_automotor,183055
 2010,2,2010-02-01,2010-02,Chubut,parque_automotor,184842
 2010,3,2010-03-01,2010-03,Chubut,parque_automotor,185812
@@ -1009,6 +1013,7 @@
 2026,8,2026-08-01,2026-08,Chubut,parque_automotor,368971
 2026,9,2026-09-01,2026-09,Chubut,parque_automotor,369891
 2026,10,2026-10-01,2026-10,Chubut,parque_automotor,370340
+2026,11,2026-11-01,2026-11,Chubut,parque_automotor,371105
 2010,1,2010-01-01,2010-01,Corrientes,parque_automotor,141698
 2010,2,2010-02-01,2010-02,Corrientes,parque_automotor,143440
 2010,3,2010-03-01,2010-03,Corrientes,parque_automotor,144372
@@ -1211,6 +1216,7 @@
 2026,8,2026-08-01,2026-08,Corrientes,parque_automotor,375308
 2026,9,2026-09-01,2026-09,Corrientes,parque_automotor,376733
 2026,10,2026-10-01,2026-10,Corrientes,parque_automotor,377823
+2026,11,2026-11-01,2026-11,Corrientes,parque_automotor,378647
 2010,1,2010-01-01,2010-01,Córdoba,parque_automotor,974107
 2010,2,2010-02-01,2010-02,Córdoba,parque_automotor,982376
 2010,3,2010-03-01,2010-03,Córdoba,parque_automotor,986840
@@ -1413,6 +1419,7 @@
 2026,8,2026-08-01,2026-08,Córdoba,parque_automotor,1909838
 2026,9,2026-09-01,2026-09,Córdoba,parque_automotor,1914423
 2026,10,2026-10-01,2026-10,Córdoba,parque_automotor,1918491
+2026,11,2026-11-01,2026-11,Córdoba,parque_automotor,1922016
 2010,1,2010-01-01,2010-01,Entre Ríos,parque_automotor,317979
 2010,2,2010-02-01,2010-02,Entre Ríos,parque_automotor,320048
 2010,3,2010-03-01,2010-03,Entre Ríos,parque_automotor,321219
@@ -1615,6 +1622,7 @@
 2026,8,2026-08-01,2026-08,Entre Ríos,parque_automotor,650225
 2026,9,2026-09-01,2026-09,Entre Ríos,parque_automotor,651875
 2026,10,2026-10-01,2026-10,Entre Ríos,parque_automotor,653322
+2026,11,2026-11-01,2026-11,Entre Ríos,parque_automotor,654268
 2010,1,2010-01-01,2010-01,Formosa,parque_automotor,45933
 2010,2,2010-02-01,2010-02,Formosa,parque_automotor,46727
 2010,3,2010-03-01,2010-03,Formosa,parque_automotor,47113
@@ -1817,6 +1825,7 @@
 2026,8,2026-08-01,2026-08,Formosa,parque_automotor,126774
 2026,9,2026-09-01,2026-09,Formosa,parque_automotor,127062
 2026,10,2026-10-01,2026-10,Formosa,parque_automotor,127379
+2026,11,2026-11-01,2026-11,Formosa,parque_automotor,127671
 2010,1,2010-01-01,2010-01,Jujuy,parque_automotor,91697
 2010,2,2010-02-01,2010-02,Jujuy,parque_automotor,92735
 2010,3,2010-03-01,2010-03,Jujuy,parque_automotor,93307
@@ -2019,6 +2028,7 @@
 2026,8,2026-08-01,2026-08,Jujuy,parque_automotor,226470
 2026,9,2026-09-01,2026-09,Jujuy,parque_automotor,227181
 2026,10,2026-10-01,2026-10,Jujuy,parque_automotor,227807
+2026,11,2026-11-01,2026-11,Jujuy,parque_automotor,228379
 2010,1,2010-01-01,2010-01,La Pampa,parque_automotor,105200
 2010,2,2010-02-01,2010-02,La Pampa,parque_automotor,106058
 2010,3,2010-03-01,2010-03,La Pampa,parque_automotor,106520
@@ -2221,6 +2231,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,parque_automotor,224873
 2026,9,2026-09-01,2026-09,La Pampa,parque_automotor,225491
 2026,10,2026-10-01,2026-10,La Pampa,parque_automotor,225979
+2026,11,2026-11-01,2026-11,La Pampa,parque_automotor,226342
 2010,1,2010-01-01,2010-01,La Rioja,parque_automotor,50301
 2010,2,2010-02-01,2010-02,La Rioja,parque_automotor,50824
 2010,3,2010-03-01,2010-03,La Rioja,parque_automotor,51091
@@ -2423,6 +2434,7 @@
 2026,8,2026-08-01,2026-08,La Rioja,parque_automotor,121327
 2026,9,2026-09-01,2026-09,La Rioja,parque_automotor,121566
 2026,10,2026-10-01,2026-10,La Rioja,parque_automotor,121787
+2026,11,2026-11-01,2026-11,La Rioja,parque_automotor,121959
 2010,1,2010-01-01,2010-01,Mendoza,parque_automotor,505128
 2010,2,2010-02-01,2010-02,Mendoza,parque_automotor,508290
 2010,3,2010-03-01,2010-03,Mendoza,parque_automotor,509933
@@ -2625,6 +2637,7 @@
 2026,8,2026-08-01,2026-08,Mendoza,parque_automotor,948547
 2026,9,2026-09-01,2026-09,Mendoza,parque_automotor,950999
 2026,10,2026-10-01,2026-10,Mendoza,parque_automotor,952891
+2026,11,2026-11-01,2026-11,Mendoza,parque_automotor,954447
 2010,1,2010-01-01,2010-01,Misiones,parque_automotor,153106
 2010,2,2010-02-01,2010-02,Misiones,parque_automotor,154348
 2010,3,2010-03-01,2010-03,Misiones,parque_automotor,154870
@@ -2827,6 +2840,7 @@
 2026,8,2026-08-01,2026-08,Misiones,parque_automotor,354050
 2026,9,2026-09-01,2026-09,Misiones,parque_automotor,354677
 2026,10,2026-10-01,2026-10,Misiones,parque_automotor,355123
+2026,11,2026-11-01,2026-11,Misiones,parque_automotor,355613
 2010,1,2010-01-01,2010-01,Neuquén,parque_automotor,166072
 2010,2,2010-02-01,2010-02,Neuquén,parque_automotor,167703
 2010,3,2010-03-01,2010-03,Neuquén,parque_automotor,168648
@@ -3029,6 +3043,7 @@
 2026,8,2026-08-01,2026-08,Neuquén,parque_automotor,429468
 2026,9,2026-09-01,2026-09,Neuquén,parque_automotor,431748
 2026,10,2026-10-01,2026-10,Neuquén,parque_automotor,433848
+2026,11,2026-11-01,2026-11,Neuquén,parque_automotor,435635
 2010,1,2010-01-01,2010-01,Río Negro,parque_automotor,163866
 2010,2,2010-02-01,2010-02,Río Negro,parque_automotor,165032
 2010,3,2010-03-01,2010-03,Río Negro,parque_automotor,165741
@@ -3231,6 +3246,7 @@
 2026,8,2026-08-01,2026-08,Río Negro,parque_automotor,407022
 2026,9,2026-09-01,2026-09,Río Negro,parque_automotor,408772
 2026,10,2026-10-01,2026-10,Río Negro,parque_automotor,410271
+2026,11,2026-11-01,2026-11,Río Negro,parque_automotor,411324
 2010,1,2010-01-01,2010-01,Salta,parque_automotor,146441
 2010,2,2010-02-01,2010-02,Salta,parque_automotor,148091
 2010,3,2010-03-01,2010-03,Salta,parque_automotor,149012
@@ -3433,6 +3449,7 @@
 2026,8,2026-08-01,2026-08,Salta,parque_automotor,374274
 2026,9,2026-09-01,2026-09,Salta,parque_automotor,375098
 2026,10,2026-10-01,2026-10,Salta,parque_automotor,375916
+2026,11,2026-11-01,2026-11,Salta,parque_automotor,376540
 2010,1,2010-01-01,2010-01,San Juan,parque_automotor,137701
 2010,2,2010-02-01,2010-02,San Juan,parque_automotor,138589
 2010,3,2010-03-01,2010-03,San Juan,parque_automotor,139062
@@ -3635,6 +3652,7 @@
 2026,8,2026-08-01,2026-08,San Juan,parque_automotor,292255
 2026,9,2026-09-01,2026-09,San Juan,parque_automotor,293112
 2026,10,2026-10-01,2026-10,San Juan,parque_automotor,293835
+2026,11,2026-11-01,2026-11,San Juan,parque_automotor,294432
 2010,1,2010-01-01,2010-01,San Luis,parque_automotor,94083
 2010,2,2010-02-01,2010-02,San Luis,parque_automotor,94739
 2010,3,2010-03-01,2010-03,San Luis,parque_automotor,95120
@@ -3837,6 +3855,7 @@
 2026,8,2026-08-01,2026-08,San Luis,parque_automotor,237911
 2026,9,2026-09-01,2026-09,San Luis,parque_automotor,238481
 2026,10,2026-10-01,2026-10,San Luis,parque_automotor,239088
+2026,11,2026-11-01,2026-11,San Luis,parque_automotor,239472
 2010,1,2010-01-01,2010-01,Santa Cruz,parque_automotor,101238
 2010,2,2010-02-01,2010-02,Santa Cruz,parque_automotor,102571
 2010,3,2010-03-01,2010-03,Santa Cruz,parque_automotor,103229
@@ -4039,6 +4058,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,parque_automotor,214128
 2026,9,2026-09-01,2026-09,Santa Cruz,parque_automotor,214434
 2026,10,2026-10-01,2026-10,Santa Cruz,parque_automotor,214701
+2026,11,2026-11-01,2026-11,Santa Cruz,parque_automotor,214905
 2010,1,2010-01-01,2010-01,Santa Fe,parque_automotor,874331
 2010,2,2010-02-01,2010-02,Santa Fe,parque_automotor,881252
 2010,3,2010-03-01,2010-03,Santa Fe,parque_automotor,884886
@@ -4241,6 +4261,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,parque_automotor,1595312
 2026,9,2026-09-01,2026-09,Santa Fe,parque_automotor,1598971
 2026,10,2026-10-01,2026-10,Santa Fe,parque_automotor,1602128
+2026,11,2026-11-01,2026-11,Santa Fe,parque_automotor,1605110
 2010,1,2010-01-01,2010-01,Santiago del Estero,parque_automotor,77402
 2010,2,2010-02-01,2010-02,Santiago del Estero,parque_automotor,78242
 2010,3,2010-03-01,2010-03,Santiago del Estero,parque_automotor,78681
@@ -4443,6 +4464,7 @@
 2026,8,2026-08-01,2026-08,Santiago del Estero,parque_automotor,220755
 2026,9,2026-09-01,2026-09,Santiago del Estero,parque_automotor,221607
 2026,10,2026-10-01,2026-10,Santiago del Estero,parque_automotor,222363
+2026,11,2026-11-01,2026-11,Santiago del Estero,parque_automotor,222949
 2010,1,2010-01-01,2010-01,Tierra del Fuego,parque_automotor,51220
 2010,2,2010-02-01,2010-02,Tierra del Fuego,parque_automotor,51799
 2010,3,2010-03-01,2010-03,Tierra del Fuego,parque_automotor,52214
@@ -4645,6 +4667,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,parque_automotor,113030
 2026,9,2026-09-01,2026-09,Tierra del Fuego,parque_automotor,113165
 2026,10,2026-10-01,2026-10,Tierra del Fuego,parque_automotor,113285
+2026,11,2026-11-01,2026-11,Tierra del Fuego,parque_automotor,113468
 2010,1,2010-01-01,2010-01,Tucumán,parque_automotor,184245
 2010,2,2010-02-01,2010-02,Tucumán,parque_automotor,186177
 2010,3,2010-03-01,2010-03,Tucumán,parque_automotor,187115
@@ -4847,6 +4870,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,parque_automotor,477725
 2026,9,2026-09-01,2026-09,Tucumán,parque_automotor,479008
 2026,10,2026-10-01,2026-10,Tucumán,parque_automotor,480259
+2026,11,2026-11-01,2026-11,Tucumán,parque_automotor,481247
 2010,1,2010-01-01,2010-01,Total del país,parque_automotor,9395122
 2010,2,2010-02-01,2010-02,Total del país,parque_automotor,9473131
 2010,3,2010-03-01,2010-03,Total del país,parque_automotor,9517429
@@ -5049,3 +5073,4 @@
 2026,8,2026-08-01,2026-08,Total del país,parque_automotor,18947714
 2026,9,2026-09-01,2026-09,Total del país,parque_automotor,18985907
 2026,10,2026-10-01,2026-10,Total del país,parque_automotor,19027141
+2026,11,2026-11-01,2026-11,Total del país,parque_automotor,19063060

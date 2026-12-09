@@ -136,7 +136,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - patentamiento: el patentamiento se desploma en diciembre y se dispara en enero, en toda la Argentina y todos los años, porque inscribir en enero da el año modelo nuevo y eso vale en la reventa. Es estacionalidad de la fuente, no un salto del dato: para leer tendencia conviene el grano trimestral o anual.
 - patentamiento: el parque automotor de la DNRPA NO incluye motos (son 358.452 automotores en Salta a diciembre de 2024, contra un parque total de 654.998 vehículos que publica la ANSV para 2022). Por eso la tasa de renovación se calcula sólo sobre autos: numerador y denominador son los dos automotor.
 - patentamiento: NO se usa el archivo del portal de datos abiertos de Salta, que copia estas mismas series. Está mal: todo 2018 tiene los meses permutados en las seis series, y en autos además está corrido un año (su «2017» es el 2018 real, su «2018» es el 2019 real ordenado de mayor a menor, y el 2017 real —24.227 autos, el año récord— no figura). El cotejo celda por celda está en la metodología.
-- patentamiento: el dataset trae las 24 jurisdicciones; este tema muestra Salta. Último dato: 2026-10.
+- patentamiento: el dataset trae las 24 jurisdicciones; este tema muestra Salta. Último dato: 2026-11.
 - transferencias: 21 valor(es) a >1000× de la mediana (mediana=1113.5); revisar posible artefacto de parseo.
 ### azucar-alcohol
 - azúcar y alcohol: producción de los ingenios azucareros que releva el Centro Azucarero Argentino, por zafra. La zafra ocupa de mayo a mediados de noviembre, así que el dato anual es una campaña completa y no un año calendario de actividad.
@@ -213,7 +213,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 61 indicadores en el índice provincial.
 - 40 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: sin cambios.
+- Planilla descargas/indice-sintetico.xlsx: escrita.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
@@ -246,7 +246,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 
 ## Control (filas por tema)
 - `educacion`: 11202 filas, cobertura 2011–2024.
-- `vitivinicultura`: 178 filas, cobertura 2015–2025.
+- `vitivinicultura`: 132 filas, cobertura 2015–2025.
 - `produccion-energia`: 3150 filas, cobertura 2018–2026.
 - `empleo`: 4345 filas, cobertura 2019–2025.
 - `turismo`: 738 filas, cobertura 2021–2025.
@@ -272,7 +272,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `educacion-aprendizajes`: 748 filas, cobertura 2025.
 - `seguridad`: 361 filas, cobertura 2017–2024.
 - `seguridad-vial`: 2929 filas, cobertura 2016–2025.
-- `patentamiento`: 4496 filas, cobertura 2000–2026.
+- `patentamiento`: 4511 filas, cobertura 2000–2026.
 - `azucar-alcohol`: 3175 filas, cobertura 1990–2025.
 - `obras-publicas`: 1854 filas, cobertura Padrón 2020–2026.
 - `consumo-electrico`: 2112 filas, cobertura 2024–2026.
@@ -280,7 +280,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `mercado-laboral`: 3000 filas, cobertura 2016–2025.
 - `aeropuerto`: 9170 filas, cobertura 2001–2026.
 - `supermercados`: 16848 filas, cobertura 2017–2026.
-- `cemento`: 15392 filas, cobertura 2017–2025.
+- `cemento`: 2704 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
 - `pdes-salud`: 480 filas, cobertura Trienios 2018-2020 y 2021-2023.
 - `pdes-educacion`: 2016 filas, cobertura 2018 y 2025.

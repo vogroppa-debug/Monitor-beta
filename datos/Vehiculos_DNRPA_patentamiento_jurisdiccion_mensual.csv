@@ -156,7 +156,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Total,inscripciones_iniciales,34487
 2026,8,2026-08-01,2026-08,Buenos Aires,Total,inscripciones_iniciales,35084
 2026,9,2026-09-01,2026-09,Buenos Aires,Total,inscripciones_iniciales,39699
-2026,10,2026-10-01,2026-10,Buenos Aires,Total,inscripciones_iniciales,37061
+2026,10,2026-10-01,2026-10,Buenos Aires,Total,inscripciones_iniciales,37111
+2026,11,2026-11-01,2026-11,Buenos Aires,Total,inscripciones_iniciales,33016
 2013,9,2013-09-01,2013-09,Buenos Aires,Total,transferencias,71586
 2013,10,2013-10-01,2013-10,Buenos Aires,Total,transferencias,74618
 2013,11,2013-11-01,2013-11,Buenos Aires,Total,transferencias,66690
@@ -314,7 +315,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Total,transferencias,76298
 2026,8,2026-08-01,2026-08,Buenos Aires,Total,transferencias,74605
 2026,9,2026-09-01,2026-09,Buenos Aires,Total,transferencias,84102
-2026,10,2026-10-01,2026-10,Buenos Aires,Total,transferencias,80609
+2026,10,2026-10-01,2026-10,Buenos Aires,Total,transferencias,81012
+2026,11,2026-11-01,2026-11,Buenos Aires,Total,transferencias,68112
 2000,1,2000-01-01,2000-01,Buenos Aires,Autos,inscripciones_iniciales,16346
 2000,2,2000-02-01,2000-02,Buenos Aires,Autos,inscripciones_iniciales,12042
 2000,3,2000-03-01,2000-03,Buenos Aires,Autos,inscripciones_iniciales,11971
@@ -637,6 +639,7 @@
 2026,8,2026-08-01,2026-08,Buenos Aires,Autos,inscripciones_iniciales,12200
 2026,9,2026-09-01,2026-09,Buenos Aires,Autos,inscripciones_iniciales,13545
 2026,10,2026-10-01,2026-10,Buenos Aires,Autos,inscripciones_iniciales,12795
+2026,11,2026-11-01,2026-11,Buenos Aires,Autos,inscripciones_iniciales,10973
 2000,1,2000-01-01,2000-01,Buenos Aires,Autos,transferencias,39559
 2000,2,2000-02-01,2000-02,Buenos Aires,Autos,transferencias,22328
 2000,3,2000-03-01,2000-03,Buenos Aires,Autos,transferencias,24775
@@ -958,7 +961,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Autos,transferencias,58272
 2026,8,2026-08-01,2026-08,Buenos Aires,Autos,transferencias,56925
 2026,9,2026-09-01,2026-09,Buenos Aires,Autos,transferencias,63912
-2026,10,2026-10-01,2026-10,Buenos Aires,Autos,transferencias,61304
+2026,10,2026-10-01,2026-10,Buenos Aires,Autos,transferencias,61503
+2026,11,2026-11-01,2026-11,Buenos Aires,Autos,transferencias,51308
 2007,1,2007-01-01,2007-01,Buenos Aires,Motos,inscripciones_iniciales,8867
 2007,2,2007-02-01,2007-02,Buenos Aires,Motos,inscripciones_iniciales,7789
 2007,3,2007-03-01,2007-03,Buenos Aires,Motos,inscripciones_iniciales,9173
@@ -1196,7 +1200,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Motos,inscripciones_iniciales,21454
 2026,8,2026-08-01,2026-08,Buenos Aires,Motos,inscripciones_iniciales,22669
 2026,9,2026-09-01,2026-09,Buenos Aires,Motos,inscripciones_iniciales,25914
-2026,10,2026-10-01,2026-10,Buenos Aires,Motos,inscripciones_iniciales,23995
+2026,10,2026-10-01,2026-10,Buenos Aires,Motos,inscripciones_iniciales,24040
+2026,11,2026-11-01,2026-11,Buenos Aires,Motos,inscripciones_iniciales,21830
 2007,1,2007-01-01,2007-01,Buenos Aires,Motos,transferencias,2419
 2007,2,2007-02-01,2007-02,Buenos Aires,Motos,transferencias,2116
 2007,3,2007-03-01,2007-03,Buenos Aires,Motos,transferencias,2469
@@ -1434,7 +1439,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Motos,transferencias,17802
 2026,8,2026-08-01,2026-08,Buenos Aires,Motos,transferencias,17464
 2026,9,2026-09-01,2026-09,Buenos Aires,Motos,transferencias,19954
-2026,10,2026-10-01,2026-10,Buenos Aires,Motos,transferencias,19053
+2026,10,2026-10-01,2026-10,Buenos Aires,Motos,transferencias,19253
+2026,11,2026-11-01,2026-11,Buenos Aires,Motos,transferencias,16607
 2013,9,2013-09-01,2013-09,Buenos Aires,Maquinarias,inscripciones_iniciales,23
 2013,10,2013-10-01,2013-10,Buenos Aires,Maquinarias,inscripciones_iniciales,120
 2013,11,2013-11-01,2013-11,Buenos Aires,Maquinarias,inscripciones_iniciales,250
@@ -1592,7 +1598,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Maquinarias,inscripciones_iniciales,299
 2026,8,2026-08-01,2026-08,Buenos Aires,Maquinarias,inscripciones_iniciales,215
 2026,9,2026-09-01,2026-09,Buenos Aires,Maquinarias,inscripciones_iniciales,240
-2026,10,2026-10-01,2026-10,Buenos Aires,Maquinarias,inscripciones_iniciales,271
+2026,10,2026-10-01,2026-10,Buenos Aires,Maquinarias,inscripciones_iniciales,276
+2026,11,2026-11-01,2026-11,Buenos Aires,Maquinarias,inscripciones_iniciales,213
 2013,9,2013-09-01,2013-09,Buenos Aires,Maquinarias,transferencias,3
 2013,10,2013-10-01,2013-10,Buenos Aires,Maquinarias,transferencias,27
 2013,11,2013-11-01,2013-11,Buenos Aires,Maquinarias,transferencias,75
@@ -1750,7 +1757,8 @@
 2026,7,2026-07-01,2026-07,Buenos Aires,Maquinarias,transferencias,224
 2026,8,2026-08-01,2026-08,Buenos Aires,Maquinarias,transferencias,216
 2026,9,2026-09-01,2026-09,Buenos Aires,Maquinarias,transferencias,236
-2026,10,2026-10-01,2026-10,Buenos Aires,Maquinarias,transferencias,252
+2026,10,2026-10-01,2026-10,Buenos Aires,Maquinarias,transferencias,256
+2026,11,2026-11-01,2026-11,Buenos Aires,Maquinarias,transferencias,197
 2013,9,2013-09-01,2013-09,CABA,Total,inscripciones_iniciales,16573
 2013,10,2013-10-01,2013-10,CABA,Total,inscripciones_iniciales,18211
 2013,11,2013-11-01,2013-11,CABA,Total,inscripciones_iniciales,13640
@@ -1909,6 +1917,7 @@
 2026,8,2026-08-01,2026-08,CABA,Total,inscripciones_iniciales,10974
 2026,9,2026-09-01,2026-09,CABA,Total,inscripciones_iniciales,12559
 2026,10,2026-10-01,2026-10,CABA,Total,inscripciones_iniciales,11184
+2026,11,2026-11-01,2026-11,CABA,Total,inscripciones_iniciales,9883
 2013,9,2013-09-01,2013-09,CABA,Total,transferencias,18800
 2013,10,2013-10-01,2013-10,CABA,Total,transferencias,20112
 2013,11,2013-11-01,2013-11,CABA,Total,transferencias,17493
@@ -2066,7 +2075,8 @@
 2026,7,2026-07-01,2026-07,CABA,Total,transferencias,15712
 2026,8,2026-08-01,2026-08,CABA,Total,transferencias,15645
 2026,9,2026-09-01,2026-09,CABA,Total,transferencias,17633
-2026,10,2026-10-01,2026-10,CABA,Total,transferencias,16733
+2026,10,2026-10-01,2026-10,CABA,Total,transferencias,16768
+2026,11,2026-11-01,2026-11,CABA,Total,transferencias,13624
 2000,1,2000-01-01,2000-01,CABA,Autos,inscripciones_iniciales,8892
 2000,2,2000-02-01,2000-02,CABA,Autos,inscripciones_iniciales,6188
 2000,3,2000-03-01,2000-03,CABA,Autos,inscripciones_iniciales,6425
@@ -2389,6 +2399,7 @@
 2026,8,2026-08-01,2026-08,CABA,Autos,inscripciones_iniciales,8686
 2026,9,2026-09-01,2026-09,CABA,Autos,inscripciones_iniciales,10017
 2026,10,2026-10-01,2026-10,CABA,Autos,inscripciones_iniciales,8705
+2026,11,2026-11-01,2026-11,CABA,Autos,inscripciones_iniciales,7730
 2000,1,2000-01-01,2000-01,CABA,Autos,transferencias,14427
 2000,2,2000-02-01,2000-02,CABA,Autos,transferencias,10360
 2000,3,2000-03-01,2000-03,CABA,Autos,transferencias,11512
@@ -2710,7 +2721,8 @@
 2026,7,2026-07-01,2026-07,CABA,Autos,transferencias,14162
 2026,8,2026-08-01,2026-08,CABA,Autos,transferencias,14028
 2026,9,2026-09-01,2026-09,CABA,Autos,transferencias,15827
-2026,10,2026-10-01,2026-10,CABA,Autos,transferencias,14943
+2026,10,2026-10-01,2026-10,CABA,Autos,transferencias,14973
+2026,11,2026-11-01,2026-11,CABA,Autos,transferencias,12057
 2007,1,2007-01-01,2007-01,CABA,Motos,inscripciones_iniciales,920
 2007,2,2007-02-01,2007-02,CABA,Motos,inscripciones_iniciales,728
 2007,3,2007-03-01,2007-03,CABA,Motos,inscripciones_iniciales,963
@@ -2949,6 +2961,7 @@
 2026,8,2026-08-01,2026-08,CABA,Motos,inscripciones_iniciales,2125
 2026,9,2026-09-01,2026-09,CABA,Motos,inscripciones_iniciales,2333
 2026,10,2026-10-01,2026-10,CABA,Motos,inscripciones_iniciales,2274
+2026,11,2026-11-01,2026-11,CABA,Motos,inscripciones_iniciales,1972
 2007,1,2007-01-01,2007-01,CABA,Motos,transferencias,360
 2007,2,2007-02-01,2007-02,CABA,Motos,transferencias,321
 2007,3,2007-03-01,2007-03,CABA,Motos,transferencias,363
@@ -3186,7 +3199,8 @@
 2026,7,2026-07-01,2026-07,CABA,Motos,transferencias,1451
 2026,8,2026-08-01,2026-08,CABA,Motos,transferencias,1529
 2026,9,2026-09-01,2026-09,CABA,Motos,transferencias,1692
-2026,10,2026-10-01,2026-10,CABA,Motos,transferencias,1643
+2026,10,2026-10-01,2026-10,CABA,Motos,transferencias,1648
+2026,11,2026-11-01,2026-11,CABA,Motos,transferencias,1465
 2013,9,2013-09-01,2013-09,CABA,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,CABA,Maquinarias,inscripciones_iniciales,315
 2013,11,2013-11-01,2013-11,CABA,Maquinarias,inscripciones_iniciales,329
@@ -3345,6 +3359,7 @@
 2026,8,2026-08-01,2026-08,CABA,Maquinarias,inscripciones_iniciales,163
 2026,9,2026-09-01,2026-09,CABA,Maquinarias,inscripciones_iniciales,209
 2026,10,2026-10-01,2026-10,CABA,Maquinarias,inscripciones_iniciales,205
+2026,11,2026-11-01,2026-11,CABA,Maquinarias,inscripciones_iniciales,181
 2013,9,2013-09-01,2013-09,CABA,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,CABA,Maquinarias,transferencias,198
 2013,11,2013-11-01,2013-11,CABA,Maquinarias,transferencias,131
@@ -3503,6 +3518,7 @@
 2026,8,2026-08-01,2026-08,CABA,Maquinarias,transferencias,88
 2026,9,2026-09-01,2026-09,CABA,Maquinarias,transferencias,114
 2026,10,2026-10-01,2026-10,CABA,Maquinarias,transferencias,147
+2026,11,2026-11-01,2026-11,CABA,Maquinarias,transferencias,102
 2013,9,2013-09-01,2013-09,Catamarca,Total,inscripciones_iniciales,1247
 2013,10,2013-10-01,2013-10,Catamarca,Total,inscripciones_iniciales,1353
 2013,11,2013-11-01,2013-11,Catamarca,Total,inscripciones_iniciales,1227
@@ -3661,6 +3677,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Total,inscripciones_iniciales,1696
 2026,9,2026-09-01,2026-09,Catamarca,Total,inscripciones_iniciales,1678
 2026,10,2026-10-01,2026-10,Catamarca,Total,inscripciones_iniciales,1992
+2026,11,2026-11-01,2026-11,Catamarca,Total,inscripciones_iniciales,1583
 2013,9,2013-09-01,2013-09,Catamarca,Total,transferencias,725
 2013,10,2013-10-01,2013-10,Catamarca,Total,transferencias,690
 2013,11,2013-11-01,2013-11,Catamarca,Total,transferencias,667
@@ -3819,6 +3836,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Total,transferencias,1009
 2026,9,2026-09-01,2026-09,Catamarca,Total,transferencias,1068
 2026,10,2026-10-01,2026-10,Catamarca,Total,transferencias,1076
+2026,11,2026-11-01,2026-11,Catamarca,Total,transferencias,890
 2000,1,2000-01-01,2000-01,Catamarca,Autos,inscripciones_iniciales,361
 2000,2,2000-02-01,2000-02,Catamarca,Autos,inscripciones_iniciales,238
 2000,3,2000-03-01,2000-03,Catamarca,Autos,inscripciones_iniciales,212
@@ -4141,6 +4159,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Autos,inscripciones_iniciales,389
 2026,9,2026-09-01,2026-09,Catamarca,Autos,inscripciones_iniciales,426
 2026,10,2026-10-01,2026-10,Catamarca,Autos,inscripciones_iniciales,451
+2026,11,2026-11-01,2026-11,Catamarca,Autos,inscripciones_iniciales,330
 2000,1,2000-01-01,2000-01,Catamarca,Autos,transferencias,476
 2000,2,2000-02-01,2000-02,Catamarca,Autos,transferencias,249
 2000,3,2000-03-01,2000-03,Catamarca,Autos,transferencias,295
@@ -4463,6 +4482,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Autos,transferencias,732
 2026,9,2026-09-01,2026-09,Catamarca,Autos,transferencias,780
 2026,10,2026-10-01,2026-10,Catamarca,Autos,transferencias,751
+2026,11,2026-11-01,2026-11,Catamarca,Autos,transferencias,621
 2007,1,2007-01-01,2007-01,Catamarca,Motos,inscripciones_iniciales,184
 2007,2,2007-02-01,2007-02,Catamarca,Motos,inscripciones_iniciales,151
 2007,3,2007-03-01,2007-03,Catamarca,Motos,inscripciones_iniciales,152
@@ -4701,6 +4721,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Motos,inscripciones_iniciales,1305
 2026,9,2026-09-01,2026-09,Catamarca,Motos,inscripciones_iniciales,1246
 2026,10,2026-10-01,2026-10,Catamarca,Motos,inscripciones_iniciales,1539
+2026,11,2026-11-01,2026-11,Catamarca,Motos,inscripciones_iniciales,1243
 2007,1,2007-01-01,2007-01,Catamarca,Motos,transferencias,25
 2007,2,2007-02-01,2007-02,Catamarca,Motos,transferencias,12
 2007,3,2007-03-01,2007-03,Catamarca,Motos,transferencias,15
@@ -4939,6 +4960,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Motos,transferencias,276
 2026,9,2026-09-01,2026-09,Catamarca,Motos,transferencias,286
 2026,10,2026-10-01,2026-10,Catamarca,Motos,transferencias,323
+2026,11,2026-11-01,2026-11,Catamarca,Motos,transferencias,269
 2013,9,2013-09-01,2013-09,Catamarca,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Catamarca,Maquinarias,inscripciones_iniciales,1
 2013,11,2013-11-01,2013-11,Catamarca,Maquinarias,inscripciones_iniciales,0
@@ -5097,6 +5119,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Maquinarias,inscripciones_iniciales,2
 2026,9,2026-09-01,2026-09,Catamarca,Maquinarias,inscripciones_iniciales,6
 2026,10,2026-10-01,2026-10,Catamarca,Maquinarias,inscripciones_iniciales,2
+2026,11,2026-11-01,2026-11,Catamarca,Maquinarias,inscripciones_iniciales,10
 2013,9,2013-09-01,2013-09,Catamarca,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Catamarca,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,Catamarca,Maquinarias,transferencias,2
@@ -5255,6 +5278,7 @@
 2026,8,2026-08-01,2026-08,Catamarca,Maquinarias,transferencias,1
 2026,9,2026-09-01,2026-09,Catamarca,Maquinarias,transferencias,2
 2026,10,2026-10-01,2026-10,Catamarca,Maquinarias,transferencias,2
+2026,11,2026-11-01,2026-11,Catamarca,Maquinarias,transferencias,0
 2013,9,2013-09-01,2013-09,Chaco,Total,inscripciones_iniciales,5658
 2013,10,2013-10-01,2013-10,Chaco,Total,inscripciones_iniciales,5542
 2013,11,2013-11-01,2013-11,Chaco,Total,inscripciones_iniciales,4313
@@ -5412,7 +5436,8 @@
 2026,7,2026-07-01,2026-07,Chaco,Total,inscripciones_iniciales,5638
 2026,8,2026-08-01,2026-08,Chaco,Total,inscripciones_iniciales,5378
 2026,9,2026-09-01,2026-09,Chaco,Total,inscripciones_iniciales,6123
-2026,10,2026-10-01,2026-10,Chaco,Total,inscripciones_iniciales,5965
+2026,10,2026-10-01,2026-10,Chaco,Total,inscripciones_iniciales,5969
+2026,11,2026-11-01,2026-11,Chaco,Total,inscripciones_iniciales,5376
 2013,9,2013-09-01,2013-09,Chaco,Total,transferencias,2849
 2013,10,2013-10-01,2013-10,Chaco,Total,transferencias,2907
 2013,11,2013-11-01,2013-11,Chaco,Total,transferencias,2519
@@ -5570,7 +5595,8 @@
 2026,7,2026-07-01,2026-07,Chaco,Total,transferencias,3273
 2026,8,2026-08-01,2026-08,Chaco,Total,transferencias,3049
 2026,9,2026-09-01,2026-09,Chaco,Total,transferencias,3456
-2026,10,2026-10-01,2026-10,Chaco,Total,transferencias,3167
+2026,10,2026-10-01,2026-10,Chaco,Total,transferencias,3180
+2026,11,2026-11-01,2026-11,Chaco,Total,transferencias,2680
 2000,1,2000-01-01,2000-01,Chaco,Autos,inscripciones_iniciales,551
 2000,2,2000-02-01,2000-02,Chaco,Autos,inscripciones_iniciales,349
 2000,3,2000-03-01,2000-03,Chaco,Autos,inscripciones_iniciales,321
@@ -5892,7 +5918,8 @@
 2026,7,2026-07-01,2026-07,Chaco,Autos,inscripciones_iniciales,913
 2026,8,2026-08-01,2026-08,Chaco,Autos,inscripciones_iniciales,931
 2026,9,2026-09-01,2026-09,Chaco,Autos,inscripciones_iniciales,1076
-2026,10,2026-10-01,2026-10,Chaco,Autos,inscripciones_iniciales,947
+2026,10,2026-10-01,2026-10,Chaco,Autos,inscripciones_iniciales,950
+2026,11,2026-11-01,2026-11,Chaco,Autos,inscripciones_iniciales,681
 2000,1,2000-01-01,2000-01,Chaco,Autos,transferencias,1232
 2000,2,2000-02-01,2000-02,Chaco,Autos,transferencias,802
 2000,3,2000-03-01,2000-03,Chaco,Autos,transferencias,751
@@ -6214,7 +6241,8 @@
 2026,7,2026-07-01,2026-07,Chaco,Autos,transferencias,2455
 2026,8,2026-08-01,2026-08,Chaco,Autos,transferencias,2229
 2026,9,2026-09-01,2026-09,Chaco,Autos,transferencias,2492
-2026,10,2026-10-01,2026-10,Chaco,Autos,transferencias,2321
+2026,10,2026-10-01,2026-10,Chaco,Autos,transferencias,2334
+2026,11,2026-11-01,2026-11,Chaco,Autos,transferencias,1978
 2007,1,2007-01-01,2007-01,Chaco,Motos,inscripciones_iniciales,772
 2007,2,2007-02-01,2007-02,Chaco,Motos,inscripciones_iniciales,674
 2007,3,2007-03-01,2007-03,Chaco,Motos,inscripciones_iniciales,752
@@ -6453,6 +6481,7 @@
 2026,8,2026-08-01,2026-08,Chaco,Motos,inscripciones_iniciales,4395
 2026,9,2026-09-01,2026-09,Chaco,Motos,inscripciones_iniciales,5000
 2026,10,2026-10-01,2026-10,Chaco,Motos,inscripciones_iniciales,4981
+2026,11,2026-11-01,2026-11,Chaco,Motos,inscripciones_iniciales,4653
 2007,1,2007-01-01,2007-01,Chaco,Motos,transferencias,152
 2007,2,2007-02-01,2007-02,Chaco,Motos,transferencias,115
 2007,3,2007-03-01,2007-03,Chaco,Motos,transferencias,118
@@ -6691,6 +6720,7 @@
 2026,8,2026-08-01,2026-08,Chaco,Motos,transferencias,792
 2026,9,2026-09-01,2026-09,Chaco,Motos,transferencias,930
 2026,10,2026-10-01,2026-10,Chaco,Motos,transferencias,826
+2026,11,2026-11-01,2026-11,Chaco,Motos,transferencias,676
 2013,9,2013-09-01,2013-09,Chaco,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Chaco,Maquinarias,inscripciones_iniciales,0
 2013,11,2013-11-01,2013-11,Chaco,Maquinarias,inscripciones_iniciales,10
@@ -6848,7 +6878,8 @@
 2026,7,2026-07-01,2026-07,Chaco,Maquinarias,inscripciones_iniciales,76
 2026,8,2026-08-01,2026-08,Chaco,Maquinarias,inscripciones_iniciales,52
 2026,9,2026-09-01,2026-09,Chaco,Maquinarias,inscripciones_iniciales,47
-2026,10,2026-10-01,2026-10,Chaco,Maquinarias,inscripciones_iniciales,37
+2026,10,2026-10-01,2026-10,Chaco,Maquinarias,inscripciones_iniciales,38
+2026,11,2026-11-01,2026-11,Chaco,Maquinarias,inscripciones_iniciales,42
 2013,9,2013-09-01,2013-09,Chaco,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Chaco,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Chaco,Maquinarias,transferencias,2
@@ -7007,6 +7038,7 @@
 2026,8,2026-08-01,2026-08,Chaco,Maquinarias,transferencias,28
 2026,9,2026-09-01,2026-09,Chaco,Maquinarias,transferencias,34
 2026,10,2026-10-01,2026-10,Chaco,Maquinarias,transferencias,20
+2026,11,2026-11-01,2026-11,Chaco,Maquinarias,transferencias,26
 2013,9,2013-09-01,2013-09,Chubut,Total,inscripciones_iniciales,1798
 2013,10,2013-10-01,2013-10,Chubut,Total,inscripciones_iniciales,2009
 2013,11,2013-11-01,2013-11,Chubut,Total,inscripciones_iniciales,1513
@@ -7165,6 +7197,7 @@
 2026,8,2026-08-01,2026-08,Chubut,Total,inscripciones_iniciales,1391
 2026,9,2026-09-01,2026-09,Chubut,Total,inscripciones_iniciales,1709
 2026,10,2026-10-01,2026-10,Chubut,Total,inscripciones_iniciales,1331
+2026,11,2026-11-01,2026-11,Chubut,Total,inscripciones_iniciales,1551
 2013,9,2013-09-01,2013-09,Chubut,Total,transferencias,2934
 2013,10,2013-10-01,2013-10,Chubut,Total,transferencias,3063
 2013,11,2013-11-01,2013-11,Chubut,Total,transferencias,2671
@@ -7322,7 +7355,8 @@
 2026,7,2026-07-01,2026-07,Chubut,Total,transferencias,2988
 2026,8,2026-08-01,2026-08,Chubut,Total,transferencias,3053
 2026,9,2026-09-01,2026-09,Chubut,Total,transferencias,3509
-2026,10,2026-10-01,2026-10,Chubut,Total,transferencias,3386
+2026,10,2026-10-01,2026-10,Chubut,Total,transferencias,3400
+2026,11,2026-11-01,2026-11,Chubut,Total,transferencias,2851
 2000,1,2000-01-01,2000-01,Chubut,Autos,inscripciones_iniciales,802
 2000,2,2000-02-01,2000-02,Chubut,Autos,inscripciones_iniciales,539
 2000,3,2000-03-01,2000-03,Chubut,Autos,inscripciones_iniciales,559
@@ -7645,6 +7679,7 @@
 2026,8,2026-08-01,2026-08,Chubut,Autos,inscripciones_iniciales,997
 2026,9,2026-09-01,2026-09,Chubut,Autos,inscripciones_iniciales,1301
 2026,10,2026-10-01,2026-10,Chubut,Autos,inscripciones_iniciales,919
+2026,11,2026-11-01,2026-11,Chubut,Autos,inscripciones_iniciales,1149
 2000,1,2000-01-01,2000-01,Chubut,Autos,transferencias,1888
 2000,2,2000-02-01,2000-02,Chubut,Autos,transferencias,986
 2000,3,2000-03-01,2000-03,Chubut,Autos,transferencias,1111
@@ -7966,7 +8001,8 @@
 2026,7,2026-07-01,2026-07,Chubut,Autos,transferencias,2746
 2026,8,2026-08-01,2026-08,Chubut,Autos,transferencias,2771
 2026,9,2026-09-01,2026-09,Chubut,Autos,transferencias,3164
-2026,10,2026-10-01,2026-10,Chubut,Autos,transferencias,3045
+2026,10,2026-10-01,2026-10,Chubut,Autos,transferencias,3056
+2026,11,2026-11-01,2026-11,Chubut,Autos,transferencias,2547
 2007,1,2007-01-01,2007-01,Chubut,Motos,inscripciones_iniciales,279
 2007,2,2007-02-01,2007-02,Chubut,Motos,inscripciones_iniciales,279
 2007,3,2007-03-01,2007-03,Chubut,Motos,inscripciones_iniciales,270
@@ -8205,6 +8241,7 @@
 2026,8,2026-08-01,2026-08,Chubut,Motos,inscripciones_iniciales,388
 2026,9,2026-09-01,2026-09,Chubut,Motos,inscripciones_iniciales,402
 2026,10,2026-10-01,2026-10,Chubut,Motos,inscripciones_iniciales,406
+2026,11,2026-11-01,2026-11,Chubut,Motos,inscripciones_iniciales,396
 2007,1,2007-01-01,2007-01,Chubut,Motos,transferencias,46
 2007,2,2007-02-01,2007-02,Chubut,Motos,transferencias,56
 2007,3,2007-03-01,2007-03,Chubut,Motos,transferencias,56
@@ -8442,7 +8479,8 @@
 2026,7,2026-07-01,2026-07,Chubut,Motos,transferencias,233
 2026,8,2026-08-01,2026-08,Chubut,Motos,transferencias,273
 2026,9,2026-09-01,2026-09,Chubut,Motos,transferencias,338
-2026,10,2026-10-01,2026-10,Chubut,Motos,transferencias,328
+2026,10,2026-10-01,2026-10,Chubut,Motos,transferencias,331
+2026,11,2026-11-01,2026-11,Chubut,Motos,transferencias,300
 2013,9,2013-09-01,2013-09,Chubut,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Chubut,Maquinarias,inscripciones_iniciales,0
 2013,11,2013-11-01,2013-11,Chubut,Maquinarias,inscripciones_iniciales,8
@@ -8601,6 +8639,7 @@
 2026,8,2026-08-01,2026-08,Chubut,Maquinarias,inscripciones_iniciales,6
 2026,9,2026-09-01,2026-09,Chubut,Maquinarias,inscripciones_iniciales,6
 2026,10,2026-10-01,2026-10,Chubut,Maquinarias,inscripciones_iniciales,6
+2026,11,2026-11-01,2026-11,Chubut,Maquinarias,inscripciones_iniciales,6
 2013,9,2013-09-01,2013-09,Chubut,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Chubut,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Chubut,Maquinarias,transferencias,2
@@ -8759,6 +8798,7 @@
 2026,8,2026-08-01,2026-08,Chubut,Maquinarias,transferencias,9
 2026,9,2026-09-01,2026-09,Chubut,Maquinarias,transferencias,7
 2026,10,2026-10-01,2026-10,Chubut,Maquinarias,transferencias,13
+2026,11,2026-11-01,2026-11,Chubut,Maquinarias,transferencias,4
 2013,9,2013-09-01,2013-09,Corrientes,Total,inscripciones_iniciales,4208
 2013,10,2013-10-01,2013-10,Corrientes,Total,inscripciones_iniciales,4583
 2013,11,2013-11-01,2013-11,Corrientes,Total,inscripciones_iniciales,3728
@@ -8916,7 +8956,8 @@
 2026,7,2026-07-01,2026-07,Corrientes,Total,inscripciones_iniciales,3770
 2026,8,2026-08-01,2026-08,Corrientes,Total,inscripciones_iniciales,3825
 2026,9,2026-09-01,2026-09,Corrientes,Total,inscripciones_iniciales,4209
-2026,10,2026-10-01,2026-10,Corrientes,Total,inscripciones_iniciales,4110
+2026,10,2026-10-01,2026-10,Corrientes,Total,inscripciones_iniciales,4125
+2026,11,2026-11-01,2026-11,Corrientes,Total,inscripciones_iniciales,3714
 2013,9,2013-09-01,2013-09,Corrientes,Total,transferencias,2806
 2013,10,2013-10-01,2013-10,Corrientes,Total,transferencias,3505
 2013,11,2013-11-01,2013-11,Corrientes,Total,transferencias,3062
@@ -9074,7 +9115,8 @@
 2026,7,2026-07-01,2026-07,Corrientes,Total,transferencias,3835
 2026,8,2026-08-01,2026-08,Corrientes,Total,transferencias,3897
 2026,9,2026-09-01,2026-09,Corrientes,Total,transferencias,4314
-2026,10,2026-10-01,2026-10,Corrientes,Total,transferencias,4104
+2026,10,2026-10-01,2026-10,Corrientes,Total,transferencias,4124
+2026,11,2026-11-01,2026-11,Corrientes,Total,transferencias,3533
 2000,1,2000-01-01,2000-01,Corrientes,Autos,inscripciones_iniciales,731
 2000,2,2000-02-01,2000-02,Corrientes,Autos,inscripciones_iniciales,471
 2000,3,2000-03-01,2000-03,Corrientes,Autos,inscripciones_iniciales,411
@@ -9397,6 +9439,7 @@
 2026,8,2026-08-01,2026-08,Corrientes,Autos,inscripciones_iniciales,945
 2026,9,2026-09-01,2026-09,Corrientes,Autos,inscripciones_iniciales,1046
 2026,10,2026-10-01,2026-10,Corrientes,Autos,inscripciones_iniciales,980
+2026,11,2026-11-01,2026-11,Corrientes,Autos,inscripciones_iniciales,810
 2000,1,2000-01-01,2000-01,Corrientes,Autos,transferencias,1231
 2000,2,2000-02-01,2000-02,Corrientes,Autos,transferencias,889
 2000,3,2000-03-01,2000-03,Corrientes,Autos,transferencias,854
@@ -9718,7 +9761,8 @@
 2026,7,2026-07-01,2026-07,Corrientes,Autos,transferencias,2883
 2026,8,2026-08-01,2026-08,Corrientes,Autos,transferencias,2884
 2026,9,2026-09-01,2026-09,Corrientes,Autos,transferencias,3180
-2026,10,2026-10-01,2026-10,Corrientes,Autos,transferencias,2967
+2026,10,2026-10-01,2026-10,Corrientes,Autos,transferencias,2978
+2026,11,2026-11-01,2026-11,Corrientes,Autos,transferencias,2568
 2007,1,2007-01-01,2007-01,Corrientes,Motos,inscripciones_iniciales,545
 2007,2,2007-02-01,2007-02,Corrientes,Motos,inscripciones_iniciales,519
 2007,3,2007-03-01,2007-03,Corrientes,Motos,inscripciones_iniciales,615
@@ -9956,7 +10000,8 @@
 2026,7,2026-07-01,2026-07,Corrientes,Motos,inscripciones_iniciales,2833
 2026,8,2026-08-01,2026-08,Corrientes,Motos,inscripciones_iniciales,2869
 2026,9,2026-09-01,2026-09,Corrientes,Motos,inscripciones_iniciales,3149
-2026,10,2026-10-01,2026-10,Corrientes,Motos,inscripciones_iniciales,3122
+2026,10,2026-10-01,2026-10,Corrientes,Motos,inscripciones_iniciales,3137
+2026,11,2026-11-01,2026-11,Corrientes,Motos,inscripciones_iniciales,2897
 2007,1,2007-01-01,2007-01,Corrientes,Motos,transferencias,94
 2007,2,2007-02-01,2007-02,Corrientes,Motos,transferencias,70
 2007,3,2007-03-01,2007-03,Corrientes,Motos,transferencias,97
@@ -10194,7 +10239,8 @@
 2026,7,2026-07-01,2026-07,Corrientes,Motos,transferencias,946
 2026,8,2026-08-01,2026-08,Corrientes,Motos,transferencias,1006
 2026,9,2026-09-01,2026-09,Corrientes,Motos,transferencias,1128
-2026,10,2026-10-01,2026-10,Corrientes,Motos,transferencias,1130
+2026,10,2026-10-01,2026-10,Corrientes,Motos,transferencias,1139
+2026,11,2026-11-01,2026-11,Corrientes,Motos,transferencias,962
 2013,9,2013-09-01,2013-09,Corrientes,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Corrientes,Maquinarias,inscripciones_iniciales,14
 2013,11,2013-11-01,2013-11,Corrientes,Maquinarias,inscripciones_iniciales,13
@@ -10353,6 +10399,7 @@
 2026,8,2026-08-01,2026-08,Corrientes,Maquinarias,inscripciones_iniciales,11
 2026,9,2026-09-01,2026-09,Corrientes,Maquinarias,inscripciones_iniciales,14
 2026,10,2026-10-01,2026-10,Corrientes,Maquinarias,inscripciones_iniciales,8
+2026,11,2026-11-01,2026-11,Corrientes,Maquinarias,inscripciones_iniciales,7
 2013,9,2013-09-01,2013-09,Corrientes,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Corrientes,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,Corrientes,Maquinarias,transferencias,6
@@ -10511,6 +10558,7 @@
 2026,8,2026-08-01,2026-08,Corrientes,Maquinarias,transferencias,7
 2026,9,2026-09-01,2026-09,Corrientes,Maquinarias,transferencias,6
 2026,10,2026-10-01,2026-10,Corrientes,Maquinarias,transferencias,7
+2026,11,2026-11-01,2026-11,Corrientes,Maquinarias,transferencias,3
 2013,9,2013-09-01,2013-09,Córdoba,Total,inscripciones_iniciales,13505
 2013,10,2013-10-01,2013-10,Córdoba,Total,inscripciones_iniciales,14589
 2013,11,2013-11-01,2013-11,Córdoba,Total,inscripciones_iniciales,11204
@@ -10667,8 +10715,9 @@
 2026,6,2026-06-01,2026-06,Córdoba,Total,inscripciones_iniciales,11035
 2026,7,2026-07-01,2026-07,Córdoba,Total,inscripciones_iniciales,11107
 2026,8,2026-08-01,2026-08,Córdoba,Total,inscripciones_iniciales,11271
-2026,9,2026-09-01,2026-09,Córdoba,Total,inscripciones_iniciales,12552
-2026,10,2026-10-01,2026-10,Córdoba,Total,inscripciones_iniciales,12311
+2026,9,2026-09-01,2026-09,Córdoba,Total,inscripciones_iniciales,12557
+2026,10,2026-10-01,2026-10,Córdoba,Total,inscripciones_iniciales,12345
+2026,11,2026-11-01,2026-11,Córdoba,Total,inscripciones_iniciales,10312
 2013,9,2013-09-01,2013-09,Córdoba,Total,transferencias,22801
 2013,10,2013-10-01,2013-10,Córdoba,Total,transferencias,23702
 2013,11,2013-11-01,2013-11,Córdoba,Total,transferencias,20175
@@ -10826,7 +10875,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Total,transferencias,25110
 2026,8,2026-08-01,2026-08,Córdoba,Total,transferencias,25878
 2026,9,2026-09-01,2026-09,Córdoba,Total,transferencias,28379
-2026,10,2026-10-01,2026-10,Córdoba,Total,transferencias,26418
+2026,10,2026-10-01,2026-10,Córdoba,Total,transferencias,26712
+2026,11,2026-11-01,2026-11,Córdoba,Total,transferencias,22433
 2000,1,2000-01-01,2000-01,Córdoba,Autos,inscripciones_iniciales,4535
 2000,2,2000-02-01,2000-02,Córdoba,Autos,inscripciones_iniciales,3143
 2000,3,2000-03-01,2000-03,Córdoba,Autos,inscripciones_iniciales,3110
@@ -11148,7 +11198,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Autos,inscripciones_iniciales,4969
 2026,8,2026-08-01,2026-08,Córdoba,Autos,inscripciones_iniciales,4871
 2026,9,2026-09-01,2026-09,Córdoba,Autos,inscripciones_iniciales,5408
-2026,10,2026-10-01,2026-10,Córdoba,Autos,inscripciones_iniciales,4907
+2026,10,2026-10-01,2026-10,Córdoba,Autos,inscripciones_iniciales,4908
+2026,11,2026-11-01,2026-11,Córdoba,Autos,inscripciones_iniciales,4040
 2000,1,2000-01-01,2000-01,Córdoba,Autos,transferencias,13347
 2000,2,2000-02-01,2000-02,Córdoba,Autos,transferencias,8144
 2000,3,2000-03-01,2000-03,Córdoba,Autos,transferencias,8957
@@ -11470,7 +11521,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Autos,transferencias,19147
 2026,8,2026-08-01,2026-08,Córdoba,Autos,transferencias,19531
 2026,9,2026-09-01,2026-09,Córdoba,Autos,transferencias,21350
-2026,10,2026-10-01,2026-10,Córdoba,Autos,transferencias,19584
+2026,10,2026-10-01,2026-10,Córdoba,Autos,transferencias,19725
+2026,11,2026-11-01,2026-11,Córdoba,Autos,transferencias,16482
 2007,1,2007-01-01,2007-01,Córdoba,Motos,inscripciones_iniciales,4569
 2007,2,2007-02-01,2007-02,Córdoba,Motos,inscripciones_iniciales,3859
 2007,3,2007-03-01,2007-03,Córdoba,Motos,inscripciones_iniciales,4334
@@ -11707,8 +11759,9 @@
 2026,6,2026-06-01,2026-06,Córdoba,Motos,inscripciones_iniciales,5838
 2026,7,2026-07-01,2026-07,Córdoba,Motos,inscripciones_iniciales,5901
 2026,8,2026-08-01,2026-08,Córdoba,Motos,inscripciones_iniciales,6210
-2026,9,2026-09-01,2026-09,Córdoba,Motos,inscripciones_iniciales,6991
-2026,10,2026-10-01,2026-10,Córdoba,Motos,inscripciones_iniciales,7228
+2026,9,2026-09-01,2026-09,Córdoba,Motos,inscripciones_iniciales,6996
+2026,10,2026-10-01,2026-10,Córdoba,Motos,inscripciones_iniciales,7256
+2026,11,2026-11-01,2026-11,Córdoba,Motos,inscripciones_iniciales,6120
 2007,1,2007-01-01,2007-01,Córdoba,Motos,transferencias,2078
 2007,2,2007-02-01,2007-02,Córdoba,Motos,transferencias,1871
 2007,3,2007-03-01,2007-03,Córdoba,Motos,transferencias,2090
@@ -11946,7 +11999,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Motos,transferencias,5748
 2026,8,2026-08-01,2026-08,Córdoba,Motos,transferencias,6160
 2026,9,2026-09-01,2026-09,Córdoba,Motos,transferencias,6814
-2026,10,2026-10-01,2026-10,Córdoba,Motos,transferencias,6594
+2026,10,2026-10-01,2026-10,Córdoba,Motos,transferencias,6746
+2026,11,2026-11-01,2026-11,Córdoba,Motos,transferencias,5740
 2013,9,2013-09-01,2013-09,Córdoba,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Córdoba,Maquinarias,inscripciones_iniciales,92
 2013,11,2013-11-01,2013-11,Córdoba,Maquinarias,inscripciones_iniciales,195
@@ -12104,7 +12158,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Maquinarias,inscripciones_iniciales,237
 2026,8,2026-08-01,2026-08,Córdoba,Maquinarias,inscripciones_iniciales,190
 2026,9,2026-09-01,2026-09,Córdoba,Maquinarias,inscripciones_iniciales,153
-2026,10,2026-10-01,2026-10,Córdoba,Maquinarias,inscripciones_iniciales,176
+2026,10,2026-10-01,2026-10,Córdoba,Maquinarias,inscripciones_iniciales,181
+2026,11,2026-11-01,2026-11,Córdoba,Maquinarias,inscripciones_iniciales,152
 2013,9,2013-09-01,2013-09,Córdoba,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Córdoba,Maquinarias,transferencias,42
 2013,11,2013-11-01,2013-11,Córdoba,Maquinarias,transferencias,97
@@ -12262,7 +12317,8 @@
 2026,7,2026-07-01,2026-07,Córdoba,Maquinarias,transferencias,215
 2026,8,2026-08-01,2026-08,Córdoba,Maquinarias,transferencias,187
 2026,9,2026-09-01,2026-09,Córdoba,Maquinarias,transferencias,215
-2026,10,2026-10-01,2026-10,Córdoba,Maquinarias,transferencias,240
+2026,10,2026-10-01,2026-10,Córdoba,Maquinarias,transferencias,241
+2026,11,2026-11-01,2026-11,Córdoba,Maquinarias,transferencias,211
 2013,9,2013-09-01,2013-09,Entre Ríos,Total,inscripciones_iniciales,4806
 2013,10,2013-10-01,2013-10,Entre Ríos,Total,inscripciones_iniciales,5049
 2013,11,2013-11-01,2013-11,Entre Ríos,Total,inscripciones_iniciales,4005
@@ -12420,7 +12476,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Total,inscripciones_iniciales,3446
 2026,8,2026-08-01,2026-08,Entre Ríos,Total,inscripciones_iniciales,3270
 2026,9,2026-09-01,2026-09,Entre Ríos,Total,inscripciones_iniciales,3798
-2026,10,2026-10-01,2026-10,Entre Ríos,Total,inscripciones_iniciales,4159
+2026,10,2026-10-01,2026-10,Entre Ríos,Total,inscripciones_iniciales,4163
+2026,11,2026-11-01,2026-11,Entre Ríos,Total,inscripciones_iniciales,3540
 2013,9,2013-09-01,2013-09,Entre Ríos,Total,transferencias,8047
 2013,10,2013-10-01,2013-10,Entre Ríos,Total,transferencias,8293
 2013,11,2013-11-01,2013-11,Entre Ríos,Total,transferencias,7196
@@ -12578,7 +12635,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Total,transferencias,8701
 2026,8,2026-08-01,2026-08,Entre Ríos,Total,transferencias,8569
 2026,9,2026-09-01,2026-09,Entre Ríos,Total,transferencias,8945
-2026,10,2026-10-01,2026-10,Entre Ríos,Total,transferencias,8809
+2026,10,2026-10-01,2026-10,Entre Ríos,Total,transferencias,8831
+2026,11,2026-11-01,2026-11,Entre Ríos,Total,transferencias,7799
 2000,1,2000-01-01,2000-01,Entre Ríos,Autos,inscripciones_iniciales,1223
 2000,2,2000-02-01,2000-02,Entre Ríos,Autos,inscripciones_iniciales,739
 2000,3,2000-03-01,2000-03,Entre Ríos,Autos,inscripciones_iniciales,699
@@ -12900,7 +12958,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Autos,inscripciones_iniciales,1019
 2026,8,2026-08-01,2026-08,Entre Ríos,Autos,inscripciones_iniciales,921
 2026,9,2026-09-01,2026-09,Entre Ríos,Autos,inscripciones_iniciales,1140
-2026,10,2026-10-01,2026-10,Entre Ríos,Autos,inscripciones_iniciales,1071
+2026,10,2026-10-01,2026-10,Entre Ríos,Autos,inscripciones_iniciales,1075
+2026,11,2026-11-01,2026-11,Entre Ríos,Autos,inscripciones_iniciales,800
 2000,1,2000-01-01,2000-01,Entre Ríos,Autos,transferencias,3217
 2000,2,2000-02-01,2000-02,Entre Ríos,Autos,transferencias,1913
 2000,3,2000-03-01,2000-03,Entre Ríos,Autos,transferencias,2136
@@ -13222,7 +13281,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Autos,transferencias,6364
 2026,8,2026-08-01,2026-08,Entre Ríos,Autos,transferencias,6331
 2026,9,2026-09-01,2026-09,Entre Ríos,Autos,transferencias,6477
-2026,10,2026-10-01,2026-10,Entre Ríos,Autos,transferencias,6314
+2026,10,2026-10-01,2026-10,Entre Ríos,Autos,transferencias,6330
+2026,11,2026-11-01,2026-11,Entre Ríos,Autos,transferencias,5549
 2007,1,2007-01-01,2007-01,Entre Ríos,Motos,inscripciones_iniciales,1168
 2007,2,2007-02-01,2007-02,Entre Ríos,Motos,inscripciones_iniciales,1122
 2007,3,2007-03-01,2007-03,Entre Ríos,Motos,inscripciones_iniciales,1138
@@ -13461,6 +13521,7 @@
 2026,8,2026-08-01,2026-08,Entre Ríos,Motos,inscripciones_iniciales,2286
 2026,9,2026-09-01,2026-09,Entre Ríos,Motos,inscripciones_iniciales,2609
 2026,10,2026-10-01,2026-10,Entre Ríos,Motos,inscripciones_iniciales,3046
+2026,11,2026-11-01,2026-11,Entre Ríos,Motos,inscripciones_iniciales,2698
 2007,1,2007-01-01,2007-01,Entre Ríos,Motos,transferencias,281
 2007,2,2007-02-01,2007-02,Entre Ríos,Motos,transferencias,235
 2007,3,2007-03-01,2007-03,Entre Ríos,Motos,transferencias,305
@@ -13698,7 +13759,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Motos,transferencias,2288
 2026,8,2026-08-01,2026-08,Entre Ríos,Motos,transferencias,2196
 2026,9,2026-09-01,2026-09,Entre Ríos,Motos,transferencias,2433
-2026,10,2026-10-01,2026-10,Entre Ríos,Motos,transferencias,2457
+2026,10,2026-10-01,2026-10,Entre Ríos,Motos,transferencias,2462
+2026,11,2026-11-01,2026-11,Entre Ríos,Motos,transferencias,2169
 2013,9,2013-09-01,2013-09,Entre Ríos,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Entre Ríos,Maquinarias,inscripciones_iniciales,11
 2013,11,2013-11-01,2013-11,Entre Ríos,Maquinarias,inscripciones_iniciales,35
@@ -13857,6 +13919,7 @@
 2026,8,2026-08-01,2026-08,Entre Ríos,Maquinarias,inscripciones_iniciales,63
 2026,9,2026-09-01,2026-09,Entre Ríos,Maquinarias,inscripciones_iniciales,49
 2026,10,2026-10-01,2026-10,Entre Ríos,Maquinarias,inscripciones_iniciales,42
+2026,11,2026-11-01,2026-11,Entre Ríos,Maquinarias,inscripciones_iniciales,42
 2013,9,2013-09-01,2013-09,Entre Ríos,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Entre Ríos,Maquinarias,transferencias,6
 2013,11,2013-11-01,2013-11,Entre Ríos,Maquinarias,transferencias,21
@@ -14014,7 +14077,8 @@
 2026,7,2026-07-01,2026-07,Entre Ríos,Maquinarias,transferencias,49
 2026,8,2026-08-01,2026-08,Entre Ríos,Maquinarias,transferencias,42
 2026,9,2026-09-01,2026-09,Entre Ríos,Maquinarias,transferencias,35
-2026,10,2026-10-01,2026-10,Entre Ríos,Maquinarias,transferencias,38
+2026,10,2026-10-01,2026-10,Entre Ríos,Maquinarias,transferencias,39
+2026,11,2026-11-01,2026-11,Entre Ríos,Maquinarias,transferencias,81
 2013,9,2013-09-01,2013-09,Formosa,Total,inscripciones_iniciales,2727
 2013,10,2013-10-01,2013-10,Formosa,Total,inscripciones_iniciales,2637
 2013,11,2013-11-01,2013-11,Formosa,Total,inscripciones_iniciales,2168
@@ -14172,7 +14236,8 @@
 2026,7,2026-07-01,2026-07,Formosa,Total,inscripciones_iniciales,2025
 2026,8,2026-08-01,2026-08,Formosa,Total,inscripciones_iniciales,2165
 2026,9,2026-09-01,2026-09,Formosa,Total,inscripciones_iniciales,2278
-2026,10,2026-10-01,2026-10,Formosa,Total,inscripciones_iniciales,2347
+2026,10,2026-10-01,2026-10,Formosa,Total,inscripciones_iniciales,2348
+2026,11,2026-11-01,2026-11,Formosa,Total,inscripciones_iniciales,1761
 2013,9,2013-09-01,2013-09,Formosa,Total,transferencias,917
 2013,10,2013-10-01,2013-10,Formosa,Total,transferencias,961
 2013,11,2013-11-01,2013-11,Formosa,Total,transferencias,778
@@ -14331,6 +14396,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Total,transferencias,1029
 2026,9,2026-09-01,2026-09,Formosa,Total,transferencias,1043
 2026,10,2026-10-01,2026-10,Formosa,Total,transferencias,1024
+2026,11,2026-11-01,2026-11,Formosa,Total,transferencias,690
 2000,1,2000-01-01,2000-01,Formosa,Autos,inscripciones_iniciales,295
 2000,2,2000-02-01,2000-02,Formosa,Autos,inscripciones_iniciales,223
 2000,3,2000-03-01,2000-03,Formosa,Autos,inscripciones_iniciales,204
@@ -14652,7 +14718,8 @@
 2026,7,2026-07-01,2026-07,Formosa,Autos,inscripciones_iniciales,316
 2026,8,2026-08-01,2026-08,Formosa,Autos,inscripciones_iniciales,311
 2026,9,2026-09-01,2026-09,Formosa,Autos,inscripciones_iniciales,361
-2026,10,2026-10-01,2026-10,Formosa,Autos,inscripciones_iniciales,361
+2026,10,2026-10-01,2026-10,Formosa,Autos,inscripciones_iniciales,362
+2026,11,2026-11-01,2026-11,Formosa,Autos,inscripciones_iniciales,313
 2000,1,2000-01-01,2000-01,Formosa,Autos,transferencias,535
 2000,2,2000-02-01,2000-02,Formosa,Autos,transferencias,269
 2000,3,2000-03-01,2000-03,Formosa,Autos,transferencias,336
@@ -14975,6 +15042,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Autos,transferencias,804
 2026,9,2026-09-01,2026-09,Formosa,Autos,transferencias,857
 2026,10,2026-10-01,2026-10,Formosa,Autos,transferencias,804
+2026,11,2026-11-01,2026-11,Formosa,Autos,transferencias,653
 2007,1,2007-01-01,2007-01,Formosa,Motos,inscripciones_iniciales,782
 2007,2,2007-02-01,2007-02,Formosa,Motos,inscripciones_iniciales,586
 2007,3,2007-03-01,2007-03,Formosa,Motos,inscripciones_iniciales,711
@@ -15213,6 +15281,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Motos,inscripciones_iniciales,1853
 2026,9,2026-09-01,2026-09,Formosa,Motos,inscripciones_iniciales,1914
 2026,10,2026-10-01,2026-10,Formosa,Motos,inscripciones_iniciales,1981
+2026,11,2026-11-01,2026-11,Formosa,Motos,inscripciones_iniciales,1446
 2007,1,2007-01-01,2007-01,Formosa,Motos,transferencias,19
 2007,2,2007-02-01,2007-02,Formosa,Motos,transferencias,12
 2007,3,2007-03-01,2007-03,Formosa,Motos,transferencias,14
@@ -15451,6 +15520,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Motos,transferencias,223
 2026,9,2026-09-01,2026-09,Formosa,Motos,transferencias,185
 2026,10,2026-10-01,2026-10,Formosa,Motos,transferencias,214
+2026,11,2026-11-01,2026-11,Formosa,Motos,transferencias,36
 2013,9,2013-09-01,2013-09,Formosa,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Formosa,Maquinarias,inscripciones_iniciales,5
 2013,11,2013-11-01,2013-11,Formosa,Maquinarias,inscripciones_iniciales,8
@@ -15609,6 +15679,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Maquinarias,inscripciones_iniciales,1
 2026,9,2026-09-01,2026-09,Formosa,Maquinarias,inscripciones_iniciales,3
 2026,10,2026-10-01,2026-10,Formosa,Maquinarias,inscripciones_iniciales,5
+2026,11,2026-11-01,2026-11,Formosa,Maquinarias,inscripciones_iniciales,2
 2013,9,2013-09-01,2013-09,Formosa,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Formosa,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Formosa,Maquinarias,transferencias,1
@@ -15767,6 +15838,7 @@
 2026,8,2026-08-01,2026-08,Formosa,Maquinarias,transferencias,2
 2026,9,2026-09-01,2026-09,Formosa,Maquinarias,transferencias,1
 2026,10,2026-10-01,2026-10,Formosa,Maquinarias,transferencias,6
+2026,11,2026-11-01,2026-11,Formosa,Maquinarias,transferencias,1
 2013,9,2013-09-01,2013-09,Jujuy,Total,inscripciones_iniciales,1975
 2013,10,2013-10-01,2013-10,Jujuy,Total,inscripciones_iniciales,2257
 2013,11,2013-11-01,2013-11,Jujuy,Total,inscripciones_iniciales,1727
@@ -15924,7 +15996,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Total,inscripciones_iniciales,2843
 2026,8,2026-08-01,2026-08,Jujuy,Total,inscripciones_iniciales,2926
 2026,9,2026-09-01,2026-09,Jujuy,Total,inscripciones_iniciales,2631
-2026,10,2026-10-01,2026-10,Jujuy,Total,inscripciones_iniciales,2924
+2026,10,2026-10-01,2026-10,Jujuy,Total,inscripciones_iniciales,2940
+2026,11,2026-11-01,2026-11,Jujuy,Total,inscripciones_iniciales,2421
 2013,9,2013-09-01,2013-09,Jujuy,Total,transferencias,1212
 2013,10,2013-10-01,2013-10,Jujuy,Total,transferencias,1295
 2013,11,2013-11-01,2013-11,Jujuy,Total,transferencias,1107
@@ -16082,7 +16155,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Total,transferencias,1272
 2026,8,2026-08-01,2026-08,Jujuy,Total,transferencias,1316
 2026,9,2026-09-01,2026-09,Jujuy,Total,transferencias,1382
-2026,10,2026-10-01,2026-10,Jujuy,Total,transferencias,1298
+2026,10,2026-10-01,2026-10,Jujuy,Total,transferencias,1313
+2026,11,2026-11-01,2026-11,Jujuy,Total,transferencias,1117
 2000,1,2000-01-01,2000-01,Jujuy,Autos,inscripciones_iniciales,557
 2000,2,2000-02-01,2000-02,Jujuy,Autos,inscripciones_iniciales,397
 2000,3,2000-03-01,2000-03,Jujuy,Autos,inscripciones_iniciales,339
@@ -16404,7 +16478,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Autos,inscripciones_iniciales,556
 2026,8,2026-08-01,2026-08,Jujuy,Autos,inscripciones_iniciales,589
 2026,9,2026-09-01,2026-09,Jujuy,Autos,inscripciones_iniciales,601
-2026,10,2026-10-01,2026-10,Jujuy,Autos,inscripciones_iniciales,552
+2026,10,2026-10-01,2026-10,Jujuy,Autos,inscripciones_iniciales,553
+2026,11,2026-11-01,2026-11,Jujuy,Autos,inscripciones_iniciales,525
 2000,1,2000-01-01,2000-01,Jujuy,Autos,transferencias,1087
 2000,2,2000-02-01,2000-02,Jujuy,Autos,transferencias,491
 2000,3,2000-03-01,2000-03,Jujuy,Autos,transferencias,551
@@ -16726,7 +16801,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Autos,transferencias,1148
 2026,8,2026-08-01,2026-08,Jujuy,Autos,transferencias,1120
 2026,9,2026-09-01,2026-09,Jujuy,Autos,transferencias,1235
-2026,10,2026-10-01,2026-10,Jujuy,Autos,transferencias,1154
+2026,10,2026-10-01,2026-10,Jujuy,Autos,transferencias,1166
+2026,11,2026-11-01,2026-11,Jujuy,Autos,transferencias,976
 2007,1,2007-01-01,2007-01,Jujuy,Motos,inscripciones_iniciales,201
 2007,2,2007-02-01,2007-02,Jujuy,Motos,inscripciones_iniciales,195
 2007,3,2007-03-01,2007-03,Jujuy,Motos,inscripciones_iniciales,283
@@ -16964,7 +17040,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Motos,inscripciones_iniciales,2280
 2026,8,2026-08-01,2026-08,Jujuy,Motos,inscripciones_iniciales,2332
 2026,9,2026-09-01,2026-09,Jujuy,Motos,inscripciones_iniciales,2028
-2026,10,2026-10-01,2026-10,Jujuy,Motos,inscripciones_iniciales,2362
+2026,10,2026-10-01,2026-10,Jujuy,Motos,inscripciones_iniciales,2377
+2026,11,2026-11-01,2026-11,Jujuy,Motos,inscripciones_iniciales,1892
 2007,1,2007-01-01,2007-01,Jujuy,Motos,transferencias,29
 2007,2,2007-02-01,2007-02,Jujuy,Motos,transferencias,27
 2007,3,2007-03-01,2007-03,Jujuy,Motos,transferencias,29
@@ -17202,7 +17279,8 @@
 2026,7,2026-07-01,2026-07,Jujuy,Motos,transferencias,120
 2026,8,2026-08-01,2026-08,Jujuy,Motos,transferencias,190
 2026,9,2026-09-01,2026-09,Jujuy,Motos,transferencias,147
-2026,10,2026-10-01,2026-10,Jujuy,Motos,transferencias,142
+2026,10,2026-10-01,2026-10,Jujuy,Motos,transferencias,145
+2026,11,2026-11-01,2026-11,Jujuy,Motos,transferencias,140
 2013,9,2013-09-01,2013-09,Jujuy,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Jujuy,Maquinarias,inscripciones_iniciales,1
 2013,11,2013-11-01,2013-11,Jujuy,Maquinarias,inscripciones_iniciales,7
@@ -17361,6 +17439,7 @@
 2026,8,2026-08-01,2026-08,Jujuy,Maquinarias,inscripciones_iniciales,5
 2026,9,2026-09-01,2026-09,Jujuy,Maquinarias,inscripciones_iniciales,2
 2026,10,2026-10-01,2026-10,Jujuy,Maquinarias,inscripciones_iniciales,10
+2026,11,2026-11-01,2026-11,Jujuy,Maquinarias,inscripciones_iniciales,4
 2013,9,2013-09-01,2013-09,Jujuy,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Jujuy,Maquinarias,transferencias,3
 2013,11,2013-11-01,2013-11,Jujuy,Maquinarias,transferencias,1
@@ -17519,6 +17598,7 @@
 2026,8,2026-08-01,2026-08,Jujuy,Maquinarias,transferencias,6
 2026,9,2026-09-01,2026-09,Jujuy,Maquinarias,transferencias,0
 2026,10,2026-10-01,2026-10,Jujuy,Maquinarias,transferencias,2
+2026,11,2026-11-01,2026-11,Jujuy,Maquinarias,transferencias,1
 2013,9,2013-09-01,2013-09,La Pampa,Total,inscripciones_iniciales,1543
 2013,10,2013-10-01,2013-10,La Pampa,Total,inscripciones_iniciales,1488
 2013,11,2013-11-01,2013-11,La Pampa,Total,inscripciones_iniciales,1189
@@ -17677,6 +17757,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Total,inscripciones_iniciales,1198
 2026,9,2026-09-01,2026-09,La Pampa,Total,inscripciones_iniciales,1370
 2026,10,2026-10-01,2026-10,La Pampa,Total,inscripciones_iniciales,1242
+2026,11,2026-11-01,2026-11,La Pampa,Total,inscripciones_iniciales,1112
 2013,9,2013-09-01,2013-09,La Pampa,Total,transferencias,2438
 2013,10,2013-10-01,2013-10,La Pampa,Total,transferencias,2504
 2013,11,2013-11-01,2013-11,La Pampa,Total,transferencias,2122
@@ -17834,7 +17915,8 @@
 2026,7,2026-07-01,2026-07,La Pampa,Total,transferencias,3171
 2026,8,2026-08-01,2026-08,La Pampa,Total,transferencias,3219
 2026,9,2026-09-01,2026-09,La Pampa,Total,transferencias,3575
-2026,10,2026-10-01,2026-10,La Pampa,Total,transferencias,3297
+2026,10,2026-10-01,2026-10,La Pampa,Total,transferencias,3299
+2026,11,2026-11-01,2026-11,La Pampa,Total,transferencias,2828
 2000,1,2000-01-01,2000-01,La Pampa,Autos,inscripciones_iniciales,422
 2000,2,2000-02-01,2000-02,La Pampa,Autos,inscripciones_iniciales,361
 2000,3,2000-03-01,2000-03,La Pampa,Autos,inscripciones_iniciales,309
@@ -18157,6 +18239,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Autos,inscripciones_iniciales,554
 2026,9,2026-09-01,2026-09,La Pampa,Autos,inscripciones_iniciales,585
 2026,10,2026-10-01,2026-10,La Pampa,Autos,inscripciones_iniciales,517
+2026,11,2026-11-01,2026-11,La Pampa,Autos,inscripciones_iniciales,419
 2000,1,2000-01-01,2000-01,La Pampa,Autos,transferencias,1059
 2000,2,2000-02-01,2000-02,La Pampa,Autos,transferencias,624
 2000,3,2000-03-01,2000-03,La Pampa,Autos,transferencias,676
@@ -18478,7 +18561,8 @@
 2026,7,2026-07-01,2026-07,La Pampa,Autos,transferencias,2492
 2026,8,2026-08-01,2026-08,La Pampa,Autos,transferencias,2535
 2026,9,2026-09-01,2026-09,La Pampa,Autos,transferencias,2750
-2026,10,2026-10-01,2026-10,La Pampa,Autos,transferencias,2512
+2026,10,2026-10-01,2026-10,La Pampa,Autos,transferencias,2514
+2026,11,2026-11-01,2026-11,La Pampa,Autos,transferencias,2135
 2007,1,2007-01-01,2007-01,La Pampa,Motos,inscripciones_iniciales,357
 2007,2,2007-02-01,2007-02,La Pampa,Motos,inscripciones_iniciales,307
 2007,3,2007-03-01,2007-03,La Pampa,Motos,inscripciones_iniciales,343
@@ -18717,6 +18801,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Motos,inscripciones_iniciales,621
 2026,9,2026-09-01,2026-09,La Pampa,Motos,inscripciones_iniciales,768
 2026,10,2026-10-01,2026-10,La Pampa,Motos,inscripciones_iniciales,703
+2026,11,2026-11-01,2026-11,La Pampa,Motos,inscripciones_iniciales,672
 2007,1,2007-01-01,2007-01,La Pampa,Motos,transferencias,133
 2007,2,2007-02-01,2007-02,La Pampa,Motos,transferencias,126
 2007,3,2007-03-01,2007-03,La Pampa,Motos,transferencias,112
@@ -18955,6 +19040,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Motos,transferencias,666
 2026,9,2026-09-01,2026-09,La Pampa,Motos,transferencias,805
 2026,10,2026-10-01,2026-10,La Pampa,Motos,transferencias,753
+2026,11,2026-11-01,2026-11,La Pampa,Motos,transferencias,671
 2013,9,2013-09-01,2013-09,La Pampa,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,La Pampa,Maquinarias,inscripciones_iniciales,2
 2013,11,2013-11-01,2013-11,La Pampa,Maquinarias,inscripciones_iniciales,13
@@ -19113,6 +19199,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Maquinarias,inscripciones_iniciales,23
 2026,9,2026-09-01,2026-09,La Pampa,Maquinarias,inscripciones_iniciales,17
 2026,10,2026-10-01,2026-10,La Pampa,Maquinarias,inscripciones_iniciales,22
+2026,11,2026-11-01,2026-11,La Pampa,Maquinarias,inscripciones_iniciales,21
 2013,9,2013-09-01,2013-09,La Pampa,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,La Pampa,Maquinarias,transferencias,6
 2013,11,2013-11-01,2013-11,La Pampa,Maquinarias,transferencias,5
@@ -19271,6 +19358,7 @@
 2026,8,2026-08-01,2026-08,La Pampa,Maquinarias,transferencias,18
 2026,9,2026-09-01,2026-09,La Pampa,Maquinarias,transferencias,20
 2026,10,2026-10-01,2026-10,La Pampa,Maquinarias,transferencias,32
+2026,11,2026-11-01,2026-11,La Pampa,Maquinarias,transferencias,22
 2013,9,2013-09-01,2013-09,La Rioja,Total,inscripciones_iniciales,1353
 2013,10,2013-10-01,2013-10,La Rioja,Total,inscripciones_iniciales,1564
 2013,11,2013-11-01,2013-11,La Rioja,Total,inscripciones_iniciales,1276
@@ -19427,8 +19515,9 @@
 2026,6,2026-06-01,2026-06,La Rioja,Total,inscripciones_iniciales,965
 2026,7,2026-07-01,2026-07,La Rioja,Total,inscripciones_iniciales,1163
 2026,8,2026-08-01,2026-08,La Rioja,Total,inscripciones_iniciales,1211
-2026,9,2026-09-01,2026-09,La Rioja,Total,inscripciones_iniciales,1126
-2026,10,2026-10-01,2026-10,La Rioja,Total,inscripciones_iniciales,1095
+2026,9,2026-09-01,2026-09,La Rioja,Total,inscripciones_iniciales,1127
+2026,10,2026-10-01,2026-10,La Rioja,Total,inscripciones_iniciales,1128
+2026,11,2026-11-01,2026-11,La Rioja,Total,inscripciones_iniciales,978
 2013,9,2013-09-01,2013-09,La Rioja,Total,transferencias,804
 2013,10,2013-10-01,2013-10,La Rioja,Total,transferencias,932
 2013,11,2013-11-01,2013-11,La Rioja,Total,transferencias,708
@@ -19586,7 +19675,8 @@
 2026,7,2026-07-01,2026-07,La Rioja,Total,transferencias,919
 2026,8,2026-08-01,2026-08,La Rioja,Total,transferencias,1022
 2026,9,2026-09-01,2026-09,La Rioja,Total,transferencias,1103
-2026,10,2026-10-01,2026-10,La Rioja,Total,transferencias,955
+2026,10,2026-10-01,2026-10,La Rioja,Total,transferencias,980
+2026,11,2026-11-01,2026-11,La Rioja,Total,transferencias,840
 2000,1,2000-01-01,2000-01,La Rioja,Autos,inscripciones_iniciales,330
 2000,2,2000-02-01,2000-02,La Rioja,Autos,inscripciones_iniciales,238
 2000,3,2000-03-01,2000-03,La Rioja,Autos,inscripciones_iniciales,275
@@ -19909,6 +19999,7 @@
 2026,8,2026-08-01,2026-08,La Rioja,Autos,inscripciones_iniciales,211
 2026,9,2026-09-01,2026-09,La Rioja,Autos,inscripciones_iniciales,248
 2026,10,2026-10-01,2026-10,La Rioja,Autos,inscripciones_iniciales,212
+2026,11,2026-11-01,2026-11,La Rioja,Autos,inscripciones_iniciales,152
 2000,1,2000-01-01,2000-01,La Rioja,Autos,transferencias,681
 2000,2,2000-02-01,2000-02,La Rioja,Autos,transferencias,340
 2000,3,2000-03-01,2000-03,La Rioja,Autos,transferencias,331
@@ -20231,6 +20322,7 @@
 2026,8,2026-08-01,2026-08,La Rioja,Autos,transferencias,711
 2026,9,2026-09-01,2026-09,La Rioja,Autos,transferencias,708
 2026,10,2026-10-01,2026-10,La Rioja,Autos,transferencias,670
+2026,11,2026-11-01,2026-11,La Rioja,Autos,transferencias,600
 2007,1,2007-01-01,2007-01,La Rioja,Motos,inscripciones_iniciales,308
 2007,2,2007-02-01,2007-02,La Rioja,Motos,inscripciones_iniciales,340
 2007,3,2007-03-01,2007-03,La Rioja,Motos,inscripciones_iniciales,381
@@ -20467,8 +20559,9 @@
 2026,6,2026-06-01,2026-06,La Rioja,Motos,inscripciones_iniciales,739
 2026,7,2026-07-01,2026-07,La Rioja,Motos,inscripciones_iniciales,974
 2026,8,2026-08-01,2026-08,La Rioja,Motos,inscripciones_iniciales,999
-2026,9,2026-09-01,2026-09,La Rioja,Motos,inscripciones_iniciales,875
-2026,10,2026-10-01,2026-10,La Rioja,Motos,inscripciones_iniciales,879
+2026,9,2026-09-01,2026-09,La Rioja,Motos,inscripciones_iniciales,876
+2026,10,2026-10-01,2026-10,La Rioja,Motos,inscripciones_iniciales,912
+2026,11,2026-11-01,2026-11,La Rioja,Motos,inscripciones_iniciales,826
 2007,1,2007-01-01,2007-01,La Rioja,Motos,transferencias,45
 2007,2,2007-02-01,2007-02,La Rioja,Motos,transferencias,40
 2007,3,2007-03-01,2007-03,La Rioja,Motos,transferencias,46
@@ -20706,7 +20799,8 @@
 2026,7,2026-07-01,2026-07,La Rioja,Motos,transferencias,254
 2026,8,2026-08-01,2026-08,La Rioja,Motos,transferencias,311
 2026,9,2026-09-01,2026-09,La Rioja,Motos,transferencias,393
-2026,10,2026-10-01,2026-10,La Rioja,Motos,transferencias,285
+2026,10,2026-10-01,2026-10,La Rioja,Motos,transferencias,310
+2026,11,2026-11-01,2026-11,La Rioja,Motos,transferencias,239
 2013,9,2013-09-01,2013-09,La Rioja,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,La Rioja,Maquinarias,inscripciones_iniciales,2
 2013,11,2013-11-01,2013-11,La Rioja,Maquinarias,inscripciones_iniciales,0
@@ -20865,6 +20959,7 @@
 2026,8,2026-08-01,2026-08,La Rioja,Maquinarias,inscripciones_iniciales,1
 2026,9,2026-09-01,2026-09,La Rioja,Maquinarias,inscripciones_iniciales,3
 2026,10,2026-10-01,2026-10,La Rioja,Maquinarias,inscripciones_iniciales,4
+2026,11,2026-11-01,2026-11,La Rioja,Maquinarias,inscripciones_iniciales,0
 2013,9,2013-09-01,2013-09,La Rioja,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,La Rioja,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,La Rioja,Maquinarias,transferencias,1
@@ -21023,6 +21118,7 @@
 2026,8,2026-08-01,2026-08,La Rioja,Maquinarias,transferencias,0
 2026,9,2026-09-01,2026-09,La Rioja,Maquinarias,transferencias,2
 2026,10,2026-10-01,2026-10,La Rioja,Maquinarias,transferencias,0
+2026,11,2026-11-01,2026-11,La Rioja,Maquinarias,transferencias,1
 2013,9,2013-09-01,2013-09,Mendoza,Total,inscripciones_iniciales,5853
 2013,10,2013-10-01,2013-10,Mendoza,Total,inscripciones_iniciales,5905
 2013,11,2013-11-01,2013-11,Mendoza,Total,inscripciones_iniciales,4889
@@ -21180,7 +21276,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Total,inscripciones_iniciales,3856
 2026,8,2026-08-01,2026-08,Mendoza,Total,inscripciones_iniciales,4096
 2026,9,2026-09-01,2026-09,Mendoza,Total,inscripciones_iniciales,4406
-2026,10,2026-10-01,2026-10,Mendoza,Total,inscripciones_iniciales,4171
+2026,10,2026-10-01,2026-10,Mendoza,Total,inscripciones_iniciales,4176
+2026,11,2026-11-01,2026-11,Mendoza,Total,inscripciones_iniciales,3535
 2013,9,2013-09-01,2013-09,Mendoza,Total,transferencias,11144
 2013,10,2013-10-01,2013-10,Mendoza,Total,transferencias,11082
 2013,11,2013-11-01,2013-11,Mendoza,Total,transferencias,9146
@@ -21338,7 +21435,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Total,transferencias,10405
 2026,8,2026-08-01,2026-08,Mendoza,Total,transferencias,10307
 2026,9,2026-09-01,2026-09,Mendoza,Total,transferencias,11272
-2026,10,2026-10-01,2026-10,Mendoza,Total,transferencias,10304
+2026,10,2026-10-01,2026-10,Mendoza,Total,transferencias,10390
+2026,11,2026-11-01,2026-11,Mendoza,Total,transferencias,8954
 2000,1,2000-01-01,2000-01,Mendoza,Autos,inscripciones_iniciales,1464
 2000,2,2000-02-01,2000-02,Mendoza,Autos,inscripciones_iniciales,1119
 2000,3,2000-03-01,2000-03,Mendoza,Autos,inscripciones_iniciales,1035
@@ -21660,7 +21758,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Autos,inscripciones_iniciales,2042
 2026,8,2026-08-01,2026-08,Mendoza,Autos,inscripciones_iniciales,2031
 2026,9,2026-09-01,2026-09,Mendoza,Autos,inscripciones_iniciales,2215
-2026,10,2026-10-01,2026-10,Mendoza,Autos,inscripciones_iniciales,1988
+2026,10,2026-10-01,2026-10,Mendoza,Autos,inscripciones_iniciales,1991
+2026,11,2026-11-01,2026-11,Mendoza,Autos,inscripciones_iniciales,1577
 2000,1,2000-01-01,2000-01,Mendoza,Autos,transferencias,6104
 2000,2,2000-02-01,2000-02,Mendoza,Autos,transferencias,4035
 2000,3,2000-03-01,2000-03,Mendoza,Autos,transferencias,4705
@@ -21982,7 +22081,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Autos,transferencias,8627
 2026,8,2026-08-01,2026-08,Mendoza,Autos,transferencias,8540
 2026,9,2026-09-01,2026-09,Mendoza,Autos,transferencias,9122
-2026,10,2026-10-01,2026-10,Mendoza,Autos,transferencias,8553
+2026,10,2026-10-01,2026-10,Mendoza,Autos,transferencias,8579
+2026,11,2026-11-01,2026-11,Mendoza,Autos,transferencias,7303
 2007,1,2007-01-01,2007-01,Mendoza,Motos,inscripciones_iniciales,1306
 2007,2,2007-02-01,2007-02,Mendoza,Motos,inscripciones_iniciales,1206
 2007,3,2007-03-01,2007-03,Mendoza,Motos,inscripciones_iniciales,1389
@@ -22220,7 +22320,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Motos,inscripciones_iniciales,1776
 2026,8,2026-08-01,2026-08,Mendoza,Motos,inscripciones_iniciales,2049
 2026,9,2026-09-01,2026-09,Mendoza,Motos,inscripciones_iniciales,2172
-2026,10,2026-10-01,2026-10,Mendoza,Motos,inscripciones_iniciales,2148
+2026,10,2026-10-01,2026-10,Mendoza,Motos,inscripciones_iniciales,2150
+2026,11,2026-11-01,2026-11,Mendoza,Motos,inscripciones_iniciales,1931
 2007,1,2007-01-01,2007-01,Mendoza,Motos,transferencias,471
 2007,2,2007-02-01,2007-02,Mendoza,Motos,transferencias,461
 2007,3,2007-03-01,2007-03,Mendoza,Motos,transferencias,515
@@ -22458,7 +22559,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Motos,transferencias,1760
 2026,8,2026-08-01,2026-08,Mendoza,Motos,transferencias,1734
 2026,9,2026-09-01,2026-09,Mendoza,Motos,transferencias,2127
-2026,10,2026-10-01,2026-10,Mendoza,Motos,transferencias,1714
+2026,10,2026-10-01,2026-10,Mendoza,Motos,transferencias,1773
+2026,11,2026-11-01,2026-11,Mendoza,Motos,transferencias,1628
 2013,9,2013-09-01,2013-09,Mendoza,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Mendoza,Maquinarias,inscripciones_iniciales,11
 2013,11,2013-11-01,2013-11,Mendoza,Maquinarias,inscripciones_iniciales,47
@@ -22617,6 +22719,7 @@
 2026,8,2026-08-01,2026-08,Mendoza,Maquinarias,inscripciones_iniciales,16
 2026,9,2026-09-01,2026-09,Mendoza,Maquinarias,inscripciones_iniciales,19
 2026,10,2026-10-01,2026-10,Mendoza,Maquinarias,inscripciones_iniciales,35
+2026,11,2026-11-01,2026-11,Mendoza,Maquinarias,inscripciones_iniciales,27
 2013,9,2013-09-01,2013-09,Mendoza,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Mendoza,Maquinarias,transferencias,5
 2013,11,2013-11-01,2013-11,Mendoza,Maquinarias,transferencias,7
@@ -22774,7 +22877,8 @@
 2026,7,2026-07-01,2026-07,Mendoza,Maquinarias,transferencias,18
 2026,8,2026-08-01,2026-08,Mendoza,Maquinarias,transferencias,33
 2026,9,2026-09-01,2026-09,Mendoza,Maquinarias,transferencias,23
-2026,10,2026-10-01,2026-10,Mendoza,Maquinarias,transferencias,37
+2026,10,2026-10-01,2026-10,Mendoza,Maquinarias,transferencias,38
+2026,11,2026-11-01,2026-11,Mendoza,Maquinarias,transferencias,23
 2013,9,2013-09-01,2013-09,Misiones,Total,inscripciones_iniciales,3430
 2013,10,2013-10-01,2013-10,Misiones,Total,inscripciones_iniciales,3543
 2013,11,2013-11-01,2013-11,Misiones,Total,inscripciones_iniciales,2802
@@ -22933,6 +23037,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Total,inscripciones_iniciales,2492
 2026,9,2026-09-01,2026-09,Misiones,Total,inscripciones_iniciales,2556
 2026,10,2026-10-01,2026-10,Misiones,Total,inscripciones_iniciales,2430
+2026,11,2026-11-01,2026-11,Misiones,Total,inscripciones_iniciales,2315
 2013,9,2013-09-01,2013-09,Misiones,Total,transferencias,3522
 2013,10,2013-10-01,2013-10,Misiones,Total,transferencias,3855
 2013,11,2013-11-01,2013-11,Misiones,Total,transferencias,3253
@@ -23090,7 +23195,8 @@
 2026,7,2026-07-01,2026-07,Misiones,Total,transferencias,2787
 2026,8,2026-08-01,2026-08,Misiones,Total,transferencias,2844
 2026,9,2026-09-01,2026-09,Misiones,Total,transferencias,2831
-2026,10,2026-10-01,2026-10,Misiones,Total,transferencias,2621
+2026,10,2026-10-01,2026-10,Misiones,Total,transferencias,2622
+2026,11,2026-11-01,2026-11,Misiones,Total,transferencias,2304
 2000,1,2000-01-01,2000-01,Misiones,Autos,inscripciones_iniciales,900
 2000,2,2000-02-01,2000-02,Misiones,Autos,inscripciones_iniciales,528
 2000,3,2000-03-01,2000-03,Misiones,Autos,inscripciones_iniciales,447
@@ -23413,6 +23519,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Autos,inscripciones_iniciales,413
 2026,9,2026-09-01,2026-09,Misiones,Autos,inscripciones_iniciales,489
 2026,10,2026-10-01,2026-10,Misiones,Autos,inscripciones_iniciales,358
+2026,11,2026-11-01,2026-11,Misiones,Autos,inscripciones_iniciales,394
 2000,1,2000-01-01,2000-01,Misiones,Autos,transferencias,1703
 2000,2,2000-02-01,2000-02,Misiones,Autos,transferencias,995
 2000,3,2000-03-01,2000-03,Misiones,Autos,transferencias,1001
@@ -23735,6 +23842,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Autos,transferencias,2193
 2026,9,2026-09-01,2026-09,Misiones,Autos,transferencias,2180
 2026,10,2026-10-01,2026-10,Misiones,Autos,transferencias,2053
+2026,11,2026-11-01,2026-11,Misiones,Autos,transferencias,1793
 2007,1,2007-01-01,2007-01,Misiones,Motos,inscripciones_iniciales,637
 2007,2,2007-02-01,2007-02,Misiones,Motos,inscripciones_iniciales,550
 2007,3,2007-03-01,2007-03,Misiones,Motos,inscripciones_iniciales,660
@@ -23973,6 +24081,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Motos,inscripciones_iniciales,2077
 2026,9,2026-09-01,2026-09,Misiones,Motos,inscripciones_iniciales,2064
 2026,10,2026-10-01,2026-10,Misiones,Motos,inscripciones_iniciales,2071
+2026,11,2026-11-01,2026-11,Misiones,Motos,inscripciones_iniciales,1919
 2007,1,2007-01-01,2007-01,Misiones,Motos,transferencias,142
 2007,2,2007-02-01,2007-02,Misiones,Motos,transferencias,111
 2007,3,2007-03-01,2007-03,Misiones,Motos,transferencias,136
@@ -24210,7 +24319,8 @@
 2026,7,2026-07-01,2026-07,Misiones,Motos,transferencias,605
 2026,8,2026-08-01,2026-08,Misiones,Motos,transferencias,649
 2026,9,2026-09-01,2026-09,Misiones,Motos,transferencias,648
-2026,10,2026-10-01,2026-10,Misiones,Motos,transferencias,567
+2026,10,2026-10-01,2026-10,Misiones,Motos,transferencias,568
+2026,11,2026-11-01,2026-11,Misiones,Motos,transferencias,508
 2013,9,2013-09-01,2013-09,Misiones,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Misiones,Maquinarias,inscripciones_iniciales,3
 2013,11,2013-11-01,2013-11,Misiones,Maquinarias,inscripciones_iniciales,4
@@ -24369,6 +24479,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Maquinarias,inscripciones_iniciales,2
 2026,9,2026-09-01,2026-09,Misiones,Maquinarias,inscripciones_iniciales,3
 2026,10,2026-10-01,2026-10,Misiones,Maquinarias,inscripciones_iniciales,1
+2026,11,2026-11-01,2026-11,Misiones,Maquinarias,inscripciones_iniciales,2
 2013,9,2013-09-01,2013-09,Misiones,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Misiones,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Misiones,Maquinarias,transferencias,2
@@ -24527,6 +24638,7 @@
 2026,8,2026-08-01,2026-08,Misiones,Maquinarias,transferencias,2
 2026,9,2026-09-01,2026-09,Misiones,Maquinarias,transferencias,3
 2026,10,2026-10-01,2026-10,Misiones,Maquinarias,transferencias,1
+2026,11,2026-11-01,2026-11,Misiones,Maquinarias,transferencias,3
 2013,9,2013-09-01,2013-09,Neuquén,Total,inscripciones_iniciales,2504
 2013,10,2013-10-01,2013-10,Neuquén,Total,inscripciones_iniciales,2514
 2013,11,2013-11-01,2013-11,Neuquén,Total,inscripciones_iniciales,2088
@@ -24683,8 +24795,9 @@
 2026,6,2026-06-01,2026-06,Neuquén,Total,inscripciones_iniciales,2286
 2026,7,2026-07-01,2026-07,Neuquén,Total,inscripciones_iniciales,2297
 2026,8,2026-08-01,2026-08,Neuquén,Total,inscripciones_iniciales,2378
-2026,9,2026-09-01,2026-09,Neuquén,Total,inscripciones_iniciales,2726
-2026,10,2026-10-01,2026-10,Neuquén,Total,inscripciones_iniciales,2584
+2026,9,2026-09-01,2026-09,Neuquén,Total,inscripciones_iniciales,2734
+2026,10,2026-10-01,2026-10,Neuquén,Total,inscripciones_iniciales,2603
+2026,11,2026-11-01,2026-11,Neuquén,Total,inscripciones_iniciales,2398
 2013,9,2013-09-01,2013-09,Neuquén,Total,transferencias,2648
 2013,10,2013-10-01,2013-10,Neuquén,Total,transferencias,2651
 2013,11,2013-11-01,2013-11,Neuquén,Total,transferencias,2554
@@ -24842,7 +24955,8 @@
 2026,7,2026-07-01,2026-07,Neuquén,Total,transferencias,4834
 2026,8,2026-08-01,2026-08,Neuquén,Total,transferencias,4957
 2026,9,2026-09-01,2026-09,Neuquén,Total,transferencias,5527
-2026,10,2026-10-01,2026-10,Neuquén,Total,transferencias,4827
+2026,10,2026-10-01,2026-10,Neuquén,Total,transferencias,5042
+2026,11,2026-11-01,2026-11,Neuquén,Total,transferencias,4434
 2000,1,2000-01-01,2000-01,Neuquén,Autos,inscripciones_iniciales,696
 2000,2,2000-02-01,2000-02,Neuquén,Autos,inscripciones_iniciales,560
 2000,3,2000-03-01,2000-03,Neuquén,Autos,inscripciones_iniciales,503
@@ -25164,7 +25278,8 @@
 2026,7,2026-07-01,2026-07,Neuquén,Autos,inscripciones_iniciales,1435
 2026,8,2026-08-01,2026-08,Neuquén,Autos,inscripciones_iniciales,1510
 2026,9,2026-09-01,2026-09,Neuquén,Autos,inscripciones_iniciales,1635
-2026,10,2026-10-01,2026-10,Neuquén,Autos,inscripciones_iniciales,1561
+2026,10,2026-10-01,2026-10,Neuquén,Autos,inscripciones_iniciales,1573
+2026,11,2026-11-01,2026-11,Neuquén,Autos,inscripciones_iniciales,1349
 2000,1,2000-01-01,2000-01,Neuquén,Autos,transferencias,1199
 2000,2,2000-02-01,2000-02,Neuquén,Autos,transferencias,766
 2000,3,2000-03-01,2000-03,Neuquén,Autos,transferencias,878
@@ -25486,7 +25601,8 @@
 2026,7,2026-07-01,2026-07,Neuquén,Autos,transferencias,4199
 2026,8,2026-08-01,2026-08,Neuquén,Autos,transferencias,4442
 2026,9,2026-09-01,2026-09,Neuquén,Autos,transferencias,4846
-2026,10,2026-10-01,2026-10,Neuquén,Autos,transferencias,4183
+2026,10,2026-10-01,2026-10,Neuquén,Autos,transferencias,4379
+2026,11,2026-11-01,2026-11,Neuquén,Autos,transferencias,3860
 2007,1,2007-01-01,2007-01,Neuquén,Motos,inscripciones_iniciales,227
 2007,2,2007-02-01,2007-02,Neuquén,Motos,inscripciones_iniciales,282
 2007,3,2007-03-01,2007-03,Neuquén,Motos,inscripciones_iniciales,343
@@ -25723,8 +25839,9 @@
 2026,6,2026-06-01,2026-06,Neuquén,Motos,inscripciones_iniciales,782
 2026,7,2026-07-01,2026-07,Neuquén,Motos,inscripciones_iniciales,824
 2026,8,2026-08-01,2026-08,Neuquén,Motos,inscripciones_iniciales,824
-2026,9,2026-09-01,2026-09,Neuquén,Motos,inscripciones_iniciales,1053
-2026,10,2026-10-01,2026-10,Neuquén,Motos,inscripciones_iniciales,1002
+2026,9,2026-09-01,2026-09,Neuquén,Motos,inscripciones_iniciales,1061
+2026,10,2026-10-01,2026-10,Neuquén,Motos,inscripciones_iniciales,1009
+2026,11,2026-11-01,2026-11,Neuquén,Motos,inscripciones_iniciales,1017
 2007,1,2007-01-01,2007-01,Neuquén,Motos,transferencias,31
 2007,2,2007-02-01,2007-02,Neuquén,Motos,transferencias,45
 2007,3,2007-03-01,2007-03,Neuquén,Motos,transferencias,57
@@ -25962,7 +26079,8 @@
 2026,7,2026-07-01,2026-07,Neuquén,Motos,transferencias,619
 2026,8,2026-08-01,2026-08,Neuquén,Motos,transferencias,505
 2026,9,2026-09-01,2026-09,Neuquén,Motos,transferencias,666
-2026,10,2026-10-01,2026-10,Neuquén,Motos,transferencias,632
+2026,10,2026-10-01,2026-10,Neuquén,Motos,transferencias,651
+2026,11,2026-11-01,2026-11,Neuquén,Motos,transferencias,558
 2013,9,2013-09-01,2013-09,Neuquén,Maquinarias,inscripciones_iniciales,8
 2013,10,2013-10-01,2013-10,Neuquén,Maquinarias,inscripciones_iniciales,6
 2013,11,2013-11-01,2013-11,Neuquén,Maquinarias,inscripciones_iniciales,12
@@ -26121,6 +26239,7 @@
 2026,8,2026-08-01,2026-08,Neuquén,Maquinarias,inscripciones_iniciales,44
 2026,9,2026-09-01,2026-09,Neuquén,Maquinarias,inscripciones_iniciales,38
 2026,10,2026-10-01,2026-10,Neuquén,Maquinarias,inscripciones_iniciales,21
+2026,11,2026-11-01,2026-11,Neuquén,Maquinarias,inscripciones_iniciales,32
 2013,9,2013-09-01,2013-09,Neuquén,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Neuquén,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,Neuquén,Maquinarias,transferencias,5
@@ -26279,6 +26398,7 @@
 2026,8,2026-08-01,2026-08,Neuquén,Maquinarias,transferencias,10
 2026,9,2026-09-01,2026-09,Neuquén,Maquinarias,transferencias,15
 2026,10,2026-10-01,2026-10,Neuquén,Maquinarias,transferencias,12
+2026,11,2026-11-01,2026-11,Neuquén,Maquinarias,transferencias,16
 2013,9,2013-09-01,2013-09,Río Negro,Total,inscripciones_iniciales,2207
 2013,10,2013-10-01,2013-10,Río Negro,Total,inscripciones_iniciales,2384
 2013,11,2013-11-01,2013-11,Río Negro,Total,inscripciones_iniciales,2059
@@ -26436,7 +26556,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Total,inscripciones_iniciales,1583
 2026,8,2026-08-01,2026-08,Río Negro,Total,inscripciones_iniciales,1785
 2026,9,2026-09-01,2026-09,Río Negro,Total,inscripciones_iniciales,1901
-2026,10,2026-10-01,2026-10,Río Negro,Total,inscripciones_iniciales,1849
+2026,10,2026-10-01,2026-10,Río Negro,Total,inscripciones_iniciales,1855
+2026,11,2026-11-01,2026-11,Río Negro,Total,inscripciones_iniciales,1612
 2013,9,2013-09-01,2013-09,Río Negro,Total,transferencias,3106
 2013,10,2013-10-01,2013-10,Río Negro,Total,transferencias,3240
 2013,11,2013-11-01,2013-11,Río Negro,Total,transferencias,2981
@@ -26594,7 +26715,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Total,transferencias,4313
 2026,8,2026-08-01,2026-08,Río Negro,Total,transferencias,4225
 2026,9,2026-09-01,2026-09,Río Negro,Total,transferencias,4704
-2026,10,2026-10-01,2026-10,Río Negro,Total,transferencias,4302
+2026,10,2026-10-01,2026-10,Río Negro,Total,transferencias,4345
+2026,11,2026-11-01,2026-11,Río Negro,Total,transferencias,4000
 2000,1,2000-01-01,2000-01,Río Negro,Autos,inscripciones_iniciales,582
 2000,2,2000-02-01,2000-02,Río Negro,Autos,inscripciones_iniciales,461
 2000,3,2000-03-01,2000-03,Río Negro,Autos,inscripciones_iniciales,426
@@ -26916,7 +27038,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Autos,inscripciones_iniciales,703
 2026,8,2026-08-01,2026-08,Río Negro,Autos,inscripciones_iniciales,832
 2026,9,2026-09-01,2026-09,Río Negro,Autos,inscripciones_iniciales,820
-2026,10,2026-10-01,2026-10,Río Negro,Autos,inscripciones_iniciales,771
+2026,10,2026-10-01,2026-10,Río Negro,Autos,inscripciones_iniciales,775
+2026,11,2026-11-01,2026-11,Río Negro,Autos,inscripciones_iniciales,648
 2000,1,2000-01-01,2000-01,Río Negro,Autos,transferencias,1623
 2000,2,2000-02-01,2000-02,Río Negro,Autos,transferencias,792
 2000,3,2000-03-01,2000-03,Río Negro,Autos,transferencias,939
@@ -27238,7 +27361,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Autos,transferencias,3651
 2026,8,2026-08-01,2026-08,Río Negro,Autos,transferencias,3558
 2026,9,2026-09-01,2026-09,Río Negro,Autos,transferencias,3898
-2026,10,2026-10-01,2026-10,Río Negro,Autos,transferencias,3577
+2026,10,2026-10-01,2026-10,Río Negro,Autos,transferencias,3613
+2026,11,2026-11-01,2026-11,Río Negro,Autos,transferencias,3314
 2007,1,2007-01-01,2007-01,Río Negro,Motos,inscripciones_iniciales,232
 2007,2,2007-02-01,2007-02,Río Negro,Motos,inscripciones_iniciales,179
 2007,3,2007-03-01,2007-03,Río Negro,Motos,inscripciones_iniciales,293
@@ -27476,7 +27600,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Motos,inscripciones_iniciales,875
 2026,8,2026-08-01,2026-08,Río Negro,Motos,inscripciones_iniciales,943
 2026,9,2026-09-01,2026-09,Río Negro,Motos,inscripciones_iniciales,1067
-2026,10,2026-10-01,2026-10,Río Negro,Motos,inscripciones_iniciales,1062
+2026,10,2026-10-01,2026-10,Río Negro,Motos,inscripciones_iniciales,1064
+2026,11,2026-11-01,2026-11,Río Negro,Motos,inscripciones_iniciales,958
 2007,1,2007-01-01,2007-01,Río Negro,Motos,transferencias,51
 2007,2,2007-02-01,2007-02,Río Negro,Motos,transferencias,60
 2007,3,2007-03-01,2007-03,Río Negro,Motos,transferencias,55
@@ -27714,7 +27839,8 @@
 2026,7,2026-07-01,2026-07,Río Negro,Motos,transferencias,645
 2026,8,2026-08-01,2026-08,Río Negro,Motos,transferencias,656
 2026,9,2026-09-01,2026-09,Río Negro,Motos,transferencias,800
-2026,10,2026-10-01,2026-10,Río Negro,Motos,transferencias,716
+2026,10,2026-10-01,2026-10,Río Negro,Motos,transferencias,723
+2026,11,2026-11-01,2026-11,Río Negro,Motos,transferencias,679
 2013,9,2013-09-01,2013-09,Río Negro,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Río Negro,Maquinarias,inscripciones_iniciales,6
 2013,11,2013-11-01,2013-11,Río Negro,Maquinarias,inscripciones_iniciales,2
@@ -27873,6 +27999,7 @@
 2026,8,2026-08-01,2026-08,Río Negro,Maquinarias,inscripciones_iniciales,10
 2026,9,2026-09-01,2026-09,Río Negro,Maquinarias,inscripciones_iniciales,14
 2026,10,2026-10-01,2026-10,Río Negro,Maquinarias,inscripciones_iniciales,16
+2026,11,2026-11-01,2026-11,Río Negro,Maquinarias,inscripciones_iniciales,6
 2013,9,2013-09-01,2013-09,Río Negro,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Río Negro,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,Río Negro,Maquinarias,transferencias,1
@@ -28031,6 +28158,7 @@
 2026,8,2026-08-01,2026-08,Río Negro,Maquinarias,transferencias,11
 2026,9,2026-09-01,2026-09,Río Negro,Maquinarias,transferencias,6
 2026,10,2026-10-01,2026-10,Río Negro,Maquinarias,transferencias,9
+2026,11,2026-11-01,2026-11,Río Negro,Maquinarias,transferencias,7
 2013,9,2013-09-01,2013-09,Salta,Total,inscripciones_iniciales,3532
 2013,10,2013-10-01,2013-10,Salta,Total,inscripciones_iniciales,4003
 2013,11,2013-11-01,2013-11,Salta,Total,inscripciones_iniciales,3246
@@ -28188,7 +28316,8 @@
 2026,7,2026-07-01,2026-07,Salta,Total,inscripciones_iniciales,4126
 2026,8,2026-08-01,2026-08,Salta,Total,inscripciones_iniciales,4024
 2026,9,2026-09-01,2026-09,Salta,Total,inscripciones_iniciales,3958
-2026,10,2026-10-01,2026-10,Salta,Total,inscripciones_iniciales,4369
+2026,10,2026-10-01,2026-10,Salta,Total,inscripciones_iniciales,4371
+2026,11,2026-11-01,2026-11,Salta,Total,inscripciones_iniciales,3489
 2013,9,2013-09-01,2013-09,Salta,Total,transferencias,2025
 2013,10,2013-10-01,2013-10,Salta,Total,transferencias,2209
 2013,11,2013-11-01,2013-11,Salta,Total,transferencias,1871
@@ -28347,6 +28476,7 @@
 2026,8,2026-08-01,2026-08,Salta,Total,transferencias,2303
 2026,9,2026-09-01,2026-09,Salta,Total,transferencias,2317
 2026,10,2026-10-01,2026-10,Salta,Total,transferencias,2397
+2026,11,2026-11-01,2026-11,Salta,Total,transferencias,2195
 2000,1,2000-01-01,2000-01,Salta,Autos,inscripciones_iniciales,731
 2000,2,2000-02-01,2000-02,Salta,Autos,inscripciones_iniciales,601
 2000,3,2000-03-01,2000-03,Salta,Autos,inscripciones_iniciales,497
@@ -28669,6 +28799,7 @@
 2026,8,2026-08-01,2026-08,Salta,Autos,inscripciones_iniciales,933
 2026,9,2026-09-01,2026-09,Salta,Autos,inscripciones_iniciales,1012
 2026,10,2026-10-01,2026-10,Salta,Autos,inscripciones_iniciales,986
+2026,11,2026-11-01,2026-11,Salta,Autos,inscripciones_iniciales,803
 2000,1,2000-01-01,2000-01,Salta,Autos,transferencias,1503
 2000,2,2000-02-01,2000-02,Salta,Autos,transferencias,737
 2000,3,2000-03-01,2000-03,Salta,Autos,transferencias,816
@@ -28991,6 +29122,7 @@
 2026,8,2026-08-01,2026-08,Salta,Autos,transferencias,1867
 2026,9,2026-09-01,2026-09,Salta,Autos,transferencias,1876
 2026,10,2026-10-01,2026-10,Salta,Autos,transferencias,1940
+2026,11,2026-11-01,2026-11,Salta,Autos,transferencias,1762
 2007,1,2007-01-01,2007-01,Salta,Motos,inscripciones_iniciales,413
 2007,2,2007-02-01,2007-02,Salta,Motos,inscripciones_iniciales,333
 2007,3,2007-03-01,2007-03,Salta,Motos,inscripciones_iniciales,473
@@ -29228,7 +29360,8 @@
 2026,7,2026-07-01,2026-07,Salta,Motos,inscripciones_iniciales,3171
 2026,8,2026-08-01,2026-08,Salta,Motos,inscripciones_iniciales,3081
 2026,9,2026-09-01,2026-09,Salta,Motos,inscripciones_iniciales,2931
-2026,10,2026-10-01,2026-10,Salta,Motos,inscripciones_iniciales,3355
+2026,10,2026-10-01,2026-10,Salta,Motos,inscripciones_iniciales,3357
+2026,11,2026-11-01,2026-11,Salta,Motos,inscripciones_iniciales,2672
 2007,1,2007-01-01,2007-01,Salta,Motos,transferencias,54
 2007,2,2007-02-01,2007-02,Salta,Motos,transferencias,33
 2007,3,2007-03-01,2007-03,Salta,Motos,transferencias,45
@@ -29467,6 +29600,7 @@
 2026,8,2026-08-01,2026-08,Salta,Motos,transferencias,429
 2026,9,2026-09-01,2026-09,Salta,Motos,transferencias,431
 2026,10,2026-10-01,2026-10,Salta,Motos,transferencias,437
+2026,11,2026-11-01,2026-11,Salta,Motos,transferencias,429
 2013,9,2013-09-01,2013-09,Salta,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Salta,Maquinarias,inscripciones_iniciales,9
 2013,11,2013-11-01,2013-11,Salta,Maquinarias,inscripciones_iniciales,23
@@ -29625,6 +29759,7 @@
 2026,8,2026-08-01,2026-08,Salta,Maquinarias,inscripciones_iniciales,10
 2026,9,2026-09-01,2026-09,Salta,Maquinarias,inscripciones_iniciales,15
 2026,10,2026-10-01,2026-10,Salta,Maquinarias,inscripciones_iniciales,28
+2026,11,2026-11-01,2026-11,Salta,Maquinarias,inscripciones_iniciales,14
 2013,9,2013-09-01,2013-09,Salta,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Salta,Maquinarias,transferencias,2
 2013,11,2013-11-01,2013-11,Salta,Maquinarias,transferencias,2
@@ -29783,6 +29918,7 @@
 2026,8,2026-08-01,2026-08,Salta,Maquinarias,transferencias,7
 2026,9,2026-09-01,2026-09,Salta,Maquinarias,transferencias,10
 2026,10,2026-10-01,2026-10,Salta,Maquinarias,transferencias,20
+2026,11,2026-11-01,2026-11,Salta,Maquinarias,transferencias,4
 2013,9,2013-09-01,2013-09,San Juan,Total,inscripciones_iniciales,1889
 2013,10,2013-10-01,2013-10,San Juan,Total,inscripciones_iniciales,1852
 2013,11,2013-11-01,2013-11,San Juan,Total,inscripciones_iniciales,1476
@@ -29941,6 +30077,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Total,inscripciones_iniciales,1765
 2026,9,2026-09-01,2026-09,San Juan,Total,inscripciones_iniciales,2050
 2026,10,2026-10-01,2026-10,San Juan,Total,inscripciones_iniciales,2102
+2026,11,2026-11-01,2026-11,San Juan,Total,inscripciones_iniciales,1748
 2013,9,2013-09-01,2013-09,San Juan,Total,transferencias,2929
 2013,10,2013-10-01,2013-10,San Juan,Total,transferencias,2846
 2013,11,2013-11-01,2013-11,San Juan,Total,transferencias,2329
@@ -30098,7 +30235,8 @@
 2026,7,2026-07-01,2026-07,San Juan,Total,transferencias,3005
 2026,8,2026-08-01,2026-08,San Juan,Total,transferencias,2910
 2026,9,2026-09-01,2026-09,San Juan,Total,transferencias,3104
-2026,10,2026-10-01,2026-10,San Juan,Total,transferencias,2990
+2026,10,2026-10-01,2026-10,San Juan,Total,transferencias,2991
+2026,11,2026-11-01,2026-11,San Juan,Total,transferencias,2528
 2000,1,2000-01-01,2000-01,San Juan,Autos,inscripciones_iniciales,553
 2000,2,2000-02-01,2000-02,San Juan,Autos,inscripciones_iniciales,347
 2000,3,2000-03-01,2000-03,San Juan,Autos,inscripciones_iniciales,358
@@ -30421,6 +30559,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Autos,inscripciones_iniciales,578
 2026,9,2026-09-01,2026-09,San Juan,Autos,inscripciones_iniciales,639
 2026,10,2026-10-01,2026-10,San Juan,Autos,inscripciones_iniciales,539
+2026,11,2026-11-01,2026-11,San Juan,Autos,inscripciones_iniciales,479
 2000,1,2000-01-01,2000-01,San Juan,Autos,transferencias,1558
 2000,2,2000-02-01,2000-02,San Juan,Autos,transferencias,945
 2000,3,2000-03-01,2000-03,San Juan,Autos,transferencias,1003
@@ -30742,7 +30881,8 @@
 2026,7,2026-07-01,2026-07,San Juan,Autos,transferencias,2416
 2026,8,2026-08-01,2026-08,San Juan,Autos,transferencias,2316
 2026,9,2026-09-01,2026-09,San Juan,Autos,transferencias,2464
-2026,10,2026-10-01,2026-10,San Juan,Autos,transferencias,2351
+2026,10,2026-10-01,2026-10,San Juan,Autos,transferencias,2352
+2026,11,2026-11-01,2026-11,San Juan,Autos,transferencias,1987
 2007,1,2007-01-01,2007-01,San Juan,Motos,inscripciones_iniciales,532
 2007,2,2007-02-01,2007-02,San Juan,Motos,inscripciones_iniciales,612
 2007,3,2007-03-01,2007-03,San Juan,Motos,inscripciones_iniciales,901
@@ -30981,6 +31121,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Motos,inscripciones_iniciales,1179
 2026,9,2026-09-01,2026-09,San Juan,Motos,inscripciones_iniciales,1398
 2026,10,2026-10-01,2026-10,San Juan,Motos,inscripciones_iniciales,1553
+2026,11,2026-11-01,2026-11,San Juan,Motos,inscripciones_iniciales,1253
 2007,1,2007-01-01,2007-01,San Juan,Motos,transferencias,69
 2007,2,2007-02-01,2007-02,San Juan,Motos,transferencias,83
 2007,3,2007-03-01,2007-03,San Juan,Motos,transferencias,88
@@ -31219,6 +31360,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Motos,transferencias,584
 2026,9,2026-09-01,2026-09,San Juan,Motos,transferencias,638
 2026,10,2026-10-01,2026-10,San Juan,Motos,transferencias,636
+2026,11,2026-11-01,2026-11,San Juan,Motos,transferencias,531
 2013,9,2013-09-01,2013-09,San Juan,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,San Juan,Maquinarias,inscripciones_iniciales,13
 2013,11,2013-11-01,2013-11,San Juan,Maquinarias,inscripciones_iniciales,7
@@ -31377,6 +31519,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Maquinarias,inscripciones_iniciales,8
 2026,9,2026-09-01,2026-09,San Juan,Maquinarias,inscripciones_iniciales,13
 2026,10,2026-10-01,2026-10,San Juan,Maquinarias,inscripciones_iniciales,10
+2026,11,2026-11-01,2026-11,San Juan,Maquinarias,inscripciones_iniciales,16
 2013,9,2013-09-01,2013-09,San Juan,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,San Juan,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,San Juan,Maquinarias,transferencias,2
@@ -31535,6 +31678,7 @@
 2026,8,2026-08-01,2026-08,San Juan,Maquinarias,transferencias,10
 2026,9,2026-09-01,2026-09,San Juan,Maquinarias,transferencias,2
 2026,10,2026-10-01,2026-10,San Juan,Maquinarias,transferencias,3
+2026,11,2026-11-01,2026-11,San Juan,Maquinarias,transferencias,10
 2013,9,2013-09-01,2013-09,San Luis,Total,inscripciones_iniciales,1691
 2013,10,2013-10-01,2013-10,San Luis,Total,inscripciones_iniciales,1803
 2013,11,2013-11-01,2013-11,San Luis,Total,inscripciones_iniciales,1531
@@ -31693,6 +31837,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Total,inscripciones_iniciales,1134
 2026,9,2026-09-01,2026-09,San Luis,Total,inscripciones_iniciales,1226
 2026,10,2026-10-01,2026-10,San Luis,Total,inscripciones_iniciales,1292
+2026,11,2026-11-01,2026-11,San Luis,Total,inscripciones_iniciales,1145
 2013,9,2013-09-01,2013-09,San Luis,Total,transferencias,2153
 2013,10,2013-10-01,2013-10,San Luis,Total,transferencias,2440
 2013,11,2013-11-01,2013-11,San Luis,Total,transferencias,2020
@@ -31850,7 +31995,8 @@
 2026,7,2026-07-01,2026-07,San Luis,Total,transferencias,2619
 2026,8,2026-08-01,2026-08,San Luis,Total,transferencias,2472
 2026,9,2026-09-01,2026-09,San Luis,Total,transferencias,2820
-2026,10,2026-10-01,2026-10,San Luis,Total,transferencias,2704
+2026,10,2026-10-01,2026-10,San Luis,Total,transferencias,2705
+2026,11,2026-11-01,2026-11,San Luis,Total,transferencias,2485
 2000,1,2000-01-01,2000-01,San Luis,Autos,inscripciones_iniciales,294
 2000,2,2000-02-01,2000-02,San Luis,Autos,inscripciones_iniciales,228
 2000,3,2000-03-01,2000-03,San Luis,Autos,inscripciones_iniciales,270
@@ -32173,6 +32319,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Autos,inscripciones_iniciales,407
 2026,9,2026-09-01,2026-09,San Luis,Autos,inscripciones_iniciales,400
 2026,10,2026-10-01,2026-10,San Luis,Autos,inscripciones_iniciales,455
+2026,11,2026-11-01,2026-11,San Luis,Autos,inscripciones_iniciales,360
 2000,1,2000-01-01,2000-01,San Luis,Autos,transferencias,899
 2000,2,2000-02-01,2000-02,San Luis,Autos,transferencias,434
 2000,3,2000-03-01,2000-03,San Luis,Autos,transferencias,432
@@ -32494,7 +32641,8 @@
 2026,7,2026-07-01,2026-07,San Luis,Autos,transferencias,2087
 2026,8,2026-08-01,2026-08,San Luis,Autos,transferencias,1948
 2026,9,2026-09-01,2026-09,San Luis,Autos,transferencias,2163
-2026,10,2026-10-01,2026-10,San Luis,Autos,transferencias,2068
+2026,10,2026-10-01,2026-10,San Luis,Autos,transferencias,2069
+2026,11,2026-11-01,2026-11,San Luis,Autos,transferencias,1885
 2007,1,2007-01-01,2007-01,San Luis,Motos,inscripciones_iniciales,146
 2007,2,2007-02-01,2007-02,San Luis,Motos,inscripciones_iniciales,97
 2007,3,2007-03-01,2007-03,San Luis,Motos,inscripciones_iniciales,121
@@ -32733,6 +32881,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Motos,inscripciones_iniciales,725
 2026,9,2026-09-01,2026-09,San Luis,Motos,inscripciones_iniciales,823
 2026,10,2026-10-01,2026-10,San Luis,Motos,inscripciones_iniciales,830
+2026,11,2026-11-01,2026-11,San Luis,Motos,inscripciones_iniciales,784
 2007,1,2007-01-01,2007-01,San Luis,Motos,transferencias,37
 2007,2,2007-02-01,2007-02,San Luis,Motos,transferencias,31
 2007,3,2007-03-01,2007-03,San Luis,Motos,transferencias,32
@@ -32971,6 +33120,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Motos,transferencias,518
 2026,9,2026-09-01,2026-09,San Luis,Motos,transferencias,650
 2026,10,2026-10-01,2026-10,San Luis,Motos,transferencias,622
+2026,11,2026-11-01,2026-11,San Luis,Motos,transferencias,593
 2013,9,2013-09-01,2013-09,San Luis,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,San Luis,Maquinarias,inscripciones_iniciales,8
 2013,11,2013-11-01,2013-11,San Luis,Maquinarias,inscripciones_iniciales,2
@@ -33129,6 +33279,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Maquinarias,inscripciones_iniciales,2
 2026,9,2026-09-01,2026-09,San Luis,Maquinarias,inscripciones_iniciales,3
 2026,10,2026-10-01,2026-10,San Luis,Maquinarias,inscripciones_iniciales,7
+2026,11,2026-11-01,2026-11,San Luis,Maquinarias,inscripciones_iniciales,1
 2013,9,2013-09-01,2013-09,San Luis,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,San Luis,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,San Luis,Maquinarias,transferencias,5
@@ -33287,6 +33438,7 @@
 2026,8,2026-08-01,2026-08,San Luis,Maquinarias,transferencias,6
 2026,9,2026-09-01,2026-09,San Luis,Maquinarias,transferencias,7
 2026,10,2026-10-01,2026-10,San Luis,Maquinarias,transferencias,14
+2026,11,2026-11-01,2026-11,San Luis,Maquinarias,transferencias,7
 2013,9,2013-09-01,2013-09,Santa Cruz,Total,inscripciones_iniciales,1175
 2013,10,2013-10-01,2013-10,Santa Cruz,Total,inscripciones_iniciales,1250
 2013,11,2013-11-01,2013-11,Santa Cruz,Total,inscripciones_iniciales,882
@@ -33445,6 +33597,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Total,inscripciones_iniciales,406
 2026,9,2026-09-01,2026-09,Santa Cruz,Total,inscripciones_iniciales,455
 2026,10,2026-10-01,2026-10,Santa Cruz,Total,inscripciones_iniciales,481
+2026,11,2026-11-01,2026-11,Santa Cruz,Total,inscripciones_iniciales,437
 2013,9,2013-09-01,2013-09,Santa Cruz,Total,transferencias,1623
 2013,10,2013-10-01,2013-10,Santa Cruz,Total,transferencias,1652
 2013,11,2013-11-01,2013-11,Santa Cruz,Total,transferencias,1597
@@ -33603,6 +33756,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Total,transferencias,1079
 2026,9,2026-09-01,2026-09,Santa Cruz,Total,transferencias,1410
 2026,10,2026-10-01,2026-10,Santa Cruz,Total,transferencias,1439
+2026,11,2026-11-01,2026-11,Santa Cruz,Total,transferencias,1380
 2000,1,2000-01-01,2000-01,Santa Cruz,Autos,inscripciones_iniciales,349
 2000,2,2000-02-01,2000-02,Santa Cruz,Autos,inscripciones_iniciales,209
 2000,3,2000-03-01,2000-03,Santa Cruz,Autos,inscripciones_iniciales,212
@@ -33925,6 +34079,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Autos,inscripciones_iniciales,283
 2026,9,2026-09-01,2026-09,Santa Cruz,Autos,inscripciones_iniciales,309
 2026,10,2026-10-01,2026-10,Santa Cruz,Autos,inscripciones_iniciales,301
+2026,11,2026-11-01,2026-11,Santa Cruz,Autos,inscripciones_iniciales,288
 2000,1,2000-01-01,2000-01,Santa Cruz,Autos,transferencias,654
 2000,2,2000-02-01,2000-02,Santa Cruz,Autos,transferencias,430
 2000,3,2000-03-01,2000-03,Santa Cruz,Autos,transferencias,521
@@ -34247,6 +34402,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Autos,transferencias,1026
 2026,9,2026-09-01,2026-09,Santa Cruz,Autos,transferencias,1324
 2026,10,2026-10-01,2026-10,Santa Cruz,Autos,transferencias,1348
+2026,11,2026-11-01,2026-11,Santa Cruz,Autos,transferencias,1296
 2007,1,2007-01-01,2007-01,Santa Cruz,Motos,inscripciones_iniciales,38
 2007,2,2007-02-01,2007-02,Santa Cruz,Motos,inscripciones_iniciales,43
 2007,3,2007-03-01,2007-03,Santa Cruz,Motos,inscripciones_iniciales,34
@@ -34485,6 +34641,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Motos,inscripciones_iniciales,117
 2026,9,2026-09-01,2026-09,Santa Cruz,Motos,inscripciones_iniciales,142
 2026,10,2026-10-01,2026-10,Santa Cruz,Motos,inscripciones_iniciales,178
+2026,11,2026-11-01,2026-11,Santa Cruz,Motos,inscripciones_iniciales,148
 2007,1,2007-01-01,2007-01,Santa Cruz,Motos,transferencias,6
 2007,2,2007-02-01,2007-02,Santa Cruz,Motos,transferencias,14
 2007,3,2007-03-01,2007-03,Santa Cruz,Motos,transferencias,7
@@ -34723,6 +34880,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Motos,transferencias,48
 2026,9,2026-09-01,2026-09,Santa Cruz,Motos,transferencias,86
 2026,10,2026-10-01,2026-10,Santa Cruz,Motos,transferencias,88
+2026,11,2026-11-01,2026-11,Santa Cruz,Motos,transferencias,82
 2013,9,2013-09-01,2013-09,Santa Cruz,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Santa Cruz,Maquinarias,inscripciones_iniciales,2
 2013,11,2013-11-01,2013-11,Santa Cruz,Maquinarias,inscripciones_iniciales,2
@@ -34881,6 +35039,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Maquinarias,inscripciones_iniciales,6
 2026,9,2026-09-01,2026-09,Santa Cruz,Maquinarias,inscripciones_iniciales,4
 2026,10,2026-10-01,2026-10,Santa Cruz,Maquinarias,inscripciones_iniciales,2
+2026,11,2026-11-01,2026-11,Santa Cruz,Maquinarias,inscripciones_iniciales,1
 2013,9,2013-09-01,2013-09,Santa Cruz,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Santa Cruz,Maquinarias,transferencias,1
 2013,11,2013-11-01,2013-11,Santa Cruz,Maquinarias,transferencias,5
@@ -35039,6 +35198,7 @@
 2026,8,2026-08-01,2026-08,Santa Cruz,Maquinarias,transferencias,5
 2026,9,2026-09-01,2026-09,Santa Cruz,Maquinarias,transferencias,0
 2026,10,2026-10-01,2026-10,Santa Cruz,Maquinarias,transferencias,3
+2026,11,2026-11-01,2026-11,Santa Cruz,Maquinarias,transferencias,2
 2013,9,2013-09-01,2013-09,Santa Fe,Total,inscripciones_iniciales,13056
 2013,10,2013-10-01,2013-10,Santa Fe,Total,inscripciones_iniciales,13899
 2013,11,2013-11-01,2013-11,Santa Fe,Total,inscripciones_iniciales,10506
@@ -35197,6 +35357,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,Total,inscripciones_iniciales,11722
 2026,9,2026-09-01,2026-09,Santa Fe,Total,inscripciones_iniciales,13016
 2026,10,2026-10-01,2026-10,Santa Fe,Total,inscripciones_iniciales,12954
+2026,11,2026-11-01,2026-11,Santa Fe,Total,inscripciones_iniciales,11215
 2013,9,2013-09-01,2013-09,Santa Fe,Total,transferencias,19211
 2013,10,2013-10-01,2013-10,Santa Fe,Total,transferencias,19336
 2013,11,2013-11-01,2013-11,Santa Fe,Total,transferencias,16053
@@ -35354,7 +35515,8 @@
 2026,7,2026-07-01,2026-07,Santa Fe,Total,transferencias,21761
 2026,8,2026-08-01,2026-08,Santa Fe,Total,transferencias,20979
 2026,9,2026-09-01,2026-09,Santa Fe,Total,transferencias,22581
-2026,10,2026-10-01,2026-10,Santa Fe,Total,transferencias,21533
+2026,10,2026-10-01,2026-10,Santa Fe,Total,transferencias,21544
+2026,11,2026-11-01,2026-11,Santa Fe,Total,transferencias,19043
 2000,1,2000-01-01,2000-01,Santa Fe,Autos,inscripciones_iniciales,4520
 2000,2,2000-02-01,2000-02,Santa Fe,Autos,inscripciones_iniciales,2716
 2000,3,2000-03-01,2000-03,Santa Fe,Autos,inscripciones_iniciales,2779
@@ -35677,6 +35839,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,Autos,inscripciones_iniciales,4386
 2026,9,2026-09-01,2026-09,Santa Fe,Autos,inscripciones_iniciales,4725
 2026,10,2026-10-01,2026-10,Santa Fe,Autos,inscripciones_iniciales,4559
+2026,11,2026-11-01,2026-11,Santa Fe,Autos,inscripciones_iniciales,3755
 2000,1,2000-01-01,2000-01,Santa Fe,Autos,transferencias,10113
 2000,2,2000-02-01,2000-02,Santa Fe,Autos,transferencias,6071
 2000,3,2000-03-01,2000-03,Santa Fe,Autos,transferencias,6551
@@ -35998,7 +36161,8 @@
 2026,7,2026-07-01,2026-07,Santa Fe,Autos,transferencias,15037
 2026,8,2026-08-01,2026-08,Santa Fe,Autos,transferencias,14467
 2026,9,2026-09-01,2026-09,Santa Fe,Autos,transferencias,15468
-2026,10,2026-10-01,2026-10,Santa Fe,Autos,transferencias,14719
+2026,10,2026-10-01,2026-10,Santa Fe,Autos,transferencias,14729
+2026,11,2026-11-01,2026-11,Santa Fe,Autos,transferencias,12841
 2007,1,2007-01-01,2007-01,Santa Fe,Motos,inscripciones_iniciales,3883
 2007,2,2007-02-01,2007-02,Santa Fe,Motos,inscripciones_iniciales,3302
 2007,3,2007-03-01,2007-03,Santa Fe,Motos,inscripciones_iniciales,3647
@@ -36237,6 +36401,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,Motos,inscripciones_iniciales,7107
 2026,9,2026-09-01,2026-09,Santa Fe,Motos,inscripciones_iniciales,8082
 2026,10,2026-10-01,2026-10,Santa Fe,Motos,inscripciones_iniciales,8219
+2026,11,2026-11-01,2026-11,Santa Fe,Motos,inscripciones_iniciales,7251
 2007,1,2007-01-01,2007-01,Santa Fe,Motos,transferencias,1497
 2007,2,2007-02-01,2007-02,Santa Fe,Motos,transferencias,1299
 2007,3,2007-03-01,2007-03,Santa Fe,Motos,transferencias,1502
@@ -36475,6 +36640,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,Motos,transferencias,6249
 2026,9,2026-09-01,2026-09,Santa Fe,Motos,transferencias,6777
 2026,10,2026-10-01,2026-10,Santa Fe,Motos,transferencias,6511
+2026,11,2026-11-01,2026-11,Santa Fe,Motos,transferencias,5911
 2013,9,2013-09-01,2013-09,Santa Fe,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Santa Fe,Maquinarias,inscripciones_iniciales,95
 2013,11,2013-11-01,2013-11,Santa Fe,Maquinarias,inscripciones_iniciales,168
@@ -36633,6 +36799,7 @@
 2026,8,2026-08-01,2026-08,Santa Fe,Maquinarias,inscripciones_iniciales,229
 2026,9,2026-09-01,2026-09,Santa Fe,Maquinarias,inscripciones_iniciales,209
 2026,10,2026-10-01,2026-10,Santa Fe,Maquinarias,inscripciones_iniciales,176
+2026,11,2026-11-01,2026-11,Santa Fe,Maquinarias,inscripciones_iniciales,209
 2013,9,2013-09-01,2013-09,Santa Fe,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Santa Fe,Maquinarias,transferencias,48
 2013,11,2013-11-01,2013-11,Santa Fe,Maquinarias,transferencias,77
@@ -36790,7 +36957,8 @@
 2026,7,2026-07-01,2026-07,Santa Fe,Maquinarias,transferencias,269
 2026,8,2026-08-01,2026-08,Santa Fe,Maquinarias,transferencias,263
 2026,9,2026-09-01,2026-09,Santa Fe,Maquinarias,transferencias,336
-2026,10,2026-10-01,2026-10,Santa Fe,Maquinarias,transferencias,303
+2026,10,2026-10-01,2026-10,Santa Fe,Maquinarias,transferencias,304
+2026,11,2026-11-01,2026-11,Santa Fe,Maquinarias,transferencias,291
 2013,9,2013-09-01,2013-09,Santiago del Estero,Total,inscripciones_iniciales,2687
 2013,10,2013-10-01,2013-10,Santiago del Estero,Total,inscripciones_iniciales,2824
 2013,11,2013-11-01,2013-11,Santiago del Estero,Total,inscripciones_iniciales,2310
@@ -36948,7 +37116,8 @@
 2026,7,2026-07-01,2026-07,Santiago del Estero,Total,inscripciones_iniciales,3581
 2026,8,2026-08-01,2026-08,Santiago del Estero,Total,inscripciones_iniciales,3726
 2026,9,2026-09-01,2026-09,Santiago del Estero,Total,inscripciones_iniciales,3895
-2026,10,2026-10-01,2026-10,Santiago del Estero,Total,inscripciones_iniciales,3679
+2026,10,2026-10-01,2026-10,Santiago del Estero,Total,inscripciones_iniciales,3685
+2026,11,2026-11-01,2026-11,Santiago del Estero,Total,inscripciones_iniciales,3034
 2013,9,2013-09-01,2013-09,Santiago del Estero,Total,transferencias,1149
 2013,10,2013-10-01,2013-10,Santiago del Estero,Total,transferencias,1233
 2013,11,2013-11-01,2013-11,Santiago del Estero,Total,transferencias,1037
@@ -37106,7 +37275,8 @@
 2026,7,2026-07-01,2026-07,Santiago del Estero,Total,transferencias,1629
 2026,8,2026-08-01,2026-08,Santiago del Estero,Total,transferencias,1642
 2026,9,2026-09-01,2026-09,Santiago del Estero,Total,transferencias,1758
-2026,10,2026-10-01,2026-10,Santiago del Estero,Total,transferencias,1678
+2026,10,2026-10-01,2026-10,Santiago del Estero,Total,transferencias,1680
+2026,11,2026-11-01,2026-11,Santiago del Estero,Total,transferencias,1540
 2000,1,2000-01-01,2000-01,Santiago del Estero,Autos,inscripciones_iniciales,316
 2000,2,2000-02-01,2000-02,Santiago del Estero,Autos,inscripciones_iniciales,278
 2000,3,2000-03-01,2000-03,Santiago del Estero,Autos,inscripciones_iniciales,239
@@ -37429,6 +37599,7 @@
 2026,8,2026-08-01,2026-08,Santiago del Estero,Autos,inscripciones_iniciales,610
 2026,9,2026-09-01,2026-09,Santiago del Estero,Autos,inscripciones_iniciales,632
 2026,10,2026-10-01,2026-10,Santiago del Estero,Autos,inscripciones_iniciales,593
+2026,11,2026-11-01,2026-11,Santiago del Estero,Autos,inscripciones_iniciales,493
 2000,1,2000-01-01,2000-01,Santiago del Estero,Autos,transferencias,750
 2000,2,2000-02-01,2000-02,Santiago del Estero,Autos,transferencias,320
 2000,3,2000-03-01,2000-03,Santiago del Estero,Autos,transferencias,383
@@ -37750,7 +37921,8 @@
 2026,7,2026-07-01,2026-07,Santiago del Estero,Autos,transferencias,1208
 2026,8,2026-08-01,2026-08,Santiago del Estero,Autos,transferencias,1225
 2026,9,2026-09-01,2026-09,Santiago del Estero,Autos,transferencias,1336
-2026,10,2026-10-01,2026-10,Santiago del Estero,Autos,transferencias,1211
+2026,10,2026-10-01,2026-10,Santiago del Estero,Autos,transferencias,1213
+2026,11,2026-11-01,2026-11,Santiago del Estero,Autos,transferencias,1133
 2007,1,2007-01-01,2007-01,Santiago del Estero,Motos,inscripciones_iniciales,403
 2007,2,2007-02-01,2007-02,Santiago del Estero,Motos,inscripciones_iniciales,376
 2007,3,2007-03-01,2007-03,Santiago del Estero,Motos,inscripciones_iniciales,455
@@ -37988,7 +38160,8 @@
 2026,7,2026-07-01,2026-07,Santiago del Estero,Motos,inscripciones_iniciales,3036
 2026,8,2026-08-01,2026-08,Santiago del Estero,Motos,inscripciones_iniciales,3095
 2026,9,2026-09-01,2026-09,Santiago del Estero,Motos,inscripciones_iniciales,3252
-2026,10,2026-10-01,2026-10,Santiago del Estero,Motos,inscripciones_iniciales,3071
+2026,10,2026-10-01,2026-10,Santiago del Estero,Motos,inscripciones_iniciales,3077
+2026,11,2026-11-01,2026-11,Santiago del Estero,Motos,inscripciones_iniciales,2531
 2007,1,2007-01-01,2007-01,Santiago del Estero,Motos,transferencias,49
 2007,2,2007-02-01,2007-02,Santiago del Estero,Motos,transferencias,38
 2007,3,2007-03-01,2007-03,Santiago del Estero,Motos,transferencias,49
@@ -38227,6 +38400,7 @@
 2026,8,2026-08-01,2026-08,Santiago del Estero,Motos,transferencias,413
 2026,9,2026-09-01,2026-09,Santiago del Estero,Motos,transferencias,420
 2026,10,2026-10-01,2026-10,Santiago del Estero,Motos,transferencias,456
+2026,11,2026-11-01,2026-11,Santiago del Estero,Motos,transferencias,398
 2013,9,2013-09-01,2013-09,Santiago del Estero,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Santiago del Estero,Maquinarias,inscripciones_iniciales,0
 2013,11,2013-11-01,2013-11,Santiago del Estero,Maquinarias,inscripciones_iniciales,5
@@ -38385,6 +38559,7 @@
 2026,8,2026-08-01,2026-08,Santiago del Estero,Maquinarias,inscripciones_iniciales,21
 2026,9,2026-09-01,2026-09,Santiago del Estero,Maquinarias,inscripciones_iniciales,11
 2026,10,2026-10-01,2026-10,Santiago del Estero,Maquinarias,inscripciones_iniciales,15
+2026,11,2026-11-01,2026-11,Santiago del Estero,Maquinarias,inscripciones_iniciales,10
 2013,9,2013-09-01,2013-09,Santiago del Estero,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Santiago del Estero,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Santiago del Estero,Maquinarias,transferencias,0
@@ -38543,6 +38718,7 @@
 2026,8,2026-08-01,2026-08,Santiago del Estero,Maquinarias,transferencias,4
 2026,9,2026-09-01,2026-09,Santiago del Estero,Maquinarias,transferencias,2
 2026,10,2026-10-01,2026-10,Santiago del Estero,Maquinarias,transferencias,11
+2026,11,2026-11-01,2026-11,Santiago del Estero,Maquinarias,transferencias,9
 2013,9,2013-09-01,2013-09,Tierra del Fuego,Total,inscripciones_iniciales,1140
 2013,10,2013-10-01,2013-10,Tierra del Fuego,Total,inscripciones_iniciales,1259
 2013,11,2013-11-01,2013-11,Tierra del Fuego,Total,inscripciones_iniciales,977
@@ -38701,6 +38877,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Total,inscripciones_iniciales,463
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Total,inscripciones_iniciales,482
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Total,inscripciones_iniciales,513
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Total,inscripciones_iniciales,465
 2013,9,2013-09-01,2013-09,Tierra del Fuego,Total,transferencias,1063
 2013,10,2013-10-01,2013-10,Tierra del Fuego,Total,transferencias,1264
 2013,11,2013-11-01,2013-11,Tierra del Fuego,Total,transferencias,1137
@@ -38859,6 +39036,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Total,transferencias,840
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Total,transferencias,994
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Total,transferencias,999
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Total,transferencias,920
 2000,1,2000-01-01,2000-01,Tierra del Fuego,Autos,inscripciones_iniciales,394
 2000,2,2000-02-01,2000-02,Tierra del Fuego,Autos,inscripciones_iniciales,193
 2000,3,2000-03-01,2000-03,Tierra del Fuego,Autos,inscripciones_iniciales,208
@@ -39181,6 +39359,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Autos,inscripciones_iniciales,440
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Autos,inscripciones_iniciales,451
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Autos,inscripciones_iniciales,468
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Autos,inscripciones_iniciales,428
 2000,1,2000-01-01,2000-01,Tierra del Fuego,Autos,transferencias,452
 2000,2,2000-02-01,2000-02,Tierra del Fuego,Autos,transferencias,370
 2000,3,2000-03-01,2000-03,Tierra del Fuego,Autos,transferencias,462
@@ -39503,6 +39682,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Autos,transferencias,784
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Autos,transferencias,903
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Autos,transferencias,904
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Autos,transferencias,827
 2007,1,2007-01-01,2007-01,Tierra del Fuego,Motos,inscripciones_iniciales,38
 2007,2,2007-02-01,2007-02,Tierra del Fuego,Motos,inscripciones_iniciales,14
 2007,3,2007-03-01,2007-03,Tierra del Fuego,Motos,inscripciones_iniciales,24
@@ -39741,6 +39921,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Motos,inscripciones_iniciales,22
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Motos,inscripciones_iniciales,31
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Motos,inscripciones_iniciales,44
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Motos,inscripciones_iniciales,36
 2007,1,2007-01-01,2007-01,Tierra del Fuego,Motos,transferencias,6
 2007,2,2007-02-01,2007-02,Tierra del Fuego,Motos,transferencias,6
 2007,3,2007-03-01,2007-03,Tierra del Fuego,Motos,transferencias,7
@@ -39979,6 +40160,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Motos,transferencias,55
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Motos,transferencias,88
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Motos,transferencias,94
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Motos,transferencias,92
 2013,9,2013-09-01,2013-09,Tierra del Fuego,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Tierra del Fuego,Maquinarias,inscripciones_iniciales,0
 2013,11,2013-11-01,2013-11,Tierra del Fuego,Maquinarias,inscripciones_iniciales,1
@@ -40137,6 +40319,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Maquinarias,inscripciones_iniciales,1
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Maquinarias,inscripciones_iniciales,0
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Maquinarias,inscripciones_iniciales,1
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Maquinarias,inscripciones_iniciales,1
 2013,9,2013-09-01,2013-09,Tierra del Fuego,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Tierra del Fuego,Maquinarias,transferencias,0
 2013,11,2013-11-01,2013-11,Tierra del Fuego,Maquinarias,transferencias,0
@@ -40295,6 +40478,7 @@
 2026,8,2026-08-01,2026-08,Tierra del Fuego,Maquinarias,transferencias,1
 2026,9,2026-09-01,2026-09,Tierra del Fuego,Maquinarias,transferencias,3
 2026,10,2026-10-01,2026-10,Tierra del Fuego,Maquinarias,transferencias,1
+2026,11,2026-11-01,2026-11,Tierra del Fuego,Maquinarias,transferencias,1
 2013,9,2013-09-01,2013-09,Tucumán,Total,inscripciones_iniciales,4655
 2013,10,2013-10-01,2013-10,Tucumán,Total,inscripciones_iniciales,5638
 2013,11,2013-11-01,2013-11,Tucumán,Total,inscripciones_iniciales,4422
@@ -40453,6 +40637,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Total,inscripciones_iniciales,7474
 2026,9,2026-09-01,2026-09,Tucumán,Total,inscripciones_iniciales,6968
 2026,10,2026-10-01,2026-10,Tucumán,Total,inscripciones_iniciales,7076
+2026,11,2026-11-01,2026-11,Tucumán,Total,inscripciones_iniciales,6418
 2013,9,2013-09-01,2013-09,Tucumán,Total,transferencias,2712
 2013,10,2013-10-01,2013-10,Tucumán,Total,transferencias,3218
 2013,11,2013-11-01,2013-11,Tucumán,Total,transferencias,2853
@@ -40610,7 +40795,8 @@
 2026,7,2026-07-01,2026-07,Tucumán,Total,transferencias,3826
 2026,8,2026-08-01,2026-08,Tucumán,Total,transferencias,4098
 2026,9,2026-09-01,2026-09,Tucumán,Total,transferencias,4314
-2026,10,2026-10-01,2026-10,Tucumán,Total,transferencias,4654
+2026,10,2026-10-01,2026-10,Tucumán,Total,transferencias,4664
+2026,11,2026-11-01,2026-11,Tucumán,Total,transferencias,3807
 2000,1,2000-01-01,2000-01,Tucumán,Autos,inscripciones_iniciales,1082
 2000,2,2000-02-01,2000-02,Tucumán,Autos,inscripciones_iniciales,630
 2000,3,2000-03-01,2000-03,Tucumán,Autos,inscripciones_iniciales,695
@@ -40933,6 +41119,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Autos,inscripciones_iniciales,1258
 2026,9,2026-09-01,2026-09,Tucumán,Autos,inscripciones_iniciales,1465
 2026,10,2026-10-01,2026-10,Tucumán,Autos,inscripciones_iniciales,1394
+2026,11,2026-11-01,2026-11,Tucumán,Autos,inscripciones_iniciales,1070
 2000,1,2000-01-01,2000-01,Tucumán,Autos,transferencias,2306
 2000,2,2000-02-01,2000-02,Tucumán,Autos,transferencias,1016
 2000,3,2000-03-01,2000-03,Tucumán,Autos,transferencias,966
@@ -41254,7 +41441,8 @@
 2026,7,2026-07-01,2026-07,Tucumán,Autos,transferencias,2864
 2026,8,2026-08-01,2026-08,Tucumán,Autos,transferencias,3105
 2026,9,2026-09-01,2026-09,Tucumán,Autos,transferencias,3187
-2026,10,2026-10-01,2026-10,Tucumán,Autos,transferencias,3521
+2026,10,2026-10-01,2026-10,Tucumán,Autos,transferencias,3531
+2026,11,2026-11-01,2026-11,Tucumán,Autos,transferencias,2873
 2007,1,2007-01-01,2007-01,Tucumán,Motos,inscripciones_iniciales,1852
 2007,2,2007-02-01,2007-02,Tucumán,Motos,inscripciones_iniciales,1530
 2007,3,2007-03-01,2007-03,Tucumán,Motos,inscripciones_iniciales,1602
@@ -41493,6 +41681,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Motos,inscripciones_iniciales,6175
 2026,9,2026-09-01,2026-09,Tucumán,Motos,inscripciones_iniciales,5482
 2026,10,2026-10-01,2026-10,Tucumán,Motos,inscripciones_iniciales,5664
+2026,11,2026-11-01,2026-11,Tucumán,Motos,inscripciones_iniciales,5333
 2007,1,2007-01-01,2007-01,Tucumán,Motos,transferencias,199
 2007,2,2007-02-01,2007-02,Tucumán,Motos,transferencias,248
 2007,3,2007-03-01,2007-03,Tucumán,Motos,transferencias,260
@@ -41731,6 +41920,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Motos,transferencias,974
 2026,9,2026-09-01,2026-09,Tucumán,Motos,transferencias,1116
 2026,10,2026-10-01,2026-10,Tucumán,Motos,transferencias,1114
+2026,11,2026-11-01,2026-11,Tucumán,Motos,transferencias,924
 2013,9,2013-09-01,2013-09,Tucumán,Maquinarias,inscripciones_iniciales,0
 2013,10,2013-10-01,2013-10,Tucumán,Maquinarias,inscripciones_iniciales,30
 2013,11,2013-11-01,2013-11,Tucumán,Maquinarias,inscripciones_iniciales,9
@@ -41889,6 +42079,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Maquinarias,inscripciones_iniciales,41
 2026,9,2026-09-01,2026-09,Tucumán,Maquinarias,inscripciones_iniciales,21
 2026,10,2026-10-01,2026-10,Tucumán,Maquinarias,inscripciones_iniciales,18
+2026,11,2026-11-01,2026-11,Tucumán,Maquinarias,inscripciones_iniciales,15
 2013,9,2013-09-01,2013-09,Tucumán,Maquinarias,transferencias,0
 2013,10,2013-10-01,2013-10,Tucumán,Maquinarias,transferencias,11
 2013,11,2013-11-01,2013-11,Tucumán,Maquinarias,transferencias,10
@@ -42047,6 +42238,7 @@
 2026,8,2026-08-01,2026-08,Tucumán,Maquinarias,transferencias,19
 2026,9,2026-09-01,2026-09,Tucumán,Maquinarias,transferencias,11
 2026,10,2026-10-01,2026-10,Tucumán,Maquinarias,transferencias,19
+2026,11,2026-11-01,2026-11,Tucumán,Maquinarias,transferencias,10
 2013,9,2013-09-01,2013-09,Total del país,Total,inscripciones_iniciales,145027
 2013,10,2013-10-01,2013-10,Total del país,Total,inscripciones_iniciales,155028
 2013,11,2013-11-01,2013-11,Total del país,Total,inscripciones_iniciales,121264
@@ -42203,8 +42395,9 @@
 2026,6,2026-06-01,2026-06,Total del país,Total,inscripciones_iniciales,118431
 2026,7,2026-07-01,2026-07,Total del país,Total,inscripciones_iniciales,119432
 2026,8,2026-08-01,2026-08,Total del país,Total,inscripciones_iniciales,121854
-2026,9,2026-09-01,2026-09,Total del país,Total,inscripciones_iniciales,133371
-2026,10,2026-10-01,2026-10,Total del país,Total,inscripciones_iniciales,129221
+2026,9,2026-09-01,2026-09,Total del país,Total,inscripciones_iniciales,133385
+2026,10,2026-10-01,2026-10,Total del país,Total,inscripciones_iniciales,129416
+2026,11,2026-11-01,2026-11,Total del país,Total,inscripciones_iniciales,113058
 2013,9,2013-09-01,2013-09,Total del país,Total,transferencias,189204
 2013,10,2013-10-01,2013-10,Total del país,Total,transferencias,197608
 2013,11,2013-11-01,2013-11,Total del país,Total,transferencias,172019
@@ -42362,7 +42555,8 @@
 2026,7,2026-07-01,2026-07,Total del país,Total,transferencias,202471
 2026,8,2026-08-01,2026-08,Total del país,Total,transferencias,200947
 2026,9,2026-09-01,2026-09,Total del país,Total,transferencias,222141
-2026,10,2026-10-01,2026-10,Total del país,Total,transferencias,211324
+2026,10,2026-10-01,2026-10,Total del país,Total,transferencias,212537
+2026,11,2026-11-01,2026-11,Total del país,Total,transferencias,180987
 2000,1,2000-01-01,2000-01,Total del país,Autos,inscripciones_iniciales,46926
 2000,2,2000-02-01,2000-02,Total del país,Autos,inscripciones_iniciales,32798
 2000,3,2000-03-01,2000-03,Total del país,Autos,inscripciones_iniciales,32504
@@ -42684,7 +42878,8 @@
 2026,7,2026-07-01,2026-07,Total del país,Autos,inscripciones_iniciales,45350
 2026,8,2026-08-01,2026-08,Total del país,Autos,inscripciones_iniciales,45286
 2026,9,2026-09-01,2026-09,Total del país,Autos,inscripciones_iniciales,50546
-2026,10,2026-10-01,2026-10,Total del país,Autos,inscripciones_iniciales,46390
+2026,10,2026-10-01,2026-10,Total del país,Autos,inscripciones_iniciales,46419
+2026,11,2026-11-01,2026-11,Total del país,Autos,inscripciones_iniciales,39566
 2000,1,2000-01-01,2000-01,Total del país,Autos,transferencias,107603
 2000,2,2000-02-01,2000-02,Total del país,Autos,transferencias,64306
 2000,3,2000-03-01,2000-03,Total del país,Autos,transferencias,70942
@@ -43006,7 +43201,8 @@
 2026,7,2026-07-01,2026-07,Total del país,Autos,transferencias,157633
 2026,8,2026-08-01,2026-08,Total del país,Autos,transferencias,156072
 2026,9,2026-09-01,2026-09,Total del país,Autos,transferencias,171499
-2026,10,2026-10-01,2026-10,Total del país,Autos,transferencias,162797
+2026,10,2026-10-01,2026-10,Total del país,Autos,transferencias,163514
+2026,11,2026-11-01,2026-11,Total del país,Autos,transferencias,138348
 2007,1,2007-01-01,2007-01,Total del país,Motos,inscripciones_iniciales,28659
 2007,2,2007-02-01,2007-02,Total del país,Motos,inscripciones_iniciales,25073
 2007,3,2007-03-01,2007-03,Total del país,Motos,inscripciones_iniciales,29057
@@ -43243,8 +43439,9 @@
 2026,6,2026-06-01,2026-06,Total del país,Motos,inscripciones_iniciales,69528
 2026,7,2026-07-01,2026-07,Total del país,Motos,inscripciones_iniciales,72762
 2026,8,2026-08-01,2026-08,Total del país,Motos,inscripciones_iniciales,75446
-2026,9,2026-09-01,2026-09,Total del país,Motos,inscripciones_iniciales,81726
-2026,10,2026-10-01,2026-10,Total del país,Motos,inscripciones_iniciales,81713
+2026,9,2026-09-01,2026-09,Total del país,Motos,inscripciones_iniciales,81740
+2026,10,2026-10-01,2026-10,Total del país,Motos,inscripciones_iniciales,81868
+2026,11,2026-11-01,2026-11,Total del país,Motos,inscripciones_iniciales,72478
 2007,1,2007-01-01,2007-01,Total del país,Motos,transferencias,8293
 2007,2,2007-02-01,2007-02,Total del país,Motos,transferencias,7430
 2007,3,2007-03-01,2007-03,Total del país,Motos,transferencias,8467
@@ -43482,7 +43679,8 @@
 2026,7,2026-07-01,2026-07,Total del país,Motos,transferencias,43804
 2026,8,2026-08-01,2026-08,Total del país,Motos,transferencias,43900
 2026,9,2026-09-01,2026-09,Total del país,Motos,transferencias,49552
-2026,10,2026-10-01,2026-10,Total del país,Motos,transferencias,47335
+2026,10,2026-10-01,2026-10,Total del país,Motos,transferencias,47823
+2026,11,2026-11-01,2026-11,Total del país,Motos,transferencias,41607
 2013,9,2013-09-01,2013-09,Total del país,Maquinarias,inscripciones_iniciales,31
 2013,10,2013-10-01,2013-10,Total del país,Maquinarias,inscripciones_iniciales,746
 2013,11,2013-11-01,2013-11,Total del país,Maquinarias,inscripciones_iniciales,1150
@@ -43640,7 +43838,8 @@
 2026,7,2026-07-01,2026-07,Total del país,Maquinarias,inscripciones_iniciales,1320
 2026,8,2026-08-01,2026-08,Total del país,Maquinarias,inscripciones_iniciales,1122
 2026,9,2026-09-01,2026-09,Total del país,Maquinarias,inscripciones_iniciales,1099
-2026,10,2026-10-01,2026-10,Total del país,Maquinarias,inscripciones_iniciales,1118
+2026,10,2026-10-01,2026-10,Total del país,Maquinarias,inscripciones_iniciales,1129
+2026,11,2026-11-01,2026-11,Total del país,Maquinarias,inscripciones_iniciales,1014
 2013,9,2013-09-01,2013-09,Total del país,Maquinarias,transferencias,3
 2013,10,2013-10-01,2013-10,Total del país,Maquinarias,transferencias,355
 2013,11,2013-11-01,2013-11,Total del país,Maquinarias,transferencias,460
@@ -43798,4 +43997,5 @@
 2026,7,2026-07-01,2026-07,Total del país,Maquinarias,transferencias,1034
 2026,8,2026-08-01,2026-08,Total del país,Maquinarias,transferencias,975
 2026,9,2026-09-01,2026-09,Total del país,Maquinarias,transferencias,1090
-2026,10,2026-10-01,2026-10,Total del país,Maquinarias,transferencias,1192
+2026,10,2026-10-01,2026-10,Total del país,Maquinarias,transferencias,1200
+2026,11,2026-11-01,2026-11,Total del país,Maquinarias,transferencias,1032
