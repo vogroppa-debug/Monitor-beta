@@ -16,7 +16,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 
 ## Fuentes externas materializadas
 - `ipc_noa_mensual.csv` — IPC Nivel General región NOA (INDEC), vía `https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNOANOA_DICI_M_10&format=csv`. Refrescar volviendo a descargar ese CSV.
-- **Base de los pesos constantes: julio de 2026** (último mes publicado de ese CSV). No es un año fijo: se recalcula en cada build, es la misma para todos los tableros y se mueve sola cuando se actualiza el IPC. Las variaciones porcentuales no dependen de la base; los niveles en pesos, sí. El índice de salario real (base dic-2023 = 100) y la inversión en I+D (pesos de 2017, ya deflactada por la fuente) NO usan esta base.
+- **Base de los pesos constantes: octubre de 2026** (último mes publicado de ese CSV). No es un año fijo: se recalcula en cada build, es la misma para todos los tableros y se mueve sola cuando se actualiza el IPC. Las variaciones porcentuales no dependen de la base; los niveles en pesos, sí. El índice de salario real (base dic-2023 = 100) y la inversión en I+D (pesos de 2017, ya deflactada por la fuente) NO usan esta base.
 
 ## Incidencias detectadas
 ### produccion-energia
@@ -37,23 +37,22 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - agricultura: 'Salta' es el total provincial (suma de departamentos); el rendimiento provincial se calcula como producción/superficie cosechada, no como promedio simple.
 ### gobierno
 - gobierno: ejecución del gasto provincial (consolidado Adm. Central + Organismos Descentralizados), acumulada a diciembre; fuente presupuesto.salta.gob.ar.
-- gobierno: 'objeto' usa los compromisos ejecutados; el gasto es un flujo ANUAL, así que se deflacta por el IPC NOA promedio del año y se expresa en pesos de julio de 2026 (la base es el último mes publicado del IPC y se mueve con él).
+- gobierno: 'objeto' usa los compromisos ejecutados; el gasto es un flujo ANUAL, así que se deflacta por el IPC NOA promedio del año y se expresa en pesos de octubre de 2026 (la base es el último mes publicado del IPC y se mueve con él).
 - gobierno: gasto en personal e inversión real directa sobre gasto primario, y recursos tributarios de origen provincial sobre ingresos totales, del Esquema AIF de la DNAP (APNF, 2015–2025; 2024–2025 provisorios). NOA = suma de las seis provincias.
 - gasto_corr: 4 valor(es) a >1000× de la mediana (mediana=5.62828e+10); revisar posible artefacto de parseo.
-- gasto_real: 4 valor(es) a >1000× de la mediana (mediana=2.96965e+11); revisar posible artefacto de parseo.
+- gasto_real: 4 valor(es) a >1000× de la mediana (mediana=3.13055e+11); revisar posible artefacto de parseo.
 ### resultado-fiscal
 - resultado-fiscal: Esquema Ahorro-Inversión-Financiamiento (ejecución consolidada Adm. Central + Organismos Descentralizados, devengado), fuente presupuesto.salta.gob.ar. Resultado financiero = ingresos totales − gastos totales (VIII = XI en Salta).
-- resultado-fiscal: el resultado primario es un cálculo propio (resultado financiero + intereses de la deuda), la fuente no publica una línea primaria. Los reales se deflactan por el IPC NOA del mes y quedan en pesos de julio de 2026; la base es el último mes publicado del IPC y se mueve con él.
+- resultado-fiscal: el resultado primario es un cálculo propio (resultado financiero + intereses de la deuda), la fuente no publica una línea primaria. Los reales se deflactan por el IPC NOA del mes y quedan en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él.
 - resultado-fiscal: en la vista ACUMULADA el total enero-mes se deflacta por el índice del mes de cierre, no mes a mes. Sirve para comparar el mismo mes entre años, que es para lo que está el acumulado, pero no para comparar meses dentro de un año.
 - resultado-fiscal: `pct_gprim` expresa el resultado financiero y el primario como % del GASTO PRIMARIO (gastos totales − intereses de la deuda). Es la medida de esfuerzo fiscal que no depende de la inflación ni del tamaño nominal del presupuesto. Al ser un cociente entre dos flujos del mismo período da idéntico en pesos corrientes y constantes, así que no se duplica por moneda. En el acumulado los meses NO son comparables entre sí (enero arranca alto y el ratio baja al avanzar el año): la comparación válida es contra el mismo mes del año anterior.
 - resultado-fiscal: el informe de diciembre es el cierre anual y reexpresa el resultado del año (el flujo mensual de diciembre incorpora ajustes de cierre); 2024-12 no fue publicado.
-- monto_real: 2 valor(es) a >1000× de la mediana (mediana=3.14085e+11); revisar posible artefacto de parseo.
-- monto_corr tiene 12 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
+- monto_real: 2 valor(es) a >1000× de la mediana (mediana=3.31103e+11); revisar posible artefacto de parseo.
 ### recaudacion
 - recaudacion: Impuesto a las Actividades Económicas (Ingresos Brutos), régimen CONVENIO MULTILATERAL únicamente (no incluye contribuyentes locales/directos); por sector de actividad (CIIU). Fuente: DGR / Ministerio de Economía de Salta.
-- recaudacion: mensual desde 2021, sumada por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de julio de 2026 (la base es el último mes publicado del IPC y se mueve con él). No se emite el último período incompleto.
-- recaud_corr: 65 valor(es) a >1000× de la mediana (mediana=2.6428e+08); revisar posible artefacto de parseo.
-- recaud_real: 60 valor(es) a >1000× de la mediana (mediana=1.1339e+09); revisar posible artefacto de parseo.
+- recaudacion: mensual desde 2021, sumada por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de octubre de 2026 (la base es el último mes publicado del IPC y se mueve con él). No se emite el último período incompleto.
+- recaud_corr: 69 valor(es) a >1000× de la mediana (mediana=2.86524e+08); revisar posible artefacto de parseo.
+- recaud_real: 65 valor(es) a >1000× de la mediana (mediana=1.18727e+09); revisar posible artefacto de parseo.
 ### ganaderia
 - ganaderia: existencias bovinas al 31/12 de cada año (MAGyP), 2012–2025; 'Salta' es el total provincial (suma de departamentos).
 - stock_bovino: 30 valor(es) a >1000× de la mediana (mediana=1993); revisar posible artefacto de parseo.
@@ -64,18 +63,18 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - recaud_usd: 17 valor(es) a >1000× de la mediana (mediana=2.909); revisar posible artefacto de parseo.
 - prod_tn: 1 valor(es) a >1000× de la mediana (mediana=18016); revisar posible artefacto de parseo.
 ### financiero
-- financiero: préstamos y depósitos al sector privado (BCRA, stock a fin de trimestre, miles de $); 'Salta' es el total provincial. Los reales se deflactan por el IPC NOA del ÚLTIMO MES DEL TRIMESTRE, porque el dato es un stock a esa fecha, y quedan en pesos de julio de 2026; la base es el último mes publicado del IPC y se mueve con él. El dato anual promedia los trimestres ya deflactados.
+- financiero: préstamos y depósitos al sector privado (BCRA, stock a fin de trimestre, miles de $); 'Salta' es el total provincial. Los reales se deflactan por el IPC NOA del ÚLTIMO MES DEL TRIMESTRE, porque el dato es un stock a esa fecha, y quedan en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él. El dato anual promedia los trimestres ya deflactados.
 - financiero: inclusión financiera = cajeros, sucursales y terminales de autoservicio cada 10.000 adultos (promedio anual); cobertura desde 2019. Quedan fuera los agentes (ACSF) porque el BCRA cambió su conteo en 2025-11 y la serie con agentes no es comparable. 'Salta' se calcula sobre los adultos implícitos de los departamentos (puntos / tasa), porque el BCRA no publica la tasa provincial.
-- monto_corr tiene 136 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
+- monto_corr tiene 108 período(s) sin su par monto_real (el IPC no llega a ese período); en modo Constantes no se dibujan.
 ### conectividad
 - conectividad: ENACOM, accesos a internet fijo por provincia (trimestral desde 2015). La penetración por hogares se recalculó con proyecciones del Censo 2022, lo que baja los valores desde 2022; el salto de accesos de Salta entre 2025-T4 y 2026-T1 responde a cambios en la fuente.
 - conectividad: la apertura por departamento parte de la tabla de ENACOM por localidad, que solo publica el último trimestre (serie desde 2026-T2, se acumula en cada actualización); la tasa usa hogares del Censo 2022 (no comparable estrictamente con la provincial de ENACOM).
 ### construccion
 - construccion: permisos de edificación privada informados a INDEC por 5 municipios de Salta (mensual); los flujos se SUMAN por trimestre/año. La superficie es intención de construir, no obra ejecutada; 'Salta' suma los municipios.
 ### recursos-municipios
-- recursos-municipios: transferencias a municipios de Salta (Contaduría Gral.), mensual desde 2021, sumadas por trimestre/año. Cada MES se deflacta con el IPC NOA de ese mes antes de sumar, y el resultado queda en pesos de julio de 2026; la base es el último mes publicado del IPC y se mueve con él. Grupos: Coparticipación, Regalías, Canon, Fondo compensador, Otros.
+- recursos-municipios: transferencias a municipios de Salta (Contaduría Gral.), mensual desde 2021, sumadas por trimestre/año. Cada MES se deflacta con el IPC NOA de ese mes antes de sumar, y el resultado queda en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él. Grupos: Coparticipación, Regalías, Canon, Fondo compensador, Otros.
 - monto_corr: 278 valor(es) a >1000× de la mediana (mediana=1.94172e+07); revisar posible artefacto de parseo.
-- monto_real: 270 valor(es) a >1000× de la mediana (mediana=1.15985e+08); revisar posible artefacto de parseo.
+- monto_real: 270 valor(es) a >1000× de la mediana (mediana=1.2227e+08); revisar posible artefacto de parseo.
 ### energia-renovable
 - energia-renovable: generación eléctrica de Salta (CAMMESA), MWh convertidos a GWh; los flujos se suman por trimestre/año. 'Renovable' = régimen Ley 27.191; la potencia instalada es una foto al último mes disponible.
 ### bosques
@@ -181,11 +180,10 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pax_serie: 32 valor(es) a >1000× de la mediana (mediana=49680); revisar posible artefacto de parseo.
 - pax_ruta: 38 valor(es) a >1000× de la mediana (mediana=4267); revisar posible artefacto de parseo.
 ### supermercados
-- supermercados: 1 mes sin IPC NOA publicado; el mes se descarta entero (2026-08).
 - supermercados: Encuesta de Supermercados del INDEC, panel NO probabilístico de empresas con alguna boca de al menos 200 m² de salón de ventas. El propio INDEC advierte que las ventas «no se deben considerar aisladamente como un indicador macroeconómico del consumo». La cantidad de bocas no se publica: es el tamaño del panel, no el universo.
-- supermercados: mensual desde 2017, sumado por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de julio de 2026 (la base es el último mes publicado del IPC y se mueve con él). La participación en el país se recalcula en cada grano como cociente de los agregados, no promediando los meses.
+- supermercados: mensual desde 2017, sumado por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de octubre de 2026 (la base es el último mes publicado del IPC y se mueve con él). La participación en el país se recalcula en cada grano como cociente de los agregados, no promediando los meses.
 - supermercados: el control automático de saltos de magnitud marca valores a >1000× de la mediana en las ventas corrientes. NO es un artefacto de parseo: la fuente es XLSX, con valores numéricos nativos, y la serie convive con 86× de inflación entre 2017 y 2026 y con el total del país al lado de Tierra del Fuego. Verificado contra el CSV: la suma de las jurisdicciones da el total del país.
-- ventas_corr: 5 valor(es) a >1000× de la mediana (mediana=6.80686e+09); revisar posible artefacto de parseo.
+- ventas_corr: 5 valor(es) a >1000× de la mediana (mediana=7.16735e+09); revisar posible artefacto de parseo.
 ### cemento
 - cemento: despachos de la AFCP con DESTINO a cada jurisdicción; no es producción provincial. Bolsa y granel son envases, no usos: en el sector el granel se lee como obra grande y la bolsa como obra chica, pero esa lectura no es una definición de la fuente.
 - cemento: la apertura por provincia está congelada en septiembre de 2025 (la AFCP publica despachos nacionales hasta octubre de 2026, sin detalle provincial). El total es el publicado, no «bolsa + granel»: la fuente redondea cada celda por separado y los dos difieren en hasta una tonelada.
@@ -212,12 +210,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### índice sintético
-- 60 indicadores en el índice provincial.
-- 39 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: sin cambios.
+- 59 indicadores en el índice provincial.
+- 38 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
+- Planilla descargas/indice-sintetico.xlsx: escrita.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
+- Fuera del índice — III.12 Préstamos al sector privado (pesos constantes, jul-2026) (ambos): Marcado en la selección pero no está en el sitio (revisar el nombre en la planilla).
 - Fuera del índice — III.14 Puntos de acceso al sistema financiero (c/ 10 mil adultos) (ambos): Marcado en la selección pero no está en el sitio (revisar el nombre en la planilla).
 ### tabla de indicadores
 - 85 indicadores todavía sin ficha en las notas técnicas (muestran «—» y van al final de su subeje): Personas en hogares con NBI (%), Personas en hogares sin agua de red pública (%), Personas indígenas en hogares con NBI (%), Nacidos vivos, Defunciones, Tasa de mortalidad infantil (c/ mil nacidos vivos), Tasa de natalidad (c/ mil hab.), Tasa de mortalidad general (c/ mil hab.), Tasa de mortalidad materna (c/ 10 mil nacidos vivos), Esperanza de vida al nacer (años). Mujeres, Esperanza de vida al nacer (años). Varones, Consultas médicas por habitante, Ocupación de camas en establecimientos públicos (%), Egresos hospitalarios, Camas disponibles (promedio), Matrícula total (alumnos), Egresados de secundaria (alumnos), Repitencia en primaria (%), Sobreedad en primaria (%), Sobreedad en secundaria (%), Aprender 6.º grado, Matemática: alumnos por debajo del nivel básico (%), Alumnos de 6.º que asistieron al jardín desde sala de 3 (%), Cargos docentes, Tasa de desocupación, 18 años y más (%), Informalidad laboral, ocupados de 18 a 64 años (%), Brecha de participación varones-mujeres, 18 a 64 años (p.p.), Tasa de actividad de mujeres, 18 a 64 años (%), Tasa de actividad de varones, 18 a 64 años (%), Víctimas de homicidio doloso (c/ 100 mil hab.), Robos y tentativas de robo (c/ 100 mil hab.), Lesiones dolosas (c/ 100 mil hab.), Abusos sexuales con acceso carnal (c/ 100 mil hab.), Víctimas fatales en siniestros viales (personas), Tasa de mortalidad vial (c/ 100 mil hab.), Víctimas fatales motociclistas (personas), Rendimiento de maíz (kg/ha), Rendimiento de poroto (kg/ha), Rendimiento de trigo (kg/ha), Producción de boratos (toneladas), Azúcar producido en Salta (toneladas), Alcohol producido en Salta (m³), Caña de azúcar molida en Salta (toneladas), Cemento despachado a Salta (toneladas), Cemento despachado a granel (toneladas), Vehículos patentados (0 km), Motos patentadas (0 km), Parque automotor (automotores), Ventas de supermercados (pesos constantes), Operaciones de compra en supermercados, Empleo registrado en agricultura, ganadería y pesca (puestos), Tasa de desocupación (EPH total urbano), Asalariados sin descuento jubilatorio (sobre ocupados), Tasa de empleo (EPH total urbano), Tasa de actividad (EPH total urbano), Recursos tributarios propios (% de ingresos totales), Gasto en personal (% del gasto primario), Inversión real directa (% del gasto primario), Consumo eléctrico no residencial (MWh), Usuarios no residenciales del servicio eléctrico, Obras públicas finalizadas, Monto contratado de las obras públicas finalizadas (millones de pesos corrientes), Obras públicas finalizadas en establecimientos educativos, Accesos a internet fijo cada 100 hogares, Accesos a internet fijo, Velocidad media de bajada (Mbps), Exportaciones mineras (millones US$), Exportaciones de litio (millones US$), Exportaciones MOA (% del total), Exportaciones MOI (% del total), Transparencia del Ejecutivo provincial (índice 0-100), Municipios con sitio web oficial (de 60), Superficie de bosque nativo (ha), Desmonte anual de bosque (ha), Regeneración de bosque (ha), Bosque sobre la superficie provincial (%), Emisiones de gases de efecto invernadero (toneladas de CO2e), Emisiones de GEI sin el sector de uso de la tierra (toneladas de CO2e), Participación de Salta en las emisiones de GEI del país (%), Participación renovable en la generación (%), Pasajeros arribados, Vuelos arribados, Ocupación de habitaciones (%), Viajeros, Pernoctaciones (noches), Estadía media (noches).
@@ -232,10 +231,10 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - De oferta o proceso — Sociocultural / Educación: Cargos docentes
 - De oferta o proceso — Económico-productivo / Actividad y productividad: Superficie sembrada (ha)
 - De oferta o proceso — Económico-productivo / Actividad y productividad: Pozos en producción
-- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gastos totales (pesos constantes, jul-2026)
-- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto ejecutado total (pesos constantes, jul-2026)
-- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto en personal (pesos constantes, jul-2026)
-- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Recursos a municipios (pesos constantes, jul-2026)
+- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gastos totales (pesos constantes, oct-2026)
+- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto ejecutado total (pesos constantes, oct-2026)
+- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto en personal (pesos constantes, oct-2026)
+- De oferta o proceso — Económico-productivo / Inversión y financiamiento: Recursos a municipios (pesos constantes, oct-2026)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Coparticipación a municipios (pesos constantes)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Puntos de acceso al sistema financiero sin agentes (c/ 10 mil adultos)
 - De oferta o proceso — Económico-productivo / Inversión y financiamiento: Gasto en personal (% del gasto primario)
@@ -254,13 +253,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `turismo`: 738 filas, cobertura 2021–2025.
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.
-- `resultado-fiscal`: 1864 filas, cobertura 2021–2026.
-- `recaudacion`: 3384 filas, cobertura 2021–2026.
+- `resultado-fiscal`: 1876 filas, cobertura 2021–2026.
+- `recaudacion`: 3492 filas, cobertura 2021–2026.
 - `ganaderia`: 3323 filas, cobertura 2012–2025.
 - `mineria`: 3204 filas, cobertura 2007–2025.
-- `financiero`: 1504 filas, cobertura 2019–2026.
+- `financiero`: 1532 filas, cobertura 2019–2026.
 - `conectividad`: 792 filas, cobertura 2015–2026.
-- `construccion`: 1779 filas, cobertura 2021–2026.
+- `construccion`: 1813 filas, cobertura 2021–2026.
 - `recursos-municipios`: 10044 filas, cobertura 2021–2026.
 - `energia-renovable`: 237 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
@@ -281,7 +280,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `emisiones-gei`: 990 filas, cobertura 2010–2022.
 - `mercado-laboral`: 3000 filas, cobertura 2016–2025.
 - `aeropuerto`: 9170 filas, cobertura 2001–2026.
-- `supermercados`: 16848 filas, cobertura 2017–2026.
+- `supermercados`: 17160 filas, cobertura 2017–2026.
 - `cemento`: 2704 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
 - `pdes-salud`: 480 filas, cobertura Trienios 2018-2020 y 2021-2023.
