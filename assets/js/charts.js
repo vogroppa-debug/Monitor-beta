@@ -208,7 +208,11 @@
 
     if (ch.type === "barh") {
       var pairs = res.xs.map(function (x) { return [x, res.acc[x]._ || 0]; });
-      pairs = pairs.filter(function (p) { return p[1] > 0; });
+      // Los rankings descartan los ceros. Con `keepZeros` se conservan los que TIENEN dato en 0
+      // (p. ej. municipios sin ningún instrumento); una categoría sin dato sigue sin barra.
+      pairs = pairs.filter(function (p) {
+        return p[1] > 0 || (ch.keepZeros && res.acc[p[0]] && res.acc[p[0]]._ != null);
+      });
       pairs.sort(function (a, b) { return (ch.sort === "asc") ? a[1] - b[1] : b[1] - a[1]; });
       // Rankings de universo grande (146 paises de destino) se recortan a los primeros N: el alto
       // del grafico crece linealmente con las categorias y sin tope se vuelve impracticable.

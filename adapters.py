@@ -2690,6 +2690,129 @@ def transparencia():
     }
 
 
+# ==========================================================================
+# TEMA — Planificación y capacidades de gestión municipal (D1.6 a D1.11)
+# ==========================================================================
+# Relevamiento propio (matriz de capacidades de gestión municipal). Los CSV los escribe
+# datos-drive/actualizar_gestion_municipal_salta.py; el sufijo es el año del relevamiento
+# (HASTA), así que se toma el más reciente con glob y el adapter no se toca al cambiarlo.
+GM_REGIONES = ["AMVL", "Valle de Lerma", "Valles Centrales", "Valles Calchaquíes", "Puna",
+               "Pre-Puna", "Yungas", "Chaco"]
+GM_INSTRUMENTOS = {                      # métrica del CSV -> instrumento (código PDES)
+    "plan_urbano_aprobado": "Plan urbano aprobado (D1.7)",
+    "codigo_vigente": "Código urbano vigente (D1.8)",
+    "carta_organica_vigente": "Carta Orgánica (D1.9)",
+    "pet_elaborado": "PET elaborado (D1.10)",
+    "pet_verificado": "PET verificado (D1.10)",
+}
+GM_METRICAS = {
+    "municipios": {"label": "Municipios con el instrumento", "unidad": "municipios",
+                   "agg": "sum"},
+    "pct_municipios": {"label": "Municipios con el instrumento (%)", "unidad": "%",
+                       "agg": "mean"},
+    "indice_capacidades": {"label": "Índice de capacidades municipales (0 a 100)",
+                           "unidad": "/100", "agg": "mean"},
+}
+
+
+def _gm_csv(nivel):
+    import glob
+    pat = _drv("Gestion_Municipal_Salta_%s_1985-*.csv" % nivel)
+    rutas = sorted(glob.glob(pat))
+    if not rutas:
+        raise FileNotFoundError(pat)
+    return pd.read_csv(rutas[-1], encoding="utf-8-sig")
+
+
+def gestion_municipal():
+    """Instrumentos de planificación y gestión de los 60 municipios de Salta, 1985-AAAA.
+
+    Series ACUMULADAS de municipios con cada instrumento (D1.7 a D1.10), por provincia y por las
+    8 regiones del PDES, más el índice de capacidades (D1.11, una sola medición) por región y
+    por municipio. El índice se pasa de 0-1 a 0-100 para mostrarlo como entero. El porcentaje
+    de Carta Orgánica se calcula sobre los municipios habilitados a dictarla (> 10.000 hab.):
+    las regiones sin ninguno quedan sin porcentaje, no en cero.
+    """
+    prov = _gm_csv("provincia")
+    reg = _gm_csv("region")
+    mun = _gm_csv("municipio")
+    rows = []
+
+    def emitir(anio, nivel, region, dep, muni, instr, met, val):
+        rows.append([int(anio), nivel, region, dep, muni, instr, met, round(float(val), 2)])
+
+    def series(df, nivel, region_de):
+        for r in df.itertuples(index=False):
+            instr = GM_INSTRUMENTOS.get(r.metrica)
+            region = region_de(r)
+            if instr:
+                emitir(r.anio, nivel, region, "—", "—", instr, "municipios", r.valor)
+                base = r.n_habilitados_carta if r.metrica == "carta_organica_vigente" \
+                    else r.n_municipios
+                if base:
+                    emitir(r.anio, nivel, region, "—", "—", instr, "pct_municipios",
+                           100.0 * r.valor / base)
+            elif r.metrica == "indice_capacidades":
+                emitir(r.anio, nivel, region, "—", "—", "—", "indice_capacidades",
+                       100.0 * r.valor)
+
+    series(prov, "Provincia", lambda r: "—")
+    falta = set(reg["region_pdes"]) - set(GM_REGIONES)
+    if falta:
+        raise ValueError("Regiones desconocidas en gestión municipal: %s" % sorted(falta))
+    series(reg, "Región", lambda r: r.region_pdes)
+
+    # Por municipio sólo el índice: las 12.660 filas 0/1 no las dibuja ningún gráfico.
+    for r in mun[mun["metrica"] == "indice_capacidades"].itertuples(index=False):
+        emitir(r.anio, "Municipio", r.region_pdes, norm_dept(r.departamento),
+               _tra_muni(r.municipio), "—", "indice_capacidades", 100.0 * r.valor)
+
+    hasta = int(prov["anio"].max())
+    pot = prov[prov["metrica"] == "pot_provincial_vigente"]
+    pot_txt = ("nunca tuvo uno vigente" if pot["valor"].max() == 0 else
+               "lo tiene desde %d" % int(pot[pot["valor"] > 0]["anio"].min()))
+    fields = ["anio", "nivel", "region", "departamento", "municipio", "instrumento",
+              "metrica", "valor"]
+    munis = sorted({r[4] for r in rows if r[4] != "—"})
+    deptos = sorted({r[3] for r in rows if r[3] not in ("—", None)})
+    notas = [
+        "gestión municipal: relevamiento propio sobre los 60 municipios del Censo 2022 "
+        "(matriz de capacidades de gestión municipal). Metodología en "
+        "`datos/metodologia/Metodologia_Gestion_Municipal_Salta.md`.",
+        "gestión municipal: las series son ACUMULADAS y cuentan municipios, no instrumentos: un "
+        "municipio entra el año de su primer instrumento y se supone que lo conserva (no se "
+        "relevaron derogaciones). Cero significa «sin instrumento registrado», no ausencia "
+        "comprobada.",
+        "gestión municipal: D1.6, Plan de Ordenamiento Territorial provincial: la provincia "
+        + pot_txt + " entre 1985 y %d." % hasta,
+        "gestión municipal: D1.9 tiene un techo legal: sólo pueden dictar Carta Orgánica los "
+        "municipios de más de 10.000 habitantes (29 de 60). Su porcentaje se calcula sobre "
+        "ellos; Puna y Pre-Puna no tienen ninguno. La Carta de Rivadavia Banda Norte, "
+        "sancionada en 2026 y sin publicar, no se cuenta.",
+        "gestión municipal: de los 22 PET elaborados, 13 figuran sólo por título en la "
+        "biblioteca de la DNPET y no se cotejaron con el documento. «PET verificado» es un "
+        "subconjunto de «PET elaborado»: no se suman.",
+        "gestión municipal: el índice de capacidades (D1.11) tiene una sola medición (%d). "
+        "Compara lo que cada municipio tiene con lo que le corresponde por tamaño y rol; se "
+        "publica de 0 a 100 (el relevamiento lo expresa de 0 a 1). Región y provincia son "
+        "promedios simples de sus municipios." % hasta,
+    ]
+    return {
+        "fields": fields,
+        "rows": rows,
+        "dims": {
+            "anio": sorted({r[0] for r in rows}),
+            "nivel": ["Provincia", "Región", "Municipio"],
+            "region": [g for g in GM_REGIONES if g in {r[2] for r in rows}],
+            "departamento": deptos,
+            "municipio": munis,
+            "instrumento": list(GM_INSTRUMENTOS.values()),
+        },
+        "metricas": GM_METRICAS,
+        "notas": notas,
+    }
+
+
 # Etiqueta del agregado nacional en los datasets que abren por jurisdicción (INDEC, AFCP).
 TOTAL_PAIS = "Total del país"
 
@@ -4370,4 +4493,5 @@ ADAPTERS = {
     "pdes-trabajo": pdes_trabajo,
     "pdes-delitos": pdes_delitos,
     "transparencia": transparencia,
+    "gestion-municipal": gestion_municipal,
 }

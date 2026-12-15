@@ -264,6 +264,8 @@ FUENTE_CORTA = {
     "RICyT / MINCyT — Indicadores de ciencia y tecnología": "RICyT / MINCyT",
     "Relevamiento propio del CESS sobre canales oficiales (municipios y Ejecutivo provincial)":
         "Elab. propia",
+    "Relevamiento propio del CESS (matriz de capacidades de gestión municipal), sobre normas, "
+    "Boletín Oficial y documentos de cada instrumento": "Elab. propia",
     "MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)":
         "MapBiomas",
     "Encuesta de Ocupación Hotelera (EOH) — INDEC": "INDEC, EOH",
@@ -305,7 +307,7 @@ SEMAFORO_TOP = 5                                    # largo de «Mejores desempe
 SUBEJE_ORDEN = {
     # sociocultural
     "Condiciones de vida": 1, "Salud": 2, "Educación": 3, "Trabajo": 4, "Seguridad": 5,
-    # territorio, ambiente y turismo (Territorio todavía sin temas)
+    # territorio, ambiente y turismo
     "Territorio": 1, "Ambiente": 2, "Turismo": 3,
 }
 # Romano de cada subeje sociocultural en las Notas técnicas integradas de indicadores sociales
@@ -1898,6 +1900,156 @@ TEMAS = [
              "fixed": {"nivel": "Municipio"},
              "controls": [],
              "sort": "desc", "unidad": "/100"},
+        ],
+    },
+    # ======================================================================
+    # Gestión municipal: series D1.6 a D1.11 del relevamiento propio (matriz de capacidades de
+    # gestión municipal). Datos: adapters.gestion_municipal(). Las series son acumuladas.
+    {
+        "id": "gestion-municipal",
+        "subeje": "Territorio",
+        "area": "institucional",
+        "eje_pdes": "territorio-ambiente-turismo",
+        "title": "Planificación y capacidades de gestión municipal",
+        "resumen": (
+            "Qué instrumentos de planificación y gestión tienen los 60 municipios de Salta y desde "
+            "cuándo: plan urbano, código urbano, Carta Orgánica y Plan Estratégico Territorial "
+            "(PET), de 1985 a 2026, por región del PDES. Suma un índice de capacidades que compara "
+            "lo que cada municipio tiene con lo que le corresponde por su tamaño. La provincia "
+            "nunca sancionó un Plan de Ordenamiento Territorial (D1.6)."
+        ),
+        "resumen_corto": ("Planes, códigos, Cartas Orgánicas y PET de los 60 municipios, "
+                          "1985-2026, e índice de capacidades."),
+        "advertencia": (
+            "Las series cuentan municipios, no instrumentos, y son acumuladas: un municipio entra "
+            "el año de su primer instrumento. Cero significa «sin instrumento registrado», no "
+            "ausencia comprobada. 13 de los 22 PET no se cotejaron con el documento."
+        ),
+        "fuente": ("Relevamiento propio del CESS (matriz de capacidades de gestión municipal), "
+                   "sobre normas, Boletín Oficial y documentos de cada instrumento"),
+        "fuente_url": "https://boletinoficialsalta.gob.ar/Cartas_Organicas.php",
+        "cobertura": "1985–2026 (índice: 2026)",
+        "keywords": [
+            "gestión municipal", "municipios", "gobiernos locales", "planificación territorial",
+            "ordenamiento territorial", "POT", "plan urbano", "PIDUA", "PDUA", "código urbano",
+            "código de edificación", "Carta Orgánica", "autonomía municipal", "PET",
+            "plan estratégico territorial", "capacidades estatales", "regiones",
+        ],
+        "tags": [],
+        "kpis": [
+            {"label": "Municipios con plan urbano aprobado",
+             "tabla_label": "D1.7 Municipios con plan urbano aprobado (de 60)",
+             "tabla_nota": ("PIDUA, PDUA, PEDUA o PUA aprobado por ordenanza: Salta (2003) y La "
+                            "Caldera (2015). Otros seis municipios tienen un plan elaborado sin "
+                            "aprobación; si se confirman los de Cerrillos y La Merced, pasa a 4."),
+             "metrica": "municipios",
+             "fixed": {"nivel": "Provincia", "instrumento": "Plan urbano aprobado (D1.7)"},
+             "year": "latest", "unidad": "municipios", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Anual",
+             "geo": "Municipio", "geo_nota": "60 municipios y 8 regiones del PDES",
+             "grafico": "gm-evolucion"},
+            {"label": "Municipios con código urbano vigente",
+             "tabla_label": "D1.8 Municipios con código urbano, de ordenamiento o de edificación (de 60)",
+             "tabla_nota": ("Salta, La Caldera, San Lorenzo, Coronel Moldes y General Güemes. El de "
+                            "General Güemes figura vigente en una fuente secundaria, sin ordenanza "
+                            "localizada."),
+             "metrica": "municipios",
+             "fixed": {"nivel": "Provincia", "instrumento": "Código urbano vigente (D1.8)"},
+             "year": "latest", "unidad": "municipios", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Anual",
+             "geo": "Municipio", "geo_nota": "60 municipios y 8 regiones del PDES",
+             "grafico": "gm-evolucion"},
+            {"label": "Municipios con Carta Orgánica",
+             "tabla_label": "D1.9 Municipios con Carta Orgánica vigente (de 29 habilitados)",
+             "tabla_nota": ("Sólo pueden dictarla los 29 municipios de más de 10.000 habitantes. "
+                            "Coincide con la lista oficial del Boletín Oficial al 15/12/2026. La de "
+                            "Rivadavia Banda Norte, sancionada y sin publicar, no se cuenta."),
+             "metrica": "municipios",
+             "fixed": {"nivel": "Provincia", "instrumento": "Carta Orgánica (D1.9)"},
+             "year": "latest", "unidad": "municipios", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Anual",
+             "geo": "Municipio", "geo_nota": "60 municipios y 8 regiones del PDES",
+             "grafico": "gm-region"},
+            {"label": "Municipios con Plan Estratégico Territorial",
+             "tabla_label": "D1.10 Municipios con Plan Estratégico Territorial elaborado (de 60)",
+             "tabla_nota": ("Todos de 2018, ninguno con ordenanza de aprobación registrada. 9 se "
+                            "cotejaron con el documento; los otros 13 figuran sólo por título en "
+                            "la biblioteca de la DNPET."),
+             "metrica": "municipios",
+             "fixed": {"nivel": "Provincia", "instrumento": "PET elaborado (D1.10)"},
+             "year": "latest", "unidad": "municipios", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Anual",
+             "geo": "Municipio", "geo_nota": "60 municipios y 8 regiones del PDES",
+             "grafico": "gm-evolucion"},
+            {"label": "Índice de capacidades municipales",
+             "tabla_label": "D1.11 Índice de capacidades municipales (0-100, promedio de los 60)",
+             "tabla_nota": ("Una sola medición. Compara lo que cada municipio tiene con lo que le "
+                            "corresponde por tamaño y rol; el relevamiento lo expresa de 0 a 1 "
+                            "(0,24). 27 municipios están en 0."),
+             "metrica": "indice_capacidades",
+             "fixed": {"nivel": "Provincia"},
+             "year": "latest", "unidad": "/100", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Toma única",
+             "geo": "Municipio", "geo_nota": "60 municipios y 8 regiones del PDES",
+             "grafico": "gm-indice-municipio"},
+        ],
+        "charts": [
+            {"id": "gm-evolucion", "type": "line",
+             "title": "Municipios con cada instrumento, 1985-2026",
+             "descr": ("Cantidad acumulada: cada municipio cuenta desde el año de su primer "
+                       "instrumento. Las Cartas Orgánicas son el único instrumento extendido "
+                       "(26 de los 29 municipios que pueden dictarla). «PET verificado» es parte "
+                       "de «PET elaborado»: no se suman. En porcentaje, la Carta se mide sobre "
+                       "los 29 habilitados y el resto sobre los 60."),
+             "x": "anio", "seriesBy": "instrumento", "metrica": "municipios",
+             "fixed": {"nivel": "Provincia"},
+             "controls": [
+                 {"kind": "mode", "label": "Medida", "default": "n", "options": [
+                     {"value": "n", "label": "Municipios", "metric": "municipios"},
+                     {"value": "pct", "label": "% de municipios", "metric": "pct_municipios",
+                      "unidad": "%"}]},
+             ],
+             "unidad": "municipios"},
+            {"id": "gm-region", "type": "barh",
+             "title": "Instrumentos por región del PDES",
+             "descr": ("Municipios de cada región con el instrumento elegido, en el año elegido. "
+                       "Las regiones tienen entre 2 y 14 municipios: el porcentaje las hace "
+                       "comparables. Puna y Pre-Puna no tienen municipios que puedan dictar "
+                       "Carta Orgánica, así que en ese caso no tienen porcentaje."),
+             "x": "region", "seriesBy": None, "metrica": "municipios",
+             "fixed": {"nivel": "Región"},
+             "controls": [
+                 {"dim": "instrumento", "label": "Instrumento", "kind": "select",
+                  "default": "Carta Orgánica (D1.9)"},
+                 {"dim": "anio", "label": "Año", "kind": "year"},
+                 {"kind": "mode", "label": "Medida", "default": "n", "options": [
+                     {"value": "n", "label": "Municipios", "metric": "municipios"},
+                     {"value": "pct", "label": "% de la región", "metric": "pct_municipios",
+                      "unidad": "%"}]},
+             ],
+             "sort": "desc", "keepZeros": True, "unidad": "municipios"},
+            {"id": "gm-indice-region", "type": "barh",
+             "title": "Índice de capacidades municipales por región, 2026",
+             "descr": ("Promedio simple del índice de los municipios de cada región, de 0 a 100. "
+                       "El Área Metropolitana del Valle de Lerma (AMVL) concentra los "
+                       "instrumentos aprobados; en Puna y Pre-Puna ningún municipio tiene los que "
+                       "le corresponden."),
+             "x": "region", "seriesBy": None, "metrica": "indice_capacidades",
+             "fixed": {"nivel": "Región"},
+             "controls": [],
+             "sort": "desc", "keepZeros": True, "unidad": "/100"},
+            {"id": "gm-indice-municipio", "type": "barh",
+             "title": "Índice de capacidades por municipio, 2026",
+             "descr": ("Grado en que cada municipio tiene los instrumentos que le corresponden "
+                       "por tamaño y rol: Carta Orgánica (sólo si supera los 10.000 habitantes), "
+                       "código, planes e instrumentos supramunicipales. 27 de los 60 municipios "
+                       "están en 0."),
+             "x": "municipio", "seriesBy": None, "metrica": "indice_capacidades",
+             "fixed": {"nivel": "Municipio"},
+             "controls": [
+                 {"dim": "region", "label": "Región", "kind": "select", "all": True},
+             ],
+             "sort": "desc", "keepZeros": True, "unidad": "/100"},
         ],
     },
     # ======================================================================
