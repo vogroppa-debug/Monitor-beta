@@ -28,6 +28,7 @@ import indice_sintetico
 import indice_excel
 import adapters
 import programas_pdes
+import priorizados
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_OUT = os.path.join(HERE, "data")
@@ -452,6 +453,14 @@ def main():
         ["%d indicadores con programa a confirmar (origen «propuesta» en programas_pdes.py)." % n_prop]
         + (["%d indicadores sin programa: %s." % (len(sin_prog), "; ".join(sin_prog))]
            if sin_prog else []))
+    # Indicadores priorizados por el CESS (priorizados.py): marca las filas de la tabla que
+    # cubren cada uno de los 61 de la grilla y arma el listado de los que faltan.
+    prior = priorizados.marcar(priorizados.cargar(adapters._src(priorizados.ARCHIVO)), tabla_ind)
+    todas_notas["indicadores priorizados"] = [
+        "%d priorizados: %d en el sitio (%d aproximados, con nota) en %d filas de la tabla; "
+        "%d faltan: %s." % (prior["n"], prior["en_sitio"], prior["aproximados"], prior["n_filas"],
+                             prior["faltan"], "; ".join(i["indicador"] for a in prior["faltan_por_area"]
+                                                         for i in a["indicadores"]))]
     sem = (indicadores.semaforo(tabla_ind, catalog.SEMAFORO_UMBRALES, catalog.SEMAFORO_TOP)
            if catalog.MOSTRAR_SEMAFORO else None)
     # Índice sintético «¿Cómo va el plan?». Sin la planilla de selección la sección no se muestra: no es
@@ -519,7 +528,7 @@ def main():
                                  mostrar_linea_base=catalog.MOSTRAR_LINEA_BASE,
                                  base_anio=catalog.BASE_ANIO,
                                  meta_2030_titulo=catalog.META_2030_TITULO,
-                                 semaforo=sem, indice=indice))
+                                 semaforo=sem, indice=indice, priorizados=prior))
 
     # tema/<id>.html
     tpl_tema = env.get_template("tema.html")

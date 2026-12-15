@@ -1,0 +1,65 @@
+﻿anio,nivel,region,departamento,pct_hogares_cloaca
+2010,Provincia,,Salta,62.09
+2022,Provincia,,Salta,69.25
+2010,Departamento,Chaco,Anta,33.09
+2010,Departamento,Valles Calchaquíes,Cachi,25.9
+2010,Departamento,Valles Calchaquíes,Cafayate,78.37
+2010,Departamento,AMVL,Capital,83.86
+2010,Departamento,AMVL,Cerrillos,40.88
+2010,Departamento,Valles de Lerma,Chicoana,24.19
+2010,Departamento,Valles Centrales,General Güemes,44.78
+2010,Departamento,Chaco,General José de San Martín,44.33
+2010,Departamento,Valles de Lerma,Guachipas,44.92
+2010,Departamento,Pre-Puna,Iruya,13.63
+2010,Departamento,AMVL,La Caldera,0.0
+2010,Departamento,Valles Centrales,La Candelaria,4.02
+2010,Departamento,Valles Calchaquíes,La Poma,0.0
+2010,Departamento,Valles de Lerma,La Viña,17.55
+2010,Departamento,Puna,Los Andes,37.44
+2010,Departamento,Valles Centrales,Metán,65.37
+2010,Departamento,Valles Calchaquíes,Molinos,19.73
+2010,Departamento,Yungas,Orán,60.84
+2010,Departamento,Chaco,Rivadavia,0.0
+2010,Departamento,Valles Centrales,Rosario de la Frontera,63.44
+2010,Departamento,AMVL,Rosario de Lerma,32.97
+2010,Departamento,Valles Calchaquíes,San Carlos,47.15
+2010,Departamento,Pre-Puna,Santa Victoria,16.7
+2022,Departamento,Chaco,Anta,38.68
+2022,Departamento,Valles Calchaquíes,Cachi,34.34
+2022,Departamento,Valles Calchaquíes,Cafayate,85.3
+2022,Departamento,AMVL,Capital,88.38
+2022,Departamento,AMVL,Cerrillos,46.55
+2022,Departamento,Valles de Lerma,Chicoana,46.5
+2022,Departamento,Valles Centrales,General Güemes,61.89
+2022,Departamento,Chaco,General José de San Martín,56.9
+2022,Departamento,Valles de Lerma,Guachipas,54.92
+2022,Departamento,Pre-Puna,Iruya,25.28
+2022,Departamento,AMVL,La Caldera,3.82
+2022,Departamento,Valles Centrales,La Candelaria,9.45
+2022,Departamento,Valles Calchaquíes,La Poma,14.75
+2022,Departamento,Valles de Lerma,La Viña,35.73
+2022,Departamento,Puna,Los Andes,63.97
+2022,Departamento,Valles Centrales,Metán,74.68
+2022,Departamento,Valles Calchaquíes,Molinos,28.51
+2022,Departamento,Yungas,Orán,72.36
+2022,Departamento,Chaco,Rivadavia,5.76
+2022,Departamento,Valles Centrales,Rosario de la Frontera,73.0
+2022,Departamento,AMVL,Rosario de Lerma,35.87
+2022,Departamento,Valles Calchaquíes,San Carlos,51.89
+2022,Departamento,Pre-Puna,Santa Victoria,30.94
+2010,Región,Puna,,37.44
+2010,Región,Pre-Puna,,15.56
+2010,Región,Valles Calchaquíes,,49.46
+2010,Región,AMVL,,77.5
+2010,Región,Valles de Lerma,,25.01
+2010,Región,Valles Centrales,,54.28
+2010,Región,Chaco,,36.31
+2010,Región,Yungas,,60.84
+2022,Región,Puna,,63.97
+2022,Región,Pre-Puna,,28.76
+2022,Región,Valles Calchaquíes,,57.51
+2022,Región,AMVL,,80.63
+2022,Región,Valles de Lerma,,44.67
+2022,Región,Valles Centrales,,66.12
+2022,Región,Chaco,,45.54
+2022,Región,Yungas,,72.36

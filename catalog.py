@@ -268,6 +268,9 @@ FUENTE_CORTA = {
         "Elab. propia",
     "Relevamiento propio del CESS (matriz de capacidades de gestión municipal), sobre normas, "
     "Boletín Oficial y documentos de cada instrumento": "Elab. propia",
+    "INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el "
+    "equipo de Territorio, Ambiente y Turismo": "INDEC y DGE",
+    "CESS — Producto Bruto Geográfico de la Provincia de Salta (2004-2023)": "CESS, PBG",
     "MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)":
         "MapBiomas",
     "Encuesta de Ocupación Hotelera (EOH) — INDEC": "INDEC, EOH",
@@ -1139,6 +1142,104 @@ TEMAS = [
              "fixed": {"categoria": "Total"},
              "controls": [{"dim": "anio", "label": "Año", "kind": "year"}],
              "sort": "desc", "unidad": "cabezas"},
+        ],
+    },
+    # ======================================================================
+    # Producto Bruto Geográfico: VAB por rama a precios de 2004 (documento PBG del CESS).
+    # Datos: adapters.pbg(). Las participaciones son las calculadas sobre el VAB por rama.
+    {
+        "id": "pbg",
+        "area": "economico",
+        "eje_pdes": "economico-productivo",
+        "title": "Producto Bruto Geográfico (estructura productiva)",
+        "resumen": (
+            "Valor Agregado Bruto de Salta por rama de actividad, a precios constantes de 2004, "
+            "y el peso de cada rama y de los sectores primario, secundario y terciario, de 2004 "
+            "a 2023, según el Producto Bruto Geográfico del CESS. En 2023 minas y canteras "
+            "aportó el 8,0 % del VAB y la industria y el comercio juntos, el 26,4 %."
+        ),
+        "resumen_corto": "VAB por rama a precios de 2004 y participación de cada rama, 2004-2023.",
+        "advertencia": (
+            "Las participaciones se miden sobre el VAB a precios de 2004 (volumen), como en el "
+            "documento: con precios corrientes los pesos serían otros. No hay apertura por "
+            "departamento. El total es la suma de las ramas; el documento publica en algunos "
+            "años totales y participaciones que no cierran con ella."
+        ),
+        "fuente": "CESS — Producto Bruto Geográfico de la Provincia de Salta (2004-2023)",
+        "fuente_url": "",
+        "cobertura": "2004–2023",
+        "keywords": [
+            "PBG", "PBI", "producto bruto geográfico", "producto bruto", "valor agregado",
+            "VAB", "estructura productiva", "ramas de actividad", "sectores", "minería",
+            "minas y canteras", "industria", "industria manufacturera", "comercio",
+            "agricultura", "servicios", "precios constantes", "crecimiento",
+        ],
+        "tags": ["actividad-productividad"],
+        "kpis": [
+            {"label": "VAB de minas y canteras",
+             "tabla_label": "VAB de minas y canteras",
+             "tabla_nota": ("Valor agregado de la rama a precios constantes de 2004, que permiten "
+                            "comparar años: mide volumen, no valor corriente."),
+             "metrica": "vab_const", "ciiu": "B",
+             "fixed": {"actividad": "Explotación de minas y canteras"},
+             "year": "latest", "unidad": "millones de $ de 2004", "format": "int",
+             "sentido": "mayor_mejor", "frecuencia": "Anual", "geo": "Provincia",
+             "grafico": "pbg-evolucion"},
+            {"label": "Participación de minas y canteras en el VAB",
+             "tabla_label": "Participación de minas y canteras en el VAB",
+             "metrica": "part_pct", "ciiu": "B",
+             "fixed": {"actividad": "Explotación de minas y canteras"},
+             "year": "latest", "unidad": "% del VAB", "format": "dec1",
+             "display": "nivel", "frecuencia": "Anual", "geo": "Provincia",
+             "grafico": "pbg-ramas"},
+            {"label": "Participación de industria y comercio en el VAB",
+             "tabla_label": "Participación de industria y comercio en el VAB",
+             "tabla_nota": "Industria manufacturera (13,3 % en 2023) más comercio (13,1 %).",
+             "metrica": "part_pct",
+             "fixed": {"actividad": "Industria manufacturera y comercio"},
+             "year": "latest", "unidad": "% del VAB", "format": "dec1",
+             "display": "nivel", "frecuencia": "Anual", "geo": "Provincia",
+             "grafico": "pbg-evolucion"},
+        ],
+        "charts": [
+            {"id": "pbg-ramas", "type": "barh",
+             "title": "Participación de cada rama en el VAB",
+             "descr": ("Peso de cada rama de actividad en el Valor Agregado Bruto de Salta en el "
+                       "año elegido, a precios de 2004."),
+             "x": "actividad", "seriesBy": None, "metrica": "part_pct",
+             "fixed": {"nivel": "Rama"},
+             "controls": [{"dim": "anio", "label": "Año", "kind": "year"}],
+             "sort": "desc", "unidad": "% del VAB"},
+            {"id": "pbg-evolucion", "type": "line",
+             "title": "Evolución de una rama, 2004-2023",
+             "descr": ("VAB a precios de 2004 o participación en el VAB total de la rama, el "
+                       "agregado de industria y comercio o el sector elegido. Minas y canteras "
+                       "cayó de 13,5 % del VAB en 2004 a 4,3 % en 2017 y se recuperó a 8,0 % en "
+                       "2023."),
+             "x": "anio", "seriesBy": None, "metrica": "vab_const", "fixed": {},
+             "controls": [
+                 {"dim": "actividad", "label": "Actividad", "kind": "select",
+                  "default": "Explotación de minas y canteras"},
+                 {"kind": "mode", "label": "Medida", "default": "vab", "options": [
+                     {"value": "vab", "label": "VAB (millones de $ de 2004)",
+                      "metric": "vab_const"},
+                     {"value": "part", "label": "% del VAB", "metric": "part_pct",
+                      "unidad": "% del VAB"}]},
+             ],
+             "unidad": "millones de $ de 2004"},
+            {"id": "pbg-sectores", "type": "stacked-area",
+             "title": "VAB por sector, 2004-2023",
+             "descr": ("Primario: agro y minas. Secundario: industria, electricidad, gas y agua, y "
+                       "construcción. Terciario: comercio y servicios."),
+             "x": "anio", "seriesBy": "actividad", "metrica": "part_pct",
+             "fixed": {"nivel": "Sector"}, "stack": True,
+             "controls": [
+                 {"kind": "mode", "label": "Medida", "default": "part", "options": [
+                     {"value": "part", "label": "% del VAB", "metric": "part_pct"},
+                     {"value": "vab", "label": "VAB (millones de $ de 2004)",
+                      "metric": "vab_const", "unidad": "millones de $ de 2004"}]},
+             ],
+             "unidad": "% del VAB"},
         ],
     },
     # ======================================================================
@@ -2052,6 +2153,124 @@ TEMAS = [
                  {"dim": "region", "label": "Región", "kind": "select", "all": True},
              ],
              "sort": "desc", "keepZeros": True, "unidad": "/100"},
+        ],
+    },
+    # ======================================================================
+    # Hábitat e infraestructura básica: D2.6 (cloacas) y D2.8 (viviendas del IPV), de la planilla
+    # del equipo TAT. Datos: adapters.habitat().
+    {
+        "id": "habitat",
+        "subeje": "Territorio",
+        "area": "social",
+        "eje_pdes": "territorio-ambiente-turismo",
+        "title": "Hábitat e infraestructura básica",
+        "resumen": (
+            "Cobertura de desagüe cloacal de los hogares por departamento y región del PDES en "
+            "los censos 2010 y 2022, su evolución anual en las ciudades según la EPH, y las "
+            "viviendas y soluciones habitacionales del Instituto Provincial de Vivienda (IPV) "
+            "desde 2017. La cobertura cloacal subió de 62,1 % a 69,3 % de los hogares entre "
+            "censos; el IPV pasó de 1.662 viviendas en 2017 a 315 en 2025."
+        ),
+        "resumen_corto": "Cloacas por departamento (censos) y en las ciudades (EPH); viviendas del IPV.",
+        "advertencia": (
+            "El censo cubre todos los hogares de la provincia y la EPH sólo los urbanos: no son "
+            "una misma serie. Las soluciones habitacionales del IPV son ampliaciones y mejoras, "
+            "no viviendas nuevas. Las regiones del PDES se aproximan con departamentos "
+            "completos: Puna es sólo Los Andes y Yungas sólo Orán."
+        ),
+        "fuente": "INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), "
+                  "sistematizados por el equipo de Territorio, Ambiente y Turismo",
+        "fuente_url": "https://estadisticas.salta.gov.ar/web/",
+        "cobertura": "Censos 2010 y 2022; EPH 2021–2025; IPV 2017–2025",
+        "keywords": [
+            "hábitat", "vivienda", "viviendas", "IPV", "Instituto Provincial de Vivienda",
+            "soluciones habitacionales", "déficit habitacional", "cloacas", "red cloacal",
+            "desagüe", "saneamiento", "agua de red", "hacinamiento", "infraestructura básica",
+            "servicios básicos", "censo", "EPH", "regiones",
+        ],
+        "tags": [],
+        "kpis": [
+            {"label": "Hogares con desagüe a red cloacal",
+             "tabla_label": "D2.6 Hogares con desagüe a red cloacal",
+             "tabla_nota": ("Censo, todos los hogares de la provincia. En las ciudades (EPH, Salta "
+                            "Total Urbano, 3.er trimestre) la cobertura fue de 86,4 % en 2025."),
+             "metrica": "cloaca_censo",
+             "fixed": {"nivel": "Provincia", "territorio": "Salta"},
+             "year": "latest", "unidad": "% de hogares", "format": "dec1",
+             "display": "nivel", "sentido": "mayor_mejor",
+             "frecuencia": "Intercensal", "var": "anterior",
+             "geo": "Departamento y región", "geo_nota": "23 departamentos y 8 regiones del PDES",
+             "grafico": "hab-cloaca-ranking"},
+            {"label": "Viviendas entregadas por el IPV",
+             "tabla_label": "D2.8 Viviendas entregadas por el IPV",
+             "tabla_nota": ("Viviendas completas por operatoria del IPV. Aparte, 90 soluciones "
+                            "habitacionales (ampliaciones y mejoras) en 2025. 2024 fue el piso de "
+                            "la serie: 48 viviendas."),
+             "metrica": "ipv",
+             "fixed": {"nivel": "Provincia", "territorio": "Salta", "tipo": "Viviendas"},
+             "year": "latest", "unidad": "viviendas", "format": "int",
+             "display": "nivel", "sentido": "mayor_mejor", "frecuencia": "Anual",
+             "geo": "Departamento y región", "geo_nota": "23 departamentos y 8 regiones del PDES",
+             "grafico": "hab-ipv-serie"},
+        ],
+        "charts": [
+            {"id": "hab-cloaca-ranking", "type": "barh",
+             "title": "Hogares con desagüe a red cloacal, por departamento o región",
+             "descr": ("Porcentaje de hogares cuyo inodoro desagua a la red pública, en el censo "
+                       "elegido. Va de 4 % en La Caldera a 88 % en Capital (2022); La Caldera, "
+                       "La Poma y Rivadavia no tenían red en 2010."),
+             "x": "territorio", "seriesBy": None, "metrica": "cloaca_censo",
+             "fixed": {"indicador": "Desagüe a red cloacal"}, "exclude": ["Salta"],
+             "controls": [
+                 {"dim": "nivel", "label": "Apertura", "kind": "select", "default": "Departamento"},
+                 {"dim": "anio", "label": "Censo", "kind": "year"},
+             ],
+             "sort": "desc", "keepZeros": True, "unidad": "% de hogares"},
+            {"id": "hab-cloaca-censos", "type": "bar",
+             "title": "Cobertura cloacal en los censos 2010 y 2022",
+             "descr": "El porcentaje de hogares con cloaca en cada censo, para la provincia, un "
+                      "departamento o una región del PDES.",
+             "x": "anio", "seriesBy": None, "metrica": "cloaca_censo",
+             "fixed": {"indicador": "Desagüe a red cloacal"},
+             "controls": [
+                 {"dim": "territorio", "label": "Territorio", "kind": "select",
+                  "all": True, "allValue": "Salta", "allLabel": "Salta (provincia)"},
+             ],
+             "unidad": "% de hogares"},
+            {"id": "hab-eph", "type": "line",
+             "title": "Servicios y hacinamiento en las ciudades (EPH)",
+             "descr": ("Hogares de Salta Total Urbano con desagüe a red cloacal, con agua de red y "
+                       "con hacinamiento crítico (más de tres personas por cuarto), tercer "
+                       "trimestre de cada año. Cubre sólo los aglomerados urbanos: no se compara "
+                       "con los censos."),
+             "x": "anio", "seriesBy": "indicador", "metrica": "pct_eph",
+             "fixed": {"nivel": "Total urbano"},
+             "controls": [], "unidad": "% de hogares"},
+            {"id": "hab-ipv-serie", "type": "bar",
+             "title": "Viviendas y soluciones habitacionales del IPV",
+             "descr": ("Viviendas completas y soluciones habitacionales (ampliaciones, mejoras o "
+                       "modificaciones de una vivienda existente) del Instituto Provincial de "
+                       "Vivienda, por año, en la provincia, un departamento o una región. No se "
+                       "suman como viviendas."),
+             "x": "anio", "seriesBy": "tipo", "metrica": "ipv", "fixed": {},
+             "controls": [
+                 {"dim": "territorio", "label": "Territorio", "kind": "select",
+                  "all": True, "allValue": "Salta", "allLabel": "Salta (provincia)"},
+             ],
+             "unidad": "unidades"},
+            {"id": "hab-ipv-territorio", "type": "barh",
+             "title": "Viviendas del IPV por departamento o región",
+             "descr": ("Viviendas o soluciones habitacionales del IPV en el año elegido. Las "
+                       "intervenciones sin departamento asignado cuentan sólo en el total "
+                       "provincial."),
+             "x": "territorio", "seriesBy": None, "metrica": "ipv", "fixed": {},
+             "exclude": ["Salta"],
+             "controls": [
+                 {"dim": "tipo", "label": "Tipo", "kind": "select", "default": "Viviendas"},
+                 {"dim": "nivel", "label": "Apertura", "kind": "select", "default": "Departamento"},
+                 {"dim": "anio", "label": "Año", "kind": "year"},
+             ],
+             "sort": "desc", "unidad": "unidades"},
         ],
     },
     # ======================================================================

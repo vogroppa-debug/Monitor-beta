@@ -47,6 +47,19 @@
   <div class="cards" id="resultados"></div>
 </section>
 
+{% if priorizados %}
+<!-- Filtro de la Tabla de indicadores. Oculto sin JavaScript: sin él, la tabla se ve entera. -->
+<section class="wrap section prior-switch" id="priorizados" hidden>
+  <div class="prior-switch-box">
+    <button type="button" class="prior-toggle" role="switch" aria-checked="true" aria-describedby="prior-descr">
+      <span class="prior-toggle-track" aria-hidden="true"><span class="prior-toggle-thumb"></span></span>
+      <span class="prior-toggle-label">Indicadores priorizados</span>
+    </button>
+    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los {{ priorizados.n }} indicadores priorizados por el CESS: {{ priorizados.en_sitio }} con datos en el sitio y {{ priorizados.faltan }} a incorporar, que se listan al pie. Apagado, muestra los {{ n_indicadores }}.</p>
+  </div>
+</section>
+{% endif %}
+
 {% if indice %}
 <section class="wrap section" id="como-estamos">
   <h2 class="section-title">¿Cómo va el plan?</h2>
@@ -219,7 +232,7 @@
 
   {% for g in tabla %}
   <div class="tabla-ind-block">
-    <h3 class="eje-title">{{ g.label }} <span class="eje-count">{{ g.filas|length }}</span></h3>
+    <h3 class="eje-title">{{ g.label }} <span class="eje-count" data-total="{{ g.filas|length }}" data-prior="{{ g.filas|selectattr('priorizado')|list|length }}">{{ g.filas|length }}</span></h3>
     <div class="tabla-ind-scroll">
       {% set con_ciiu = g.has_ciiu and mostrar_ciiu %}
       {% set ncols = (9 if con_ciiu else 8) +(6 if mostrar_metas else 0) + (1 if mostrar_meta_2030 else 0) + (1 if mostrar_linea_base else 0) %}
@@ -253,9 +266,9 @@
           {% for tp in sg.tipos %}
           <tr class="tipo-row tipo-{{ tp.id }}"><th class="tipo-row-head" colspan="{{ ncols }}" scope="colgroup">{{ tp.label }}</th></tr>
           {% for f in tp.filas %}
-          <tr>
+          <tr{% if f.priorizado %} data-prior="1"{% endif %}>
             <th scope="row">
-              <a href="{{ base }}/tema/{{ f.tema_id }}.html" title="Ver el tablero: {{ f.tema_title }}">{% if f.ficha %}<span class="tabla-ind-ficha">{{ f.ficha }}</span>{% else %}<span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>{% endif %}{{ f.indicador_cuerpo }}{% if f.indicador_par %} <span class="tabla-ind-par">{{ f.indicador_par }}</span>{% endif %}</a>{% if f.nota %}<abbr class="tabla-ind-nota" title="{{ f.nota }}">ⓘ</abbr>{% endif %}
+              <a href="{{ base }}/tema/{{ f.tema_id }}.html" title="Ver el tablero: {{ f.tema_title }}">{% if f.ficha %}<span class="tabla-ind-ficha">{{ f.ficha }}</span>{% else %}<span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>{% endif %}{{ f.indicador_cuerpo }}{% if f.indicador_par %} <span class="tabla-ind-par">{{ f.indicador_par }}</span>{% endif %}</a>{% if f.nota %}<abbr class="tabla-ind-nota" title="{{ f.nota }}">ⓘ</abbr>{% endif %}{% if f.prior_nota %}<abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «{{ f.prior_ind }}». {{ f.prior_nota }}">≈</abbr>{% endif %}
             </th>
             <td class="tabla-ind-prog">{% if f.programa %}<abbr title="{{ f.programa_titulo }}">{{ f.programa }}</abbr>{% else %}<span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span>{% endif %}</td>
             {% if con_ciiu %}<td class="tabla-ind-ciiu">{% if f.ciiu %}<abbr title="{{ f.ciiu }} — {{ f.ciiu_label }}">{{ f.ciiu }}</abbr>{% else %}<span class="tabla-ind-vacio" title="Sin sección de actividad asignable">—</span>{% endif %}</td>{% endif %}
@@ -284,6 +297,20 @@
     </div>
   </div>
   {% endfor %}
+
+  {% if priorizados and priorizados.faltan %}
+  <div class="prior-faltan" id="priorizados-faltan" hidden>
+    <h3 class="eje-title">Priorizados que todavía no están en el sitio <span class="eje-count">{{ priorizados.faltan }}</span></h3>
+    <p class="section-lead muted">Indicadores de la grilla del CESS que se incorporarán a la tabla cuando se carguen sus datos.</p>
+    {% for a in priorizados.faltan_por_area %}
+    <h4 class="prior-faltan-area">{{ a.area }}</h4>
+    <ul class="prior-faltan-lista">
+      {% for i in a.indicadores %}<li><span class="prior-faltan-ind">{{ i.indicador }}</span> <span class="muted">· {{ i.sector }} · Fuente: {{ i.fuente }}</span></li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+  </div>
+  {% endif %}
 </section>
 <script>
   /* Columnas «Línea de base» y «Meta 2030» ocultas temporalmente (presentación): reaparecen solas desde el

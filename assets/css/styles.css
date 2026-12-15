@@ -622,3 +622,47 @@ p { margin: 0 0 1em; }
   .side-menu a.is-active { border-color: var(--accent); }
   #como-estamos, #semaforo, #tabla-indicadores, #explorar { scroll-margin-top: 130px; }
 }
+
+/* =========================================================================
+   Filtro «Indicadores priorizados» (portada). app.js pone `solo-prior` en la sección de la
+   tabla y `prior-sin` en los subejes y clases que quedan sin filas priorizadas.
+   ========================================================================= */
+.prior-switch { padding-top: 8px; padding-bottom: 8px; }
+.prior-switch[hidden], .prior-faltan[hidden], .tabla-ind-block[hidden] { display: none; }
+.prior-switch-box {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 14px 20px;
+}
+.prior-toggle {
+  all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px;
+  cursor: pointer; font: inherit; font-weight: 700; color: var(--ink); white-space: nowrap;
+}
+.prior-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 999px; }
+.prior-toggle-track {
+  position: relative; flex: none; width: 40px; height: 22px; border-radius: 999px;
+  background: var(--grid); border: 1px solid var(--border); transition: background .15s ease;
+}
+.prior-toggle-thumb {
+  position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.35); transition: transform .15s ease;
+}
+.prior-toggle[aria-checked="true"] .prior-toggle-track { background: var(--accent); border-color: var(--accent); }
+.prior-toggle[aria-checked="true"] .prior-toggle-thumb { transform: translateX(18px); }
+.prior-descr { margin: 0; flex: 1 1 320px; font-size: .92rem; }
+/* Sólo filas del cuerpo: si se oculta el encabezado, la tabla de anchos fijos reparte las
+   columnas en partes iguales y el nombre del indicador queda angosto. */
+#tabla-indicadores.solo-prior .tabla-ind tbody tr:not([data-prior]):not(.subeje-row):not(.tipo-row),
+#tabla-indicadores.solo-prior .tabla-ind tr.tipo-row.prior-sin,
+#tabla-indicadores.solo-prior .tabla-ind tbody.prior-sin { display: none; }
+.tabla-ind-prior-nota {
+  display: none; margin-left: 5px; color: var(--accent-600); cursor: help;
+  text-decoration: none; border: 0; font-weight: 700;
+}
+#tabla-indicadores.solo-prior .tabla-ind-prior-nota { display: inline; }
+.prior-faltan { margin-top: 36px; }
+.prior-faltan-area { font-size: .95rem; color: var(--ink-2); margin: 18px 0 8px; }
+.prior-faltan-lista { margin: 0; padding-left: 20px; }
+.prior-faltan-lista li { margin: 4px 0; }
+.prior-faltan-ind { font-weight: 600; }
+@media print { .prior-switch { display: none; } }

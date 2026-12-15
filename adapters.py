@@ -22,6 +22,7 @@ import os
 import math
 import functools
 import unicodedata
+from decimal import Decimal, ROUND_HALF_UP
 import pandas as pd
 import openpyxl
 
@@ -2047,9 +2048,17 @@ def conectividad():
         t = f"{int(d['año'])}-T{int(d['trimestre'])}"
         for c, tec in list(_CON_TECNO.items()) + [("total", "Total")]:
             add("trimestral", d["año"], t, "Salta", "Salta", tec, "accesos", pd.to_numeric(d[c], errors="coerce"))
-    # Anual = promedio de los trimestres del año (como en `financiero`)
+        # Participación provincial de la fibra, trimestre a trimestre desde 2015 (la serie por
+        # departamento empieza en 2026-T2 y coincide con esta en ese trimestre).
+        _tot = pd.to_numeric(d["total"], errors="coerce")
+        if pd.notna(_tot) and _tot > 0:
+            add("trimestral", d["año"], t, "Salta", "Salta", "Total", "pct_fibra",
+                100 * pd.to_numeric(d["fibra_optica"], errors="coerce") / _tot)
+    # Anual = promedio de los trimestres del año (como en `financiero`). La fibra provincial
+    # queda afuera: su 'anual' es el último trimestre del año, como la serie por departamento.
     tri = pd.DataFrame(rows, columns=["grano", "anio", "trimestre", "departamento", "ambito", "tecnologia",
                                       "metrica", "valor"])
+    tri = tri[tri["metrica"] != "pct_fibra"]
     for k, v in tri.groupby(["anio", "departamento", "ambito", "tecnologia", "metrica"])["valor"].mean().items():
         add("anual", k[0], "", k[1], k[2], k[3], k[4], v)
 
@@ -2067,7 +2076,8 @@ def conectividad():
         for r in g.itertuples(index=False):
             t = f"{r.anio}-T{r.trimestre}" if grano == "trimestral" else ""
             add(grano, r.anio, t, "Salta", "Salta", "Total", "acc_100_hog_censo", 100 * r.total / r.hogares_censo2022)
-            add(grano, r.anio, t, "Salta", "Salta", "Total", "pct_fibra", 100 * r[4] / r.total)  # r[4] = Fibra óptica
+            if grano == "anual":   # el trimestral provincial sale de la serie por tecnología
+                add(grano, r.anio, t, "Salta", "Salta", "Total", "pct_fibra", 100 * r[4] / r.total)  # r[4] = Fibra óptica
 
     fields = ["grano", "anio", "trimestre", "departamento", "ambito", "tecnologia", "metrica", "valor"]
     deptos = [d for d in sorted({r[3] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
@@ -2883,6 +2893,177 @@ def gestion_municipal():
             "instrumento": list(GM_INSTRUMENTOS.values()),
         },
         "metricas": GM_METRICAS,
+        "notas": notas,
+    }
+
+
+# ==========================================================================
+# TEMA — Hábitat e infraestructura básica (D2.6 cloacas, D2.8 viviendas del IPV)
+# ==========================================================================
+# CSV de datos-drive/actualizar_habitat_salta.py, que lee la planilla del equipo TAT. Tres
+# fuentes con métricas distintas, para que el selector de año de cada gráfico ofrezca sólo los
+# años de su fuente: censos (2010, 2022), EPH urbana (2021-) e IPV (2017-).
+HAB_CLOACA = "Desagüe a red cloacal"
+HAB_EPH = {"pct_cloaca": HAB_CLOACA, "pct_agua": "Agua de red",
+           "pct_hacinamiento": "Hacinamiento crítico"}
+HAB_IPV = {"viviendas": "Viviendas", "soluciones": "Soluciones habitacionales"}
+HAB_METRICAS = {
+    "cloaca_censo": {"label": "Hogares con desagüe a red cloacal (censo)",
+                     "unidad": "% de hogares", "agg": "mean"},
+    "pct_eph": {"label": "Hogares urbanos (EPH, 3.er trimestre)", "unidad": "% de hogares",
+                "agg": "mean"},
+    "ipv": {"label": "Viviendas y soluciones del IPV", "unidad": "unidades", "agg": "sum"},
+}
+
+
+def habitat():
+    """Cloacas por departamento y región (censos 2010 y 2022), serie urbana de la EPH
+    (cloacas, agua de red y hacinamiento, 3.er trimestre) y viviendas y soluciones
+    habitacionales del IPV por departamento y región. Las regiones del PDES agrupan
+    departamentos completos (criterio Paz), como en los tableros `pdes-*`."""
+    cen = pd.read_csv(_drv("Habitat_Salta_cloacas_censos.csv"), encoding="utf-8-sig")
+    eph = pd.read_csv(_drv("Habitat_Salta_EPH_hogares_3T.csv"), encoding="utf-8-sig")
+    ipv = pd.read_csv(_drv("Habitat_Salta_IPV_departamento.csv"), encoding="utf-8-sig")
+    rows = []
+
+    def region(nombre):
+        if nombre not in _PDES_REGION:
+            raise ValueError("Región desconocida en hábitat: %r" % nombre)
+        return "Región " + _PDES_REGION[nombre]
+
+    def depto(nombre):
+        d = norm_dept(nombre)
+        if d not in _SOC_DEPTOS:
+            raise ValueError("Departamento desconocido en hábitat: %r" % nombre)
+        return d
+
+    for r in cen.itertuples(index=False):
+        if r.nivel == "Provincia":
+            ter = "Salta"
+        elif r.nivel == "Región":
+            ter = region(r.region)
+        else:
+            ter = depto(r.departamento)
+        # Un decimal, redondeando la mitad hacia arriba: la fuente publica dos (69,25 en 2022,
+        # que es 289.781 / 418.430 = 69,254) y el redondeo binario de Python daría 69,2.
+        pct = Decimal(str(r.pct_hogares_cloaca)).quantize(Decimal("0.1"), ROUND_HALF_UP)
+        rows.append([int(r.anio), r.nivel, ter, HAB_CLOACA, "", "cloaca_censo", float(pct)])
+
+    for r in eph.itertuples(index=False):
+        for col, ind in HAB_EPH.items():
+            rows.append([int(r.anio), "Total urbano", "Salta Total Urbano", ind, "", "pct_eph",
+                         round(float(getattr(r, col)), 2)])
+
+    # IPV: departamentos, regiones (suma de sus departamentos) y provincia (suma de todo, con
+    # «Sin asignar»: coincide con el total publicado, lo controla el script).
+    ipv = ipv.fillna({"viviendas": 0, "soluciones": 0})
+    for col, ind in HAB_IPV.items():
+        for r in ipv.itertuples(index=False):
+            if r.departamento == "Sin asignar":
+                rows.append([int(r.anio), "Sin asignar", "Sin asignar", "", ind, "ipv",
+                             float(getattr(r, col))])
+            else:
+                rows.append([int(r.anio), "Departamento", depto(r.departamento), "", ind, "ipv",
+                             float(getattr(r, col))])
+        sin = ipv[ipv["departamento"] != "Sin asignar"]
+        for (anio, reg), v in sin.groupby(["anio", "region"])[col].sum().items():
+            rows.append([int(anio), "Región", region(reg), "", ind, "ipv", float(v)])
+        for anio, v in ipv.groupby("anio")[col].sum().items():
+            rows.append([int(anio), "Provincia", "Salta", "", ind, "ipv", float(v)])
+
+    # `indicador` abre las series de los censos y la EPH; `tipo`, las del IPV. Van en dimensiones
+    # separadas para que el selector de cada gráfico ofrezca sólo las opciones con datos.
+    fields = ["anio", "nivel", "territorio", "indicador", "tipo", "metrica", "valor"]
+    deptos = sorted({r[2] for r in rows if r[1] == "Departamento"})
+    regiones = sorted({r[2] for r in rows if r[1] == "Región"})
+    ult_ipv = int(ipv["anio"].max())
+    notas = [
+        "hábitat: datos de la planilla del equipo de Territorio, Ambiente y Turismo (v6), que "
+        "transcribe los censos del INDEC (2010, cuadro H2-D; 2022) y el Anuario de la DGE Salta "
+        "(cuadros 3.4.1 y 3.4.2.1). Metodología en `datos/metodologia/Metodologia_Habitat_Salta.md`.",
+        "hábitat: el censo cubre todos los hogares de la provincia y la EPH sólo los urbanos "
+        "(Salta Total Urbano): 69,3 % y 86,2 % de hogares con cloaca en 2022. No son una misma "
+        "serie.",
+        "hábitat: " + _PDES_NOTA_REGIONES,
+        "hábitat: el IPV distingue viviendas (unidades completas) de soluciones habitacionales "
+        "(ampliaciones y mejoras de una vivienda existente); no se suman como viviendas. "
+        "«Sin asignar» son intervenciones sin departamento: cuentan sólo en el total provincial. "
+        "2024 es el piso de la serie (48 viviendas). Último año: %d." % ult_ipv,
+    ]
+    return {
+        "fields": fields,
+        "rows": rows,
+        "dims": {
+            "anio": sorted({r[0] for r in rows}),
+            "nivel": ["Departamento", "Región"],
+            "territorio": deptos + regiones,
+            "indicador": [HAB_CLOACA, "Agua de red", "Hacinamiento crítico"],
+            "tipo": list(HAB_IPV.values()),
+        },
+        "metricas": HAB_METRICAS,
+        "notas": notas,
+    }
+
+
+# ==========================================================================
+# TEMA — Producto Bruto Geográfico: VAB por rama, a precios de 2004
+# ==========================================================================
+# CSV de datos-drive/actualizar_pbg_salta.py (transcripción del documento PBG del CESS). Las
+# participaciones son las CALCULADAS sobre el VAB de las ramas (coherentes con el Cuadro 100);
+# las publicadas tienen discrepancias internas en algunos años (ver la metodología).
+PBG_IND_COM = "Industria manufacturera y comercio"
+PBG_METRICAS = {
+    "vab_const": {"label": "VAB a precios de 2004", "unidad": "millones de $ de 2004",
+                  "agg": "sum"},
+    "part_pct": {"label": "Participación en el VAB", "unidad": "% del VAB", "agg": "sum"},
+}
+
+
+def pbg():
+    df = pd.read_csv(_drv("PBG_Salta_VAB_rama.csv"), encoding="utf-8-sig")
+    rows = []
+    ramas, sectores = [], []
+    for r in df.itertuples(index=False):
+        act = r.rama if r.nivel == "Rama" else "Sector " + r.rama.lower()
+        if r.nivel == "Rama" and act not in ramas:
+            ramas.append(act)
+        if r.nivel == "Sector" and act not in sectores:
+            sectores.append(act)
+        rows.append([int(r.anio), r.nivel, act, "vab_const",
+                     round(float(r.vab_const_2004) / 1e6, 3)])
+        # Un decimal, como publica el documento (el CSV conserva dos).
+        rows.append([int(r.anio), r.nivel, act, "part_pct", round(float(r.part_pct_calculada), 1)])
+    # Agregado para el indicador priorizado «participación de industria y comercio en el VAB».
+    ic = df[(df["nivel"] == "Rama") & (df["letra"].isin(["D", "G"]))]
+    if ic["letra"].nunique() != 2:
+        raise ValueError("PBG: faltan las ramas D (industria) o G (comercio)")
+    for anio, g in ic.groupby("anio"):
+        rows.append([int(anio), "Agregado", PBG_IND_COM, "vab_const",
+                     round(float(g["vab_const_2004"].sum()) / 1e6, 3)])
+        rows.append([int(anio), "Agregado", PBG_IND_COM, "part_pct",
+                     round(float(g["part_pct_calculada"].sum()), 1)])
+    hasta = int(df["anio"].max())
+    notas = [
+        "PBG: Valor Agregado Bruto de Salta por rama de actividad a precios de 2004, según el "
+        "documento «Producto Bruto Geográfico» del CESS (Cuadros 100 a 103 y 102b), 2004-%d. "
+        "Metodología en `datos/metodologia/Metodologia_PBG_Salta.md`." % hasta,
+        "PBG: las participaciones se calculan sobre el VAB a precios de 2004 (volumen), como en "
+        "el documento; con precios corrientes los pesos de las ramas serían otros.",
+        "PBG: el total es la suma de las 15 ramas. El documento publica en 2018-2023 un total "
+        "algo menor (hasta 0,16 %), y en 2004, 2008 y 2009 participaciones del agro y de los "
+        "sectores que no cierran con el VAB por rama: el sitio usa las calculadas.",
+        "PBG: sectores primario (agro y minas), secundario (industria, electricidad, gas y agua, "
+        "construcción) y terciario (servicios y comercio). No hay apertura por departamento.",
+    ]
+    return {
+        "fields": ["anio", "nivel", "actividad", "metrica", "valor"],
+        "rows": rows,
+        "dims": {
+            "anio": sorted({r[0] for r in rows}),
+            "nivel": ["Rama", "Agregado", "Sector"],
+            "actividad": ramas + [PBG_IND_COM] + sectores,
+        },
+        "metricas": PBG_METRICAS,
         "notas": notas,
     }
 
@@ -4568,4 +4749,6 @@ ADAPTERS = {
     "pdes-delitos": pdes_delitos,
     "transparencia": transparencia,
     "gestion-municipal": gestion_municipal,
+    "habitat": habitat,
+    "pbg": pbg,
 }

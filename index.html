@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1797374057">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797377109">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -77,6 +77,8 @@
             
             <a role="menuitem" href="./tema/azucar-alcohol.html">Producción de azúcar y alcohol</a>
             
+            <a role="menuitem" href="./tema/pbg.html">Producto Bruto Geográfico (estructura productiva)</a>
+            
             <a role="menuitem" href="./tema/supermercados.html">Ventas de supermercados</a>
             
             <a role="menuitem" href="./tema/vitivinicultura.html">Vitivinicultura (INV)</a>
@@ -115,6 +117,8 @@
           
           <div class="navgroup-col">
             <p class="navgroup-heading">Territorio, ambiente y turismo</p>
+            
+            <a role="menuitem" href="./tema/habitat.html">Hábitat e infraestructura básica</a>
             
             <a role="menuitem" href="./tema/aeropuerto.html">Movimiento aeroportuario</a>
             
@@ -189,6 +193,19 @@
   <h2 class="section-title">Resultados</h2>
   <div class="cards" id="resultados"></div>
 </section>
+
+
+<!-- Filtro de la Tabla de indicadores. Oculto sin JavaScript: sin él, la tabla se ve entera. -->
+<section class="wrap section prior-switch" id="priorizados" hidden>
+  <div class="prior-switch-box">
+    <button type="button" class="prior-toggle" role="switch" aria-checked="true" aria-describedby="prior-descr">
+      <span class="prior-toggle-track" aria-hidden="true"><span class="prior-toggle-thumb"></span></span>
+      <span class="prior-toggle-label">Indicadores priorizados</span>
+    </button>
+    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los 61 indicadores priorizados por el CESS: 53 con datos en el sitio y 8 a incorporar, que se listan al pie. Apagado, muestra los 191.</p>
+  </div>
+</section>
+
 
 
 <section class="wrap section" id="como-estamos">
@@ -1077,7 +1094,7 @@
     
     <div class="sem-tile">
       <p class="sem-tile-label"><span class="sem-ico sem-gris" aria-hidden="true"></span>Sin información</p>
-      <p class="sem-tile-valor">164</p>
+      <p class="sem-tile-valor">175</p>
       <p class="sem-tile-regla">falta la meta, la línea de base o el dato</p>
     </div>
     
@@ -1085,7 +1102,7 @@
 
   <p class="sem-nota muted">
     El avance mide cuánto recorrió cada indicador desde su línea de base hacia la meta 2030 del PDES, y sólo se calcula cuando tiene las tres cosas: línea de base, meta y dato.
-    Hoy eso ocurre en <strong>16 de 180</strong> indicadores; de los 164 restantes, 158 sin meta cuantificada y 6 con meta, pero sin línea de base.
+    Hoy eso ocurre en <strong>16 de 191</strong> indicadores; de los 175 restantes, 169 sin meta cuantificada y 6 con meta, pero sin línea de base.
   </p>
 
   <div class="sem-ejes">
@@ -1098,14 +1115,14 @@
     
     <div class="sem-eje">
       <span class="sem-eje-label">Económico-productivo</span>
-      <span class="sem-bar" role="img" aria-label="Económico-productivo: 2 en camino, 0 atención, 13 rezago, 58 sin información" title="En camino: 2 · Atención: 0 · Rezago: 13 · Sin información: 58"><i class="sem-seg sem-verde" style="flex-grow: 2"></i><i class="sem-seg sem-rojo" style="flex-grow: 13"></i><i class="sem-seg sem-gris" style="flex-grow: 58"></i></span>
-      <span class="sem-eje-num">15 de 73 con avance</span>
+      <span class="sem-bar" role="img" aria-label="Económico-productivo: 2 en camino, 0 atención, 13 rezago, 66 sin información" title="En camino: 2 · Atención: 0 · Rezago: 13 · Sin información: 66"><i class="sem-seg sem-verde" style="flex-grow: 2"></i><i class="sem-seg sem-rojo" style="flex-grow: 13"></i><i class="sem-seg sem-gris" style="flex-grow: 66"></i></span>
+      <span class="sem-eje-num">15 de 81 con avance</span>
     </div>
     
     <div class="sem-eje">
       <span class="sem-eje-label">Territorio, ambiente y turismo</span>
-      <span class="sem-bar" role="img" aria-label="Territorio, ambiente y turismo: 0 en camino, 0 atención, 0 rezago, 21 sin información" title="En camino: 0 · Atención: 0 · Rezago: 0 · Sin información: 21"><i class="sem-seg sem-gris" style="flex-grow: 21"></i></span>
-      <span class="sem-eje-num">0 de 21 con avance</span>
+      <span class="sem-bar" role="img" aria-label="Territorio, ambiente y turismo: 0 en camino, 0 atención, 0 rezago, 24 sin información" title="En camino: 0 · Atención: 0 · Rezago: 0 · Sin información: 24"><i class="sem-seg sem-gris" style="flex-grow: 24"></i></span>
+      <span class="sem-eje-num">0 de 24 con avance</span>
     </div>
     
   </div>
@@ -1190,7 +1207,7 @@
 
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Sociocultural <span class="eje-count">86</span></h3>
+    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="86" data-prior="13">86</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -1234,7 +1251,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.2</span>Hogares con hacinamiento crítico <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -1302,9 +1319,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.6</span>Hogares sin agua por cañería en la vivienda <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Agua por cañería dentro de la vivienda, cualquiera sea su procedencia. La meta del PDES de agua de red está en el indicador de personas sin agua de red pública.">ⓘ</abbr>
+              <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.6</span>Hogares sin agua por cañería en la vivienda <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Agua por cañería dentro de la vivienda, cualquiera sea su procedencia. La meta del PDES de agua de red está en el indicador de personas sin agua de red pública.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Hogares con agua de red pública». La tabla publica el complemento (hogares SIN agua) y mide la cañería dentro de la vivienda, no la conexión a la red pública.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
@@ -1404,7 +1421,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares con NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -1421,9 +1438,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares sin agua de red pública <span class="tabla-ind-par">(%)</span></a>
+              <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares sin agua de red pública <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Porcentaje de personas en hogares con acceso a agua de red». La tabla publica el complemento: personas en hogares SIN agua de red pública.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
@@ -1438,7 +1455,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas indígenas en hogares con NBI <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="La pregunta cambia entre censos (por hogar en 2010, autorreconocimiento individual en 2022): la variación no es la de una misma población.">ⓘ</abbr>
             </th>
@@ -1582,7 +1599,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.8</span>Tasa de mortalidad infantil <span class="tabla-ind-par">(c/ mil nacidos vivos)</span></a>
             </th>
@@ -1616,7 +1633,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.10</span>Nacidos vivos con bajo peso al nacer <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Menos de 2.500 g, sobre los nacidos vivos con peso informado.">ⓘ</abbr>
             </th>
@@ -1752,7 +1769,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.18</span>Fecundidad adolescente (15 a 19) <span class="tabla-ind-par">(c/ mil mujeres)</span></a>
             </th>
@@ -2086,7 +2103,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.7</span>Aprender 6.º grado, Lengua: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2103,7 +2120,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha">III.8</span>Aprender 6.º grado, Matemática: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2335,7 +2352,7 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de desocupación, 18 años y más <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2352,7 +2369,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Informalidad laboral, ocupados de 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Ocupados sin descuento ni aporte jubilatorio.">ⓘ</abbr>
             </th>
@@ -2369,7 +2386,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Brecha de participación varones-mujeres, 18 a 64 años <span class="tabla-ind-par">(p.p.)</span></a><abbr class="tabla-ind-nota" title="Tasa de actividad de varones menos la de mujeres.">ⓘ</abbr>
             </th>
@@ -2725,7 +2742,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Económico-productivo <span class="eje-count">73</span></h3>
+    <h3 class="eje-title">Económico-productivo <span class="eje-count" data-total="81" data-prior="36">81</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -2769,7 +2786,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.3</span>Rendimiento de soja <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -2786,7 +2803,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/ganaderia.html" title="Ver el tablero: Ganadería bovina"><span class="tabla-ind-ficha">I.4</span>Stock bovino total <span class="tabla-ind-par">(cabezas)</span></a>
             </th>
@@ -2888,7 +2905,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.10</span>Producción de gas <span class="tabla-ind-par">(miles de m³)</span></a>
             </th>
@@ -2905,7 +2922,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.11</span>Producción de petróleo <span class="tabla-ind-par">(m³)</span></a>
             </th>
@@ -2973,7 +2990,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de maíz <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -2990,7 +3007,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de poroto <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -3007,7 +3024,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de trigo <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -3037,6 +3054,57 @@
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 27,5 %</span></td>
             <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">132.507</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/pbg.html" title="Ver el tablero: Producto Bruto Geográfico (estructura productiva)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>VAB de minas y canteras <span class="tabla-ind-par">(millones de $ de 2004)</span></a><abbr class="tabla-ind-nota" title="Valor agregado de la rama a precios constantes de 2004, que permiten comparar años: mide volumen, no valor corriente.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="CESS — Producto Bruto Geográfico de la Provincia de Salta (2004-2023)">CESS, PBG</abbr></td>
+            <td class="tabla-ind-geo">Provincia</td>
+            <td class="num tabla-ind-dato">1.081</td>
+            <td class="num">2023</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 26,8 %</span></td>
+            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/pbg.html" title="Ver el tablero: Producto Bruto Geográfico (estructura productiva)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de minas y canteras en el VAB <span class="tabla-ind-par">(% del VAB)</span></a>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="CESS — Producto Bruto Geográfico de la Provincia de Salta (2004-2023)">CESS, PBG</abbr></td>
+            <td class="tabla-ind-geo">Provincia</td>
+            <td class="num tabla-ind-dato">8</td>
+            <td class="num">2023</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 1,0 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/pbg.html" title="Ver el tablero: Producto Bruto Geográfico (estructura productiva)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de industria y comercio en el VAB <span class="tabla-ind-par">(% del VAB)</span></a><abbr class="tabla-ind-nota" title="Industria manufacturera (13,3 % en 2023) más comercio (13,1 %).">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Participación de industria y comercio en VAB». Calculada sobre el VAB a precios de 2004, como en el documento PBG.">≈</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="CESS — Producto Bruto Geográfico de la Provincia de Salta (2004-2023)">CESS, PBG</abbr></td>
+            <td class="tabla-ind-geo">Provincia</td>
+            <td class="num tabla-ind-dato">26,4</td>
+            <td class="num">2023</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 1,5 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
             
             
           </tr>
@@ -3214,7 +3282,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.2</span>Superficie sembrada <span class="tabla-ind-par">(ha)</span></a>
             </th>
@@ -3290,9 +3358,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha">II.3</span>Empleo minero <span class="tabla-ind-par">(puestos)</span></a>
+              <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha">II.3</span>Empleo minero <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Empleo minero por rubro». La tabla muestra el total; la apertura por rubro está en el tablero de Minería.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
@@ -3307,7 +3375,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en agricultura, ganadería y pesca <span class="tabla-ind-par">(puestos)</span></a>
             </th>
@@ -3320,6 +3388,57 @@
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 0,2 %</span></td>
             <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">14.265</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en minas y canteras <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">4.806</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 14,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">4.806</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en la industria manufacturera <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">18.501</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 3,8 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">18.501</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en el comercio <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 18 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">23.033</td>
+            <td class="num">2024</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 2,5 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">23.033</abbr></td>
             
             
           </tr>
@@ -3417,7 +3536,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.3</span>Resultado financiero, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales, no en %: es un cociente. En el acumulado, la comparación válida es contra el mismo mes del año anterior.">ⓘ</abbr>
             </th>
@@ -3434,7 +3553,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.4</span>Resultado primario, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Excluye los intereses de la deuda de ambos lados del cociente. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3502,7 +3621,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/financiero.html" title="Ver el tablero: Crédito y depósitos (BCRA)"><span class="tabla-ind-ficha">III.12</span>Préstamos al sector privado <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
@@ -3536,7 +3655,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Recursos tributarios propios <span class="tabla-ind-par">(% de ingresos totales)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP). Grado de autonomía fiscal: recaudación provincial sobre ingresos totales. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3658,7 +3777,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Gasto en personal <span class="tabla-ind-par">(% del gasto primario)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP). Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3675,7 +3794,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Inversión real directa <span class="tabla-ind-par">(% del gasto primario)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP): obra pública y bienes de capital. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3700,7 +3819,7 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/energia-electrica.html" title="Ver el tablero: Energía eléctrica"><span class="tabla-ind-ficha">IV.1</span>Generación eléctrica total <span class="tabla-ind-par">(GWh)</span></a>
             </th>
@@ -3802,7 +3921,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Accesos a internet fijo cada 100 hogares</a>
             </th>
@@ -3839,7 +3958,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/energia-electrica.html" title="Ver el tablero: Energía eléctrica"><span class="tabla-ind-ficha">IV.2</span>Potencia instalada <span class="tabla-ind-par">(MW)</span></a><abbr class="tabla-ind-nota" title="Es un stock (fotografía), no un flujo: no corresponde variación interanual. Incluye los 40 MW de El Tabacal (biomasa), que CAMMESA registra como autogenerador: potencia instalada no firme para el mercado.">ⓘ</abbr>
             </th>
@@ -3856,7 +3975,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Velocidad media de bajada <span class="tabla-ind-par">(Mbps)</span></a>
             </th>
@@ -3873,6 +3992,23 @@
             
           </tr>
           
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de la fibra óptica en los accesos a internet fijo <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Accesos por fibra óptica sobre el total de accesos fijos de la provincia. La variación va en puntos porcentuales.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
+            
+            <td class="tabla-ind-frec">Trimestral</td>
+            <td class="tabla-ind-fuente"><abbr title="ENACOM (datos abiertos de internet) e INDEC (Censo 2022, hogares)">ENACOM e INDEC</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento: 23 departamentos con datos">Depto.</abbr></td>
+            <td class="num tabla-ind-dato">44,6</td>
+            <td class="num">2T2026</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 3,6 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">32,1</abbr></td>
+            
+            
+          </tr>
+          
           
         </tbody>
         
@@ -3881,7 +4017,7 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.1</span>Exportaciones totales <span class="tabla-ind-par">(USD)</span></a>
             </th>
@@ -3898,9 +4034,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.2</span>Volumen exportado <span class="tabla-ind-par">(toneladas)</span></a>
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.2</span>Volumen exportado <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Volumen exportado y valor unitario». La tabla publica el volumen; el valor unitario no se calcula todavía.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
@@ -3915,7 +4051,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones mineras <span class="tabla-ind-par">(millones US$)</span></a><abbr class="tabla-ind-nota" title="Millones de dólares FOB corrientes, fuente provincial. Incluye el oro, que el INDEC oculta por secreto estadístico. Cifras provisorias desde 2024.">ⓘ</abbr>
             </th>
@@ -3949,7 +4085,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOA <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3966,7 +4102,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOI <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3983,9 +4119,26 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de los 5 principales rubros exportados <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Valor FOB de los cinco rubros identificados más exportados del año sobre el total exportado. Los cinco cambian de un año a otro: se ven en el ranking de productos. No cuenta lo confidencial ni los «Resto de…». La variación va en puntos porcentuales.">ⓘ</abbr>
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Destinos equivalentes de las exportaciones</a><abbr class="tabla-ind-nota" title="Inversa del índice de Herfindahl-Hirschman por país de destino: la cantidad de mercados de igual tamaño que daría la misma concentración. Más destinos equivalentes, exportaciones más diversificadas.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Provincia: Se publica sólo como total provincial">Provincia</abbr></td>
+            <td class="num tabla-ind-dato">10,1</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var down">▼ 6,0 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">10,7</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de los 5 principales rubros exportados <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Valor FOB de los cinco rubros identificados más exportados del año sobre el total exportado. Los cinco cambian de un año a otro: se ven en el ranking de productos. No cuenta lo confidencial ni los «Resto de…». La variación va en puntos porcentuales.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Principales subrubros exportados». Se resume en la participación de los 5 principales rubros; el detalle año por año está en el ranking de productos del tablero.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
@@ -4003,7 +4156,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/id-innovacion.html" title="Ver el tablero: Inversión en I+D"><span class="tabla-ind-ficha">V.3</span>Inversión en I+D <span class="tabla-ind-par">(millones de $ de 2017)</span></a>
             </th>
@@ -4020,7 +4173,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/id-innovacion.html" title="Ver el tablero: Inversión en I+D"><span class="tabla-ind-ficha">V.4</span>Investigadores/as y becarios/as <span class="tabla-ind-par">(personas)</span></a>
             </th>
@@ -4045,7 +4198,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count">21</span></h3>
+    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count" data-total="24" data-prior="11">24</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -4072,7 +4225,41 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
           
-          <tr>
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.6 Hogares con desagüe a red cloacal <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Censo, todos los hogares de la provincia. En las ciudades (EPH, Salta Total Urbano, 3.er trimestre) la cobertura fue de 86,4 % en 2025.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Hogares con desagüe a red cloacal». Dato censal (2022); la serie anual urbana de la EPH está en el tablero de Hábitat.">≈</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
+            
+            <td class="tabla-ind-frec">Intercensal</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
+            <td class="num tabla-ind-dato">69,3</td>
+            <td class="num">2022</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 7,2 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.8 Viviendas entregadas por el IPV <span class="tabla-ind-par">(unidades)</span></a><abbr class="tabla-ind-nota" title="Viviendas completas por operatoria del IPV. Aparte, 90 soluciones habitacionales (ampliaciones y mejoras) en 2025. 2024 fue el piso de la serie: 48 viviendas.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Urbano territorial · A.2 Arraigo y calidad de vida · A.2.a Tierra y vivienda">A.2.a</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
+            <td class="num tabla-ind-dato">315</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 556,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">48</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gestion-municipal.html" title="Ver el tablero: Planificación y capacidades de gestión municipal"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D1.7 Municipios con plan urbano aprobado <span class="tabla-ind-par">(de 60)</span></a><abbr class="tabla-ind-nota" title="PIDUA, PDUA, PEDUA o PUA aprobado por ordenanza: Salta (2003) y La Caldera (2015). Otros seis municipios tienen un plan elaborado sin aprobación; si se confirman los de Cerrillos y La Merced, pasa a 4.">ⓘ</abbr>
             </th>
@@ -4089,7 +4276,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gestion-municipal.html" title="Ver el tablero: Planificación y capacidades de gestión municipal"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D1.8 Municipios con código urbano, de ordenamiento o de edificación <span class="tabla-ind-par">(de 60)</span></a><abbr class="tabla-ind-nota" title="Salta, La Caldera, San Lorenzo, Coronel Moldes y General Güemes. El de General Güemes figura vigente en una fuente secundaria, sin ordenanza localizada.">ⓘ</abbr>
             </th>
@@ -4106,7 +4293,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gestion-municipal.html" title="Ver el tablero: Planificación y capacidades de gestión municipal"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D1.9 Municipios con Carta Orgánica vigente <span class="tabla-ind-par">(de 29 habilitados)</span></a><abbr class="tabla-ind-nota" title="Sólo pueden dictarla los 29 municipios de más de 10.000 habitantes. Coincide con la lista oficial del Boletín Oficial al 15/12/2026. La de Rivadavia Banda Norte, sancionada y sin publicar, no se cuenta.">ⓘ</abbr>
             </th>
@@ -4123,7 +4310,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gestion-municipal.html" title="Ver el tablero: Planificación y capacidades de gestión municipal"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D1.10 Municipios con Plan Estratégico Territorial elaborado <span class="tabla-ind-par">(de 60)</span></a><abbr class="tabla-ind-nota" title="Todos de 2018, ninguno con ordenanza de aprobación registrada. 9 se cotejaron con el documento; los otros 13 figuran sólo por título en la biblioteca de la DNPET.">ⓘ</abbr>
             </th>
@@ -4140,7 +4327,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/gestion-municipal.html" title="Ver el tablero: Planificación y capacidades de gestión municipal"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D1.11 Índice de capacidades municipales <span class="tabla-ind-par">(0-100, promedio de los 60)</span></a><abbr class="tabla-ind-nota" title="Una sola medición. Compara lo que cada municipio tiene con lo que le corresponde por tamaño y rol; el relevamiento lo expresa de 0 a 1 (0,24). 27 municipios están en 0.">ⓘ</abbr>
             </th>
@@ -4202,9 +4389,9 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Superficie de bosque nativo <span class="tabla-ind-par">(ha)</span></a><abbr class="tabla-ind-nota" title="Último año consolidado por la fuente. Los gráficos del tablero llegan hasta 2025, con la franja provisoria marcada.">ⓘ</abbr>
+              <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Superficie de bosque nativo <span class="tabla-ind-par">(ha)</span></a><abbr class="tabla-ind-nota" title="Último año consolidado por la fuente. Los gráficos del tablero llegan hasta 2025, con la franja provisoria marcada.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Superficie de bosque nativo por categoría OTBN». La tabla muestra la superficie total de bosque nativo, sin abrir por categoría del OTBN.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.b Gestión, control y monitoreo del ambiente">B.1.b</abbr></td>
             
@@ -4321,7 +4508,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
               <a href="./tema/energia-renovable.html" title="Ver el tablero: Energías renovables"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación renovable en la generación <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -4334,6 +4521,23 @@
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,6 %</span></td>
             <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">31,6</abbr></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/energia-renovable.html" title="Ver el tablero: Energías renovables"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Generación de energía renovable <span class="tabla-ind-par">(GWh)</span></a><abbr class="tabla-ind-nota" title="Fuente «Renovable» de CAMMESA. La generación hidráulica se publica aparte, en el gráfico del tablero.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.e Energías renovables">B.1.e</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="CAMMESA — Informe de síntesis mensual">CAMMESA</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Provincia: Se publica sólo como total provincial">Provincia</abbr></td>
+            <td class="num tabla-ind-dato">1.063</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 2,7 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.035</abbr></td>
             
             
           </tr>
@@ -4397,9 +4601,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-prior="1">
             <th scope="row">
-              <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Viajeros</a>
+              <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Viajeros</a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Arribos turísticos anuales». Viajeros alojados en establecimientos hoteleros y parahoteleros según la Encuesta de Ocupación Hotelera del INDEC.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Turístico · C.1 Política y gestión del turismo sustentable · C.1.d Marketing y comercialización turística">C.1.d</abbr></td>
             
@@ -4455,6 +4659,37 @@
     </div>
   </div>
   
+
+  
+  <div class="prior-faltan" id="priorizados-faltan" hidden>
+    <h3 class="eje-title">Priorizados que todavía no están en el sitio <span class="eje-count">8</span></h3>
+    <p class="section-lead muted">Indicadores de la grilla del CESS que se incorporarán a la tabla cuando se carguen sus datos.</p>
+    
+    <h4 class="prior-faltan-area">Económico-Productiva</h4>
+    <ul class="prior-faltan-lista">
+      <li><span class="prior-faltan-ind">Empleo y empresas en informática</span> <span class="muted">· Economía del Conocimiento · Fuente: OEDE</span></li>
+      <li><span class="prior-faltan-ind">Usuarios de gas natural por redes</span> <span class="muted">· Energía · Fuente: ENARGAS</span></li>
+      <li><span class="prior-faltan-ind">Empresas industriales y comerciales</span> <span class="muted">· Comercio e Industria · Fuente: OEDE</span></li>
+      <li><span class="prior-faltan-ind">Préstamos al sector agropecuario</span> <span class="muted">· Agroganadero y Forestal · Fuente: BCRA</span></li>
+      
+    </ul>
+    
+    <h4 class="prior-faltan-area">Territorio, Ambiente y Turismo</h4>
+    <ul class="prior-faltan-lista">
+      <li><span class="prior-faltan-ind">Superficie de áreas protegidas</span> <span class="muted">· Territorio · Fuente: APN / SIFAP / Sec. Ambiente Salta</span></li>
+      
+    </ul>
+    
+    <h4 class="prior-faltan-area">Sociocultural</h4>
+    <ul class="prior-faltan-lista">
+      <li><span class="prior-faltan-ind">Tasa de asistencia escolar de 3 a 17 años</span> <span class="muted">· Educación · Fuente: INDEC Censo 2010/2022</span></li>
+      <li><span class="prior-faltan-ind">Tasa de asistencia escolar de población indígena de 4 a 17 años</span> <span class="muted">· Educación · Fuente: INDEC Censo 2010/2022</span></li>
+      <li><span class="prior-faltan-ind">Tasa de empleo de población de 18 a 64 años</span> <span class="muted">· Trabajo · Fuente: INDEC Censo 2010/2022</span></li>
+      
+    </ul>
+    
+  </div>
+  
 </section>
 <script>
   /* Columnas «Línea de base» y «Meta 2030» ocultas temporalmente (presentación): reaparecen solas desde el
@@ -4484,13 +4719,13 @@
   <p class="section-lead muted">El Plan de Desarrollo Estratégico organiza los indicadores en tres ejes y, dentro de cada uno, en subejes. Cada tarjeta resume un indicador —último valor y variación contra el período anterior— y lleva al gráfico que lo publica.</p>
 
   <div class="eje-pills" role="tablist" aria-label="Ejes del PDES">
-    <button class="eje-pill is-active" data-eje="all" role="tab" aria-selected="true">Todos <span class="eje-count">180</span></button>
+    <button class="eje-pill is-active" data-eje="all" role="tab" aria-selected="true">Todos <span class="eje-count">191</span></button>
     
     <button class="eje-pill" data-eje="sociocultural" role="tab" aria-selected="false">Sociocultural <span class="eje-count">86</span></button>
     
-    <button class="eje-pill" data-eje="economico-productivo" role="tab" aria-selected="false">Económico-productivo <span class="eje-count">73</span></button>
+    <button class="eje-pill" data-eje="economico-productivo" role="tab" aria-selected="false">Económico-productivo <span class="eje-count">81</span></button>
     
-    <button class="eje-pill" data-eje="territorio-ambiente-turismo" role="tab" aria-selected="false">Territorio, ambiente y turismo <span class="eje-count">21</span></button>
+    <button class="eje-pill" data-eje="territorio-ambiente-turismo" role="tab" aria-selected="false">Territorio, ambiente y turismo <span class="eje-count">24</span></button>
     
   </div>
 
@@ -4672,7 +4907,7 @@
         <a class="card card-ind" href="./tema/salud-reproduccion.html#grafico-sr-vida-mortalidad">
           <span class="card-area">Salud y reproducción por departamento</span>
           <h5 class="card-title">Esperanza de vida al nacer (años)</h5>
-          <p class="card-ind-valor">76,0 años</p>
+          <p class="card-ind-valor">76 años</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var none">sin base</span>
             
@@ -5471,7 +5706,7 @@
         <a class="card card-ind" href="./tema/seguridad-vial.html#grafico-sv-salta">
           <span class="card-area">Seguridad vial</span>
           <h5 class="card-title">Víctimas fatales en siniestros viales (personas)</h5>
-          <p class="card-ind-valor">130,0 personas</p>
+          <p class="card-ind-valor">130 personas</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down invertido">▼ 7,1 %</span>
             <span class="card-ind-ref">2024</span>
@@ -5493,7 +5728,7 @@
         <a class="card card-ind" href="./tema/seguridad-vial.html#grafico-sv-usuario">
           <span class="card-area">Seguridad vial</span>
           <h5 class="card-title">Víctimas fatales motociclistas (personas)</h5>
-          <p class="card-ind-valor">63,0 personas</p>
+          <p class="card-ind-valor">63 personas</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down invertido">▼ 38,8 %</span>
             <span class="card-ind-ref">2021</span>
@@ -5508,11 +5743,11 @@
   </div>
   
   <div class="eje-block" data-eje="economico-productivo" id="eje-economico-productivo">
-    <h3 class="eje-title">Económico-productivo <span class="eje-count">73</span></h3>
+    <h3 class="eje-title">Económico-productivo <span class="eje-count">81</span></h3>
     <p class="eje-descr muted">Producción, empleo, inversión y financiamiento de la economía salteña.</p>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Actividad y productividad <span class="eje-count">29</span></h4>
+      <h4 class="subeje-title">Actividad y productividad <span class="eje-count">32</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -5641,7 +5876,7 @@
         <a class="card card-ind" href="./tema/construccion.html#grafico-constr-permisos">
           <span class="card-area">Construcción (permisos de edificación)</span>
           <h5 class="card-title">Permisos de edificación otorgados</h5>
-          <p class="card-ind-valor">123,0 permisos</p>
+          <p class="card-ind-valor">123 permisos</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down">▼ 43,3 %</span>
             <span class="card-ind-ref">3T2025</span>
@@ -5702,6 +5937,39 @@
             <span class="card-ind-ref">2024</span>
           </p>
           <span class="card-meta">Anual · último dato 2025</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/pbg.html#grafico-pbg-evolucion">
+          <span class="card-area">Producto Bruto Geográfico (estructura productiva)</span>
+          <h5 class="card-title">VAB de minas y canteras (millones de $ de 2004)</h5>
+          <p class="card-ind-valor">1.081 millones de $ de 2004</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 26,8 %</span>
+            <span class="card-ind-ref">2022</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2023</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/pbg.html#grafico-pbg-ramas">
+          <span class="card-area">Producto Bruto Geográfico (estructura productiva)</span>
+          <h5 class="card-title">Participación de minas y canteras en el VAB (% del VAB)</h5>
+          <p class="card-ind-valor">8%</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 1,0 p.p.</span>
+            <span class="card-ind-ref">2022</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2023</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/pbg.html#grafico-pbg-evolucion">
+          <span class="card-area">Producto Bruto Geográfico (estructura productiva)</span>
+          <h5 class="card-title">Participación de industria y comercio en el VAB (% del VAB)</h5>
+          <p class="card-ind-valor">26,4%</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 1,5 p.p.</span>
+            <span class="card-ind-ref">2022</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2023</span>
         </a>
         
         <a class="card card-ind" href="./tema/azucar-alcohol.html#grafico-azu-salta">
@@ -5846,7 +6114,7 @@
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Empleo y capacidades <span class="eje-count">8</span></h4>
+      <h4 class="subeje-title">Empleo y capacidades <span class="eje-count">11</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -5890,6 +6158,39 @@
           <p class="card-ind-valor">14.265 puestos</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var up">▲ 0,2 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2024</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/empleo.html#grafico-emp-rubro">
+          <span class="card-area">Empleo registrado y remuneraciones</span>
+          <h5 class="card-title">Empleo registrado en minas y canteras (puestos)</h5>
+          <p class="card-ind-valor">4.806 puestos</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 14,2 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2024</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/empleo.html#grafico-emp-rubro">
+          <span class="card-area">Empleo registrado y remuneraciones</span>
+          <h5 class="card-title">Empleo registrado en la industria manufacturera (puestos)</h5>
+          <p class="card-ind-valor">18.501 puestos</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 3,8 %</span>
+            <span class="card-ind-ref">2023</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2024</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/empleo.html#grafico-emp-rubro">
+          <span class="card-area">Empleo registrado y remuneraciones</span>
+          <h5 class="card-title">Empleo registrado en el comercio (puestos)</h5>
+          <p class="card-ind-valor">23.033 puestos</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 2,5 %</span>
             <span class="card-ind-ref">2023</span>
           </p>
           <span class="card-meta">Anual · último dato 2024</span>
@@ -6133,7 +6434,7 @@
         <a class="card card-ind" href="./tema/gobierno.html#grafico-gob-ird-primario">
           <span class="card-area">Finanzas públicas provinciales</span>
           <h5 class="card-title">Inversión real directa (% del gasto primario)</h5>
-          <p class="card-ind-valor">5,00%</p>
+          <p class="card-ind-valor">5%</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down">▼ 0,4 p.p.</span>
             <span class="card-ind-ref">2024</span>
@@ -6146,7 +6447,7 @@
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Infraestructura y logística <span class="eje-count">10</span></h4>
+      <h4 class="subeje-title">Infraestructura y logística <span class="eje-count">11</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -6209,7 +6510,7 @@
         <a class="card card-ind" href="./tema/obras-publicas.html#grafico-obr-categoria">
           <span class="card-area">Obras públicas finalizadas</span>
           <h5 class="card-title">Obras públicas finalizadas en establecimientos educativos</h5>
-          <p class="card-ind-valor">314,0 obras</p>
+          <p class="card-ind-valor">314 obras</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var none">sin base</span>
             
@@ -6266,12 +6567,23 @@
           <span class="card-meta">Trimestral · último dato 2T2026</span>
         </a>
         
+        <a class="card card-ind" href="./tema/conectividad.html#grafico-con-fibra-depto">
+          <span class="card-area">Conectividad: internet fijo (ENACOM)</span>
+          <h5 class="card-title">Participación de la fibra óptica en los accesos a internet fijo (%)</h5>
+          <p class="card-ind-valor">44,6%</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 3,6 p.p.</span>
+            <span class="card-ind-ref">2T2025</span>
+          </p>
+          <span class="card-meta">Trimestral · último dato 2T2026</span>
+        </a>
+        
       </div>
       
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Innovación y mercados <span class="eje-count">9</span></h4>
+      <h4 class="subeje-title">Innovación y mercados <span class="eje-count">10</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -6342,6 +6654,17 @@
           <span class="card-meta">Anual · último dato 2025</span>
         </a>
         
+        <a class="card card-ind" href="./tema/exportaciones.html#grafico-expo-concentracion-destinos">
+          <span class="card-area">Exportaciones</span>
+          <h5 class="card-title">Destinos equivalentes de las exportaciones</h5>
+          <p class="card-ind-valor">10,1 destinos</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var down">▼ 6,0 %</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
+        </a>
+        
         <a class="card card-ind" href="./tema/exportaciones.html#grafico-expo-rubro-ranking">
           <span class="card-area">Exportaciones</span>
           <h5 class="card-title">Participación de los 5 principales rubros exportados (%)</h5>
@@ -6361,7 +6684,7 @@
         <a class="card card-ind" href="./tema/id-innovacion.html#grafico-id-inversion">
           <span class="card-area">Inversión en I+D</span>
           <h5 class="card-title">Inversión en I+D (millones de $ de 2017)</h5>
-          <p class="card-ind-valor">408,0 millones de $</p>
+          <p class="card-ind-valor">408 millones de $</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down">▼ 14,6 %</span>
             <span class="card-ind-ref">2023</span>
@@ -6372,7 +6695,7 @@
         <a class="card card-ind" href="./tema/id-innovacion.html#grafico-id-personal">
           <span class="card-area">Inversión en I+D</span>
           <h5 class="card-title">Investigadores/as y becarios/as (personas)</h5>
-          <p class="card-ind-valor">925,0 personas</p>
+          <p class="card-ind-valor">925 personas</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var down">▼ 1,0 %</span>
             <span class="card-ind-ref">2023</span>
@@ -6387,19 +6710,41 @@
   </div>
   
   <div class="eje-block" data-eje="territorio-ambiente-turismo" id="eje-territorio-ambiente-turismo">
-    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count">21</span></h3>
+    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count">24</span></h3>
     <p class="eje-descr muted">Uso del territorio, energía y ambiente, y actividad turística.</p>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Territorio <span class="eje-count">7</span></h4>
+      <h4 class="subeje-title">Territorio <span class="eje-count">9</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
         
+        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-cloaca-ranking">
+          <span class="card-area">Hábitat e infraestructura básica</span>
+          <h5 class="card-title">D2.6 Hogares con desagüe a red cloacal (%)</h5>
+          <p class="card-ind-valor">69,3%</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 7,2 p.p.</span>
+            <span class="card-ind-ref">2010</span>
+          </p>
+          <span class="card-meta">Intercensal · último dato 2022</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-ipv-serie">
+          <span class="card-area">Hábitat e infraestructura básica</span>
+          <h5 class="card-title">D2.8 Viviendas entregadas por el IPV (unidades)</h5>
+          <p class="card-ind-valor">315 unidades</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 556,2 %</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
+        </a>
+        
         <a class="card card-ind" href="./tema/gestion-municipal.html#grafico-gm-evolucion">
           <span class="card-area">Planificación y capacidades de gestión municipal</span>
           <h5 class="card-title">D1.7 Municipios con plan urbano aprobado (de 60)</h5>
-          <p class="card-ind-valor">2,00 municipios</p>
+          <p class="card-ind-valor">2 municipios</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var flat">≈ 0,0 %</span>
             <span class="card-ind-ref">2025</span>
@@ -6410,7 +6755,7 @@
         <a class="card card-ind" href="./tema/gestion-municipal.html#grafico-gm-evolucion">
           <span class="card-area">Planificación y capacidades de gestión municipal</span>
           <h5 class="card-title">D1.8 Municipios con código urbano, de ordenamiento o de edificación (de 60)</h5>
-          <p class="card-ind-valor">5,00 municipios</p>
+          <p class="card-ind-valor">5 municipios</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var flat">≈ 0,0 %</span>
             <span class="card-ind-ref">2025</span>
@@ -6421,7 +6766,7 @@
         <a class="card card-ind" href="./tema/gestion-municipal.html#grafico-gm-region">
           <span class="card-area">Planificación y capacidades de gestión municipal</span>
           <h5 class="card-title">D1.9 Municipios con Carta Orgánica vigente (de 29 habilitados)</h5>
-          <p class="card-ind-valor">26,0 municipios</p>
+          <p class="card-ind-valor">26 municipios</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var up">▲ 30,0 %</span>
             <span class="card-ind-ref">2025</span>
@@ -6432,7 +6777,7 @@
         <a class="card card-ind" href="./tema/gestion-municipal.html#grafico-gm-evolucion">
           <span class="card-area">Planificación y capacidades de gestión municipal</span>
           <h5 class="card-title">D1.10 Municipios con Plan Estratégico Territorial elaborado (de 60)</h5>
-          <p class="card-ind-valor">22,0 municipios</p>
+          <p class="card-ind-valor">22 municipios</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var flat">≈ 0,0 %</span>
             <span class="card-ind-ref">2025</span>
@@ -6454,7 +6799,7 @@
         <a class="card card-ind" href="./tema/transparencia.html#grafico-tra-nivel">
           <span class="card-area">Transparencia del sector público</span>
           <h5 class="card-title">Transparencia del Ejecutivo provincial (índice 0-100)</h5>
-          <p class="card-ind-valor">70,0 /100</p>
+          <p class="card-ind-valor">70 /100</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var none">sin base</span>
             
@@ -6470,7 +6815,7 @@
         <a class="card card-ind" href="./tema/transparencia.html#grafico-tra-municipios">
           <span class="card-area">Transparencia del sector público</span>
           <h5 class="card-title">Municipios con sitio web oficial (de 60)</h5>
-          <p class="card-ind-valor">17,0 municipios</p>
+          <p class="card-ind-valor">17 municipios</p>
           <p class="card-ind-var">
             <span class="tabla-ind-var none">sin base</span>
             
@@ -6483,7 +6828,7 @@
     </div>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Ambiente <span class="eje-count">8</span></h4>
+      <h4 class="subeje-title">Ambiente <span class="eje-count">9</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -6574,6 +6919,17 @@
             <span class="card-ind-ref">3T2025</span>
           </p>
           <span class="card-meta">Trimestral · último dato 3T2026</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/energia-renovable.html#grafico-ren-gen">
+          <span class="card-area">Energías renovables</span>
+          <h5 class="card-title">Generación de energía renovable (GWh)</h5>
+          <p class="card-ind-valor">1.063 GWh</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 2,7 %</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
         </a>
         
       </div>
@@ -6675,11 +7031,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1797374057";</script>
-<script src="./assets/js/app.js?v=1797374057"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797377109";</script>
+<script src="./assets/js/app.js?v=1797377109"></script>
 
-<script src="./assets/js/search.js?v=1797374057"></script>
-<script src="./assets/js/indice.js?v=1797374057"></script>
+<script src="./assets/js/search.js?v=1797377109"></script>
+<script src="./assets/js/indice.js?v=1797377109"></script>
 
 </body>
 </html>

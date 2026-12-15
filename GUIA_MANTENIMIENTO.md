@@ -22,6 +22,7 @@ Todo lo necesario para reconstruir el sitio está versionado en el repositorio, 
 | `indice_sintetico.py` | Cálculo del índice sintético y texto de la ponderación. |
 | `indice_excel.py` | Genera la planilla de descarga del índice (`descargas/`). |
 | `programas_pdes.py` | Programas estratégicos del PDES (Figura 3, 2018) y su asignación a cada indicador de la tabla. |
+| `priorizados.py` | Los 61 indicadores priorizados por el CESS (`datos/Grilla_61_indicadores_priorizados.xlsx`), qué filas de la tabla los cubren y cuáles faltan. Alimenta el filtro «Indicadores priorizados» de la portada. |
 | `templates/` | Plantillas Jinja2 de la portada, las páginas de tema y el texto fijo de la portada. |
 | `assets/js/`, `assets/css/`, `assets/vendor/` | Gráficos, buscador, estilos y librerías (ECharts y MiniSearch, vendorizados; no hay CDN). |
 | `datos/` | Archivos de entrada (63). Incluye `datos/metodologia/`, con un `.md` por dataset (fuente, transformaciones, incidencias). |
@@ -186,12 +187,14 @@ No cambiar el `id` de un tema salvo que se quiera cambiar la dirección de su p�
 | Frecuencia con que la **tabla** lee el indicador, sin tocar el tablero | mismo lugar | `tabla_freq` (ver abajo) |
 | Indicador que es un % de otro corte de la misma métrica | `EXTRA` de `indicadores.py` | `pct_de` (ver abajo) |
 | Programa del PDES (columna «Programa PDES») | `PROGRAMA_INDICADOR` en `programas_pdes.py`, o el propio KPI | `programa`, `programa_area` (ver abajo) |
+| Indicadores priorizados (filtro de la portada) | `GRILLA` en `priorizados.py` | `filas`, `nota` (ver abajo) |
 
 La unidad se agrega sola al nombre en la tabla, a partir de la métrica (`_nombre_con_unidad` en `indicadores.py`). No escribir la unidad a mano en `tabla_label` si ya está en la métrica.
 
 **`tabla_freq`.** La tabla de la portada calcula cada indicador con la frecuencia por defecto del primer gráfico del tema que tiene botón de frecuencia. Con `"tabla_freq": "anual"` (o cualquier otro valor de ese botón) la tabla usa otra frecuencia, pero el tablero sigue mostrando la suya. Se usa cuando la meta es anual y el tablero se lee por trimestre. Hoy lo usan:
 - producción de petróleo y de gas: la tabla muestra el total del último año completo, y el tablero sigue trimestral;
-- empleo registrado agropecuario: promedio anual, por la estacionalidad del rubro.
+- empleo registrado agropecuario, en minas y canteras, en la industria manufacturera y en el comercio: promedio anual, por la estacionalidad de los rubros;
+- generación de energía renovable: total del último año completo.
 
 Un año con trimestres faltantes queda afuera de la tabla hasta completarse. La columna «Frecuencia» dice entonces «Anual».
 
@@ -206,6 +209,13 @@ Un año con trimestres faltantes queda afuera de la tabla hasta completarse. La 
 - **Ejes sin programa.** Se admite un código de eje (`H.2`). El tooltip lo aclara.
 - **Programas integrados.** Se escriben con `+` (`A.3+B.1+C.2`).
 - **Controles del build.** El build corta si un código no existe en la figura, o si una clave del diccionario ya no coincide con ningún indicador, porque el nombre cambió en `catalog.py`. En ese caso hay que corregir la clave. `BUILD_NOTES.md` lista los indicadores sin programa y cuenta los que quedan como propuesta.
+
+**Indicadores priorizados.** Entre el buscador y «¿Cómo va el plan?» hay un interruptor, encendido por defecto, que reduce la Tabla de indicadores a los 61 priorizados por el CESS y muestra al pie los que todavía no están en el sitio. Con `?priorizados=0` en la dirección arranca apagado, que sirve para compartir la tabla completa. Sin JavaScript el interruptor no aparece y la tabla se ve entera.
+- **La grilla.** `datos/Grilla_61_indicadores_priorizados.xlsx` es copia de `G:\Documents\CESS\Grilla 61 indicadores OG.xlsx`. Si el CESS cambia la grilla, hay que copiarla de nuevo con ese nombre y actualizar `GRILLA` en `priorizados.py`, que repite los 61 en el mismo orden.
+- **`filas`.** Claves «id del tablero + nombre del indicador», con el mismo formato que en `programas_pdes.py`. Un indicador de la grilla puede ocupar varias filas (los rendimientos son cuatro).
+- **Faltantes.** Un indicador con `filas` vacía va al listado del pie. Para incorporarlo: cargar su dato como KPI en `catalog.py` o en `EXTRA`, y escribir su clave en `filas`.
+- **`nota`.** Sólo para equivalentes aproximados, como el agua de red, que el sitio publica como su complemento. Se muestra como «≈» junto al nombre, sólo con el filtro encendido.
+- **Controles del build.** El build corta si el Excel y `GRILLA` no coinciden fila por fila, o si una clave de `filas` no está en la tabla. `BUILD_NOTES.md` dice cuántos priorizados hay en el sitio y lista los que faltan.
 
 ### Metas 2030
 

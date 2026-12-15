@@ -76,6 +76,16 @@ EXTRA = {
          "meta_2030_nota": "Meta del PDES 2018: 37.863 puestos, promedio anual de los cuatro "
                            "trimestres. La actualización 2024 incluye el indicador pero no fija "
                            "su meta."},
+    ] + [
+        # Rubros de la grilla de indicadores priorizados: misma lógica que el agropecuario.
+        {"label": nombre, "metrica": "empleo", "fixed": {"rubro": rubro}, "tabla_freq": "anual",
+         "unidad": "puestos", "sentido": "mayor_mejor", "grafico": "emp-rubro",
+         "tabla_nota": "Promedio anual de los cuatro trimestres, sumando los departamentos que "
+                       "publica la fuente."}
+        for nombre, rubro in (
+            ("Empleo registrado en minas y canteras", "Explotación de minas y canteras"),
+            ("Empleo registrado en la industria manufacturera", "Industria manufacturera"),
+            ("Empleo registrado en el comercio", "Comercio"))
     ],
     # Participación de las manufacturas en lo exportado: cociente sobre el total del año.
     "exportaciones": [
@@ -92,6 +102,11 @@ EXTRA = {
              "La actualización 2024 incluye la evolución de las exportaciones MOI pero no fija "
              "su meta."))
     ] + [
+        {"label": "Destinos equivalentes de las exportaciones", "metrica": "destinos_equivalentes",
+         "fixed": {}, "sentido": "mayor_mejor", "grafico": "expo-concentracion-destinos",
+         "tabla_nota": "Inversa del índice de Herfindahl-Hirschman por país de destino: la "
+                       "cantidad de mercados de igual tamaño que daría la misma concentración. "
+                       "Más destinos equivalentes, exportaciones más diversificadas."},
         {"label": "Participación de los 5 principales rubros exportados (%)",
          "metrica": "top5_rubros_pct", "fixed": {}, "unidad": "%", "display": "nivel",
          "sentido": "neutro", "grafico": "expo-rubro-ranking",
@@ -103,6 +118,23 @@ EXTRA = {
     "financiero": [
         {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero sin agentes", "metrica": "pda_10m",
          "fixed": {"operacion": "PDA", "departamento": "Salta"}},
+    ],
+    "conectividad": [
+        {"tipo": "oferta", "label": "Participación de la fibra óptica en los accesos a internet fijo",
+         "metrica": "pct_fibra",
+         "fixed": {"grano": "trimestral", "departamento": "Salta", "ambito": "Salta",
+                   "tecnologia": "Total"},
+         "cmp": "quarter", "display": "nivel", "sentido": "mayor_mejor",
+         "grafico": "con-fibra-depto",
+         "tabla_nota": "Accesos por fibra óptica sobre el total de accesos fijos de la provincia. "
+                       "La variación va en puntos porcentuales."},
+    ],
+    "energia-renovable": [
+        {"label": "Generación de energía renovable", "metrica": "generacion_gwh",
+         "fixed": {"fuente": "Renovable"}, "tabla_freq": "anual", "sentido": "mayor_mejor",
+         "grafico": "ren-gen",
+         "tabla_nota": "Fuente «Renovable» de CAMMESA. La generación hidráulica se publica aparte, "
+                       "en el gráfico del tablero."},
     ],
     "construccion": [
         {"ficha": "I.15", "label": "Participación en la superficie nacional",
@@ -573,6 +605,8 @@ def _medida(v, unidad):
     a = abs(v)
     if a >= 1000:
         txt = "{:,.0f}".format(v).replace(",", ".")
+    elif float(v) == int(v):
+        txt = "{:.0f}".format(v)    # un entero (municipios, obras, personas) no lleva «,0»
     elif a >= 10:
         txt = "{:.1f}".format(v).replace(".", ",")
     else:
@@ -959,6 +993,8 @@ def tabla(payloads, catalogo, ejes_pdes_meta, tags_meta, subeje_orden, ciiu_secc
                 {k: v["label"] for k, v in ejes_pdes_meta.items()})
             filas.append({
                 **_prog,
+                # Misma clave que programas_pdes y priorizados: (tema, nombre sin período base).
+                "clave": (t["id"], programas_pdes.nombre_clave(s.get("tabla_label") or s["label"])),
                 "eje": t.get("eje_pdes"),
                 "subeje": _subeje(s, t, tags_meta),
                 "tipo": _tipo(s), "tipo_label": _TIPO_LABEL[_tipo(s)],

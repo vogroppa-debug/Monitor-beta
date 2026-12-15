@@ -92,6 +92,48 @@
     });
   }
 
+  /* ---- Filtro «Indicadores priorizados» (portada) ----
+     Va DESPUÉS del bloque de subejes: los anchos de columna ya quedaron fijados con la tabla
+     entera. Encendido por defecto; `?priorizados=0` en la dirección lo deja apagado. */
+  var priorSec = document.getElementById("priorizados");
+  var tablaSec = document.getElementById("tabla-indicadores");
+  if (priorSec && tablaSec) {
+    var priorBtn = priorSec.querySelector(".prior-toggle");
+    var priorFaltan = document.getElementById("priorizados-faltan");
+    var aplicarPrior = function (on, url) {
+      tablaSec.classList.toggle("solo-prior", on);
+      priorBtn.setAttribute("aria-checked", String(on));
+      if (priorFaltan) priorFaltan.hidden = !on;
+      tablaSec.querySelectorAll(".tabla-ind tbody").forEach(function (tb) {
+        tb.classList.toggle("prior-sin", on && !tb.querySelector("tr[data-prior]"));
+        tb.querySelectorAll(".tipo-row").forEach(function (tr) {
+          var n = tr.nextElementSibling, alguna = false;
+          while (n && !n.classList.contains("tipo-row")) {
+            if (n.hasAttribute("data-prior")) { alguna = true; break; }
+            n = n.nextElementSibling;
+          }
+          tr.classList.toggle("prior-sin", on && !alguna);
+        });
+      });
+      tablaSec.querySelectorAll(".tabla-ind-block").forEach(function (bl) {
+        var c = bl.querySelector(".eje-count[data-total]");
+        if (!c) return;
+        c.textContent = c.getAttribute(on ? "data-prior" : "data-total");
+        bl.hidden = on && c.getAttribute("data-prior") === "0";
+      });
+      if (url && window.history && history.replaceState) {
+        var u = new URL(location.href);
+        if (on) u.searchParams.delete("priorizados"); else u.searchParams.set("priorizados", "0");
+        history.replaceState(history.state, "", u.toString());
+      }
+    };
+    priorSec.hidden = false;
+    priorBtn.addEventListener("click", function () {
+      aplicarPrior(priorBtn.getAttribute("aria-checked") !== "true", true);
+    });
+    aplicarPrior(new URLSearchParams(location.search).get("priorizados") !== "0", false);
+  }
+
   /* ---- Enlaces a un <details> (p. ej. el listado de indicadores del índice): lo abren ---- */
   function abrirDetalle(id) {
     var t = id && document.getElementById(id);
