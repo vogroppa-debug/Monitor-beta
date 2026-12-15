@@ -1673,6 +1673,12 @@ def recaudacion():
 EXPO_METRICAS = {
     "fob_usd": {"label": "Exportaciones (USD FOB)", "unidad": "USD", "agg": "sum"},
     "peso_ton": {"label": "Volumen exportado (toneladas)", "unidad": "toneladas", "agg": "sum"},
+    # Concentración por país de destino (una fila por año, de Salta_exportaciones_HHI_...csv)
+    "ihh_destinos": {"label": "Índice de Herfindahl-Hirschman por destino (0 a 10.000)",
+                     "unidad": "puntos", "agg": "mean"},
+    "destinos_equivalentes": {"label": "Destinos equivalentes (1 / IHH)", "unidad": "destinos",
+                              "agg": "mean"},
+    "n_destinos": {"label": "Países de destino", "unidad": "países", "agg": "mean"},
 }
 
 # Primer dígito del código de país del INDEC -> continente. Verificado contra los 146 países
@@ -1734,6 +1740,27 @@ def exportaciones():
                          "peso_ton", round(float(r.peso_neto_kg) / 1000.0, 3)])
 
     fields = ["anio", "gran_rubro", "rubro", "continente", "pais_destino", "metrica", "valor"]
+    # Las dims se arman ANTES de sumar las filas de concentración: esas filas llevan las
+    # dimensiones vacías y no deben agregar una opción en blanco a los selectores ni al buscador,
+    # ni años sin FOB (2002-2020) al rango del tablero.
+    dims = {
+        "anio": sorted({r[0] for r in rows}),
+        "gran_rubro": [g for g in _EXPO_GR_ORDEN if g in {r[1] for r in rows}],
+        "rubro": sorted({r[2] for r in rows}),
+        "continente": [c for c in _EXPO_CONT_ORDEN if c in {r[3] for r in rows}],
+        "pais_destino": sorted({r[4] for r in rows}),
+    }
+    # Concentración por país de destino desde 2002 (actualizar_exportaciones_hhi.py); si el
+    # archivo falta, el gráfico queda vacío y el resto del tablero no cambia.
+    _ihh = _drv("Salta_exportaciones_HHI_rubro_destino_anual.csv")
+    if os.path.exists(_ihh):
+        hh = pd.read_csv(_ihh, encoding="utf-8-sig")
+        hh = hh[hh["dimension"] == "País de destino"]
+        for r in hh.itertuples(index=False):
+            for met, val, dec in (("ihh_destinos", r.hhi_10000, 1),
+                                  ("destinos_equivalentes", r.n_equivalente, 2),
+                                  ("n_destinos", r.n_categorias, 0)):
+                rows.append([int(r.anio), "", "", "", "", met, round(float(val), dec)])
     tot = df.groupby("anio")["fob_usd"].sum()
     conf = df[df["confidencial"] == 1].groupby("anio")["fob_usd"].sum()
     pct = (conf / tot * 100).round(1).dropna()
@@ -1755,6 +1782,11 @@ def exportaciones():
         "mediana de una celda rubro×país ronda los 135.000 USD y la mayor supera los 380 M). "
         "Verificado además contra el total nacional del INDEC, con diferencia de 0,98 USD sobre "
         "87.111 M.",
+        "exportaciones: concentración por país de destino = índice de Herfindahl-Hirschman (suma de "
+        "los cuadrados de las participaciones en el FOB, escala 0 a 10.000) y su inversa, los "
+        "destinos equivalentes; desde 2002, sobre la misma base del INDEC. Excluye los destinos "
+        "'Indeterminado (continente)', que el INDEC usa desde 2018 para ocultar el país de 3 a 12 "
+        "% del valor. Metodología en `datos-drive/Metodologia_Salta_exportaciones_HHI.md`.",
     ]
     if faltan_cont:
         notas.append("exportaciones: %d filas con código de país sin continente asignable; "
@@ -1762,13 +1794,7 @@ def exportaciones():
     return {
         "fields": fields,
         "rows": rows,
-        "dims": {
-            "anio": sorted({r[0] for r in rows}),
-            "gran_rubro": [g for g in _EXPO_GR_ORDEN if g in {r[1] for r in rows}],
-            "rubro": sorted({r[2] for r in rows}),
-            "continente": [c for c in _EXPO_CONT_ORDEN if c in {r[3] for r in rows}],
-            "pais_destino": sorted({r[4] for r in rows}),
-        },
+        "dims": dims,
         "metricas": EXPO_METRICAS,
         "notas": notas,
     }

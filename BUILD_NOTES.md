@@ -107,6 +107,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - exportaciones: el secreto estadístico oculta el rubro fino de una parte creciente del valor exportado (2021: 33.5 %; 2022: 20.3 %; 2023: 21.1 %; 2024: 46.0 %; 2025: 43.4 %). Esas operaciones se muestran como categoría propia ('Confidencial (…)'), conservan país de destino y gran rubro, y NO se reparten entre los rubros identificados.
 - exportaciones: `gran_rubro` y `continente` se derivan del primer dígito del código de rubro y de país del INDEC. El máximo detalle de producto con apertura provincial es el rubro; la posición arancelaria (NCM) sólo existe a nivel nacional.
 - exportaciones: el control automático de saltos de magnitud marca valores a >1000× de la mediana. NO es un artefacto de parseo: la fuente es binaria (.xlsb leído con pyxlsb, sin separadores que interpretar) y la distribución del comercio es de cola muy larga (la mediana de una celda rubro×país ronda los 135.000 USD y la mayor supera los 380 M). Verificado además contra el total nacional del INDEC, con diferencia de 0,98 USD sobre 87.111 M.
+- exportaciones: concentración por país de destino = índice de Herfindahl-Hirschman (suma de los cuadrados de las participaciones en el FOB, escala 0 a 10.000) y su inversa, los destinos equivalentes; desde 2002, sobre la misma base del INDEC. Excluye los destinos 'Indeterminado (continente)', que el INDEC usa desde 2018 para ocultar el país de 3 a 12 % del valor. Metodología en `datos-drive/Metodologia_Salta_exportaciones_HHI.md`.
 - fob_usd: 113 valor(es) a >1000× de la mediana (mediana=134582); revisar posible artefacto de parseo.
 - peso_ton: 97 valor(es) a >1000× de la mediana (mediana=129.085); revisar posible artefacto de parseo.
 ### salud
@@ -209,10 +210,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar del hecho, tasas anuales promedio por trienio (el año del trienio es su último año).
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
+### programas del PDES
+- 101 indicadores con programa a confirmar (origen «propuesta» en programas_pdes.py).
+- 23 indicadores sin programa: Mortalidad por lesiones de tránsito (c/ 100 mil hab.) (seguridad); Víctimas de homicidio doloso (c/ 100 mil hab.) (pdes-delitos); Robos y tentativas de robo (c/ 100 mil hab.) (pdes-delitos); Lesiones dolosas (c/ 100 mil hab.) (pdes-delitos); Abusos sexuales con acceso carnal (c/ 100 mil hab.) (pdes-delitos); Víctimas fatales en siniestros viales (personas) (seguridad-vial); Tasa de mortalidad vial (c/ 100 mil hab.) (seguridad-vial); Víctimas fatales motociclistas (personas) (seguridad-vial); Superficie autorizada a construir (m²) (construccion); Permisos de edificación otorgados (construccion); Participación en la superficie nacional (%) (construccion); Remuneración real (índice dic-23 = 100) (empleo); Gasto ejecutado total (pesos constantes, oct-2026) (gobierno); Gasto en personal (pesos constantes, oct-2026) (gobierno); Recursos a municipios (pesos constantes, oct-2026) (recursos-municipios); Coparticipación a municipios (pesos constantes) (recursos-municipios); Gasto en personal (% del gasto primario) (gobierno); Inversión en I+D (millones de $ de 2017) (id-innovacion); Investigadores/as y becarios/as (personas) (id-innovacion); Transparencia del Ejecutivo provincial (índice 0-100) (transparencia); Municipios con sitio web oficial (de 60) (transparencia); Pasajeros arribados (aeropuerto); Vuelos arribados (aeropuerto).
 ### índice sintético
 - 59 indicadores en el índice provincial.
 - 38 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: escrita.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
@@ -266,7 +270,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `transparencia`: 123 filas, cobertura Toma 2026 (municipios 04-11, provincia 07-11).
 - `energia-electrica`: 237 filas, cobertura 2019–2026.
 - `id-innovacion`: 54 filas, cobertura 2003–2024.
-- `exportaciones`: 5306 filas, cobertura 2021–2025.
+- `exportaciones`: 5378 filas, cobertura 2021–2025.
 - `salud`: 652 filas, cobertura 2020–2025.
 - `condiciones-vida`: 528 filas, cobertura 2022 (Censo).
 - `salud-reproduccion`: 770 filas, cobertura 2021–2023 (trienio).

@@ -21,6 +21,7 @@ Todo lo necesario para reconstruir el sitio está versionado en el repositorio, 
 | `indicadores.py` | Tabla maestra de indicadores, semáforo y nombres de tabla. |
 | `indice_sintetico.py` | Cálculo del índice sintético y texto de la ponderación. |
 | `indice_excel.py` | Genera la planilla de descarga del índice (`descargas/`). |
+| `programas_pdes.py` | Programas estratégicos del PDES (Figura 3, 2018) y su asignación a cada indicador de la tabla. |
 | `templates/` | Plantillas Jinja2 de la portada, las páginas de tema y el texto fijo de la portada. |
 | `assets/js/`, `assets/css/`, `assets/vendor/` | Gráficos, buscador, estilos y librerías (ECharts y MiniSearch, vendorizados; no hay CDN). |
 | `datos/` | Archivos de entrada (63). Incluye `datos/metodologia/`, con un `.md` por dataset (fuente, transformaciones, incidencias). |
@@ -184,6 +185,7 @@ No cambiar el `id` de un tema salvo que se quiera cambiar la dirección de su p�
 | Si subir es bueno o malo (color de la variación y del semáforo) | mismo lugar | `sentido`: `mayor_mejor`, `menor_mejor` o `neutro` |
 | Frecuencia con que la **tabla** lee el indicador, sin tocar el tablero | mismo lugar | `tabla_freq` (ver abajo) |
 | Indicador que es un % de otro corte de la misma métrica | `EXTRA` de `indicadores.py` | `pct_de` (ver abajo) |
+| Programa del PDES (columna «Programa PDES») | `PROGRAMA_INDICADOR` en `programas_pdes.py`, o el propio KPI | `programa`, `programa_area` (ver abajo) |
 
 La unidad se agrega sola al nombre en la tabla, a partir de la métrica (`_nombre_con_unidad` en `indicadores.py`). No escribir la unidad a mano en `tabla_label` si ya está en la métrica.
 
@@ -194,6 +196,16 @@ La unidad se agrega sola al nombre en la tabla, a partir de la métrica (`_nombr
 Un año con trimestres faltantes queda afuera de la tabla hasta completarse. La columna «Frecuencia» dice entonces «Anual».
 
 **`pct_de`.** Convierte el indicador en el porcentaje que representa sobre la misma métrica con otro `fixed`. Por ejemplo, las exportaciones MOA usan `"fixed": {"gran_rubro": "Manufacturas agropecuarias (MOA)"}` y `"pct_de": {}` para dividir por el total. Va con `"unidad": "%"` y `"display": "nivel"`, así la variación se expresa en puntos porcentuales.
+
+**Programa del PDES.** La columna «Programa PDES» muestra el código de programa estratégico de la Figura 3 del Informe Final PDES 2030 (actualización 2018, pág. 12 del informe). Por ejemplo, Aprender lleva `B.3.a`, «Calidad educativa». Todo está en `programas_pdes.py`:
+- **`FIGURA`.** Sectores, ejes, programas e integrados de cada área, transcriptos de la figura.
+- **`PROGRAMA_INDICADOR`.** La asignación, con clave «id del tablero + nombre del indicador». El nombre es el de `tabla_label` o `label`; en los montos en pesos constantes va «(pesos constantes)», sin el período base.
+  - Si el programa es de otra área, el código va con su área, por ejemplo `("D.2.a", SOC)`.
+  - Cada asignación dice si la definió el CESS (`usuario`) o si es una `propuesta` a confirmar.
+- **Override en el KPI.** También se puede poner `"programa"` (y `"programa_area"`) en el propio KPI de `catalog.py`, que manda sobre el diccionario.
+- **Ejes sin programa.** Se admite un código de eje (`H.2`). El tooltip lo aclara.
+- **Programas integrados.** Se escriben con `+` (`A.3+B.1+C.2`).
+- **Controles del build.** El build corta si un código no existe en la figura, o si una clave del diccionario ya no coincide con ningún indicador, porque el nombre cambió en `catalog.py`. En ese caso hay que corregir la clave. `BUILD_NOTES.md` lista los indicadores sin programa y cuenta los que quedan como propuesta.
 
 ### Metas 2030
 

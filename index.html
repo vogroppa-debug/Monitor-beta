@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1796845623">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797286976">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -1196,6 +1196,7 @@
         <thead>
           <tr>
             <th scope="col">Indicador</th>
+            <th scope="col" class="tabla-ind-prog-col"><abbr title="Programa estratégico del PDES 2030 (Figura 3 del Informe Final, actualización 2018). Los códigos se repiten entre áreas: pasá el mouse sobre cada uno para ver el área, el sector y el eje.">Programa PDES</abbr></th>
             
             <th scope="col">Frecuencia</th>
             <th scope="col">Fuente</th>
@@ -1210,14 +1211,15 @@
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Condiciones de vida</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Condiciones de vida</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.1</span>Hogares con NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.a Pobreza y vulnerabilidad">A.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1234,6 +1236,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.2</span>Hogares con hacinamiento crítico <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1250,6 +1253,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.3</span>Hogares: condiciones sanitarias, NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1266,6 +1270,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.4</span>Hogares: capacidad de subsistencia, NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.a Pobreza y vulnerabilidad">A.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1282,6 +1287,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.5</span>Hogares con clima educativo bajo o muy bajo <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.a Pobreza y vulnerabilidad">A.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1298,6 +1304,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.6</span>Hogares sin agua por cañería en la vivienda <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Agua por cañería dentro de la vivienda, cualquiera sea su procedencia. La meta del PDES de agua de red está en el indicador de personas sin agua de red pública.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1314,6 +1321,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.7</span>Hogares: sin inodoro con descarga de agua <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1330,6 +1338,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.8</span>Hogares: no propietarios de la vivienda <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1346,6 +1355,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.9</span>Hogares: sin computadora ni tablet <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1362,6 +1372,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.10</span>Hogares sin internet en la vivienda <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1378,6 +1389,7 @@
             <th scope="row">
               <a href="./tema/condiciones-vida.html" title="Ver el tablero: Condiciones de vida de los hogares"><span class="tabla-ind-ficha">I.11</span>Hogares: sin celular con internet <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)">CNPV 2022</abbr></td>
@@ -1394,6 +1406,7 @@
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares con NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.a Pobreza y vulnerabilidad">A.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -1410,6 +1423,7 @@
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares sin agua de red pública <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -1426,6 +1440,7 @@
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas indígenas en hogares con NBI <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="La pregunta cambia entre censos (por hogar en 2010, autorreconocimiento individual en 2022): la variación no es la de una misma población.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.3 Promoción del capital social y humano · A.3.b Pueblos originarios y pequeños productores">A.3.b</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -1442,14 +1457,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Salud</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Salud</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.1</span>Esperanza de vida al nacer <span class="tabla-ind-par">(años)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1466,6 +1482,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.2</span>Tasa bruta de mortalidad <span class="tabla-ind-par">(c/ mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1482,6 +1499,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.3</span>Tasa de mortalidad ajustada por edad <span class="tabla-ind-par">(c/ mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1498,6 +1516,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.4</span>Dispersión territorial de la mortalidad ajustada <span class="tabla-ind-par">(coeficiente de variación)</span></a><abbr class="tabla-ind-nota" title="Entre los 23 departamentos. El tablero muestra la razón de cada uno respecto de la tasa provincial.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.a Accesibilidad, equidad e inclusión del sistema de salud">C.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1514,6 +1533,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.5</span>Mortalidad prematura (30 a 69 años) <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1530,6 +1550,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.6</span>Años potenciales de vida perdidos <span class="tabla-ind-par">(años c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1546,6 +1567,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.7</span>Mortalidad materna <span class="tabla-ind-par">(c/ 100 mil nacidos vivos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1562,6 +1584,7 @@
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.8</span>Tasa de mortalidad infantil <span class="tabla-ind-par">(c/ mil nacidos vivos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Estadísticas vitales (DEIS, Ministerio de Salud de la Nación), trienios 2018-2020 y 2021-2023, procesadas para el PDES 2030 (J. Paz)">DEIS</abbr></td>
@@ -1578,6 +1601,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.9</span>Mortalidad de menores de 5 años <span class="tabla-ind-par">(c/ mil nacidos vivos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1594,6 +1618,7 @@
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.10</span>Nacidos vivos con bajo peso al nacer <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Menos de 2.500 g, sobre los nacidos vivos con peso informado.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Estadísticas vitales (DEIS, Ministerio de Salud de la Nación), trienios 2018-2020 y 2021-2023, procesadas para el PDES 2030 (J. Paz)">DEIS</abbr></td>
@@ -1610,6 +1635,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.11</span>Mortalidad cardiovascular <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1626,6 +1652,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.12</span>Mortalidad por cáncer <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1642,6 +1669,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.13</span>Mortalidad por diabetes <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1658,6 +1686,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.14</span>Tasa global de fecundidad <span class="tabla-ind-par">(hijos c/ mujer)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1674,6 +1703,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.15</span>Tasa general de fecundidad <span class="tabla-ind-par">(c/ mil mujeres de 15 a 49)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1690,6 +1720,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.16</span>Tasa específica de fecundidad, 25 a 29 años <span class="tabla-ind-par">(c/ mil mujeres)</span></a><abbr class="tabla-ind-nota" title="La ficha abre siete grupos de edad; la tabla muestra el de mayor fecundidad. Todos los grupos, en el gráfico del tablero.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1706,6 +1737,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.17</span>Fecundidad de niñas de 10 a 14 años <span class="tabla-ind-par">(c/ mil niñas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1722,6 +1754,7 @@
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.18</span>Fecundidad adolescente (15 a 19) <span class="tabla-ind-par">(c/ mil mujeres)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Estadísticas vitales (DEIS, Ministerio de Salud de la Nación), trienios 2018-2020 y 2021-2023, procesadas para el PDES 2030 (J. Paz)">DEIS</abbr></td>
@@ -1738,6 +1771,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.19</span>Nacimientos de madres menores de 20 años <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1754,6 +1788,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha">II.20</span>Edad media de la maternidad <span class="tabla-ind-par">(años)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1770,6 +1805,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Nacidos vivos</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1786,6 +1822,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Defunciones</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1802,6 +1839,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de mortalidad infantil <span class="tabla-ind-par">(c/ mil nacidos vivos)</span></a><abbr class="tabla-ind-nota" title="Defunciones de menores de 1 año cada 1.000 nacidos vivos. La variación va en puntos, no en porcentaje: es un cociente.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1818,6 +1856,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de natalidad <span class="tabla-ind-par">(c/ mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1834,6 +1873,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de mortalidad general <span class="tabla-ind-par">(c/ mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1850,6 +1890,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de mortalidad materna <span class="tabla-ind-par">(c/ 10 mil nacidos vivos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1866,6 +1907,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Esperanza de vida al nacer (años). Mujeres</a><abbr class="tabla-ind-nota" title="Apertura por sexo de la ficha II.1. Se lista aparte porque el PDES fija meta 2030 para mujeres y varones por separado, y ninguna para el total.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1882,6 +1924,7 @@
             <th scope="row">
               <a href="./tema/salud-reproduccion.html" title="Ver el tablero: Salud y reproducción por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Esperanza de vida al nacer (años). Varones</a><abbr class="tabla-ind-nota" title="Apertura por sexo de la ficha II.1. Se lista aparte porque el PDES fija meta 2030 para mujeres y varones por separado, y ninguna para el total.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y Censo 2022 (INDEC)">DEIS e INDEC</abbr></td>
@@ -1895,12 +1938,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Consultas médicas por habitante</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.a Accesibilidad, equidad e inclusión del sistema de salud">C.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1917,6 +1961,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Ocupación de camas en establecimientos públicos <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.a Accesibilidad, equidad e inclusión del sistema de salud">C.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1933,6 +1978,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Egresos hospitalarios</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.a Accesibilidad, equidad e inclusión del sistema de salud">C.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1949,6 +1995,7 @@
             <th scope="row">
               <a href="./tema/salud.html" title="Ver el tablero: Salud"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Camas disponibles <span class="tabla-ind-par">(promedio)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.3 Política y gestión para la salud · C.3.e Gestión de infraestructura, equipamiento y tecnología">C.3.e</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Programa de Estadísticas de Información en Salud — Ministerio de Salud Pública de Salta">Salud Salta</abbr></td>
@@ -1965,14 +2012,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Educación</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Educación</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha">III.1</span>Matrícula de primaria y secundaria <span class="tabla-ind-par">(alumnos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -1989,6 +2037,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha">III.2</span>Repitencia en secundaria <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2005,6 +2054,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.3</span>Tasa de egreso aparente de secundaria <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2021,6 +2071,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.6</span>Alumnos extranjeros (% de la matrícula). Secundaria</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2037,6 +2088,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.7</span>Aprender 6.º grado, Lengua: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.3 Calidad de los aprendizajes · B.3.a Calidad educativa">B.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2053,6 +2105,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha">III.8</span>Aprender 6.º grado, Matemática: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.3 Calidad de los aprendizajes · B.3.a Calidad educativa">B.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2069,6 +2122,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.9</span>Alumnos de 6.º grado sin sobreedad <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2085,6 +2139,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.10</span>Alumnos de 6.º grado en el quintil socioeconómico más bajo <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2101,6 +2156,7 @@
             <th scope="row">
               <a href="./tema/educacion.html" title="Ver el tablero: Educación por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Matrícula total <span class="tabla-ind-par">(alumnos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual (RA) — Ministerio de Educación de la Nación">Educación Nación</abbr></td>
@@ -2117,6 +2173,7 @@
             <th scope="row">
               <a href="./tema/educacion.html" title="Ver el tablero: Educación por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Egresados de secundaria <span class="tabla-ind-par">(alumnos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual (RA) — Ministerio de Educación de la Nación">Educación Nación</abbr></td>
@@ -2133,6 +2190,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Repitencia en primaria <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2149,6 +2207,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Sobreedad en primaria <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2165,6 +2224,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Sobreedad en secundaria <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2181,6 +2241,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Aprender 6.º grado, Matemática: alumnos por debajo del nivel básico <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.3 Calidad de los aprendizajes · B.3.a Calidad educativa">B.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2197,6 +2258,7 @@
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2018 y 2025"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Alumnos de 6.º que asistieron al jardín desde sala de 3 <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.1 Inclusión, permanencia y equidad · B.1.a Inclusión y equidad">B.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Entre 2018 y 2025</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital Humano), procesados para el PDES 2030 (J. Paz)">RA y Aprender</abbr></td>
@@ -2210,12 +2272,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.4</span>Alumnos por establecimiento. Secundaria</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.5 Gobierno de la educación · B.5.d Infraestructura, equipamiento y tecnología">B.5.d</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2232,6 +2295,7 @@
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.5</span>Alumnos por cargo docente. Secundaria</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.4 Calidad de la docencia · B.4.a Formación y capacitación docente, equipos técnicos y directivos">B.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)">Educación Nación</abbr></td>
@@ -2248,6 +2312,7 @@
             <th scope="row">
               <a href="./tema/educacion.html" title="Ver el tablero: Educación por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Cargos docentes</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Educación · B.4 Calidad de la docencia · B.4.a Formación y capacitación docente, equipos técnicos y directivos">B.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento Anual (RA) — Ministerio de Educación de la Nación">Educación Nación</abbr></td>
@@ -2264,14 +2329,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Trabajo</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Trabajo</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de desocupación, 18 años y más <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -2288,6 +2354,7 @@
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Informalidad laboral, ocupados de 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Ocupados sin descuento ni aporte jubilatorio.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -2304,6 +2371,7 @@
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Brecha de participación varones-mujeres, 18 a 64 años <span class="tabla-ind-par">(p.p.)</span></a><abbr class="tabla-ind-nota" title="Tasa de actividad de varones menos la de mujeres.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -2320,6 +2388,7 @@
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de mujeres, 18 a 64 años <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -2336,6 +2405,7 @@
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de varones, 18 a 64 años <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Intercensal</td>
             <td class="tabla-ind-fuente"><abbr title="Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), procesamiento de microdatos para el PDES 2030 (J. Paz)">CNPV 2010-2022</abbr></td>
@@ -2352,14 +2422,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Seguridad</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Seguridad</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.1</span>Tasa de suicidio, media 2021-2023 <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2376,6 +2447,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.2</span>Tasa de suicidio, media 2017-2024 <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2392,6 +2464,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.3</span>Tasa de suicidio de varones, media 2017-2024 <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a><abbr class="tabla-ind-nota" title="La ficha incluye casos y tasas de ambos sexos; mujeres, en el gráfico.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2408,6 +2481,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.4</span>Razón de suicidio varones / mujeres <span class="tabla-ind-par">(veces)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2424,6 +2498,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.5</span>Tasa de suicidio adolescente (10 a 19) <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2440,6 +2515,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.6</span>Suicidios de adolescentes sobre el total <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2456,6 +2532,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.7</span>Suicidios por ahorcamiento <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2472,6 +2549,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.8</span>Suicidios en domicilio particular <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2488,6 +2566,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.9</span>Tasa de suicidio <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Salud · C.2 Equidad y calidad de las prestaciones de salud · C.2.b Prevención, promoción y atención de la salud">C.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2504,6 +2583,7 @@
             <th scope="row">
               <a href="./tema/seguridad.html" title="Ver el tablero: Seguridad: suicidios y siniestros viales"><span class="tabla-ind-ficha">IV.10</span>Mortalidad por lesiones de tránsito <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CESS sobre la base del Sistema de Alerta Temprana de Suicidios (SATSSBU, suicidios 2017-2024), DEIS (defunciones 2021-2023) y Censo 2022 (INDEC)">Alerta Suicidios y DEIS</abbr></td>
@@ -2520,6 +2600,7 @@
             <th scope="row">
               <a href="./tema/pdes-delitos.html" title="Ver el tablero: Delitos registrados por departamento y región"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Víctimas de homicidio doloso <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)">SNIC</abbr></td>
@@ -2536,6 +2617,7 @@
             <th scope="row">
               <a href="./tema/pdes-delitos.html" title="Ver el tablero: Delitos registrados por departamento y región"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Robos y tentativas de robo <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)">SNIC</abbr></td>
@@ -2552,6 +2634,7 @@
             <th scope="row">
               <a href="./tema/pdes-delitos.html" title="Ver el tablero: Delitos registrados por departamento y región"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Lesiones dolosas <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)">SNIC</abbr></td>
@@ -2568,6 +2651,7 @@
             <th scope="row">
               <a href="./tema/pdes-delitos.html" title="Ver el tablero: Delitos registrados por departamento y región"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Abusos sexuales con acceso carnal <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a><abbr class="tabla-ind-nota" title="Hechos registrados, no víctimas mujeres: entre un tercio y la mitad de las víctimas no tiene sexo registrado.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Entre trienios</td>
             <td class="tabla-ind-fuente"><abbr title="Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)">SNIC</abbr></td>
@@ -2584,6 +2668,7 @@
             <th scope="row">
               <a href="./tema/seguridad-vial.html" title="Ver el tablero: Seguridad vial"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Víctimas fatales en siniestros viales <span class="tabla-ind-par">(personas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Agencia Nacional de Seguridad Vial (ANSV)">ANSV</abbr></td>
@@ -2600,6 +2685,7 @@
             <th scope="row">
               <a href="./tema/seguridad-vial.html" title="Ver el tablero: Seguridad vial"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de mortalidad vial <span class="tabla-ind-par">(c/ 100 mil hab.)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Agencia Nacional de Seguridad Vial (ANSV)">ANSV</abbr></td>
@@ -2616,6 +2702,7 @@
             <th scope="row">
               <a href="./tema/seguridad-vial.html" title="Ver el tablero: Seguridad vial"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Víctimas fatales motociclistas <span class="tabla-ind-par">(personas)</span></a><abbr class="tabla-ind-nota" title="La ANSV dejó de abrir el tipo de usuario de la vía por jurisdicción después de 2022, así que este indicador se detiene ahí mientras los demás llegan a 2025.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Agencia Nacional de Seguridad Vial (ANSV)">ANSV</abbr></td>
@@ -2644,6 +2731,7 @@
         <thead>
           <tr>
             <th scope="col">Indicador</th>
+            <th scope="col" class="tabla-ind-prog-col"><abbr title="Programa estratégico del PDES 2030 (Figura 3 del Informe Final, actualización 2018). Los códigos se repiten entre áreas: pasá el mouse sobre cada uno para ver el área, el sector y el eje.">Programa PDES</abbr></th>
             
             <th scope="col">Frecuencia</th>
             <th scope="col">Fuente</th>
@@ -2658,14 +2746,15 @@
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Actividad y productividad</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Actividad y productividad</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.1</span>Producción agrícola total <span class="tabla-ind-par">(toneladas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -2682,6 +2771,7 @@
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.3</span>Rendimiento de soja <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -2698,6 +2788,7 @@
             <th scope="row">
               <a href="./tema/ganaderia.html" title="Ver el tablero: Ganadería bovina"><span class="tabla-ind-ficha">I.4</span>Stock bovino total <span class="tabla-ind-par">(cabezas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Existencias bovinas (SENASA) — Ministerio de Economía (MAGyP)">SENASA y MAGyP</abbr></td>
@@ -2714,6 +2805,7 @@
             <th scope="row">
               <a href="./tema/ganaderia.html" title="Ver el tablero: Ganadería bovina"><span class="tabla-ind-ficha">I.5</span>Stock de vacas <span class="tabla-ind-par">(cabezas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Existencias bovinas (SENASA) — Ministerio de Economía (MAGyP)">SENASA y MAGyP</abbr></td>
@@ -2730,6 +2822,7 @@
             <th scope="row">
               <a href="./tema/vitivinicultura.html" title="Ver el tablero: Vitivinicultura (INV)"><span class="tabla-ind-ficha">I.6</span>Producción de uva <span class="tabla-ind-par">(quintales)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Instituto Nacional de Vitivinicultura (INV)">INV</abbr></td>
@@ -2746,6 +2839,7 @@
             <th scope="row">
               <a href="./tema/vitivinicultura.html" title="Ver el tablero: Vitivinicultura (INV)"><span class="tabla-ind-ficha">I.7</span>Elaboración de vino y mosto <span class="tabla-ind-par">(hectolitros)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.5 Industrialización, promoción y comercio · H.5.a Incorporación de valor en origen">H.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Instituto Nacional de Vitivinicultura (INV)">INV</abbr></td>
@@ -2762,6 +2856,7 @@
             <th scope="row">
               <a href="./tema/vitivinicultura.html" title="Ver el tablero: Vitivinicultura (INV)"><span class="tabla-ind-ficha">I.8</span>Exportaciones de vino, valor FOB <span class="tabla-ind-par">(miles US$)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.5 Industrialización, promoción y comercio · H.5.b Comercialización, promoción y políticas de apertura de nuevos mercados">H.5.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Instituto Nacional de Vitivinicultura (INV)">INV</abbr></td>
@@ -2778,6 +2873,7 @@
             <th scope="row">
               <a href="./tema/vitivinicultura.html" title="Ver el tablero: Vitivinicultura (INV)"><span class="tabla-ind-ficha">I.9</span>Exportaciones de vino, volumen <span class="tabla-ind-par">(hectolitros)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.5 Industrialización, promoción y comercio · H.5.b Comercialización, promoción y políticas de apertura de nuevos mercados">H.5.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Instituto Nacional de Vitivinicultura (INV)">INV</abbr></td>
@@ -2794,6 +2890,7 @@
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.10</span>Producción de gas <span class="tabla-ind-par">(miles de m³)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.a Producción, generación y valor agregado energético">C.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Energía de la Nación — datos abiertos (producción por pozo)">Sec. de Energía</abbr></td>
@@ -2810,6 +2907,7 @@
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.11</span>Producción de petróleo <span class="tabla-ind-par">(m³)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.a Producción, generación y valor agregado energético">C.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Energía de la Nación — datos abiertos (producción por pozo)">Sec. de Energía</abbr></td>
@@ -2826,6 +2924,7 @@
             <th scope="row">
               <a href="./tema/construccion.html" title="Ver el tablero: Construcción (permisos de edificación)"><span class="tabla-ind-ficha">I.13</span>Superficie autorizada a construir <span class="tabla-ind-par">(m²)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Permisos de edificación — INDEC">INDEC</abbr></td>
@@ -2842,6 +2941,7 @@
             <th scope="row">
               <a href="./tema/construccion.html" title="Ver el tablero: Construcción (permisos de edificación)"><span class="tabla-ind-ficha">I.14</span>Permisos de edificación otorgados</a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Permisos de edificación — INDEC">INDEC</abbr></td>
@@ -2858,6 +2958,7 @@
             <th scope="row">
               <a href="./tema/construccion.html" title="Ver el tablero: Construcción (permisos de edificación)"><span class="tabla-ind-ficha">I.15</span>Participación en la superficie nacional <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Permisos de edificación — INDEC">INDEC</abbr></td>
@@ -2874,6 +2975,7 @@
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de maíz <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -2890,6 +2992,7 @@
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de poroto <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -2906,6 +3009,7 @@
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de trigo <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -2922,6 +3026,7 @@
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Producción de boratos <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="Producción declarada al canon minero provincial.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras">Sec. Minería Salta</abbr></td>
@@ -2938,6 +3043,7 @@
             <th scope="row">
               <a href="./tema/azucar-alcohol.html" title="Ver el tablero: Producción de azúcar y alcohol"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Azúcar producido en Salta <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="Zafra completa. San Isidro produce hoy más azúcar que Tabacal, que destina casi toda su caña a alcohol.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.5 Industrialización, promoción y comercio · H.5.a Incorporación de valor en origen">H.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Centro Azucarero Argentino (CAA)">CAA</abbr></td>
@@ -2954,6 +3060,7 @@
             <th scope="row">
               <a href="./tema/azucar-alcohol.html" title="Ver el tablero: Producción de azúcar y alcohol"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Alcohol producido en Salta <span class="tabla-ind-par">(m³)</span></a><abbr class="tabla-ind-nota" title="Tabacal aporta más del 90 % del alcohol de la provincia. Una parte se deshidrata como bioetanol para cortar las naftas.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.5 Industrialización, promoción y comercio · H.5.a Incorporación de valor en origen">H.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Centro Azucarero Argentino (CAA)">CAA</abbr></td>
@@ -2970,6 +3077,7 @@
             <th scope="row">
               <a href="./tema/azucar-alcohol.html" title="Ver el tablero: Producción de azúcar y alcohol"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Caña de azúcar molida en Salta <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="Caña bruta entrada a fábrica. Es la materia prima de las dos cadenas, la del azúcar y la del alcohol.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Centro Azucarero Argentino (CAA)">CAA</abbr></td>
@@ -2986,6 +3094,7 @@
             <th scope="row">
               <a href="./tema/cemento.html" title="Ver el tablero: Despachos de cemento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Cemento despachado a Salta <span class="tabla-ind-par">(toneladas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Industria · E.1 Competitividad · E.1.a Fortalecimiento de la actividad industrial">E.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Asociación de Fabricantes de Cemento Portland (AFCP)">Asoc. Fab. Cemento</abbr></td>
@@ -3002,6 +3111,7 @@
             <th scope="row">
               <a href="./tema/cemento.html" title="Ver el tablero: Despachos de cemento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Cemento despachado a granel <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="El granel abastece sobre todo a hormigoneras y obra grande; la bolsa, a obra chica y autoconstrucción. Es una lectura del sector, no una definición de la AFCP.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Industria · E.1 Competitividad · E.1.a Fortalecimiento de la actividad industrial">E.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Asociación de Fabricantes de Cemento Portland (AFCP)">Asoc. Fab. Cemento</abbr></td>
@@ -3018,6 +3128,7 @@
             <th scope="row">
               <a href="./tema/patentamiento.html" title="Ver el tablero: Patentamiento de vehículos"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Vehículos patentados <span class="tabla-ind-par">(0 km)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio · F.1 Competitividad · F.1.a Fortalecimiento de la actividad comercial">F.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor (DNRPA)">DNRPA</abbr></td>
@@ -3034,6 +3145,7 @@
             <th scope="row">
               <a href="./tema/patentamiento.html" title="Ver el tablero: Patentamiento de vehículos"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Motos patentadas <span class="tabla-ind-par">(0 km)</span></a><abbr class="tabla-ind-nota" title="Dos de cada tres vehículos que se patentan en Salta son motos. Es el mismo parque que explica que el 42 % de las víctimas fatales de siniestros viales de la provincia sean motociclistas.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio · F.1 Competitividad · F.1.a Fortalecimiento de la actividad comercial">F.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor (DNRPA)">DNRPA</abbr></td>
@@ -3050,6 +3162,7 @@
             <th scope="row">
               <a href="./tema/patentamiento.html" title="Ver el tablero: Patentamiento de vehículos"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Parque automotor <span class="tabla-ind-par">(automotores)</span></a><abbr class="tabla-ind-nota" title="Automotores en condiciones registrales de circular. No incluye motos: la DNRPA no publica el parque de motovehículos.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio · F.1 Competitividad · F.1.a Fortalecimiento de la actividad comercial">F.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor (DNRPA)">DNRPA</abbr></td>
@@ -3066,6 +3179,7 @@
             <th scope="row">
               <a href="./tema/supermercados.html" title="Ver el tablero: Ventas de supermercados"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Ventas de supermercados <span class="tabla-ind-par">(pesos constantes)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio · F.1 Competitividad · F.1.a Fortalecimiento de la actividad comercial">F.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Supermercados — INDEC">INDEC</abbr></td>
@@ -3082,6 +3196,7 @@
             <th scope="row">
               <a href="./tema/supermercados.html" title="Ver el tablero: Ventas de supermercados"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Operaciones de compra en supermercados</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio · F.1 Competitividad · F.1.a Fortalecimiento de la actividad comercial">F.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Supermercados — INDEC">INDEC</abbr></td>
@@ -3095,12 +3210,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.2</span>Superficie sembrada <span class="tabla-ind-par">(ha)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (campaña)</td>
             <td class="tabla-ind-fuente"><abbr title="Estimaciones Agrícolas — Ministerio de Economía (MAGyP)">MAGyP</abbr></td>
@@ -3117,6 +3233,7 @@
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.12</span>Pozos en producción</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.a Producción, generación y valor agregado energético">C.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Energía de la Nación — datos abiertos (producción por pozo)">Sec. de Energía</abbr></td>
@@ -3133,14 +3250,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Empleo y capacidades</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Empleo y capacidades</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha">II.1</span>Empleo registrado <span class="tabla-ind-par">(puestos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
@@ -3157,6 +3275,7 @@
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha">II.2</span>Remuneración real <span class="tabla-ind-par">(índice dic-23 = 100)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="OEDE (empleo y remuneraciones) e IPC NOA — INDEC (deflactor), vía datos.gob.ar">OEDE e INDEC</abbr></td>
@@ -3173,6 +3292,7 @@
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha">II.3</span>Empleo minero <span class="tabla-ind-par">(puestos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación">OEDE y Minería</abbr></td>
@@ -3189,6 +3309,7 @@
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en agricultura, ganadería y pesca <span class="tabla-ind-par">(puestos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)">OEDE</abbr></td>
@@ -3205,6 +3326,7 @@
             <th scope="row">
               <a href="./tema/mercado-laboral.html" title="Ver el tablero: Mercado laboral (EPH)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de desocupación <span class="tabla-ind-par">(EPH total urbano)</span></a><abbr class="tabla-ind-nota" title="Desocupados sobre población económicamente activa, total urbano de la provincia, tercer trimestre. Cotejado contra las cifras publicadas por el INDEC.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (tercer trimestre)</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta Permanente de Hogares — Total Urbano (INDEC)">EPH Total Urbano</abbr></td>
@@ -3221,6 +3343,7 @@
             <th scope="row">
               <a href="./tema/mercado-laboral.html" title="Ver el tablero: Mercado laboral (EPH)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Asalariados sin descuento jubilatorio <span class="tabla-ind-par">(sobre ocupados)</span></a><abbr class="tabla-ind-nota" title="Asalariados a los que no se les descuenta jubilación, sobre el total de ocupados. No es la tasa de informalidad del INDEC, que mide ocupación principal informal, un concepto más amplio.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (tercer trimestre)</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta Permanente de Hogares — Total Urbano (INDEC)">EPH Total Urbano</abbr></td>
@@ -3237,6 +3360,7 @@
             <th scope="row">
               <a href="./tema/mercado-laboral.html" title="Ver el tablero: Mercado laboral (EPH)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de empleo <span class="tabla-ind-par">(EPH total urbano)</span></a><abbr class="tabla-ind-nota" title="Ocupados sobre población total, total urbano de la provincia. Cotejado contra las cifras publicadas por el INDEC.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (tercer trimestre)</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta Permanente de Hogares — Total Urbano (INDEC)">EPH Total Urbano</abbr></td>
@@ -3253,6 +3377,7 @@
             <th scope="row">
               <a href="./tema/mercado-laboral.html" title="Ver el tablero: Mercado laboral (EPH)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad <span class="tabla-ind-par">(EPH total urbano)</span></a><abbr class="tabla-ind-nota" title="Población económicamente activa sobre población total. Cotejado contra las cifras publicadas por el INDEC.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual (tercer trimestre)</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta Permanente de Hogares — Total Urbano (INDEC)">EPH Total Urbano</abbr></td>
@@ -3269,14 +3394,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Inversión y financiamiento</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Inversión y financiamiento</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.1</span>Ingresos totales <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Mensual acum.</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento — Presupuesto de la Provincia de Salta">Ppto. Salta</abbr></td>
@@ -3293,6 +3419,7 @@
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.3</span>Resultado financiero, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales, no en %: es un cociente. En el acumulado, la comparación válida es contra el mismo mes del año anterior.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Mensual acum.</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento — Presupuesto de la Provincia de Salta">Ppto. Salta</abbr></td>
@@ -3309,6 +3436,7 @@
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.4</span>Resultado primario, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Excluye los intereses de la deuda de ambos lados del cociente. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Mensual acum.</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento — Presupuesto de la Provincia de Salta">Ppto. Salta</abbr></td>
@@ -3325,6 +3453,7 @@
             <th scope="row">
               <a href="./tema/recaudacion.html" title="Ver el tablero: Recaudación de Ingresos Brutos (Convenio Multilateral)"><span class="tabla-ind-ficha">III.7</span>Recaudación de Ingresos Brutos <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Dirección General de Rentas — Ministerio de Economía de Salta">DGR Salta</abbr></td>
@@ -3341,6 +3470,7 @@
             <th scope="row">
               <a href="./tema/recaudacion.html" title="Ver el tablero: Recaudación de Ingresos Brutos (Convenio Multilateral)"><span class="tabla-ind-ficha">III.8</span>Recaudación de la industria manufacturera <span class="tabla-ind-par">(pesos constantes)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Dirección General de Rentas — Ministerio de Economía de Salta">DGR Salta</abbr></td>
@@ -3357,6 +3487,7 @@
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha">III.9</span>Recaudación del sector minero <span class="tabla-ind-par">(millones US$)</span></a><abbr class="tabla-ind-nota" title="Dato nacional del sector, no atribuible a Salta.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.4 Estabilidad jurídica y tributaciones · D.4.b Régimen tributario transparente">D.4.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Minería de la Nación (aporte tributario del sector, nacional)">Sec. Minería</abbr></td>
@@ -3373,6 +3504,7 @@
             <th scope="row">
               <a href="./tema/financiero.html" title="Ver el tablero: Crédito y depósitos (BCRA)"><span class="tabla-ind-ficha">III.12</span>Préstamos al sector privado <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.3 Régimen crediticio · G.3.a Marco regulatorio para el otorgamiento de créditos a empresas locales (fondos provinciales)">G.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Banco Central de la República Argentina (BCRA)">BCRA</abbr></td>
@@ -3389,6 +3521,7 @@
             <th scope="row">
               <a href="./tema/financiero.html" title="Ver el tablero: Crédito y depósitos (BCRA)"><span class="tabla-ind-ficha">III.13</span>Depósitos del sector privado <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.3 Régimen crediticio · G.3.a Marco regulatorio para el otorgamiento de créditos a empresas locales (fondos provinciales)">G.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Banco Central de la República Argentina (BCRA)">BCRA</abbr></td>
@@ -3405,6 +3538,7 @@
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Recursos tributarios propios <span class="tabla-ind-par">(% de ingresos totales)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP). Grado de autonomía fiscal: recaudación provincial sobre ingresos totales. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento provincial — DNAP, Ministerio de Economía de la Nación">DNAP</abbr></td>
@@ -3418,12 +3552,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.2</span>Gastos totales <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
             <td class="tabla-ind-frec">Mensual acum.</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento — Presupuesto de la Provincia de Salta">Ppto. Salta</abbr></td>
@@ -3440,6 +3575,7 @@
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha">III.5</span>Gasto ejecutado total <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Ejecución presupuestaria — Ministerio de Economía de Salta">Economía Salta</abbr></td>
@@ -3456,6 +3592,7 @@
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha">III.6</span>Gasto en personal <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Ejecución presupuestaria — Ministerio de Economía de Salta">Economía Salta</abbr></td>
@@ -3472,6 +3609,7 @@
             <th scope="row">
               <a href="./tema/recursos-municipios.html" title="Ver el tablero: Recursos de los municipios"><span class="tabla-ind-ficha">III.10</span>Recursos a municipios <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Contaduría Gral. de la Pvcia.">CGP</abbr></td>
@@ -3488,6 +3626,7 @@
             <th scope="row">
               <a href="./tema/recursos-municipios.html" title="Ver el tablero: Recursos de los municipios"><span class="tabla-ind-ficha">III.11</span>Coparticipación a municipios <span class="tabla-ind-par">(pesos constantes)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Contaduría Gral. de la Pvcia.">CGP</abbr></td>
@@ -3504,6 +3643,7 @@
             <th scope="row">
               <a href="./tema/financiero.html" title="Ver el tablero: Crédito y depósitos (BCRA)"><span class="tabla-ind-ficha">III.14</span>Puntos de acceso al sistema financiero sin agentes <span class="tabla-ind-par">(c/ 10 mil adultos)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.3 Régimen crediticio · G.3.a Marco regulatorio para el otorgamiento de créditos a empresas locales (fondos provinciales)">G.3.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Banco Central de la República Argentina (BCRA)">BCRA</abbr></td>
@@ -3520,6 +3660,7 @@
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Gasto en personal <span class="tabla-ind-par">(% del gasto primario)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP). Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento provincial — DNAP, Ministerio de Economía de la Nación">DNAP</abbr></td>
@@ -3536,6 +3677,7 @@
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Inversión real directa <span class="tabla-ind-par">(% del gasto primario)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP): obra pública y bienes de capital. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Agroganadero y forestal · H.2 Infraestructura (eje, sin programa específico)">H.2</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Esquema Ahorro-Inversión-Financiamiento provincial — DNAP, Ministerio de Economía de la Nación">DNAP</abbr></td>
@@ -3552,14 +3694,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Infraestructura y logística</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Infraestructura y logística</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/energia-electrica.html" title="Ver el tablero: Energía eléctrica"><span class="tabla-ind-ficha">IV.1</span>Generación eléctrica total <span class="tabla-ind-par">(GWh)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.a Producción, generación y valor agregado energético">C.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CAMMESA — Informe de síntesis mensual">CAMMESA</abbr></td>
@@ -3576,6 +3719,7 @@
             <th scope="row">
               <a href="./tema/consumo-electrico.html" title="Ver el tablero: Consumo eléctrico no residencial"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Consumo eléctrico no residencial <span class="tabla-ind-par">(MWh)</span></a><abbr class="tabla-ind-nota" title="Dato del mes, comparado contra el mismo mes del año anterior para neutralizar la estacionalidad, que en esta serie es fuerte. Es una estimación de la fuente —usuarios por consumo medio—, no la suma de los medidores, y cubre sólo el segmento no residencial.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.b Transporte y distribución">C.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Mensual</td>
             <td class="tabla-ind-fuente"><abbr title="Ente Regulador de los Servicios Públicos de Salta (ENRESP)">ENRESP</abbr></td>
@@ -3592,6 +3736,7 @@
             <th scope="row">
               <a href="./tema/consumo-electrico.html" title="Ver el tablero: Consumo eléctrico no residencial"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Usuarios no residenciales del servicio eléctrico</a><abbr class="tabla-ind-nota" title="Padrón a fin de mes. El último dato es junio de 2026: desde julio la fuente repite el padrón anterior. Es un stock, así que al agregar meses se promedia y no se suma.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.b Transporte y distribución">C.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Mensual</td>
             <td class="tabla-ind-fuente"><abbr title="Ente Regulador de los Servicios Públicos de Salta (ENRESP)">ENRESP</abbr></td>
@@ -3608,6 +3753,7 @@
             <th scope="row">
               <a href="./tema/obras-publicas.html" title="Ver el tablero: Obras públicas finalizadas"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Obras públicas finalizadas</a><abbr class="tabla-ind-nota" title="Padrón al 17 de noviembre de 2026, obras con avance 100 %. El padrón incluye además 558 obras en ejecución o en licitación.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Programa integrado A.3+B.1+C.2: I+D territorial, urbanística y ambiental">A.3+B.1+C.2</abbr></td>
             
             <td class="tabla-ind-frec">Toma única</td>
             <td class="tabla-ind-fuente"><abbr title="Jefatura de Gabinete de Ministros de Salta">Jefat. de gabinete</abbr></td>
@@ -3624,6 +3770,7 @@
             <th scope="row">
               <a href="./tema/obras-publicas.html" title="Ver el tablero: Obras públicas finalizadas"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Monto contratado de las obras públicas finalizadas <span class="tabla-ind-par">(millones de pesos corrientes)</span></a><abbr class="tabla-ind-nota" title="Pesos corrientes del contrato, sumados sin deflactar porque la fuente no informa la fecha del precio. Sirve para la composición del padrón, no para comparar entre años.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Programa integrado A.3+B.1+C.2: I+D territorial, urbanística y ambiental">A.3+B.1+C.2</abbr></td>
             
             <td class="tabla-ind-frec">Toma única</td>
             <td class="tabla-ind-fuente"><abbr title="Jefatura de Gabinete de Ministros de Salta">Jefat. de gabinete</abbr></td>
@@ -3640,6 +3787,7 @@
             <th scope="row">
               <a href="./tema/obras-publicas.html" title="Ver el tablero: Obras públicas finalizadas"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Obras públicas finalizadas en establecimientos educativos</a><abbr class="tabla-ind-nota" title="Es el número que el padrón original no permitía calcular: 222 de estas obras venían rotuladas «OTRAS» por la fuente.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Programa integrado A.3+B.1+C.2: I+D territorial, urbanística y ambiental">A.3+B.1+C.2</abbr></td>
             
             <td class="tabla-ind-frec">Toma única</td>
             <td class="tabla-ind-fuente"><abbr title="Jefatura de Gabinete de Ministros de Salta">Jefat. de gabinete</abbr></td>
@@ -3656,6 +3804,7 @@
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Accesos a internet fijo cada 100 hogares</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="ENACOM (datos abiertos de internet) e INDEC (Censo 2022, hogares)">ENACOM e INDEC</abbr></td>
@@ -3672,6 +3821,7 @@
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Accesos a internet fijo</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="ENACOM (datos abiertos de internet) e INDEC (Censo 2022, hogares)">ENACOM e INDEC</abbr></td>
@@ -3685,12 +3835,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/energia-electrica.html" title="Ver el tablero: Energía eléctrica"><span class="tabla-ind-ficha">IV.2</span>Potencia instalada <span class="tabla-ind-par">(MW)</span></a><abbr class="tabla-ind-nota" title="Es un stock (fotografía), no un flujo: no corresponde variación interanual.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Energía · C.1 Infraestructura · C.1.a Producción, generación y valor agregado energético">C.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="CAMMESA — Informe de síntesis mensual">CAMMESA</abbr></td>
@@ -3707,6 +3858,7 @@
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Velocidad media de bajada <span class="tabla-ind-par">(Mbps)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.2 TIC · B.2.b Conocimiento y uso de las tecnologías">B.2.b</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="ENACOM (datos abiertos de internet) e INDEC (Censo 2022, hogares)">ENACOM e INDEC</abbr></td>
@@ -3723,14 +3875,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Innovación y mercados</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Innovación y mercados</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.1</span>Exportaciones totales <span class="tabla-ind-par">(USD)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
@@ -3747,6 +3900,7 @@
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.2</span>Volumen exportado <span class="tabla-ind-par">(toneladas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
@@ -3763,6 +3917,7 @@
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones mineras <span class="tabla-ind-par">(millones US$)</span></a><abbr class="tabla-ind-nota" title="Millones de dólares FOB corrientes, fuente provincial. Incluye el oro, que el INDEC oculta por secreto estadístico. Cifras provisorias desde 2024.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Minería y Energía de Salta, en base a DGE y INDEC">Sec. Minería Salta</abbr></td>
@@ -3779,6 +3934,7 @@
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones de litio <span class="tabla-ind-par">(millones US$)</span></a><abbr class="tabla-ind-nota" title="Millones de dólares FOB corrientes. Cifras provisorias desde 2024.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Secretaría de Minería y Energía de Salta, en base a DGE y INDEC">Sec. Minería Salta</abbr></td>
@@ -3795,6 +3951,7 @@
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOA <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio exterior · A.1 Industrialización · A.1.a Tecnología e industrialización">A.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
@@ -3811,6 +3968,7 @@
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOI <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Comercio exterior · A.1 Industrialización · A.1.a Tecnología e industrialización">A.1.a</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="INDEC — Comercio Exterior (COMEX), base anual por provincia de origen">INDEC, COMEX</abbr></td>
@@ -3824,12 +3982,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/id-innovacion.html" title="Ver el tablero: Inversión en I+D"><span class="tabla-ind-ficha">V.3</span>Inversión en I+D <span class="tabla-ind-par">(millones de $ de 2017)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="RICyT / MINCyT — Indicadores de ciencia y tecnología">RICyT / MINCyT</abbr></td>
@@ -3846,6 +4005,7 @@
             <th scope="row">
               <a href="./tema/id-innovacion.html" title="Ver el tablero: Inversión en I+D"><span class="tabla-ind-ficha">V.4</span>Investigadores/as y becarios/as <span class="tabla-ind-par">(personas)</span></a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="RICyT / MINCyT — Indicadores de ciencia y tecnología">RICyT / MINCyT</abbr></td>
@@ -3874,6 +4034,7 @@
         <thead>
           <tr>
             <th scope="col">Indicador</th>
+            <th scope="col" class="tabla-ind-prog-col"><abbr title="Programa estratégico del PDES 2030 (Figura 3 del Informe Final, actualización 2018). Los códigos se repiten entre áreas: pasá el mouse sobre cada uno para ver el área, el sector y el eje.">Programa PDES</abbr></th>
             
             <th scope="col">Frecuencia</th>
             <th scope="col">Fuente</th>
@@ -3888,14 +4049,15 @@
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Territorio</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Territorio</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/transparencia.html" title="Ver el tablero: Transparencia del sector público"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Transparencia del Ejecutivo provincial <span class="tabla-ind-par">(índice 0-100)</span></a><abbr class="tabla-ind-nota" title="Relevamiento propio del CESS sobre canales oficiales, 2026-11-07: 6 criterios en sí, 2 en parcial y 2 en no. Mide publicación activa en línea, no cumplimiento legal. Alcance: sólo el Poder Ejecutivo. Las evidencias están pendientes de verificación humana.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Toma única</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento propio del CESS sobre canales oficiales (municipios y Ejecutivo provincial)">Elab. propia</abbr></td>
@@ -3909,12 +4071,13 @@
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="10" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/transparencia.html" title="Ver el tablero: Transparencia del sector público"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Municipios con sitio web oficial <span class="tabla-ind-par">(de 60)</span></a><abbr class="tabla-ind-nota" title="Relevamiento propio del CESS, 2026-11-04. Es la lectura menos expuesta al efecto piso: 49 de los 60 municipios tienen índice 0 y el índice está midiendo, en buena medida, quién tiene página web.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Toma única</td>
             <td class="tabla-ind-fuente"><abbr title="Relevamiento propio del CESS sobre canales oficiales (municipios y Ejecutivo provincial)">Elab. propia</abbr></td>
@@ -3931,14 +4094,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Ambiente</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Ambiente</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Superficie de bosque nativo <span class="tabla-ind-par">(ha)</span></a><abbr class="tabla-ind-nota" title="Último año consolidado por la fuente. Los gráficos del tablero llegan hasta 2025, con la franja provisoria marcada.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.b Gestión, control y monitoreo del ambiente">B.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)">MapBiomas</abbr></td>
@@ -3955,6 +4119,7 @@
             <th scope="row">
               <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Desmonte anual de bosque <span class="tabla-ind-par">(ha)</span></a><abbr class="tabla-ind-nota" title="Conversión de bosque a uso antrópico; no incluye el bosque que pasa a arbustal o pastizal. Último año consolidado por la fuente.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.b Gestión, control y monitoreo del ambiente">B.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)">MapBiomas</abbr></td>
@@ -3971,6 +4136,7 @@
             <th scope="row">
               <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Regeneración de bosque <span class="tabla-ind-par">(ha)</span></a><abbr class="tabla-ind-nota" title="Vegetación que vuelve sobre suelo que tuvo uso antrópico: no es reforestación y no distingue restauración activa de abandono de lotes. Último año consolidado por la fuente.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.b Gestión, control y monitoreo del ambiente">B.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)">MapBiomas</abbr></td>
@@ -3987,6 +4153,7 @@
             <th scope="row">
               <a href="./tema/bosques.html" title="Ver el tablero: Bosque nativo y uso del suelo"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Bosque sobre la superficie provincial <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Sobre las 15,5 millones de hectáreas de la provincia. Último año consolidado por la fuente.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.b Gestión, control y monitoreo del ambiente">B.1.b</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="MapBiomas Argentina — Colección 3 (cobertura y uso; desmonte y vegetación secundaria)">MapBiomas</abbr></td>
@@ -4003,6 +4170,7 @@
             <th scope="row">
               <a href="./tema/emisiones-gei.html" title="Ver el tablero: Emisiones de gases de efecto invernadero"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Emisiones de gases de efecto invernadero <span class="tabla-ind-par">(toneladas de CO2e)</span></a><abbr class="tabla-ind-nota" title="Inventario completo, incluido el uso de la tierra. En Salta ese sector domina el total y explica casi toda su variación entre años.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.1 Bioeconomía · B.1.c Medio ambiente">B.1.c</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Inventario nacional de GEI (CMNUCC) — Subsecretaría de Ambiente">Inventario GEI</abbr></td>
@@ -4019,6 +4187,7 @@
             <th scope="row">
               <a href="./tema/emisiones-gei.html" title="Ver el tablero: Emisiones de gases de efecto invernadero"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Emisiones de GEI sin el sector de uso de la tierra <span class="tabla-ind-par">(toneladas de CO2e)</span></a><abbr class="tabla-ind-nota" title="Energía, agricultura y ganadería, procesos industriales y residuos. Es la parte de la serie que no depende del desmonte.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.1 Bioeconomía · B.1.c Medio ambiente">B.1.c</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Inventario nacional de GEI (CMNUCC) — Subsecretaría de Ambiente">Inventario GEI</abbr></td>
@@ -4035,6 +4204,7 @@
             <th scope="row">
               <a href="./tema/emisiones-gei.html" title="Ver el tablero: Emisiones de gases de efecto invernadero"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de Salta en las emisiones de GEI del país <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Sobre el total nacional, que incluye la bolsa de emisiones no asignables a una jurisdicción. Llegó al 9,2 % en 2012, con el pico de desmonte.">ⓘ</abbr>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Económico-productivo · Tecnología y comunicaciones · B.1 Bioeconomía · B.1.c Medio ambiente">B.1.c</abbr></td>
             
             <td class="tabla-ind-frec">Anual</td>
             <td class="tabla-ind-fuente"><abbr title="Inventario nacional de GEI (CMNUCC) — Subsecretaría de Ambiente">Inventario GEI</abbr></td>
@@ -4051,6 +4221,7 @@
             <th scope="row">
               <a href="./tema/energia-renovable.html" title="Ver el tablero: Energías renovables"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación renovable en la generación <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Ambiental · B.1 Política y gestión ambiental · B.1.e Energías renovables">B.1.e</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="CAMMESA — Informe de síntesis mensual">CAMMESA</abbr></td>
@@ -4067,14 +4238,15 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Turismo</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="10" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Turismo</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="10" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
               <a href="./tema/aeropuerto.html" title="Ver el tablero: Movimiento aeroportuario"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Pasajeros arribados</a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Administración Nacional de Aviación Civil (ANAC)">ANAC</abbr></td>
@@ -4091,6 +4263,7 @@
             <th scope="row">
               <a href="./tema/aeropuerto.html" title="Ver el tablero: Movimiento aeroportuario"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Vuelos arribados</a>
             </th>
+            <td class="tabla-ind-prog"><span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Administración Nacional de Aviación Civil (ANAC)">ANAC</abbr></td>
@@ -4107,6 +4280,7 @@
             <th scope="row">
               <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Ocupación de habitaciones <span class="tabla-ind-par">(%)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Turístico · C.2 Recursos turísticos e infraestructura · C.2.a Planta y servicios turísticos">C.2.a</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Ocupación Hotelera (EOH) — INDEC">INDEC, EOH</abbr></td>
@@ -4123,6 +4297,7 @@
             <th scope="row">
               <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Viajeros</a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Turístico · C.1 Política y gestión del turismo sustentable · C.1.d Marketing y comercialización turística">C.1.d</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Ocupación Hotelera (EOH) — INDEC">INDEC, EOH</abbr></td>
@@ -4139,6 +4314,7 @@
             <th scope="row">
               <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Pernoctaciones <span class="tabla-ind-par">(noches)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Turístico · C.1 Política y gestión del turismo sustentable · C.1.d Marketing y comercialización turística">C.1.d</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Ocupación Hotelera (EOH) — INDEC">INDEC, EOH</abbr></td>
@@ -4155,6 +4331,7 @@
             <th scope="row">
               <a href="./tema/turismo.html" title="Ver el tablero: Turismo (ocupación hotelera)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Estadía media <span class="tabla-ind-par">(noches)</span></a>
             </th>
+            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Turístico · C.1 Política y gestión del turismo sustentable · C.1.d Marketing y comercialización turística">C.1.d</abbr></td>
             
             <td class="tabla-ind-frec">Trimestral</td>
             <td class="tabla-ind-fuente"><abbr title="Encuesta de Ocupación Hotelera (EOH) — INDEC">INDEC, EOH</abbr></td>
@@ -6328,11 +6505,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1796845623";</script>
-<script src="./assets/js/app.js?v=1796845623"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797286976";</script>
+<script src="./assets/js/app.js?v=1797286976"></script>
 
-<script src="./assets/js/search.js?v=1796845623"></script>
-<script src="./assets/js/indice.js?v=1796845623"></script>
+<script src="./assets/js/search.js?v=1797286976"></script>
+<script src="./assets/js/indice.js?v=1797286976"></script>
 
 </body>
 </html>

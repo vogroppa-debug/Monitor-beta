@@ -23,6 +23,7 @@ y un último dato numérico.
 import re
 
 import adapters
+import programas_pdes
 
 # Metas 2030 (PDES 2024) de las fichas de condiciones de vida que las tienen.
 _CV_METAS = {
@@ -945,7 +946,11 @@ def tabla(payloads, catalogo, ejes_pdes_meta, tags_meta, subeje_orden, ciiu_secc
             _fte, _fte_corta, _fte_title = _fuente(payload, _chart, fuentes_cortas)
             _nombre = _nombre_con_unidad(s.get("tabla_label") or s["label"], _unidad)
             _cuerpo, _par = _partir_nombre(_nombre)
+            _prog = programas_pdes.asignar(
+                s, t["id"], t.get("eje_pdes"),
+                {k: v["label"] for k, v in ejes_pdes_meta.items()})
             filas.append({
+                **_prog,
                 "eje": t.get("eje_pdes"),
                 "subeje": _subeje(s, t, tags_meta),
                 "tipo": _tipo(s), "tipo_label": _TIPO_LABEL[_tipo(s)],

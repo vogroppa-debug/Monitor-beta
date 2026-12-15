@@ -2113,6 +2113,23 @@ TEMAS = [
                      {"value": "ton", "label": "Toneladas", "metric": "peso_ton", "unidad": "toneladas"}]},
              ],
              "sort": "desc", "topN": 15, "unidad": "USD"},
+            {"id": "expo-concentracion-destinos", "type": "line",
+             "title": "Concentración de las exportaciones por país de destino, desde 2002",
+             "descr": "Índice de Herfindahl-Hirschman: suma de los cuadrados de la participación de "
+                      "cada país en lo exportado, de 0 a 10.000. Debajo de 1.500 se considera no "
+                      "concentrado; más de 2.500, alto. 'Destinos equivalentes' lo traduce: cuántos "
+                      "mercados del mismo tamaño darían la misma concentración. No cuenta los "
+                      "destinos que el INDEC publica sólo por continente (desde 2018).",
+             "x": "anio", "seriesBy": None, "metrica": "ihh_destinos", "fixed": {},
+             "controls": [
+                 {"kind": "mode", "label": "Medida", "default": "ihh", "options": [
+                     {"value": "ihh", "label": "Índice (0 a 10.000)", "metric": "ihh_destinos"},
+                     {"value": "eq", "label": "Destinos equivalentes", "metric": "destinos_equivalentes",
+                      "unidad": "destinos"},
+                     {"value": "n", "label": "Cantidad de países", "metric": "n_destinos",
+                      "unidad": "países"}]},
+             ],
+             "unidad": "puntos"},
         ],
     },
     # ======================================================================

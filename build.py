@@ -27,6 +27,7 @@ import indicadores
 import indice_sintetico
 import indice_excel
 import adapters
+import programas_pdes
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_OUT = os.path.join(HERE, "data")
@@ -438,6 +439,19 @@ def main():
                                   umbrales=catalog.SEMAFORO_UMBRALES,
                                   fuentes_cortas=catalog.FUENTE_CORTA,
                                   base_anio=catalog.BASE_ANIO if catalog.MOSTRAR_LINEA_BASE else None)
+    # Programas del PDES (programas_pdes.py): una clave que no coincide con ningún indicador es
+    # un nombre que cambió en catalog.py; se corta para que la asignación no se pierda en silencio.
+    huerfanas = programas_pdes.claves_huerfanas()
+    if huerfanas:
+        raise RuntimeError("programas_pdes.PROGRAMA_INDICADOR tiene claves sin indicador: %s"
+                           % "; ".join("%s / %s" % k for k in huerfanas))
+    sin_prog = ["%s (%s)" % (f["indicador"], f["tema_id"])
+                for g in tabla_ind for f in g["filas"] if not f["programa"]]
+    n_prop = sum(1 for g in tabla_ind for f in g["filas"] if f["programa_origen"] == "propuesta")
+    todas_notas["programas del PDES"] = (
+        ["%d indicadores con programa a confirmar (origen «propuesta» en programas_pdes.py)." % n_prop]
+        + (["%d indicadores sin programa: %s." % (len(sin_prog), "; ".join(sin_prog))]
+           if sin_prog else []))
     sem = (indicadores.semaforo(tabla_ind, catalog.SEMAFORO_UMBRALES, catalog.SEMAFORO_TOP)
            if catalog.MOSTRAR_SEMAFORO else None)
     # Índice sintético «¿Cómo va el plan?». Sin la planilla de selección la sección no se muestra: no es

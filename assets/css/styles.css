@@ -364,6 +364,8 @@ p { margin: 0 0 1em; }
 .tabla-ind-ficha { color: var(--muted); font-weight: 400; white-space: nowrap; }
 .tabla-ind-ficha::after { content: " · "; }
 /* Letra de sección de actividad (CIIU): columna angosta y centrada, con tooltip. */
+.tabla-ind-prog { text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tabla-ind-prog abbr { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor: help; }
 .tabla-ind-ciiu-col { width: 3rem; }
 .tabla-ind-ciiu { text-align: center; }
 .tabla-ind-ciiu abbr { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor: help; font-weight: 700; }
