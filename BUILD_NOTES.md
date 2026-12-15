@@ -77,6 +77,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - monto_real: 270 valor(es) a >1000× de la mediana (mediana=1.2227e+08); revisar posible artefacto de parseo.
 ### energia-renovable
 - energia-renovable: generación eléctrica de Salta (CAMMESA), MWh convertidos a GWh; los flujos se suman por trimestre/año. 'Renovable' = régimen Ley 27.191; la potencia instalada es una foto al último mes disponible.
+- energia-electrica: la potencia instalada suma las dos hojas de CAMMESA: la del MEM y la de autogeneradores, donde figura El Tabacal (biomasa, 40 MW). CAMMESA aclara que la de autogeneradores no es potencia firme para el mercado.
 ### bosques
 - bosques: MapBiomas Argentina, Colección 3. El stock por clase sale de la planilla oficial por provincia; el desmonte y la regeneración, del producto de transiciones reducido por departamento en Earth Engine (la planilla sólo trae stock, y la resta entre años es cambio NETO, no desmonte).
 - bosques: 2022-2025 son PROVISORIOS —el ráster aplica reglas de fin de serie a los últimos cuatro años y la colección siguiente los reescribe—. Los KPI y la tabla de indicadores se paran en 2021, el último año consolidado, fijando serie='Consolidada'; los gráficos muestran la serie completa con la franja final marcada.
@@ -107,11 +108,13 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - gestión municipal: el índice de capacidades (D1.11) tiene una sola medición (2026). Compara lo que cada municipio tiene con lo que le corresponde por tamaño y rol; se publica de 0 a 100 (el relevamiento lo expresa de 0 a 1). Región y provincia son promedios simples de sus municipios.
 ### energia-electrica
 - energia-renovable: generación eléctrica de Salta (CAMMESA), MWh convertidos a GWh; los flujos se suman por trimestre/año. 'Renovable' = régimen Ley 27.191; la potencia instalada es una foto al último mes disponible.
+- energia-electrica: la potencia instalada suma las dos hojas de CAMMESA: la del MEM y la de autogeneradores, donde figura El Tabacal (biomasa, 40 MW). CAMMESA aclara que la de autogeneradores no es potencia firme para el mercado.
 ### id-innovacion
 - id-innovacion: inversión provincial en I+D (millones de $ corrientes y en pesos constantes de 2017) y personal en I+D por función; fuente RICyT/MINCyT. En términos reales la inversión se mantuvo casi estancada (678 en 2017 → 408 en 2024).
 ### exportaciones
 - exportaciones: exportaciones de Salta por rubro y país de destino, base ANUAL del INDEC (COMEX, `Datos_origen_2002_2025.xlsb`, provincia de ORIGEN). Valor FOB en dólares CORRIENTES (sin deflactar) y peso neto. Metodología y controles en `datos-drive/Metodologia_Salta_exportaciones_INDEC_rubro_destino.md`.
-- exportaciones: el secreto estadístico oculta el rubro fino de una parte creciente del valor exportado (2021: 33.5 %; 2022: 20.3 %; 2023: 21.1 %; 2024: 46.0 %; 2025: 43.4 %). Esas operaciones se muestran como categoría propia ('Confidencial (…)'), conservan país de destino y gran rubro, y NO se reparten entre los rubros identificados.
+- exportaciones: el secreto estadístico oculta el rubro fino de una parte del valor exportado (2021: 20.2 %; 2022: 20.3 %; 2023: 21.1 %; 2024: 27.6 %; 2025: 23.6 %, ya descontado el oro reasignado). Esas operaciones se muestran como categoría propia ('Confidencial (…)'), conservan país de destino y gran rubro, y NO se reparten entre los rubros identificados.
+- exportaciones: el oro bajo secreto estadístico se reasigna de 'Confidencial (MOI)' a 'Piedras y metales preciosos'. Es la celda MOI confidencial con destino Estados Unidos (único destino del oro de Salta en los años publicados, cuando esa celda es casi nula); se conserva el valor del INDEC y se valida contra la serie provincial de exportaciones mineras (tolerancia ±15 %): 2021: 167.9 M USD del INDEC contra 167.3 M de la serie provincial; 2024: 206.7 M USD del INDEC contra 218.7 M de la serie provincial; 2025: 286.9 M USD del INDEC contra 297.2 M de la serie provincial.
 - exportaciones: `gran_rubro` y `continente` se derivan del primer dígito del código de rubro y de país del INDEC. El máximo detalle de producto con apertura provincial es el rubro; la posición arancelaria (NCM) sólo existe a nivel nacional.
 - exportaciones: el control automático de saltos de magnitud marca valores a >1000× de la mediana. NO es un artefacto de parseo: la fuente es binaria (.xlsb leído con pyxlsb, sin separadores que interpretar) y la distribución del comercio es de cola muy larga (la mediana de una celda rubro×país ronda los 135.000 USD y la mayor supera los 380 M). Verificado además contra el total nacional del INDEC, con diferencia de 0,98 USD sobre 87.111 M.
 - exportaciones: concentración por país de destino = índice de Herfindahl-Hirschman (suma de los cuadrados de las participaciones en el FOB, escala 0 a 10.000) y su inversa, los destinos equivalentes; desde 2002, sobre la misma base del INDEC. Excluye los destinos 'Indeterminado (continente)', que el INDEC usa desde 2018 para ocultar el país de 3 a 12 % del valor. Metodología en `datos-drive/Metodologia_Salta_exportaciones_HHI.md`.
@@ -272,11 +275,11 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `conectividad`: 792 filas, cobertura 2015–2026.
 - `construccion`: 1813 filas, cobertura 2021–2026.
 - `recursos-municipios`: 10044 filas, cobertura 2021–2026.
-- `energia-renovable`: 237 filas, cobertura 2019–2026.
+- `energia-renovable`: 238 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
 - `transparencia`: 123 filas, cobertura Toma 2026 (municipios 04-11, provincia 07-11).
 - `gestion-municipal`: 3765 filas, cobertura 1985–2026 (índice: 2026).
-- `energia-electrica`: 237 filas, cobertura 2019–2026.
+- `energia-electrica`: 238 filas, cobertura 2019–2026.
 - `id-innovacion`: 54 filas, cobertura 2003–2024.
 - `exportaciones`: 5378 filas, cobertura 2021–2025.
 - `salud`: 652 filas, cobertura 2020–2025.

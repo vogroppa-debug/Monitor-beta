@@ -115,6 +115,19 @@ Los totales anuales de Salta que resultan:
   filas (`confidencial = 1`) conservan el país de destino y el gran rubro, pero **no el rubro
   específico**. Cualquier lectura "por producto" debe tratarlas como una categoría propia y no
   repartirlas entre los rubros conocidos; los rankings de rubro fino subestiman el total.
+- **El oro se reasigna en el sitio (desde el 15-12-2026).** Salta exporta oro (rubro `310A`,
+  «Piedras y metales preciosos») sólo a Estados Unidos. En 2021, 2024 y 2025 el INDEC lo oculta y
+  queda en la celda `39899` (MOI confidencial) → Estados Unidos, que en los años publicados (2022 y
+  2023) es casi nula (menos de 1 M USD). El adapter `exportaciones()` de `adapters.py` pasa esa celda a
+  `310A` **con su valor del INDEC**, sin cambiar total, gran rubro ni país. La serie provincial de
+  exportaciones mineras (`Exportaciones_Mineras_Salta_rubro_anual.csv`) se usa sólo para validar: si
+  el oro provincial del año difiere más de ±15 % de la celda, no se reasigna y `BUILD_NOTES.md`
+  avisa. Cotejo: 2021, 167,9 M (INDEC) contra 167,3 M (provincia); 2024, 206,7 contra 218,7;
+  2025, 286,9 contra 297,2. Con eso el secreto baja a 20,2 % (2021), 27,6 % (2024) y 23,6 % (2025).
+  **Este CSV no se modifica**: conserva la base del INDEC tal cual.
+- **Litio y boratos no se reasignan.** Están repartidos entre rubros que el INDEC publica
+  (`302A` «Productos químicos inorgánicos», `199` «Resto de productos primarios») y celdas
+  confidenciales, sin un destino único que permita identificarlos sin riesgo de doble conteo.
 - **Rubro ≠ posición arancelaria.** El máximo detalle de producto disponible con apertura provincial
   es el rubro (29 categorías en el período). La apertura por NCM existe solo a nivel nacional
   (`expona25.csv`).

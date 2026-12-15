@@ -1284,9 +1284,9 @@ TEMAS = [
             # --- Exportaciones mineras (fuente provincial; el INDEC oculta el oro por secreto).
             {"id": "min-expo-grupo", "type": "stacked-bar",
              "title": "Exportaciones mineras por grupo, en dólares FOB",
-             "descr": "Millones de dólares FOB corrientes, sin deflactar. A diferencia del INDEC, esta "
-                      "serie publica el oro, que el secreto estadístico esconde en la base de "
-                      "exportaciones. Las cifras desde 2024 son provisorias. El portal publica "
+             "descr": "Millones de dólares FOB corrientes, sin deflactar. A diferencia de la base "
+                      "del INDEC, esta serie publica todos los años cada producto minero por "
+                      "separado, incluido el oro. Las cifras desde 2024 son provisorias. El portal publica "
                       "también el primer trimestre de 2026, que no se grafica para no compararlo con "
                       "años completos.",
              "x": "anio", "seriesBy": "grupo_minero", "metrica": "expo_min",
@@ -2089,7 +2089,7 @@ TEMAS = [
              "meta_2030_nota": "La actualización 2024 del PDES fija un crecimiento del 5 % anual; "
                                "la meta lleva esa tasa a 2030 desde la generación de 2024 "
                                "(3.765 GWh)."},
-            {"tipo": "oferta", "ficha": "IV.2", "label": "Potencia instalada", "tabla_nota": "Es un stock (fotografía), no un flujo: no corresponde variación interanual.",
+            {"tipo": "oferta", "ficha": "IV.2", "label": "Potencia instalada", "tabla_nota": "Es un stock (fotografía), no un flujo: no corresponde variación interanual. Incluye los 40 MW de El Tabacal (biomasa), que CAMMESA registra como autogenerador: potencia instalada no firme para el mercado.",
              "metrica": "potencia_mw",
              "fixed": {"grano": "anual"}, "year": "latest", "unidad": "MW", "format": "int"},
         ],
@@ -2117,7 +2117,10 @@ TEMAS = [
              "unidad": "GWh"},
             {"id": "elec-potencia", "type": "barh",
              "title": "Potencia instalada por central",
-             "descr": "Potencia eléctrica instalada por central (última información disponible).",
+             "descr": "Potencia eléctrica instalada por central (última información disponible). "
+                      "Incluye la central a biomasa del Ingenio El Tabacal (40 MW), que CAMMESA "
+                      "publica aparte como autogenerador: su potencia no es firme para el "
+                      "mercado, porque abastece primero al ingenio.",
              "x": "central", "seriesBy": None, "metrica": "potencia_mw",
              "fixed": {"grano": "anual"},
              "controls": [],
@@ -2234,7 +2237,9 @@ TEMAS = [
              "descr": "Rubros ordenados por valor exportado en el año elegido, en dólares FOB. "
                       "Las categorías 'Confidencial' son operaciones cuyo producto no "
                       "se publica por secreto estadístico: se muestran porque su magnitud es parte "
-                      "de la lectura, no porque sean un producto.",
+                      "de la lectura, no porque sean un producto. El oro, que el INDEC oculta en "
+                      "2021, 2024 y 2025, se identifica con la serie provincial de exportaciones "
+                      "mineras y figura como 'Piedras y metales preciosos'.",
              "x": "rubro", "seriesBy": None, "metrica": "fob_usd", "fixed": {},
              "controls": [
                  {"dim": "anio", "label": "Año", "kind": "year"},

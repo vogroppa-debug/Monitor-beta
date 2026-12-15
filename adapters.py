@@ -1408,7 +1408,10 @@ def energia_renovable():
         "notas": [
             "energia-renovable: generación eléctrica de Salta (CAMMESA), MWh convertidos a GWh; "
             "los flujos se suman por trimestre/año. 'Renovable' = régimen Ley 27.191; la potencia "
-            "instalada es una foto al último mes disponible."],
+            "instalada es una foto al último mes disponible.",
+            "energia-electrica: la potencia instalada suma las dos hojas de CAMMESA: la del MEM y "
+            "la de autogeneradores, donde figura El Tabacal (biomasa, 40 MW). CAMMESA aclara que la "
+            "de autogeneradores no es potencia firme para el mercado."],
     }
 
 
@@ -1713,6 +1716,57 @@ _EXPO_RUBRO_LABEL = {
 }
 
 
+# Oro bajo secreto estadístico. Salta exporta oro (rubro 310A, "Piedras y metales preciosos")
+# sólo a Estados Unidos. En los años en que el INDEC lo oculta (2021, 2024, 2025) el valor
+# queda en la celda 39899 "MOI (confidencial)" -> Estados Unidos, que en los años publicados
+# (2022, 2023) es casi nula (< 1 M USD). La serie provincial de exportaciones mineras
+# (Secretaría de Minería) publica el oro todos los años: se usa para VALIDAR la reasignación,
+# no para reemplazar el valor. La celda se pasa a 310A con su valor INDEC sólo si el oro
+# provincial del mismo año queda dentro de ±_ORO_TOL; si no, queda confidencial y se avisa.
+# Así el total, el gran rubro (MOI) y el país de destino no cambian.
+_ORO_COD, _ORO_RUBRO, _ORO_PAIS, _ORO_TOL = "310A", "Piedras y metales preciosos", "Estados Unidos", 0.15
+
+
+def _expo_reasignar_oro(df):
+    notas = []
+    prov_path = _drv("Exportaciones_Mineras_Salta_rubro_anual.csv")
+    if not os.path.exists(prov_path):
+        return df, ["exportaciones: falta la serie provincial de exportaciones mineras; el oro "
+                    "queda dentro de 'Confidencial (MOI)' en los años bajo secreto."]
+    prov = pd.read_csv(prov_path, encoding="utf-8-sig")
+    prov = prov[(prov["cobertura"] == "Anual") & (prov["rubro"] == "Oro")]
+    oro_prov = (pd.to_numeric(prov["valor_fob_millones_usd"], errors="coerce") * 1e6
+                ).groupby(prov["anio"].astype(int)).sum()
+    cod = df["rubro_cod"].astype(str).str.strip()
+    pais = df["pais_destino"].astype(str).str.strip()
+    publicados = set(df.loc[cod == _ORO_COD, "anio"])
+    hechos, rechazos = [], []
+    for anio in sorted(set(df["anio"]) - publicados):
+        m = (df["anio"] == anio) & (cod == "39899") & (pais == _ORO_PAIS)
+        if m.sum() != 1 or anio not in oro_prov.index or not oro_prov[anio]:
+            continue
+        indec = float(df.loc[m, "fob_usd"].iloc[0])
+        ratio = indec / float(oro_prov[anio])
+        if abs(ratio - 1) <= _ORO_TOL:
+            df.loc[m, ["rubro_cod", "rubro", "confidencial"]] = [_ORO_COD, _ORO_RUBRO, 0]
+            hechos.append("%d: %.1f M USD del INDEC contra %.1f M de la serie provincial"
+                          % (anio, indec / 1e6, oro_prov[anio] / 1e6))
+        else:
+            rechazos.append("%d (INDEC %.1f M, provincia %.1f M)"
+                            % (anio, indec / 1e6, oro_prov[anio] / 1e6))
+    if hechos:
+        notas.append(
+            "exportaciones: el oro bajo secreto estadístico se reasigna de 'Confidencial (MOI)' "
+            "a 'Piedras y metales preciosos'. Es la celda MOI confidencial con destino Estados "
+            "Unidos (único destino del oro de Salta en los años publicados, cuando esa celda es "
+            "casi nula); se conserva el valor del INDEC y se valida contra la serie provincial de "
+            "exportaciones mineras (tolerancia ±%d %%): %s." % (_ORO_TOL * 100, "; ".join(hechos)))
+    if rechazos:
+        notas.append("exportaciones: AVISO — oro NO reasignado por diferencia mayor a ±%d %% con "
+                     "la serie provincial: %s." % (_ORO_TOL * 100, "; ".join(rechazos)))
+    return df, notas
+
+
 def exportaciones():
     df = pd.read_csv(_drv("Salta_exportaciones_INDEC_rubro_destino_desde_2021.csv"),
                      encoding="utf-8-sig")
@@ -1721,6 +1775,7 @@ def exportaciones():
     df["peso_neto_kg"] = pd.to_numeric(df["peso_neto_kg"], errors="coerce")
     df = df.dropna(subset=["anio", "fob_usd"])
     df["anio"] = df["anio"].astype(int)
+    df, oro_notas = _expo_reasignar_oro(df)
 
     df["gran_rubro"] = [_EXPO_GR_LABEL.get(g, g) for g in df["gran_rubro"].astype(str).str.strip()]
     ru = df["rubro"].astype(str).str.replace(r"\s+", " ", regex=True).str.strip()
@@ -1769,10 +1824,12 @@ def exportaciones():
         "(COMEX, `Datos_origen_2002_2025.xlsb`, provincia de ORIGEN). Valor FOB en dólares "
         "CORRIENTES (sin deflactar) y peso neto. Metodología y controles en "
         "`datos-drive/Metodologia_Salta_exportaciones_INDEC_rubro_destino.md`.",
-        "exportaciones: el secreto estadístico oculta el rubro fino de una parte creciente del "
-        "valor exportado (" + "; ".join("%d: %s %%" % (a, p) for a, p in pct.items()) + "). Esas "
-        "operaciones se muestran como categoría propia ('Confidencial (…)'), conservan país de "
-        "destino y gran rubro, y NO se reparten entre los rubros identificados.",
+        "exportaciones: el secreto estadístico oculta el rubro fino de una parte del valor "
+        "exportado (" + "; ".join("%d: %s %%" % (a, p) for a, p in pct.items()) + ", ya "
+        "descontado el oro reasignado). Esas operaciones se muestran como categoría propia "
+        "('Confidencial (…)'), conservan país de destino y gran rubro, y NO se reparten entre "
+        "los rubros identificados.",
+    ] + oro_notas + [
         "exportaciones: `gran_rubro` y `continente` se derivan del primer dígito del código de "
         "rubro y de país del INDEC. El máximo detalle de producto con apertura provincial es el "
         "rubro; la posición arancelaria (NCM) sólo existe a nivel nacional.",
