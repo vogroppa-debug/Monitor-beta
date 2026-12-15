@@ -64,7 +64,7 @@ La versión de julio traía el VAB como `$ 1.557.943.320`: configuración latina
 
 Corrida del 2026-12-15: **sin incidencias de lectura**.
 
-**Discrepancias internas del documento PBG.** Están en las dos transcripciones (julio y diciembre) y no son errores de lectura. El script las lista aparte (`CONOCIDAS`) y no las corrige:
+**Discrepancias internas del documento PBG.** Están en la publicación misma (verificado contra el documento el 2026-12-15) y en las dos transcripciones (julio y diciembre): no son errores de lectura ni de transcripción. El script las lista aparte (`CONOCIDAS`) y no las corrige. **Criterio adoptado: el total del VAB es la suma de las 15 ramas**, y las participaciones de ramas y sectores se calculan sobre ese total.
 
 | Discrepancia | Años | Magnitud | Tratamiento |
 |---|---|---|---|

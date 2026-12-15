@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1797377109">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797377700">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -41,6 +41,8 @@
             <a role="menuitem" href="./tema/pdes-delitos.html">Delitos registrados por departamento y región</a>
             
             <a role="menuitem" href="./tema/educacion.html">Educación por departamento</a>
+            
+            <a role="menuitem" href="./tema/habitat.html">Hábitat e infraestructura básica</a>
             
             <a role="menuitem" href="./tema/pdes-privacion.html">Privación por departamento y región (censos 2010 y 2022)</a>
             
@@ -117,8 +119,6 @@
           
           <div class="navgroup-col">
             <p class="navgroup-heading">Territorio, ambiente y turismo</p>
-            
-            <a role="menuitem" href="./tema/habitat.html">Hábitat e infraestructura básica</a>
             
             <a role="menuitem" href="./tema/aeropuerto.html">Movimiento aeroportuario</a>
             
@@ -202,7 +202,7 @@
       <span class="prior-toggle-track" aria-hidden="true"><span class="prior-toggle-thumb"></span></span>
       <span class="prior-toggle-label">Indicadores priorizados</span>
     </button>
-    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los 61 indicadores priorizados por el CESS: 53 con datos en el sitio y 8 a incorporar, que se listan al pie. Apagado, muestra los 191.</p>
+    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los 61 indicadores priorizados por el CESS.</p>
   </div>
 </section>
 
@@ -1109,8 +1109,8 @@
     
     <div class="sem-eje">
       <span class="sem-eje-label">Sociocultural</span>
-      <span class="sem-bar" role="img" aria-label="Sociocultural: 1 en camino, 0 atención, 0 rezago, 85 sin información" title="En camino: 1 · Atención: 0 · Rezago: 0 · Sin información: 85"><i class="sem-seg sem-verde" style="flex-grow: 1"></i><i class="sem-seg sem-gris" style="flex-grow: 85"></i></span>
-      <span class="sem-eje-num">1 de 86 con avance</span>
+      <span class="sem-bar" role="img" aria-label="Sociocultural: 1 en camino, 0 atención, 0 rezago, 87 sin información" title="En camino: 1 · Atención: 0 · Rezago: 0 · Sin información: 87"><i class="sem-seg sem-verde" style="flex-grow: 1"></i><i class="sem-seg sem-gris" style="flex-grow: 87"></i></span>
+      <span class="sem-eje-num">1 de 88 con avance</span>
     </div>
     
     <div class="sem-eje">
@@ -1121,8 +1121,8 @@
     
     <div class="sem-eje">
       <span class="sem-eje-label">Territorio, ambiente y turismo</span>
-      <span class="sem-bar" role="img" aria-label="Territorio, ambiente y turismo: 0 en camino, 0 atención, 0 rezago, 24 sin información" title="En camino: 0 · Atención: 0 · Rezago: 0 · Sin información: 24"><i class="sem-seg sem-gris" style="flex-grow: 24"></i></span>
-      <span class="sem-eje-num">0 de 24 con avance</span>
+      <span class="sem-bar" role="img" aria-label="Territorio, ambiente y turismo: 0 en camino, 0 atención, 0 rezago, 22 sin información" title="En camino: 0 · Atención: 0 · Rezago: 0 · Sin información: 22"><i class="sem-seg sem-gris" style="flex-grow: 22"></i></span>
+      <span class="sem-eje-num">0 de 22 con avance</span>
     </div>
     
   </div>
@@ -1207,7 +1207,7 @@
 
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="86" data-prior="13">86</span></h3>
+    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="88" data-prior="15">88</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -1417,6 +1417,40 @@
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
             <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.6 Hogares con desagüe a red cloacal <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Censo, todos los hogares de la provincia. En las ciudades (EPH, Salta Total Urbano, 3.er trimestre) la cobertura fue de 86,4 % en 2025.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Hogares con desagüe a red cloacal». Dato censal (2022); la serie anual urbana de la EPH está en el tablero de Hábitat.">≈</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
+            
+            <td class="tabla-ind-frec">Intercensal</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
+            <td class="num tabla-ind-dato">69,3</td>
+            <td class="num">2022</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 7,2 p.p.</span></td>
+            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
+            
+          </tr>
+          
+          <tr data-prior="1">
+            <th scope="row">
+              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.8 Viviendas entregadas por el IPV <span class="tabla-ind-par">(unidades)</span></a><abbr class="tabla-ind-nota" title="Viviendas completas por operatoria del IPV. Aparte, 90 soluciones habitacionales (ampliaciones y mejoras) en 2025. 2024 fue el piso de la serie: 48 viviendas.">ⓘ</abbr>
+            </th>
+            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
+            
+            <td class="tabla-ind-frec">Anual</td>
+            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
+            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
+            <td class="num tabla-ind-dato">315</td>
+            <td class="num">2025</td>
+            <td class="num"><span class="tabla-ind-var up">▲ 556,2 %</span></td>
+            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">48</abbr></td>
             
             
           </tr>
@@ -4198,7 +4232,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count" data-total="24" data-prior="11">24</span></h3>
+    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count" data-total="22" data-prior="9">22</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -4224,40 +4258,6 @@
           <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Territorio</button></th></tr>
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
-          
-          <tr data-prior="1">
-            <th scope="row">
-              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.6 Hogares con desagüe a red cloacal <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Censo, todos los hogares de la provincia. En las ciudades (EPH, Salta Total Urbano, 3.er trimestre) la cobertura fue de 86,4 % en 2025.">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Hogares con desagüe a red cloacal». Dato censal (2022); la serie anual urbana de la EPH está en el tablero de Hábitat.">≈</abbr>
-            </th>
-            <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
-            
-            <td class="tabla-ind-frec">Intercensal</td>
-            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
-            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
-            <td class="num tabla-ind-dato">69,3</td>
-            <td class="num">2022</td>
-            <td class="num"><span class="tabla-ind-var up">▲ 7,2 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
-            
-            
-          </tr>
-          
-          <tr data-prior="1">
-            <th scope="row">
-              <a href="./tema/habitat.html" title="Ver el tablero: Hábitat e infraestructura básica"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>D2.8 Viviendas entregadas por el IPV <span class="tabla-ind-par">(unidades)</span></a><abbr class="tabla-ind-nota" title="Viviendas completas por operatoria del IPV. Aparte, 90 soluciones habitacionales (ampliaciones y mejoras) en 2025. 2024 fue el piso de la serie: 48 viviendas.">ⓘ</abbr>
-            </th>
-            <td class="tabla-ind-prog"><abbr title="Territorio, ambiente y turismo · Urbano territorial · A.2 Arraigo y calidad de vida · A.2.a Tierra y vivienda">A.2.a</abbr></td>
-            
-            <td class="tabla-ind-frec">Anual</td>
-            <td class="tabla-ind-fuente"><abbr title="INDEC (censos 2010 y 2022) y DGE Salta (EPH y viviendas del IPV), sistematizados por el equipo de Territorio, Ambiente y Turismo">INDEC y DGE</abbr></td>
-            <td class="tabla-ind-geo"><abbr title="Departamento y región: 23 departamentos y 8 regiones del PDES">Depto./región</abbr></td>
-            <td class="num tabla-ind-dato">315</td>
-            <td class="num">2025</td>
-            <td class="num"><span class="tabla-ind-var up">▲ 556,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">48</abbr></td>
-            
-            
-          </tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4721,21 +4721,21 @@
   <div class="eje-pills" role="tablist" aria-label="Ejes del PDES">
     <button class="eje-pill is-active" data-eje="all" role="tab" aria-selected="true">Todos <span class="eje-count">191</span></button>
     
-    <button class="eje-pill" data-eje="sociocultural" role="tab" aria-selected="false">Sociocultural <span class="eje-count">86</span></button>
+    <button class="eje-pill" data-eje="sociocultural" role="tab" aria-selected="false">Sociocultural <span class="eje-count">88</span></button>
     
     <button class="eje-pill" data-eje="economico-productivo" role="tab" aria-selected="false">Económico-productivo <span class="eje-count">81</span></button>
     
-    <button class="eje-pill" data-eje="territorio-ambiente-turismo" role="tab" aria-selected="false">Territorio, ambiente y turismo <span class="eje-count">24</span></button>
+    <button class="eje-pill" data-eje="territorio-ambiente-turismo" role="tab" aria-selected="false">Territorio, ambiente y turismo <span class="eje-count">22</span></button>
     
   </div>
 
   
   <div class="eje-block" data-eje="sociocultural" id="eje-sociocultural">
-    <h3 class="eje-title">Sociocultural <span class="eje-count">86</span></h3>
+    <h3 class="eje-title">Sociocultural <span class="eje-count">88</span></h3>
     <p class="eje-descr muted">Educación, salud, trabajo y condiciones de vida de la población.</p>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Condiciones de vida <span class="eje-count">14</span></h4>
+      <h4 class="subeje-title">Condiciones de vida <span class="eje-count">16</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
@@ -4859,6 +4859,28 @@
             
           </p>
           <span class="card-meta">Intercensal · último dato 2022</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-cloaca-ranking">
+          <span class="card-area">Hábitat e infraestructura básica</span>
+          <h5 class="card-title">D2.6 Hogares con desagüe a red cloacal (%)</h5>
+          <p class="card-ind-valor">69,3%</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 7,2 p.p.</span>
+            <span class="card-ind-ref">2010</span>
+          </p>
+          <span class="card-meta">Intercensal · último dato 2022</span>
+        </a>
+        
+        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-ipv-serie">
+          <span class="card-area">Hábitat e infraestructura básica</span>
+          <h5 class="card-title">D2.8 Viviendas entregadas por el IPV (unidades)</h5>
+          <p class="card-ind-valor">315 unidades</p>
+          <p class="card-ind-var">
+            <span class="tabla-ind-var up">▲ 556,2 %</span>
+            <span class="card-ind-ref">2024</span>
+          </p>
+          <span class="card-meta">Anual · último dato 2025</span>
         </a>
         
         <a class="card card-ind" href="./tema/pdes-privacion.html#grafico-pp-ranking">
@@ -6710,36 +6732,14 @@
   </div>
   
   <div class="eje-block" data-eje="territorio-ambiente-turismo" id="eje-territorio-ambiente-turismo">
-    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count">24</span></h3>
+    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count">22</span></h3>
     <p class="eje-descr muted">Uso del territorio, energía y ambiente, y actividad turística.</p>
     
     <div class="subeje-block">
-      <h4 class="subeje-title">Territorio <span class="eje-count">9</span></h4>
+      <h4 class="subeje-title">Territorio <span class="eje-count">7</span></h4>
       
       <p class="tipo-title tipo-resultado">De resultados</p>
       <div class="cards">
-        
-        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-cloaca-ranking">
-          <span class="card-area">Hábitat e infraestructura básica</span>
-          <h5 class="card-title">D2.6 Hogares con desagüe a red cloacal (%)</h5>
-          <p class="card-ind-valor">69,3%</p>
-          <p class="card-ind-var">
-            <span class="tabla-ind-var up">▲ 7,2 p.p.</span>
-            <span class="card-ind-ref">2010</span>
-          </p>
-          <span class="card-meta">Intercensal · último dato 2022</span>
-        </a>
-        
-        <a class="card card-ind" href="./tema/habitat.html#grafico-hab-ipv-serie">
-          <span class="card-area">Hábitat e infraestructura básica</span>
-          <h5 class="card-title">D2.8 Viviendas entregadas por el IPV (unidades)</h5>
-          <p class="card-ind-valor">315 unidades</p>
-          <p class="card-ind-var">
-            <span class="tabla-ind-var up">▲ 556,2 %</span>
-            <span class="card-ind-ref">2024</span>
-          </p>
-          <span class="card-meta">Anual · último dato 2025</span>
-        </a>
         
         <a class="card card-ind" href="./tema/gestion-municipal.html#grafico-gm-evolucion">
           <span class="card-area">Planificación y capacidades de gestión municipal</span>
@@ -7031,11 +7031,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1797377109";</script>
-<script src="./assets/js/app.js?v=1797377109"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797377700";</script>
+<script src="./assets/js/app.js?v=1797377700"></script>
 
-<script src="./assets/js/search.js?v=1797377109"></script>
-<script src="./assets/js/indice.js?v=1797377109"></script>
+<script src="./assets/js/search.js?v=1797377700"></script>
+<script src="./assets/js/indice.js?v=1797377700"></script>
 
 </body>
 </html>

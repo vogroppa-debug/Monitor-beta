@@ -10,7 +10,7 @@ Definiciones, controles e incidencias: `Metodologia_Habitat_Salta.md`.
 - **`Habitat_Salta_EPH_hogares_3T.csv`** — una fila por año: `anio, hogares, hogares_cloaca, pct_cloaca, hogares_agua, pct_agua, hogares_hacinados, pct_hacinamiento`. EPH, Salta Total Urbano, 3.er trimestre, desde 2021. Los porcentajes se recalculan desde los hogares expandidos.
 - **`Habitat_Salta_IPV_departamento.csv`** — `anio, departamento, region, viviendas, soluciones`. IPV por departamento desde 2017, con «Sin asignar» para la categoría «Varios» de la fuente. Un guion de la fuente queda vacío, no en cero.
 
-Los tres CSV los lee el tablero **Hábitat e infraestructura básica** del sitio (eje Territorio, ambiente y turismo › Territorio). `actualizar_todo.py` los copia a `sitio-indicadores/datos/`.
+Los tres CSV los lee el tablero **Hábitat e infraestructura básica** del sitio (eje Sociocultural › Condiciones de vida). `actualizar_todo.py` los copia a `sitio-indicadores/datos/`.
 
 ## Cada cuánto
 

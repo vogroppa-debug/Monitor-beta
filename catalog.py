@@ -2157,12 +2157,13 @@ TEMAS = [
     },
     # ======================================================================
     # Hábitat e infraestructura básica: D2.6 (cloacas) y D2.8 (viviendas del IPV), de la planilla
-    # del equipo TAT. Datos: adapters.habitat().
+    # del equipo TAT (los códigos D2.x son los de esa planilla). Va en el eje sociocultural, junto
+    # a Condiciones de vida, por decisión del usuario. Datos: adapters.habitat().
     {
         "id": "habitat",
-        "subeje": "Territorio",
+        "subeje": "Condiciones de vida",
         "area": "social",
-        "eje_pdes": "territorio-ambiente-turismo",
+        "eje_pdes": "sociocultural",
         "title": "Hábitat e infraestructura básica",
         "resumen": (
             "Cobertura de desagüe cloacal de los hogares por departamento y región del PDES en "
