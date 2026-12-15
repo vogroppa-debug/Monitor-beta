@@ -1682,7 +1682,11 @@ EXPO_METRICAS = {
     "destinos_equivalentes": {"label": "Destinos equivalentes (1 / IHH)", "unidad": "destinos",
                               "agg": "mean"},
     "n_destinos": {"label": "Países de destino", "unidad": "países", "agg": "mean"},
+    # Una fila por año (dims vacías), calculada abajo sobre el FOB por rubro.
+    "top5_rubros_pct": {"label": "Participación de los 5 principales rubros en el total exportado",
+                        "unidad": "%", "agg": "mean"},
 }
+_EXPO_TOP_N = 5
 
 # Primer dígito del código de país del INDEC -> continente. Verificado contra los 146 países
 # presentes (cada bloque trae además su propio "Indeterminado (América)", "(Europa)", etc.).
@@ -1817,6 +1821,17 @@ def exportaciones():
                                   ("n_destinos", r.n_categorias, 0)):
                 rows.append([int(r.anio), "", "", "", "", met, round(float(val), dec)])
     tot = df.groupby("anio")["fob_usd"].sum()
+    # Participación de los 5 principales rubros: el top se elige cada año entre los rubros
+    # IDENTIFICADOS (sin 'Confidencial (…)' ni los residuales 'Resto de …', que no son un
+    # producto); el denominador es el total exportado, confidencial incluido.
+    ident = df[(df["confidencial"] != 1) & ~df["rubro"].str.startswith("Resto")]
+    por_rubro = ident.groupby(["anio", "rubro"])["fob_usd"].sum()
+    top_txt = []
+    for anio, total in tot.items():
+        top = por_rubro.loc[anio].nlargest(_EXPO_TOP_N)
+        rows.append([int(anio), "", "", "", "", "top5_rubros_pct",
+                     round(float(top.sum()) / float(total) * 100, 2)])
+        top_txt.append("%d: %.1f %% (%s)" % (anio, top.sum() / total * 100, ", ".join(top.index)))
     conf = df[df["confidencial"] == 1].groupby("anio")["fob_usd"].sum()
     pct = (conf / tot * 100).round(1).dropna()
     notas = [
@@ -1830,6 +1845,8 @@ def exportaciones():
         "('Confidencial (…)'), conservan país de destino y gran rubro, y NO se reparten entre "
         "los rubros identificados.",
     ] + oro_notas + [
+        "exportaciones: participación de los %d principales rubros identificados (sin "
+        "'Confidencial' ni 'Resto de …') en el total exportado: %s." % (_EXPO_TOP_N, "; ".join(top_txt)),
         "exportaciones: `gran_rubro` y `continente` se derivan del primer dígito del código de "
         "rubro y de país del INDEC. El máximo detalle de producto con apertura provincial es el "
         "rubro; la posición arancelaria (NCM) sólo existe a nivel nacional.",

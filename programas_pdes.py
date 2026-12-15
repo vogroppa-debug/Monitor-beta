@@ -369,6 +369,7 @@ PROGRAMA_INDICADOR = {
     ("exportaciones", "Volumen exportado"): ("G.1.a", _U),
     ("exportaciones", "Exportaciones MOA (% del total)"): ("A.1.a", _P),
     ("exportaciones", "Exportaciones MOI (% del total)"): ("A.1.a", _P),
+    ("exportaciones", "Participación de los 5 principales rubros exportados (%)"): ("G.1.a", _P),
     ("patentamiento", "Vehículos patentados (0 km)"): ("F.1.a", _U),
     ("patentamiento", "Motos patentadas (0 km)"): ("F.1.a", _U),
     ("patentamiento", "Parque automotor (automotores)"): ("F.1.a", _U),

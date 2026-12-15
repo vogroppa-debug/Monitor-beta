@@ -91,6 +91,14 @@ EXTRA = {
             ("MOI", "Manufacturas industriales (MOI)",
              "La actualización 2024 incluye la evolución de las exportaciones MOI pero no fija "
              "su meta."))
+    ] + [
+        {"label": "Participación de los 5 principales rubros exportados (%)",
+         "metrica": "top5_rubros_pct", "fixed": {}, "unidad": "%", "display": "nivel",
+         "sentido": "neutro", "grafico": "expo-rubro-ranking",
+         "tabla_nota": "Valor FOB de los cinco rubros identificados más exportados del año sobre "
+                       "el total exportado. Los cinco cambian de un año a otro: se ven en el "
+                       "ranking de productos. No cuenta lo confidencial ni los «Resto de…». "
+                       "La variación va en puntos porcentuales."},
     ],
     "financiero": [
         {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero sin agentes", "metrica": "pda_10m",
