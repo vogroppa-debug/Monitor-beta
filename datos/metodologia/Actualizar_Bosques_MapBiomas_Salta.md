@@ -129,7 +129,7 @@ como -6.000 ha. Por eso B se calcula desde el producto de transiciones, que
 separa la pérdida bruta de la ganancia.
 
 Uso:
-    python bosques/mapbiomas_bosques_salta.py --proyecto ee-vogroppa
+    python bosques/mapbiomas_bosques_salta.py --proyecto NOMBRE_DEL_PROYECTO   # o la variable CESS_GEE_PROYECTO
     python bosques/mapbiomas_bosques_salta.py --solo-oficial      # solo A, sin GEE
 
 Formato de salida (convención del repo): decimal '.', sin separador de miles,
