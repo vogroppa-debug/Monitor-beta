@@ -180,7 +180,9 @@ MOSTRAR_METAS = False
 # se llevan a 2030 desde el dato de 2024 (BASE_ANIO), la misma base de la columna «Línea de base».
 # Las otras metas porcentuales no se pueden completar: no hay serie en el Monitor o su «línea de
 # base 2018» nunca se calculó (el informe 2018 la deja «a establecer»).
-MOSTRAR_META_2030 = True
+# 2026-12-15: columna quitada de la tabla a pedido. Las metas siguen cargadas en cada spec y el
+# semáforo de la portada las sigue usando; volver a True la repone.
+MOSTRAR_META_2030 = False
 
 # Columna «Línea de base» de la tabla de la portada, antes de la meta 2030. La base es el dato del
 # año BASE_ANIO, en el MISMO período del año que el último dato: si el último es 2T2026 la base es
