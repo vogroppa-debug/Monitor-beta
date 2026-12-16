@@ -2023,11 +2023,6 @@ TEMAS = [
         ),
         "resumen_corto": ("Planes, códigos, Cartas Orgánicas y PET de los 60 municipios, "
                           "1985-2026, e índice de capacidades."),
-        "advertencia": (
-            "Las series cuentan municipios, no instrumentos, y son acumuladas: un municipio entra "
-            "el año de su primer instrumento. Cero significa «sin instrumento registrado», no "
-            "ausencia comprobada. 13 de los 22 PET no se cotejaron con el documento."
-        ),
         "fuente": ("Relevamiento propio del CESS (matriz de capacidades de gestión municipal), "
                    "sobre normas, Boletín Oficial y documentos de cada instrumento"),
         "fuente_url": "https://boletinoficialsalta.gob.ar/Cartas_Organicas.php",

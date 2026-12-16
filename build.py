@@ -29,6 +29,7 @@ import indice_excel
 import adapters
 import programas_pdes
 import priorizados
+import mapas
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_OUT = os.path.join(HERE, "data")
@@ -532,9 +533,15 @@ def main():
 
     # tema/<id>.html
     tpl_tema = env.get_template("tema.html")
+    # Mapas al pie de cada tablero (mapas.py): corta el build si falta un archivo.
+    sin_usar = mapas.validar({t["id"] for t in catalog.TEMAS})
+    n_mapas = sum(len(v) for v in mapas.MAPAS.values())
+    print(f"  mapas: {n_mapas} en {len(mapas.MAPAS)} tableros"
+          + (f" | sin asignar en mapas/: {', '.join(sin_usar)}" if sin_usar else ""))
     for t in catalogo:
         with open(os.path.join(TEMA_OUT, f"{t['id']}.html"), "w", encoding="utf-8") as f:
-            f.write(tpl_tema.render(site=catalog.SITE, ejes=ejes_pdes, tema=t, base="..", asset_ver=asset_ver))
+            f.write(tpl_tema.render(site=catalog.SITE, ejes=ejes_pdes, tema=t, base="..", asset_ver=asset_ver,
+                                    mapas=mapas.mapas_de(t["id"])))
 
     # BUILD_NOTES.md
     escribir_build_notes(todas_notas, resumen_build)

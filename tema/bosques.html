@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=1797377700">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=1797380300">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -251,6 +251,57 @@
     </article>
     
   </section>
+
+  
+  
+  <section class="wrap section" id="mapas">
+    <article class="chart-card mapa-card">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Mapas</h2>
+        <p class="chart-descr">Elegí el indicador para ver su mapa por región del PDES.</p>
+      </div>
+      
+      <div class="chart-controls">
+        <div class="control">
+          <label for="mapa-sel">Indicador</label>
+          <select id="mapa-sel" class="mapa-sel">
+            <option value="../mapas/D1.4.1-superficie-de-areas-protegidas.html" data-titulo="D1.4.1 — Superficie de áreas protegidas">D1.4.1 — Superficie de áreas protegidas</option>
+            <option value="../mapas/D1.4.2-superficie-con-designacion-internacional.html" data-titulo="D1.4.2 — Superficie con designación internacional">D1.4.2 — Superficie con designación internacional</option>
+            
+          </select>
+        </div>
+      </div>
+      
+      <iframe class="mapa-frame" id="mapa-frame" src="../mapas/D1.4.1-superficie-de-areas-protegidas.html"
+              title="Mapa: D1.4.1 — Superficie de áreas protegidas" loading="lazy"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-downloads"></iframe>
+      <p class="chart-source muted"><a id="mapa-abrir" href="../mapas/D1.4.1-superficie-de-areas-protegidas.html" target="_blank" rel="noopener">Abrir el mapa en pantalla completa ↗</a></p>
+    </article>
+  </section>
+  <script>
+  (function () {
+    var fr = document.getElementById("mapa-frame"), ab = document.getElementById("mapa-abrir");
+    // Los HTML de Plotly traen el margen por defecto del <body> (8 px) con alto 100 %: dentro del
+    // iframe sobra una franja y aparece una barra de desplazamiento. Se quita el margen y se
+    // redibuja el gráfico al tamaño exacto (no se tocan los archivos de mapas/).
+    fr.addEventListener("load", function () {
+      try {
+        var w = fr.contentWindow, d = fr.contentDocument;
+        d.body.style.margin = "0";
+        var gd = d.querySelector(".plotly-graph-div");
+        if (gd && w.Plotly) w.Plotly.Plots.resize(gd);
+      } catch (e) { /* si el mapa no es accesible, se muestra tal cual */ }
+    });
+    var sel = document.getElementById("mapa-sel");
+    if (!sel) return;
+    sel.addEventListener("change", function () {
+      var op = sel.options[sel.selectedIndex];
+      fr.src = sel.value; ab.href = sel.value;
+      fr.title = "Mapa: " + op.getAttribute("data-titulo");
+    });
+  })();
+  </script>
+  
 
   <section class="wrap section">
     <p class="tema-source-note muted">
@@ -538,10 +589,10 @@
 
 <script src="../assets/vendor/echarts.min.js"></script>
 <script src="../assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = ".."; window.CESS_VER = "1797377700";</script>
-<script src="../assets/js/app.js?v=1797377700"></script>
+<script>window.CESS_BASE = ".."; window.CESS_VER = "1797380300";</script>
+<script src="../assets/js/app.js?v=1797380300"></script>
 
-<script src="../assets/js/charts.js?v=1797377700"></script>
+<script src="../assets/js/charts.js?v=1797380300"></script>
 
 </body>
 </html>

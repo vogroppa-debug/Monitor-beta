@@ -51,6 +51,58 @@
     {% endfor %}
   </section>
 
+  {% if mapas %}
+  {# Mapas de mapas.py. Plotly no dibuja con origen opaco, por eso el sandbox lleva
+     allow-same-origin: los archivos se revisan antes de copiarlos (ver mapas.py). El sandbox
+     igual impide que el mapa navegue la página o envíe formularios. #}
+  <section class="wrap section" id="mapas">
+    <article class="chart-card mapa-card">
+      <div class="chart-card-head">
+        <h2 class="chart-title">{{ "Mapas" if mapas|length > 1 else "Mapa" }}</h2>
+        <p class="chart-descr">{% if mapas|length > 1 %}Elegí el indicador para ver su mapa por región del PDES.{% else %}{{ mapas[0].codigo }} — {{ mapas[0].titulo }}, por región del PDES.{% endif %}</p>
+      </div>
+      {% if mapas|length > 1 %}
+      <div class="chart-controls">
+        <div class="control">
+          <label for="mapa-sel">Indicador</label>
+          <select id="mapa-sel" class="mapa-sel">
+            {% for m in mapas %}<option value="{{ base }}/mapas/{{ m.archivo }}" data-titulo="{{ m.codigo }} — {{ m.titulo }}">{{ m.codigo }} — {{ m.titulo }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+      {% endif %}
+      <iframe class="mapa-frame" id="mapa-frame" src="{{ base }}/mapas/{{ mapas[0].archivo }}"
+              title="Mapa: {{ mapas[0].codigo }} — {{ mapas[0].titulo }}" loading="lazy"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-downloads"></iframe>
+      <p class="chart-source muted"><a id="mapa-abrir" href="{{ base }}/mapas/{{ mapas[0].archivo }}" target="_blank" rel="noopener">Abrir el mapa en pantalla completa ↗</a></p>
+    </article>
+  </section>
+  <script>
+  (function () {
+    var fr = document.getElementById("mapa-frame"), ab = document.getElementById("mapa-abrir");
+    // Los HTML de Plotly traen el margen por defecto del <body> (8 px) con alto 100 %: dentro del
+    // iframe sobra una franja y aparece una barra de desplazamiento. Se quita el margen y se
+    // redibuja el gráfico al tamaño exacto (no se tocan los archivos de mapas/).
+    fr.addEventListener("load", function () {
+      try {
+        var w = fr.contentWindow, d = fr.contentDocument;
+        d.body.style.margin = "0";
+        var gd = d.querySelector(".plotly-graph-div");
+        if (gd && w.Plotly) w.Plotly.Plots.resize(gd);
+      } catch (e) { /* si el mapa no es accesible, se muestra tal cual */ }
+    });
+    var sel = document.getElementById("mapa-sel");
+    if (!sel) return;
+    sel.addEventListener("change", function () {
+      var op = sel.options[sel.selectedIndex];
+      fr.src = sel.value; ab.href = sel.value;
+      fr.title = "Mapa: " + op.getAttribute("data-titulo");
+    });
+  })();
+  </script>
+  {% endif %}
+
   <section class="wrap section">
     <p class="tema-source-note muted">
       Datos oficiales de <strong>{{ tema.fuente }}</strong>.

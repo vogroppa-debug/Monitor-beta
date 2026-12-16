@@ -666,3 +666,9 @@ p { margin: 0 0 1em; }
 .prior-faltan-lista li { margin: 4px 0; }
 .prior-faltan-ind { font-weight: 600; }
 @media print { .prior-switch { display: none; } }
+
+/* Mapas al pie del tablero (mapas.py): iframe aislado con el HTML de Plotly */
+.mapa-card .control { min-width: 0; max-width: 100%; }
+.mapa-sel { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.mapa-frame { display: block; width: 100%; height: 600px; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+@media (max-width: 720px) { .mapa-frame { height: 440px; } }

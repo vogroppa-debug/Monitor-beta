@@ -23,6 +23,7 @@ Todo lo necesario para reconstruir el sitio está versionado en el repositorio, 
 | `indice_excel.py` | Genera la planilla de descarga del índice (`descargas/`). |
 | `programas_pdes.py` | Programas estratégicos del PDES (Figura 3, 2018) y su asignación a cada indicador de la tabla. |
 | `priorizados.py` | Los 61 indicadores priorizados por el CESS (`datos/Grilla_61_indicadores_priorizados.xlsx`), qué filas de la tabla los cubren y cuáles faltan. Alimenta el filtro «Indicadores priorizados» de la portada. |
+| `mapas.py`, `mapas/` | Mapas por región del PDES (31 HTML de Plotly, autocontenidos) y a qué tablero va cada uno. Se muestran al pie del tablero (ver sección 7 bis). |
 | `templates/` | Plantillas Jinja2 de la portada, las páginas de tema y el texto fijo de la portada. |
 | `assets/js/`, `assets/css/`, `assets/vendor/` | Gráficos, buscador, estilos y librerías (ECharts y MiniSearch, vendorizados; no hay CDN). |
 | `datos/` | Archivos de entrada (63). Incluye `datos/metodologia/`, con un `.md` por dataset (fuente, transformaciones, incidencias). |
@@ -271,6 +272,30 @@ Resumen de `README.md`:
 2. Escribir el adapter en `adapters.py` y registrarlo en `ADAPTERS`.
 3. Agregar la entrada en `TEMAS` (`catalog.py`) con `area`, `title`, `resumen`, `fuente`, `cobertura`, `keywords`, `kpis` y `charts`.
 4. Correr `python build.py`.
+
+## 7 bis. Mapas al pie de los tableros
+
+Los mapas por región del PDES vienen de la carpeta «Mapas» del Drive compartido del CESS
+(<https://drive.google.com/drive/folders/1guVsYSQ571F4M8tjnp8bEajK8gXN9NqQ>). Cada uno es un HTML de
+Plotly autocontenido, con la librería y los datos embebidos, que no carga nada de internet. Están
+copiados en `mapas/` con nombres sin espacios ni tildes. `mapas.py` dice qué mapas van en cada
+tablero y en qué orden. La página del tema los muestra en un recuadro «Mapas» con un selector, o
+«Mapa» si hay uno solo, dentro de un iframe.
+
+- **Reemplazar un mapa:** copiar la versión nueva a `mapas/` con el mismo nombre de archivo que
+  figura en `mapas.py` y correr `python build.py`.
+- **Agregar un mapa:** copiarlo a `mapas/` y sumar `(código, título, archivo)` al tablero que
+  corresponda en `MAPAS`. La clave es el `id` del tema en `catalog.py`. El build corta si falta un
+  archivo o si el tablero no existe, y avisa los archivos de `mapas/` que no están asignados.
+- **Antes de publicar un archivo nuevo, revisarlo.** Abrirlo con un editor y buscar `<script src=`,
+  `fetch`, `XMLHttpRequest` fuera de la librería, `<form` y direcciones `http`. Los de 2026-12-15 no
+  tienen ninguno.
+  - El iframe lleva `allow-same-origin` porque Plotly no dibuja con origen opaco. Por eso no aísla
+    del todo al mapa del sitio.
+- La plantilla quita el margen de 8 px que trae el `<body>` de cada mapa y lo redibuja al tamaño
+  del recuadro. Los archivos no se modifican.
+- Pesan unos 1,8 MB cada uno, porque cada archivo repite la librería de Plotly (1,4 MB): la carpeta
+  `mapas/` ocupa unos 56 MB.
 
 ---
 
