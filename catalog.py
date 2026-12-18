@@ -564,7 +564,7 @@ TEMAS = [
             "rama de actividad (rubro) y por departamento, y cómo evolucionó el poder de compra del "
             "salario: la remuneración real, descontada la inflación del NOA (índice base dic-2023 = "
             "100), desde 2019. Suma la cantidad de empresas con empleo registrado en industria, "
-            "comercio e informática, desde 2015."
+            "comercio e informática, y el empleo registrado en informática, desde 2015."
         ),
         "resumen_corto": "Empleo registrado y salario real, por rubro y departamento.",
         "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)",
@@ -649,6 +649,19 @@ TEMAS = [
              "x": "anio", "seriesBy": "rubro", "metrica": "empresas",
              "fixed": {"grano": "anual", "departamento": "Salta"},
              "controls": [], "unidad": "empresas"},
+            {"id": "emp-informatica", "type": "line",
+             "title": "Empleo registrado en informática",
+             "descr": "Asalariados registrados del sector privado que trabajan en Salta en "
+                      "actividades de informática (desarrollo de software, servicios y consultoría "
+                      "informática). En la vista anual, promedio de los cuatro trimestres.",
+             "x": "trimestre", "seriesBy": None, "metrica": "empleo_rama",
+             "fixed": {"rubro": "Informática", "departamento": "Salta"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "puestos"},
         ],
     },
     # ======================================================================

@@ -338,6 +338,9 @@ EMPLEO_METRICAS = {
     "empleo":         {"label": "Empleo registrado",                        "unidad": "puestos", "agg": "sum"},
     "remun_real_idx": {"label": "Remuneración real (índice dic-2023 = 100)", "unidad": "índice",  "agg": "mean"},
     "empresas":       {"label": "Empresas con empleo registrado",            "unidad": "empresas", "agg": "sum"},
+    # Empleo de una rama a 2 dígitos (hoy sólo informática). Métrica aparte de "empleo" para que
+    # no se apile sobre "Servicios", que ya la incluye.
+    "empleo_rama":    {"label": "Empleo registrado en la rama",              "unidad": "puestos", "agg": "sum"},
 }
 
 # Empresas por rama (OEDE, provinciales_serie_empresas1): código CIIU rev.3 -> rubro del tablero.
@@ -511,6 +514,13 @@ def empleo():
 
     # Rubros de los selectores: sólo los del empleo (Informática existe únicamente en empresas).
     rubros = sorted({r[4] for r in rows if r[4] != "Total"})
+    # Último año con los 4 trimestres en el empleo por departamento: las series que siguen
+    # (empresas, informática) no deben mover el año por defecto de los mapas.
+    tq = {}
+    for r in rows:
+        if r[0] == "trimestral":
+            tq.setdefault(r[2], set()).add(r[3])
+    anio_completo = max((a for a, ts in tq.items() if len(ts) >= 4), default=None)
 
     # ---- Empresas con empleo registrado, por rama (anual, provincial) -------
     emp_ra = pd.read_csv(_src("OEDE_Empresas_Salta_rama_anual.csv"), encoding="utf-8-sig",
@@ -518,6 +528,18 @@ def empleo():
     emp_ra["empresas"] = pd.to_numeric(emp_ra["empresas"], errors="coerce")
     for r in emp_ra.dropna(subset=["empresas"]).itertuples(index=False):
         rows.append(["anual", "Salta", int(r.anio), "", _EMPRESAS_RUBRO[r.codigo], "empresas", int(r.empresas)])
+
+    # ---- Empleo registrado en informática (OEDE 2 dígitos, división 72) ----
+    inf = pd.read_csv(_src("OEDE_Empleo_Informatica_Salta_trimestral.csv"), encoding="utf-8-sig")
+    inf["empleo"] = pd.to_numeric(inf["empleo"], errors="coerce")
+    inf = inf.dropna(subset=["empleo"])
+    for r in inf.itertuples(index=False):
+        rows.append(["trimestral", "Salta", int(r.anio), f"{int(r.anio)}-T{int(r.trimestre)}",
+                     "Informática", "empleo_rama", int(r.empleo)])
+    # Anual = promedio de los cuatro trimestres; sólo años completos.
+    ga = inf.groupby("anio")["empleo"].agg(["mean", "count"])
+    for anio, g in ga[ga["count"] == 4].iterrows():
+        rows.append(["anual", "Salta", int(anio), "", "Informática", "empleo_rama", round(float(g["mean"]), 1)])
 
     fields = ["grano", "departamento", "anio", "trimestre", "rubro", "metrica", "valor"]
     deptos = [d for d in sorted({r[1] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
@@ -534,6 +556,9 @@ def empleo():
         "empleo: empresas = firmas privadas con empleo asalariado registrado activas en el año "
         "(OEDE, CIIU rev.3: D industria, G comercio, 72 informática), sólo provincial y anual. "
         "Una firma con personal en varias provincias se cuenta en cada una.",
+        "empleo: empleo_rama = asalariados registrados del sector privado en informática "
+        "(OEDE, CIIU rev.3 división 72), trimestral y anual (promedio de los 4 trimestres, sólo "
+        "años completos); asignado a la provincia donde trabajan las personas.",
     ]
     return {
         "fields": fields,
@@ -546,6 +571,7 @@ def empleo():
         },
         "metricas": EMPLEO_METRICAS,
         "trims_completos": trims_completos,
+        "anio_completo": anio_completo,
         "notas": notas,
     }
 

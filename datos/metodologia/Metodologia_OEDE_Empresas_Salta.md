@@ -109,7 +109,14 @@ No hay agregaciones, deflactores ni estimaciones: el CSV es un recorte de la pla
 Tablero **Empleo registrado y remuneraciones** (`tema/empleo.html`), gráfico «Empresas por rama de
 actividad»: métrica `empresas`, grano anual, nivel provincial. Lo arma `empleo()` en `adapters.py`,
 que lee el CSV y traduce el código al nombre de rubro del tablero (`_EMPRESAS_RUBRO`). Industria y
-comercio usan el mismo nombre que el empleo por rubro; informática aparece sólo en este gráfico.
+comercio usan el mismo nombre que el empleo por rubro.
+
+**Tabla de indicadores** (portada), eje Económico-productivo, subeje Empleo y capacidades, como
+indicadores **de oferta o proceso**: «Empresas industriales», «Empresas comerciales» y «Empresas de
+informática», frecuencia anual, con enlace a este gráfico (`EXTRA["empleo"]` en `indicadores.py`).
+En `priorizados.py` cubren los priorizados del CESS «Empresas industriales y comerciales» y, junto
+con «Empleo registrado en informática» (`Metodologia_OEDE_Empleo_Informatica_Salta.md`), «Empleo y
+empresas en informática».
 
 ## 7. Supuestos y limitaciones
 
