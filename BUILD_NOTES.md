@@ -27,6 +27,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - empleo: remuneración expresada como ÍNDICE REAL (deflactado por IPC NOA, serie 145.3_INGNOANOA_DICI_M_10 de datos.gob.ar), base dic-2023 = 100 por serie.
 - empleo: agregación TRIMESTRAL y ANUAL (media de los meses del período para empleo e índice real). Se incluyen períodos parciales (p. ej. 2025); el KPI compara el último trimestre completo contra el mismo trimestre del año anterior.
 - empleo: la remuneración real provincial es media ponderada por empleo (Σ empleo·salario / Σ empleo); no se suman promedios entre rubros ni departamentos.
+- empleo: empresas = firmas privadas con empleo asalariado registrado activas en el año (OEDE, CIIU rev.3: D industria, G comercio, 72 informática), sólo provincial y anual. Una firma con personal en varias provincias se cuenta en cada una.
 ### turismo
 - turismo: consolidado provincial de Salta (Ciudad de Salta + Cafayate) a partir de la EOH-INDEC; conteos sumados entre localidades y tasas (ocupación, estadía) recalculadas.
 - turismo: agregación trimestral/anual por suma de los meses (conteos); la EOH termina en noviembre de 2025 (serie discontinuada).
@@ -277,7 +278,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `educacion`: 11202 filas, cobertura 2011–2024.
 - `vitivinicultura`: 132 filas, cobertura 2015–2025.
 - `produccion-energia`: 3150 filas, cobertura 2018–2026.
-- `empleo`: 4345 filas, cobertura 2019–2025.
+- `empleo`: 4375 filas, cobertura 2015–2025.
 - `turismo`: 738 filas, cobertura 2021–2025.
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.

@@ -563,18 +563,20 @@ TEMAS = [
             "Cuántos puestos de trabajo registrados del sector privado hay en Salta, abiertos por "
             "rama de actividad (rubro) y por departamento, y cómo evolucionó el poder de compra del "
             "salario: la remuneración real, descontada la inflación del NOA (índice base dic-2023 = "
-            "100), desde 2019."
+            "100), desde 2019. Suma la cantidad de empresas con empleo registrado en industria, "
+            "comercio e informática, desde 2015."
         ),
         "resumen_corto": "Empleo registrado y salario real, por rubro y departamento.",
         "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)",
         "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
-        "cobertura": "2019–2025",
+        "cobertura": "2015–2025",
         "keywords": [
             "empleo", "puestos", "trabajo registrado", "asalariados", "sector privado", "salarios",
             "sueldos", "remuneraciones", "salario real", "remuneración real", "poder adquisitivo",
             "poder de compra", "rubro", "rama de actividad", "sector", "actividad", "OEDE",
             "Capital Humano", "comercio", "servicios", "industria manufacturera", "construcción",
-            "agricultura", "minas", "IPC", "inflación", "deflactor",
+            "agricultura", "minas", "IPC", "inflación", "deflactor", "empresas", "firmas",
+            "empleadores", "informática", "software", "tejido productivo",
         ],
         "tags": ["empleo-capacidades"],
         "kpis": [
@@ -638,6 +640,15 @@ TEMAS = [
              "unidad": "índice",
              "fuente": "OEDE (empleo y remuneraciones) e IPC NOA — INDEC (deflactor), vía datos.gob.ar",
              "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31"},
+            {"id": "emp-empresas", "type": "line",
+             "title": "Empresas por rama de actividad",
+             "descr": "Cantidad de empresas privadas con al menos un asalariado registrado en Salta, "
+                      "activas en cada año: industria manufacturera, comercio e informática. Una "
+                      "empresa con personal en varias provincias se cuenta en cada una. Tocá un rubro "
+                      "en la leyenda para ocultarlo y ver mejor los otros.",
+             "x": "anio", "seriesBy": "rubro", "metrica": "empresas",
+             "fixed": {"grano": "anual", "departamento": "Salta"},
+             "controls": [], "unidad": "empresas"},
         ],
     },
     # ======================================================================

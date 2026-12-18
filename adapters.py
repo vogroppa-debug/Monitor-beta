@@ -337,7 +337,12 @@ def produccion_energia():
 EMPLEO_METRICAS = {
     "empleo":         {"label": "Empleo registrado",                        "unidad": "puestos", "agg": "sum"},
     "remun_real_idx": {"label": "Remuneración real (índice dic-2023 = 100)", "unidad": "índice",  "agg": "mean"},
+    "empresas":       {"label": "Empresas con empleo registrado",            "unidad": "empresas", "agg": "sum"},
 }
+
+# Empresas por rama (OEDE, provinciales_serie_empresas1): código CIIU rev.3 -> rubro del tablero.
+# Industria y Comercio usan el mismo nombre que el empleo por rubro; Informática es la división 72.
+_EMPRESAS_RUBRO = {"D": "Industria manufacturera", "G": "Comercio", "72": "Informática"}
 
 # Nombres de sector (rubro) del archivo OEDE: se corrigen tildes/typos de origen.
 _RUBRO_LABEL = {
@@ -504,9 +509,18 @@ def empleo():
         for r in prov.groupby("anio", as_index=False)["idx"].mean().itertuples(index=False):
             rows.append(["anual", "Salta", int(r.anio), "", "Total", "remun_real_idx", round(float(r.idx), 1)])
 
+    # Rubros de los selectores: sólo los del empleo (Informática existe únicamente en empresas).
+    rubros = sorted({r[4] for r in rows if r[4] != "Total"})
+
+    # ---- Empresas con empleo registrado, por rama (anual, provincial) -------
+    emp_ra = pd.read_csv(_src("OEDE_Empresas_Salta_rama_anual.csv"), encoding="utf-8-sig",
+                         dtype={"codigo": str})
+    emp_ra["empresas"] = pd.to_numeric(emp_ra["empresas"], errors="coerce")
+    for r in emp_ra.dropna(subset=["empresas"]).itertuples(index=False):
+        rows.append(["anual", "Salta", int(r.anio), "", _EMPRESAS_RUBRO[r.codigo], "empresas", int(r.empresas)])
+
     fields = ["grano", "departamento", "anio", "trimestre", "rubro", "metrica", "valor"]
     deptos = [d for d in sorted({r[1] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
-    rubros = sorted({r[4] for r in rows if r[4] != "Total"})
     trimestres = sorted({r[3] for r in rows if r[3]}, key=_trim_key)
     anios = sorted({int(r[2]) for r in rows})
     notas = [
@@ -517,6 +531,9 @@ def empleo():
         "trimestre completo contra el mismo trimestre del año anterior.",
         "empleo: la remuneración real provincial es media ponderada por empleo "
         "(Σ empleo·salario / Σ empleo); no se suman promedios entre rubros ni departamentos.",
+        "empleo: empresas = firmas privadas con empleo asalariado registrado activas en el año "
+        "(OEDE, CIIU rev.3: D industria, G comercio, 72 informática), sólo provincial y anual. "
+        "Una firma con personal en varias provincias se cuenta en cada una.",
     ]
     return {
         "fields": fields,
