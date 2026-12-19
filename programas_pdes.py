@@ -320,6 +320,10 @@ PROGRAMA_INDICADOR = {
     ("pdes-educacion", "Aprender 6.º grado, Matemática: alumnos por debajo del nivel básico"):
         ("B.3.a", _U),
     ("pdes-educacion", "Alumnos de 6.º que asistieron al jardín desde sala de 3"): ("B.1.a", _P),
+    ("pdes-asistencia", "Tasa de asistencia escolar, 3 a 17 años"): ("B.1.a", _P),
+    ("pdes-asistencia", "Tasa de asistencia escolar de la población indígena, 4 a 17 años"):
+        ("B.1.a", _P),
+    ("pdes-trabajo", "Tasa de empleo, 18 a 64 años"): ("D.2.a", _P),
     ("pdes-trabajo", "Tasa de desocupación, 18 años y más"): ("D.2.a", _P),
     ("pdes-trabajo", "Informalidad laboral, ocupados de 18 a 64 años"): ("D.2.a", _P),
     ("pdes-trabajo", "Brecha de participación varones-mujeres, 18 a 64 años"): ("D.2.a", _P),
