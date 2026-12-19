@@ -108,7 +108,7 @@ GRILLA = [
     # --- Territorio, Ambiente y Turismo · Territorio
     _g("Superficie de bosque nativo por categoría OTBN", [("bosques", "Superficie de bosque nativo")],
        "La tabla muestra la superficie total de bosque nativo, sin abrir por categoría del OTBN."),
-    _g("Superficie de áreas protegidas"),
+    _g("Superficie de áreas protegidas", [("areas-protegidas", "Superficie de áreas protegidas")]),
     _g("Municipios con PET aprobado por Ordenanza",
        [("gestion-municipal", "D1.10 Municipios con Plan Estratégico Territorial elaborado (de 60)")]),
     _g("Municipios con PIDUA/PDUA/PEDUA aprobado por Ordenanza",
