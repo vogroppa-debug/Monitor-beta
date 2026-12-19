@@ -4839,6 +4839,64 @@ def gas_natural():
         ],
     }
 
+
+# ---------------------------------------------------------------------------
+# Áreas naturales protegidas (APN y Sistema Provincial, vía datos públicos de Salta)
+# ---------------------------------------------------------------------------
+SUPERFICIE_SALTA_HA = 15_548_800          # 155.488 km² (IGN)
+AP_METRICAS = {
+    "sup_ha":         {"label": "Superficie protegida", "unidad": "ha", "agg": "sum"},
+    "pct_territorio": {"label": "Superficie protegida (% del territorio provincial)", "unidad": "%", "agg": "mean"},
+    "sup_area_ha":    {"label": "Superficie del área", "unidad": "ha", "agg": "sum"},
+}
+_AP_JUR = ["Nacional", "Provincial", "Privada"]
+# Nombres que no entran en el eje del gráfico por área.
+_AP_CORTO = {"Finca Isla de los Novillos y Astilleros y Finca Trementinal":
+             "Fincas Isla de los Novillos y Trementinal"}
+
+
+def areas_protegidas():
+    """Superficie protegida acumulada por año de creación y por jurisdicción, y superficie por área.
+
+    Es un stock que sólo cambia cuando se crea un área: el año N suma las áreas creadas hasta N con
+    su superficie ACTUAL (la fuente no trae ampliaciones ni recortes). Quedan fuera las áreas sin
+    superficie y los reconocimientos internacionales que se superponen (ver la metodología)."""
+    import datetime
+    df = pd.read_csv(_src("Areas_Protegidas_Salta.csv"), encoding="utf-8-sig")
+    df["superficie_ha"] = pd.to_numeric(df["superficie_ha"], errors="coerce")
+    df["anio_creacion"] = pd.to_numeric(df["anio_creacion"], errors="coerce")
+    inc = df[(df["incluida"] == "sí") & df["superficie_ha"].notna() & df["anio_creacion"].notna()].copy()
+    inc["anio_creacion"] = inc["anio_creacion"].astype(int)
+    rows = []
+    hasta = max(datetime.date.today().year, int(inc["anio_creacion"].max()))
+    for a in range(int(inc["anio_creacion"].min()), hasta + 1):
+        hecho = inc[inc["anio_creacion"] <= a]
+        for j in _AP_JUR:
+            rows.append(["anual", a, "", j, "sup_ha", round(float(hecho.loc[hecho["jurisdiccion"] == j, "superficie_ha"].sum()), 1)])
+        tot = float(hecho["superficie_ha"].sum())
+        rows.append(["anual", a, "", "Total", "sup_ha", round(tot, 1)])
+        rows.append(["anual", a, "", "Total", "pct_territorio", round(100.0 * tot / SUPERFICIE_SALTA_HA, 2)])
+    for r in inc.itertuples(index=False):
+        rows.append(["area", int(r.anio_creacion), _AP_CORTO.get(r.nombre_area, r.nombre_area), r.jurisdiccion, "sup_area_ha", round(float(r.superficie_ha), 1)])
+    excl = df[df["incluida"] != "sí"]["nombre_area"].tolist()
+    return {
+        "fields": ["grano", "anio", "area", "jurisdiccion", "metrica", "valor"],
+        "rows": rows,
+        "dims": {
+            "anio": sorted({r[1] for r in rows}),
+            "jurisdiccion": _AP_JUR + ["Total"],
+            "area": sorted(_AP_CORTO.get(n, n) for n in inc["nombre_area"]),
+        },
+        "metricas": AP_METRICAS,
+        "notas": [
+            "areas-protegidas: superficie de declaración de cada área (APN y SiPAP, portal de datos "
+            "públicos de Salta); acumulada por año de creación con la superficie actual. En el CSV "
+            "provincial la superficie viene corrida a la columna instrumento_legal y el año a "
+            "tenencia_tierra; el script lo corrige.",
+            "areas-protegidas: fuera de la suma: " + "; ".join(excl) + ".",
+        ],
+    }
+
 ADAPTERS = {
     "aeropuerto": aeropuerto,
     "supermercados": supermercados,
@@ -4849,6 +4907,7 @@ ADAPTERS = {
     "obras-publicas": obras_publicas,
     "consumo-electrico": consumo_electrico,
     "gas-natural": gas_natural,
+    "areas-protegidas": areas_protegidas,
     "emisiones-gei": emisiones_gei,
     "mercado-laboral": mercado_laboral,
     "educacion": educacion,

@@ -1984,6 +1984,72 @@ TEMAS = [
     },
     # ======================================================================
     {
+        "id": "areas-protegidas",
+        "subeje": "Ambiente",
+        "area": "ambiente",
+        "eje_pdes": "territorio-ambiente-turismo",
+        "title": "Áreas naturales protegidas",
+        "resumen": (
+            "Cuánta superficie de Salta está bajo protección en parques y reservas nacionales, "
+            "áreas del Sistema Provincial de Áreas Protegidas y reservas privadas reconocidas por "
+            "la provincia, y cómo se fue sumando desde la creación del Parque Nacional El Rey, en 1948."
+        ),
+        "resumen_corto": "Superficie protegida por jurisdicción y por área.",
+        "advertencia": (
+            "Es la superficie de declaración de cada área, acumulada por año de creación con su "
+            "superficie actual: no refleja ampliaciones ni recortes posteriores. Quedan fuera de la "
+            "suma la Reserva de Biosfera de las Yungas y el Qhapaq Ñan, que son reconocimientos "
+            "internacionales superpuestos a otras áreas, y las áreas sin superficie (Abra de Acay, "
+            "Angastaco, Quebrada de Cafayate y los monumentos naturales que protegen especies)."
+        ),
+        "fuente": "APN y Sistema Provincial de Áreas Protegidas, vía datos públicos de Salta",
+        "fuente_url": "https://datospublicos.salta.gob.ar/dataset/areas-naturales-protegidas-provincia-salta",
+        "cobertura": "1948–2026",
+        "keywords": [
+            "áreas protegidas", "áreas naturales protegidas", "parques nacionales", "parque nacional",
+            "reservas", "reserva natural", "conservación", "biodiversidad", "SiPAP", "APN",
+            "El Rey", "Baritú", "Los Cardones", "Los Andes", "hectáreas",
+        ],
+        "kpis": [
+            {"label": "Superficie de áreas protegidas", "metrica": "sup_ha",
+             "fixed": {"grano": "anual", "jurisdiccion": "Total"},
+             "year": "latest", "unidad": "ha", "format": "int", "grafico": "ap-acumulada",
+             "tabla_nota": "Áreas nacionales, provinciales y reservas privadas reconocidas por la "
+                           "provincia, con su superficie de declaración. Sin la Reserva de "
+                           "Biosfera de las Yungas (se superpone con otras áreas) ni las áreas sin "
+                           "superficie definida."},
+            {"label": "Áreas protegidas (% del territorio provincial)", "metrica": "pct_territorio",
+             "fixed": {"grano": "anual", "jurisdiccion": "Total"},
+             "year": "latest", "unidad": "%", "display": "nivel", "grafico": "ap-pct",
+             "tabla_nota": "Superficie protegida sobre los 155.488 km² de la provincia (IGN). La "
+                           "variación va en puntos porcentuales."},
+        ],
+        "charts": [
+            {"id": "ap-acumulada", "type": "stacked-area",
+             "title": "Superficie protegida acumulada",
+             "descr": "Hectáreas protegidas según el año de creación de cada área, por "
+                      "jurisdicción. El gran salto es 1980: la Reserva Natural de Uso Múltiple "
+                      "Los Andes, con casi 1,5 millones de hectáreas, el 82% del total actual.",
+             "x": "anio", "seriesBy": "jurisdiccion", "metrica": "sup_ha",
+             "fixed": {"grano": "anual"}, "seriesExclude": ["Total"],
+             "controls": [], "unidad": "ha"},
+            {"id": "ap-pct", "type": "line",
+             "title": "Porcentaje del territorio protegido",
+             "descr": "Superficie protegida sobre la superficie de la provincia (155.488 km²).",
+             "x": "anio", "seriesBy": None, "metrica": "pct_territorio",
+             "fixed": {"grano": "anual", "jurisdiccion": "Total"},
+             "controls": [], "unidad": "%"},
+            {"id": "ap-areas", "type": "barh",
+             "title": "Superficie de cada área",
+             "descr": "Las 25 áreas que suman superficie, de mayor a menor. Los Andes no deja ver "
+                      "las chicas: el detalle completo está en «Ver datos en tabla».",
+             "x": "area", "seriesBy": None, "metrica": "sup_area_ha",
+             "fixed": {"grano": "area"}, "controls": [],
+             "sort": "desc", "unidad": "ha"},
+        ],
+    },
+    # ======================================================================
+    {
         "id": "transparencia",
         "subeje": "Territorio",
         "area": "institucional",

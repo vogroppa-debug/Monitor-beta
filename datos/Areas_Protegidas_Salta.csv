@@ -1,0 +1,34 @@
+﻿nombre_area,jurisdiccion,categoria,departamento,anio_creacion,superficie_ha,incluida,motivo_exclusion,fuente
+Parque Nacional Baritú,Nacional,Parque Nacional,Santa Victoria,1974,72439.0,sí,,Administración de Parques Nacionales - Dirección Regional NOA
+Parque Nacional Los Cardones,Nacional,Parque Nacional,Cachi y San Carlos,1996,64117.0,sí,,Administración de Parques Nacionales - Dirección Regional NOA
+Reserva Nacional Pizarro,Nacional,Reserva Nacional,Anta,2015,7837.0,sí,,Administración de Parques Nacionales - Dirección Regional NOA
+Reserva Nacional El Nogalar de los Toldos,Nacional,Reserva Nacional,Santa Victoria,2006,3275.0,sí,,Administración de Parques Nacionales - Dirección Regional NOA
+Parque Nacional El Rey,Nacional,Parque Nacional,Anta,1948,44162.0,sí,,Administración de Parques Nacionales - Dirección Regional NOA
+Los Palmares,Provincial,Parque Provincial,Anta,1979,10350.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Laguna de Pintascayo,Provincial,Parque Provincial,Orán,2000,14467.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Las Costas,Provincial,Reserva de Uso Múltiple,Capital,1995,10514.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Los Andes,Provincial,Reserva Natural de Uso Múltiple,Los Andes,1980,1485972.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Laguna Socompa,Provincial,Refugio de Vida Silvestre,Los Andes,2011,351.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Ojos de Mar de Tolar Grande,Provincial,Refugio de vida Silvestre,Los Andes,2011,1490.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Valle de Acambuco,Provincial,Paisaje Protegido,General José de San Martín,1979,8275.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Lotes anexos de Acambuco,Provincial,Reserva de Uso Múltiple,General José de San Martín,2004,24341.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Fracciones 50 y 51 (Lote3),Provincial,Reserva de Uso Múltiple,General José de San Martín,2002,7881.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Abra de Acay,Provincial,Monumento Natural,La Poma,1995,,no,Sin delimitación legal,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Angastaco,Provincial,Monumento Natural,San Carlos,1995,,no,Sin delimitación legal,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Quebrada de Cafayate,Provincial,Reserva Manejada,"La Viña, Guachipas y Cafayate",1995,,no,Sin delimitación legal,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Dragones,Provincial,Refugio de Vida Silvestre,General José de San Martín,2007,3935.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Las Cañadas,Provincial,Reserva Natural de Uso Múltiple,Rivadavia,2018,4813.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Vipos y La Troja,Provincial,Reserva de Uso Múltiple,Capital,2019,12600.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Trasfondo del Trementinal,Provincial,Refugio Provincial de Vida Silvestre,General José de San Martín,2019,17338.5,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Campo Alegre,Privada,Reserva Natural Privada,La Caldera,2011,100.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Garrapatas,Privada,Reserva Natural Privada,General Güemes,2013,4447.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Río Juramento,Privada,Reserva Natural Privada,Anta,2015,13850.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Carabajal,Privada,-,Rosario de Lerma,1971,944.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Finca Isla de los Novillos y Astilleros y Finca Trementinal,Privada,RNUM,General José de San Martín,2016,4617.0,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Finca la Banda,Privada,RNP - RNUM,Rosario de Lerma,2017,121.2,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Finca La Huella,Privada,RNP - RNUM,La Caldera,2017,33.17,sí,,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Reserva de Biósfera de las Yungas (sector Salta),Provincial,Reconocimientos Internacionales,"Iruya, Orán, Santa Victoria",2002,941103.0,no,Reconocimiento internacional: se superpone con otras áreas,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Patrimonio de la Humanidad de Qhapaq Ñan,Provincial,Reconocimientos Internacionales,"Los Andes, Molinos, Payogasta, Rosario de Lerma",2014,,no,Reconocimiento internacional: se superpone con otras áreas,Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Yaguareté,Provincial,Monumento Natural,,2001,,no,"Monumento natural (especie), sin superficie",Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Tapir,Provincial,Monumento Natural,,2011,,no,"Monumento natural (especie), sin superficie",Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
+Guacamayo verde,Provincial,Monumento Natural,,2011,,no,"Monumento natural (especie), sin superficie",Sistema Provincial de Áreas Protegidas (SiPAP) de Salta
