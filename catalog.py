@@ -4724,18 +4724,60 @@ TEMAS += [
     },
     # ======================================================================
     {
+        "id": "pdes-asistencia",
+        "subeje": "Educación",
+        "area": "social",
+        "eje_pdes": "sociocultural",
+        "title": "Asistencia escolar por departamento y región (censos 2010 y 2022)",
+        "resumen": (
+            "Asistencia escolar de la población de 3 a 17 años y de la población indígena de 4 a "
+            "17 años según los censos 2010 y 2022, por departamento y por las 8 regiones del PDES "
+            "2030. La asistencia de 3 a 17 años subió de 85,8 % a 90,4 %; la de la población "
+            "indígena de 4 a 17, de 85,6 % a 88,6 %."
+        ),
+        "resumen_corto": "Asistencia escolar de 3 a 17 años y de la población indígena entre censos.",
+        "advertencia": (
+            "Sólo se publican los años censales: los intermedios de la fuente son interpolados. "
+            "2010 sale de la muestra del cuestionario ampliado y 2022 del censo completo: en los "
+            "departamentos chicos la estimación de 2010 tiene error muestral. La pregunta "
+            "indígena cambia entre censos (cuestionario ampliado en 2010, autorreconocimiento en "
+            "2022) y donde hay pocos indígenas los valores son inestables. "
+            + _PDES_AVISO_REGIONES
+        ),
+        "fuente": PDES_FUENTE_CENSO, "fuente_url": "",
+        "cobertura": "Censos 2010 y 2022",
+        "keywords": ["educación", "asistencia escolar", "escolarización", "indígenas",
+                     "pueblos originarios", "niñez", "adolescencia", "censo", "intercensal",
+                     "regiones"],
+        "tags": [],
+        "kpis": [
+            _pdes_kpi("Tasa de asistencia escolar, 3 a 17 años", "asistencia_3_17", "%",
+                      "mayor_mejor", INTERCENSAL,
+                      tabla_nota="Población de 3 a 17 años que asiste a un establecimiento "
+                                 "educativo."),
+            _pdes_kpi("Tasa de asistencia escolar de la población indígena, 4 a 17 años",
+                      "asistencia_indigena_4_17", "%", "mayor_mejor", INTERCENSAL,
+                      tabla_nota="La pregunta indígena cambia entre censos."),
+        ],
+        "charts": _pdes_graficos("pa", "asistencia_3_17", [
+            "asistencia_3_17", "asistencia_indigena_4_17"], "2022", "%",
+            nota_ranking="En los departamentos con pocos indígenas la tasa indígena es inestable."),
+    },
+    # ======================================================================
+    {
         "id": "pdes-trabajo",
         "subeje": "Trabajo",
         "area": "social",
         "eje_pdes": "sociocultural",
         "title": "Trabajo por departamento y región (censos 2010 y 2022)",
         "resumen": (
-            "Desocupación, informalidad y participación laboral de varones y mujeres según los "
-            "censos 2010 y 2022, por departamento y por las 8 regiones del PDES 2030. La "
+            "Empleo, desocupación, informalidad y participación laboral de varones y mujeres "
+            "según los censos 2010 y 2022, por departamento y por las 8 regiones del PDES 2030. "
+            "La tasa de empleo de 18 a 64 años subió de 64,1 % a 66,9 %. La "
             "informalidad bajó de 49,3 % a 45,6 % de los ocupados y la brecha de participación "
             "entre varones y mujeres se achicó de 26,4 a 17,5 puntos."
         ),
-        "resumen_corto": "Desocupación, informalidad y brecha de participación entre censos.",
+        "resumen_corto": "Empleo, desocupación, informalidad y brecha de participación entre censos.",
         "advertencia": (
             "2010 sale de la muestra del cuestionario ampliado y 2022 del censo completo: en los "
             "departamentos chicos la estimación de 2010 tiene error muestral. La informalidad mide "
@@ -4745,11 +4787,14 @@ TEMAS += [
         ),
         "fuente": PDES_FUENTE_CENSO, "fuente_url": "",
         "cobertura": "Censos 2010 y 2022",
-        "keywords": ["trabajo", "empleo", "desocupación", "desempleo", "informalidad",
+        "keywords": ["trabajo", "empleo", "tasa de empleo", "desocupación", "desempleo", "informalidad",
                      "trabajo no registrado", "participación laboral", "tasa de actividad",
                      "brecha de género", "mujeres", "censo", "intercensal", "regiones"],
         "tags": [],
         "kpis": [
+            _pdes_kpi("Tasa de empleo, 18 a 64 años", "empleo", "%", "mayor_mejor", INTERCENSAL,
+                      tabla_nota="Ocupados sobre la población de 18 a 64 años con condición de "
+                                 "actividad conocida."),
             _pdes_kpi("Tasa de desocupación, 18 años y más", "desocupacion", "%", "menor_mejor",
                       INTERCENSAL),
             _pdes_kpi("Informalidad laboral, ocupados de 18 a 64 años", "informalidad", "%",
@@ -4763,8 +4808,8 @@ TEMAS += [
             _pdes_kpi("Tasa de actividad de varones, 18 a 64 años", "actividad_varones", "%",
                       "neutro", INTERCENSAL),
         ],
-        "charts": _pdes_graficos("pt", "informalidad", [
-            "informalidad", "desocupacion", "brecha_participacion", "actividad_mujeres",
+        "charts": _pdes_graficos("pt", "empleo", [
+            "empleo", "informalidad", "desocupacion", "brecha_participacion", "actividad_mujeres",
             "actividad_varones", "informalidad_mujeres", "informalidad_varones"], "2022", "%"),
     },
     # ======================================================================

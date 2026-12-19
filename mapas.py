@@ -78,7 +78,7 @@ MAPAS = {
         ("P5", "Nacidos vivos con bajo peso", "P5-nacidos-vivos-con-bajo-peso.html"),
         ("P6", "Fecundidad adolescente", "P6-fecundidad-adolescente.html"),
     ],
-    "pdes-educacion": [
+    "pdes-asistencia": [
         ("P7", "Tasa de asistencia escolar de 3 a 17 años",
          "P7-tasa-de-asistencia-escolar-de-3-a-17-anios.html"),
         ("P10", "Tasa de asistencia escolar de la población indígena de 4 a 17 años",

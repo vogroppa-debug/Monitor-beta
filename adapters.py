@@ -4718,9 +4718,54 @@ def pdes_educacion():
     ])
 
 
+# -- Series anuales del PDES (xlsx «Series anuales indicadores»): sólo años censales ----------
+# Cada hoja trae una fila por territorio («Unidad | Región | 2010 … 2022»). Para las fuentes
+# censales los años intermedios son interpolación lineal: se leen SÓLO los años de censo.
+PDES_SERIES_ARCHIVO = "Series_anuales_indicadores_Salta.xlsx"
+PDES_ANIOS_CENSO = (2010, 2022)
+
+
+def _pdes_leer_series(archivo, hojas, anios=PDES_ANIOS_CENSO):
+    """hojas: {metrica: nombre de hoja}. Devuelve filas PDES_FIELDS con sólo `anios`."""
+    libro = _soc_libro(archivo)
+    rows = []
+    for metrica, hoja in hojas.items():
+        filas = libro[hoja]
+        i = next(k for k, f in enumerate(filas)
+                 if f and str(f[0] or "").strip() == "Unidad")
+        enc = filas[i]
+        col = {}
+        for j, c in enumerate(enc):
+            try:
+                col[int(float(c))] = j
+            except (TypeError, ValueError):
+                pass
+        faltan = [a for a in anios if a not in col]
+        if faltan:
+            raise ValueError("%s / %s: faltan los años %s" % (archivo, hoja, faltan))
+        n = 0
+        for f in filas[i + 1:]:
+            if not f or f[0] is None or not str(f[0]).strip():
+                break
+            nombre, tipo = str(f[0]).strip(), str(f[1] or "").strip()
+            t = _pdes_territorio(nombre, tipo == "Región")
+            if t is None:
+                continue
+            n += 1
+            for a in anios:
+                v = _soc_num(f[col[a]])
+                if v is not None:
+                    rows.append([a, str(a), t[0], t[1], metrica, round(v, 4)])
+        if n != 32:
+            raise ValueError("%s / %s: %d territorios (se esperaban 23 + 8 + Salta)"
+                             % (archivo, hoja, n))
+    return rows
+
+
 # -- Trabajo: censos 2010 y 2022 --------------------------------------------
 PDES_TRABAJO_ARCHIVO = "Indicadores_trabajo_Salta_2010_2022.xlsx"
 PDES_TRABAJO_METRICAS = {
+    "empleo": {"label": "Tasa de empleo, 18 a 64 años", "unidad": "%", "agg": "mean"},
     "desocupacion": {"label": "Tasa de desocupación, 18 años y más", "unidad": "%", "agg": "mean"},
     "informalidad": {"label": "Informalidad laboral, ocupados de 18 a 64 años",
                      "unidad": "% de ocupados", "agg": "mean"},
@@ -4750,13 +4795,42 @@ def pdes_trabajo():
         "informalidad_varones": "% de ocupados varones 18–64 sin descuento ni aporte",
         "informalidad_mujeres": "% de ocupadas mujeres 18–64 sin descuento ni aporte",
     })
+    rows += _pdes_leer_series(PDES_SERIES_ARCHIVO, {"empleo": "T1_11"})
     rows = _pdes_cambios(rows, PDES_TRABAJO_METRICAS)
     return _pdes_payload(rows, _con_dif(PDES_TRABAJO_METRICAS), [
         "pdes-trabajo: CNPV 2010 (cuestionario ampliado, con error muestral en departamentos "
         "chicos) y 2022 (censo completo), procesamiento de microdatos para el PDES 2030 (J. Paz).",
+        "pdes-trabajo: la tasa de empleo es ocupados de 18 a 64 años sobre la población de 18 a "
+        "64 con condición de actividad conocida (hoja T1_11 de las series anuales; sólo los "
+        "años censales, sin los interpolados).",
         "pdes-trabajo: la informalidad mide sólo la falta de protección contributiva (ocupados "
         "sin descuento ni aporte jubilatorio); la desocupación se lee junto con la actividad.",
         "pdes-trabajo: " + _PDES_NOTA_REGIONES,
+    ])
+
+
+# -- Asistencia escolar: censos 2010 y 2022 ---------------------------------
+PDES_ASISTENCIA_METRICAS = {
+    "asistencia_3_17": {"label": "Tasa de asistencia escolar, 3 a 17 años", "unidad": "%",
+                        "agg": "mean"},
+    "asistencia_indigena_4_17": {"label": "Tasa de asistencia escolar de la población indígena, "
+                                          "4 a 17 años", "unidad": "%", "agg": "mean"},
+}
+
+
+def pdes_asistencia():
+    rows = _pdes_leer_series(PDES_SERIES_ARCHIVO, {"asistencia_3_17": "T1_07",
+                                                   "asistencia_indigena_4_17": "T1_10"})
+    rows = _pdes_cambios(rows, PDES_ASISTENCIA_METRICAS)
+    return _pdes_payload(rows, _con_dif(PDES_ASISTENCIA_METRICAS), [
+        "pdes-asistencia: microdatos de los censos 2010 (cuestionario ampliado, ponderado) y "
+        "2022; sólo los años censales: los intermedios de la fuente son interpolados.",
+        "pdes-asistencia: 2010, asiste actualmente sobre la población de 3 a 17 años con "
+        "respuesta; 2022, asiste sobre la población de 3 a 17 en edad escolar, sin ignorados.",
+        "pdes-asistencia: la pregunta indígena cambia entre censos (2010, cuestionario ampliado; "
+        "2022, autorreconocimiento en viviendas particulares). Donde hay pocos indígenas (La "
+        "Candelaria, Rosario de la Frontera, Guachipas, La Caldera) los valores son inestables.",
+        "pdes-asistencia: " + _PDES_NOTA_REGIONES,
     ])
 
 
@@ -4939,6 +5013,7 @@ ADAPTERS = {
     "pdes-salud": pdes_salud,
     "pdes-educacion": pdes_educacion,
     "pdes-trabajo": pdes_trabajo,
+    "pdes-asistencia": pdes_asistencia,
     "pdes-delitos": pdes_delitos,
     "transparencia": transparencia,
     "gestion-municipal": gestion_municipal,

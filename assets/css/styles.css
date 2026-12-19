@@ -196,15 +196,15 @@ p { margin: 0 0 1em; }
 .kpi-delta.neutro { color: var(--muted); }
 
 /* Chart cards */
-.charts-grid { display: grid; gap: 22px; }
+.charts-grid { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
 .chart-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
 .chart-card-head { margin-bottom: 6px; }
 .chart-title { font-size: 1.18rem; margin-bottom: 4px; }
 .chart-descr { color: var(--ink-2); font-size: .93rem; margin: 0 0 14px; max-width: 80ch; }
 .chart-controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; margin-bottom: 12px; }
-.control { display: flex; flex-direction: column; gap: 5px; }
+.control { display: flex; flex-direction: column; gap: 5px; min-width: 0; max-width: 100%; }
 .control label { font-size: .78rem; font-weight: 700; color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
-.control select { font-family: inherit; font-size: .95rem; padding: 8px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); min-width: 160px; }
+.control select { font-family: inherit; font-size: .95rem; padding: 8px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); min-width: 160px; max-width: 100%; text-overflow: ellipsis; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
 .seg button { border: 0; background: var(--surface); color: var(--ink); padding: 8px 14px; font-family: inherit; font-size: .9rem; cursor: pointer; }
 .seg button + button { border-left: 1px solid var(--border); }
