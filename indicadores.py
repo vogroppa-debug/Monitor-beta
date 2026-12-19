@@ -137,6 +137,21 @@ EXTRA = {
     "financiero": [
         {"tipo": "oferta", "ficha": "III.14", "label": "Puntos de acceso al sistema financiero sin agentes", "metrica": "pda_10m",
          "fixed": {"operacion": "PDA", "departamento": "Salta"}},
+        # Préstamos al sector agropecuario (BCRA, por actividad y provincia).
+        {"label": "Préstamos al sector agropecuario (pesos constantes, {base})",
+         "metrica": "agro_real", "fixed": {"operacion": "Agropecuario", "departamento": "Salta"},
+         "tabla_freq": "anual", "unidad": "pesos", "sentido": "mayor_mejor",
+         "grafico": "fin-agro-grupos",
+         "tabla_nota": "Saldo a fin de trimestre, promedio de los cuatro trimestres del año, en "
+                       "pesos y moneda extranjera sumados: agricultura, ganadería y silvicultura. "
+                       "El reparto por provincia y actividad es una estimación del BCRA."},
+        {"label": "Participación del agro en los préstamos de Salta",
+         "metrica": "agro_pct", "fixed": {"operacion": "Agropecuario", "departamento": "Salta"},
+         "tabla_freq": "anual", "unidad": "%", "display": "nivel", "sentido": "neutro",
+         "grafico": "fin-agro-pct",
+         "tabla_nota": "Préstamos al sector agropecuario sobre el total de préstamos a "
+                       "actividades en Salta, promedio del año. La variación va en puntos "
+                       "porcentuales."},
     ],
     "conectividad": [
         {"tipo": "oferta", "label": "Participación de la fibra óptica en los accesos a internet fijo",

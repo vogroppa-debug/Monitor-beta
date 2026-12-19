@@ -102,7 +102,9 @@ GRILLA = [
     _g("Existencias de ganado bovino", [("ganaderia", "Stock bovino total")]),
     _g("Empleo registrado agro/ganadero/silvícola",
        [("empleo", "Empleo registrado en agricultura, ganadería y pesca")]),
-    _g("Préstamos al sector agropecuario"),
+    _g("Préstamos al sector agropecuario",
+       [("financiero", "Préstamos al sector agropecuario (pesos constantes)"),
+        ("financiero", "Participación del agro en los préstamos de Salta")]),
     # --- Territorio, Ambiente y Turismo · Territorio
     _g("Superficie de bosque nativo por categoría OTBN", [("bosques", "Superficie de bosque nativo")],
        "La tabla muestra la superficie total de bosque nativo, sin abrir por categoría del OTBN."),

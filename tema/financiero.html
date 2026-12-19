@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=1797689048">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=1797693912">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -222,6 +222,48 @@
         <div class="chart-table-body"></div>
       </details>
       <p class="chart-source muted">Fuente: Banco Central de la República Argentina (BCRA) · <a href="https://www.bcra.gob.ar/" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-fin-agro-grupos" data-chart-id="fin-agro-grupos">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Préstamos al sector agropecuario</h2>
+        <p class="chart-descr">Saldo de préstamos a fin de trimestre a la agricultura, la ganadería y la silvicultura en Salta, en pesos y moneda extranjera sumados. En constantes la serie empieza a fines de 2016, con el IPC NOA; en corrientes, en 2000. Tocá «Agricultura» en la leyenda para ver mejor los otros dos.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Préstamos al sector agropecuario"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser) · <a href="https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-fin-agro-moneda" data-chart-id="fin-agro-moneda">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Crédito agropecuario en pesos y en moneda extranjera</h2>
+        <p class="chart-descr">El mismo saldo agropecuario, separado por moneda. El tramo en moneda extranjera lo expresa el BCRA en pesos, así que también se mueve con el tipo de cambio: en 2025 fue el 70% del crédito al agro de Salta.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Crédito agropecuario en pesos y en moneda extranjera"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser) · <a href="https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
+    </article>
+    
+    <article class="chart-card" id="grafico-fin-agro-pct" data-chart-id="fin-agro-pct">
+      <div class="chart-card-head">
+        <h2 class="chart-title">Peso del agro en el crédito de Salta</h2>
+        <p class="chart-descr">Préstamos al sector agropecuario sobre el total de préstamos a actividades en Salta (incluye personas físicas), las dos monedas sumadas. No depende de la inflación, así que permite mirar toda la serie desde 2000.</p>
+      </div>
+      <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
+      <div class="chart-plot" role="img" aria-label="Peso del agro en el crédito de Salta"></div>
+      <details class="chart-table">
+        <summary>Ver datos en tabla</summary>
+        <div class="chart-table-body"></div>
+      </details>
+      <p class="chart-source muted">Fuente: BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser) · <a href="https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/" target="_blank" rel="noopener">ir a la fuente ↗</a></p>
     </article>
     
   </section>
@@ -520,10 +562,10 @@
 
 <script src="../assets/vendor/echarts.min.js"></script>
 <script src="../assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = ".."; window.CESS_VER = "1797689048";</script>
-<script src="../assets/js/app.js?v=1797689048"></script>
+<script>window.CESS_BASE = ".."; window.CESS_VER = "1797693912";</script>
+<script src="../assets/js/app.js?v=1797693912"></script>
 
-<script src="../assets/js/charts.js?v=1797689048"></script>
+<script src="../assets/js/charts.js?v=1797693912"></script>
 
 </body>
 </html>

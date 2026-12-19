@@ -437,6 +437,8 @@ def main():
                    "temas": catalogo})
 
     # Tabla maestra de indicadores (portada). Espeja renderKpis de charts.js: ver indicadores.py.
+    # Las filas sin tarjeta (`indicadores.EXTRA`) también pueden llevar el marcador {base}.
+    indicadores.EXTRA = stamp_base(indicadores.EXTRA, *adapters.base_txt())
     tabla_ind = indicadores.tabla(payloads, catalogo, catalog.EJES_PDES,
                                   catalog.TAGS, catalog.SUBEJE_ORDEN, catalog.CIIU_SECCIONES,
                                   umbrales=catalog.SEMAFORO_UMBRALES,
