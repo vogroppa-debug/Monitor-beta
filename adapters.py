@@ -1065,6 +1065,20 @@ FIN_METRICAS = {
     "monto_corr": {"label": "Monto (pesos corrientes)", "unidad": "pesos", "agg": "sum"},
     "monto_real": {"label": "Monto (pesos constantes)", "unidad": "pesos", "agg": "sum"},
     "pda_10m":    {"label": "Puntos de acceso sin agentes (cada 10.000 adultos)", "unidad": "PDA/10k", "agg": "mean"},
+    # Préstamos al sector agropecuario (BCRA, por actividad y provincia). Métricas propias para que
+    # sus años (desde 2000) no entren en los selectores de año de los gráficos por departamento.
+    "agro_corr":  {"label": "Préstamos al agro (pesos corrientes)", "unidad": "pesos", "agg": "sum"},
+    "agro_real":  {"label": "Préstamos al agro (pesos constantes)", "unidad": "pesos", "agg": "sum"},
+    "agro_pct":   {"label": "Participación del agro en los préstamos", "unidad": "%", "agg": "mean"},
+}
+# operacion -> (grupo, moneda) del CSV de préstamos al agro.
+_AGRO_OPS = {
+    "Agricultura": ("Agricultura", "Total"),
+    "Ganadería": ("Ganadería", "Total"),
+    "Silvicultura": ("Silvicultura", "Total"),
+    "Agropecuario": ("Agropecuario", "Total"),
+    "Agro en pesos": ("Agropecuario", "Pesos"),
+    "Agro en moneda extranjera": ("Agropecuario", "Moneda extranjera"),
 }
 # Tipos de punto de acceso que se publican (ver financiero(): los agentes quedan fuera).
 PDA_TIPOS_SIN_AGENTES = ["ATM / ATM", "Sucursales / Branches", "TAS / Self-service terminals"]
@@ -1121,6 +1135,36 @@ def financiero():
             if pd.notna(r.real):
                 rows.append(["anual", int(r.anio), "", r.geo, op, "monto_real", round(float(r.real), 1)])
 
+    # ---- Préstamos al sector agropecuario (BCRA, vol3_ser), provincial ------
+    ag = pd.read_csv(_src("BCRA_Prestamos_Agro_Salta_trimestral.csv"), encoding="utf-8-sig")
+    ag["corr"] = pd.to_numeric(ag["saldo_miles"], errors="coerce") * 1000.0      # miles de $ -> $
+    ag = ag.dropna(subset=["corr"])
+    ag["real"] = [real_trim(v, a, t) for v, a, t in zip(ag["corr"], ag["anio"], ag["trimestre"])]
+    for op, (grupo, moneda) in _AGRO_OPS.items():
+        g = ag[(ag["grupo"] == grupo) & (ag["moneda"] == moneda)]
+        for r in g.itertuples(index=False):
+            rows.append(["trimestral", int(r.anio), r.periodo, "Salta", op, "agro_corr", round(float(r.corr), 1)])
+            if pd.notna(r.real):
+                rows.append(["trimestral", int(r.anio), r.periodo, "Salta", op, "agro_real", round(float(r.real), 1)])
+        # Anual = promedio de los cuatro trimestres (como préstamos y depósitos); sólo años completos.
+        ga = g.groupby("anio").agg(n=("corr", "size"), corr=("corr", "mean"), real=("real", _media_completa))
+        for anio, r in ga[ga["n"] == 4].iterrows():
+            rows.append(["anual", int(anio), "", "Salta", op, "agro_corr", round(float(r["corr"]), 1)])
+            if pd.notna(r["real"]):
+                rows.append(["anual", int(anio), "", "Salta", op, "agro_real", round(float(r["real"]), 1)])
+    # Participación: agro / total de actividades (ambas monedas). No depende de la inflación.
+    tot = ag[ag["moneda"] == "Total"].pivot_table(index=["anio", "trimestre", "periodo"], columns="grupo",
+                                                   values="corr").reset_index()
+    tot = tot.dropna(subset=["Agropecuario", "Total de actividades"])
+    for _, r in tot.iterrows():
+        rows.append(["trimestral", int(r["anio"]), r["periodo"], "Salta", "Agropecuario", "agro_pct",
+                     round(float(100.0 * r["Agropecuario"] / r["Total de actividades"]), 2)])
+    ta = tot.groupby("anio").agg(n=("periodo", "size"), agro=("Agropecuario", "mean"),
+                                 total=("Total de actividades", "mean"))
+    for anio, r in ta[ta["n"] == 4].iterrows():
+        rows.append(["anual", int(anio), "", "Salta", "Agropecuario", "agro_pct",
+                     round(float(100.0 * r["agro"] / r["total"]), 2)])
+
     # ---- Inclusión financiera: PDA por 10.000 adultos, por departamento -----
     inc = pd.read_csv(_drv("BCRA_IF_Salta_puntos_acceso_10000_adultos.csv"), encoding="utf-8-sig")
     inc["nu_pda_10m"] = pd.to_numeric(inc["nu_pda_10m"], errors="coerce")
@@ -1163,7 +1207,7 @@ def financiero():
             "departamento": deptos,
             "operacion": ["Préstamos", "Depósitos", "PDA"],
         },
-        "metricas": _con_base(FIN_METRICAS, "monto_real"),
+        "metricas": _con_base(FIN_METRICAS, "monto_real", "agro_real"),
         "trims_completos": trimestres,
         "notas": [
             "financiero: préstamos y depósitos al sector privado (BCRA, stock a fin de trimestre, "

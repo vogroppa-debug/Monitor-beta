@@ -1446,7 +1446,8 @@ TEMAS = [
         "resumen": (
             "Préstamos y depósitos del sector privado en Salta según el BCRA, por departamento, en "
             "pesos corrientes y constantes de {base_largo}; y la inclusión financiera medida por los puntos de acceso "
-            "cada 10.000 adultos, desde 2019."
+            "cada 10.000 adultos, desde 2019. Suma los préstamos al sector agropecuario "
+            "(agricultura, ganadería y silvicultura) y su peso en el crédito de la provincia, desde 2000."
         ),
         "resumen_corto": "Préstamos, depósitos e inclusión financiera, por departamento.",
         "fuente": "Banco Central de la República Argentina (BCRA)",
@@ -1455,7 +1456,8 @@ TEMAS = [
         "keywords": [
             "crédito", "préstamos", "depósitos", "banco", "bancos", "financiero", "BCRA",
             "sector privado", "inclusión financiera", "puntos de acceso", "cajeros", "sucursales",
-            "ahorro", "financiamiento",
+            "ahorro", "financiamiento", "crédito agropecuario", "agro", "agricultura", "ganadería",
+            "silvicultura", "forestal",
         ],
         "tags": ["inversion-financiamiento"],
         "kpis": [
@@ -1504,6 +1506,60 @@ TEMAS = [
              "fixed": {"grano": "anual", "operacion": "PDA"},
              "controls": [{"dim": "anio", "label": "Año", "kind": "year"}],
              "sort": "desc", "unidad": "PDA/10k"},
+            {"id": "fin-agro-grupos", "type": "line",
+             "title": "Préstamos al sector agropecuario",
+             "descr": "Saldo de préstamos a fin de trimestre a la agricultura, la ganadería y la "
+                      "silvicultura en Salta, en pesos y moneda extranjera sumados. En constantes "
+                      "la serie empieza a fines de 2016, con el IPC NOA; en corrientes, en 2000. Tocá "
+                      "«Agricultura» en la leyenda para ver mejor los otros dos.",
+             "x": "trimestre", "seriesBy": "operacion", "metrica": "agro_real",
+             "fixed": {"departamento": "Salta"},
+             "seriesExclude": ["Agropecuario", "Agro en pesos", "Agro en moneda extranjera"],
+             "controls": [
+                 {"kind": "mode", "label": "Valores", "default": "real", "options": [
+                     {"value": "corriente", "label": "Corrientes", "metric": "agro_corr"},
+                     {"value": "real", "label": "Constantes ({base})", "metric": "agro_real"}]},
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "fuente": "BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)",
+             "fuente_url": "https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/",
+             "unidad": "pesos"},
+            {"id": "fin-agro-moneda", "type": "line",
+             "title": "Crédito agropecuario en pesos y en moneda extranjera",
+             "descr": "El mismo saldo agropecuario, separado por moneda. El tramo en moneda "
+                      "extranjera lo expresa el BCRA en pesos, así que también se mueve con el "
+                      "tipo de cambio: en 2025 fue el 70% del crédito al agro de Salta.",
+             "x": "trimestre", "seriesBy": "operacion", "metrica": "agro_real",
+             "fixed": {"departamento": "Salta"},
+             "seriesExclude": ["Agricultura", "Ganadería", "Silvicultura", "Agropecuario"],
+             "controls": [
+                 {"kind": "mode", "label": "Valores", "default": "real", "options": [
+                     {"value": "corriente", "label": "Corrientes", "metric": "agro_corr"},
+                     {"value": "real", "label": "Constantes ({base})", "metric": "agro_real"}]},
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "fuente": "BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)",
+             "fuente_url": "https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/",
+             "unidad": "pesos"},
+            {"id": "fin-agro-pct", "type": "line",
+             "title": "Peso del agro en el crédito de Salta",
+             "descr": "Préstamos al sector agropecuario sobre el total de préstamos a actividades "
+                      "en Salta (incluye personas físicas), las dos monedas sumadas. No depende de "
+                      "la inflación, así que permite mirar toda la serie desde 2000.",
+             "x": "trimestre", "seriesBy": None, "metrica": "agro_pct",
+             "fixed": {"departamento": "Salta", "operacion": "Agropecuario"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "fuente": "BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)",
+             "fuente_url": "https://www.bcra.gob.ar/consulta-de-series-estadisticas-en-formato-txt/",
+             "unidad": "%"},
         ],
     },
     # ======================================================================
