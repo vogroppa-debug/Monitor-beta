@@ -1,0 +1,750 @@
+﻿anio,trimestre,periodo,mes_cierre,tipo_usuario,usuarios
+2000,1,2000-T1,3,Domiciliarios,86987
+2000,1,2000-T1,3,Comerciales,1193
+2000,1,2000-T1,3,Industriales,452
+2000,1,2000-T1,3,Entes oficiales,774
+2000,1,2000-T1,3,GNC,9
+2000,1,2000-T1,3,Centrales eléctricas,1
+2000,1,2000-T1,3,Total,89416
+2000,2,2000-T2,6,Domiciliarios,87911
+2000,2,2000-T2,6,Comerciales,1226
+2000,2,2000-T2,6,Industriales,461
+2000,2,2000-T2,6,Entes oficiales,774
+2000,2,2000-T2,6,GNC,11
+2000,2,2000-T2,6,Centrales eléctricas,1
+2000,2,2000-T2,6,Total,90384
+2000,3,2000-T3,9,Domiciliarios,89116
+2000,3,2000-T3,9,Comerciales,1242
+2000,3,2000-T3,9,Industriales,462
+2000,3,2000-T3,9,Entes oficiales,774
+2000,3,2000-T3,9,GNC,11
+2000,3,2000-T3,9,Centrales eléctricas,1
+2000,3,2000-T3,9,Total,91606
+2000,4,2000-T4,12,Domiciliarios,89844
+2000,4,2000-T4,12,Comerciales,1294
+2000,4,2000-T4,12,Industriales,482
+2000,4,2000-T4,12,Entes oficiales,774
+2000,4,2000-T4,12,GNC,11
+2000,4,2000-T4,12,Centrales eléctricas,1
+2000,4,2000-T4,12,Total,92406
+2001,1,2001-T1,3,Domiciliarios,90435
+2001,1,2001-T1,3,Comerciales,1333
+2001,1,2001-T1,3,Industriales,486
+2001,1,2001-T1,3,Entes oficiales,774
+2001,1,2001-T1,3,GNC,12
+2001,1,2001-T1,3,Centrales eléctricas,2
+2001,1,2001-T1,3,Total,93042
+2001,2,2001-T2,6,Domiciliarios,91085
+2001,2,2001-T2,6,Comerciales,1382
+2001,2,2001-T2,6,Industriales,487
+2001,2,2001-T2,6,Entes oficiales,774
+2001,2,2001-T2,6,GNC,12
+2001,2,2001-T2,6,Centrales eléctricas,1
+2001,2,2001-T2,6,Total,93741
+2001,3,2001-T3,9,Domiciliarios,91923
+2001,3,2001-T3,9,Comerciales,1431
+2001,3,2001-T3,9,Industriales,487
+2001,3,2001-T3,9,Entes oficiales,774
+2001,3,2001-T3,9,GNC,12
+2001,3,2001-T3,9,Centrales eléctricas,1
+2001,3,2001-T3,9,Total,94628
+2001,4,2001-T4,12,Domiciliarios,92580
+2001,4,2001-T4,12,Comerciales,1461
+2001,4,2001-T4,12,Industriales,488
+2001,4,2001-T4,12,Entes oficiales,774
+2001,4,2001-T4,12,GNC,14
+2001,4,2001-T4,12,Centrales eléctricas,1
+2001,4,2001-T4,12,Total,95318
+2002,1,2002-T1,3,Domiciliarios,91970
+2002,1,2002-T1,3,Comerciales,2100
+2002,1,2002-T1,3,Industriales,677
+2002,1,2002-T1,3,Entes oficiales,481
+2002,1,2002-T1,3,GNC,14
+2002,1,2002-T1,3,Centrales eléctricas,1
+2002,1,2002-T1,3,Total,95243
+2002,2,2002-T2,6,Domiciliarios,92372
+2002,2,2002-T2,6,Comerciales,2139
+2002,2,2002-T2,6,Industriales,671
+2002,2,2002-T2,6,Entes oficiales,481
+2002,2,2002-T2,6,GNC,15
+2002,2,2002-T2,6,Centrales eléctricas,1
+2002,2,2002-T2,6,Total,95679
+2002,3,2002-T3,9,Domiciliarios,93246
+2002,3,2002-T3,9,Comerciales,2181
+2002,3,2002-T3,9,Industriales,677
+2002,3,2002-T3,9,Entes oficiales,486
+2002,3,2002-T3,9,GNC,16
+2002,3,2002-T3,9,Centrales eléctricas,1
+2002,3,2002-T3,9,Total,96607
+2002,4,2002-T4,12,Domiciliarios,93352
+2002,4,2002-T4,12,Comerciales,2183
+2002,4,2002-T4,12,Industriales,682
+2002,4,2002-T4,12,Entes oficiales,488
+2002,4,2002-T4,12,GNC,16
+2002,4,2002-T4,12,Centrales eléctricas,1
+2002,4,2002-T4,12,Total,96722
+2003,1,2003-T1,3,Domiciliarios,93777
+2003,1,2003-T1,3,Comerciales,2193
+2003,1,2003-T1,3,Industriales,684
+2003,1,2003-T1,3,Entes oficiales,491
+2003,1,2003-T1,3,GNC,16
+2003,1,2003-T1,3,Centrales eléctricas,1
+2003,1,2003-T1,3,Total,97162
+2003,2,2003-T2,6,Domiciliarios,94444
+2003,2,2003-T2,6,Comerciales,2203
+2003,2,2003-T2,6,Industriales,686
+2003,2,2003-T2,6,Entes oficiales,493
+2003,2,2003-T2,6,GNC,18
+2003,2,2003-T2,6,Centrales eléctricas,1
+2003,2,2003-T2,6,Total,97845
+2003,3,2003-T3,9,Domiciliarios,95292
+2003,3,2003-T3,9,Comerciales,2251
+2003,3,2003-T3,9,Industriales,679
+2003,3,2003-T3,9,Entes oficiales,491
+2003,3,2003-T3,9,GNC,18
+2003,3,2003-T3,9,Centrales eléctricas,1
+2003,3,2003-T3,9,Total,98732
+2003,4,2003-T4,12,Domiciliarios,95837
+2003,4,2003-T4,12,Comerciales,2283
+2003,4,2003-T4,12,Industriales,682
+2003,4,2003-T4,12,Entes oficiales,491
+2003,4,2003-T4,12,GNC,18
+2003,4,2003-T4,12,Centrales eléctricas,1
+2003,4,2003-T4,12,Total,99312
+2004,1,2004-T1,3,Domiciliarios,96635
+2004,1,2004-T1,3,Comerciales,2302
+2004,1,2004-T1,3,Industriales,692
+2004,1,2004-T1,3,Entes oficiales,492
+2004,1,2004-T1,3,GNC,20
+2004,1,2004-T1,3,Centrales eléctricas,1
+2004,1,2004-T1,3,Total,100142
+2004,2,2004-T2,6,Domiciliarios,97432
+2004,2,2004-T2,6,Comerciales,2323
+2004,2,2004-T2,6,Industriales,694
+2004,2,2004-T2,6,Entes oficiales,500
+2004,2,2004-T2,6,GNC,21
+2004,2,2004-T2,6,Centrales eléctricas,1
+2004,2,2004-T2,6,Total,100971
+2004,3,2004-T3,9,Domiciliarios,98224
+2004,3,2004-T3,9,Comerciales,2347
+2004,3,2004-T3,9,Industriales,691
+2004,3,2004-T3,9,Entes oficiales,501
+2004,3,2004-T3,9,GNC,22
+2004,3,2004-T3,9,Centrales eléctricas,1
+2004,3,2004-T3,9,Total,101786
+2004,4,2004-T4,12,Domiciliarios,99020
+2004,4,2004-T4,12,Comerciales,2359
+2004,4,2004-T4,12,Industriales,691
+2004,4,2004-T4,12,Entes oficiales,502
+2004,4,2004-T4,12,GNC,23
+2004,4,2004-T4,12,Centrales eléctricas,1
+2004,4,2004-T4,12,Total,102596
+2005,1,2005-T1,3,Domiciliarios,99582
+2005,1,2005-T1,3,Comerciales,2372
+2005,1,2005-T1,3,Industriales,698
+2005,1,2005-T1,3,Entes oficiales,505
+2005,1,2005-T1,3,GNC,25
+2005,1,2005-T1,3,Centrales eléctricas,1
+2005,1,2005-T1,3,Total,103183
+2005,2,2005-T2,6,Domiciliarios,100308
+2005,2,2005-T2,6,Comerciales,2407
+2005,2,2005-T2,6,Industriales,697
+2005,2,2005-T2,6,Entes oficiales,506
+2005,2,2005-T2,6,GNC,27
+2005,2,2005-T2,6,Centrales eléctricas,3
+2005,2,2005-T2,6,Total,103948
+2005,3,2005-T3,9,Domiciliarios,101000
+2005,3,2005-T3,9,Comerciales,2453
+2005,3,2005-T3,9,Industriales,695
+2005,3,2005-T3,9,Entes oficiales,511
+2005,3,2005-T3,9,GNC,28
+2005,3,2005-T3,9,Centrales eléctricas,3
+2005,3,2005-T3,9,Total,104690
+2005,4,2005-T4,12,Domiciliarios,101817
+2005,4,2005-T4,12,Comerciales,2475
+2005,4,2005-T4,12,Industriales,692
+2005,4,2005-T4,12,Entes oficiales,517
+2005,4,2005-T4,12,GNC,29
+2005,4,2005-T4,12,Centrales eléctricas,3
+2005,4,2005-T4,12,Total,105533
+2006,1,2006-T1,3,Domiciliarios,102475
+2006,1,2006-T1,3,Comerciales,2502
+2006,1,2006-T1,3,Industriales,698
+2006,1,2006-T1,3,Entes oficiales,516
+2006,1,2006-T1,3,GNC,29
+2006,1,2006-T1,3,Centrales eléctricas,2
+2006,1,2006-T1,3,Total,106222
+2006,2,2006-T2,6,Domiciliarios,103492
+2006,2,2006-T2,6,Comerciales,2557
+2006,2,2006-T2,6,Industriales,699
+2006,2,2006-T2,6,Entes oficiales,513
+2006,2,2006-T2,6,GNC,30
+2006,2,2006-T2,6,Centrales eléctricas,2
+2006,2,2006-T2,6,Total,107293
+2006,3,2006-T3,9,Domiciliarios,104318
+2006,3,2006-T3,9,Comerciales,2594
+2006,3,2006-T3,9,Industriales,698
+2006,3,2006-T3,9,Entes oficiales,516
+2006,3,2006-T3,9,GNC,30
+2006,3,2006-T3,9,Centrales eléctricas,2
+2006,3,2006-T3,9,Total,108158
+2006,4,2006-T4,12,Domiciliarios,105209
+2006,4,2006-T4,12,Comerciales,2607
+2006,4,2006-T4,12,Industriales,707
+2006,4,2006-T4,12,Entes oficiales,520
+2006,4,2006-T4,12,GNC,33
+2006,4,2006-T4,12,Centrales eléctricas,2
+2006,4,2006-T4,12,Total,109078
+2007,1,2007-T1,3,Domiciliarios,106257
+2007,1,2007-T1,3,Comerciales,2634
+2007,1,2007-T1,3,Industriales,719
+2007,1,2007-T1,3,Entes oficiales,520
+2007,1,2007-T1,3,GNC,35
+2007,1,2007-T1,3,Centrales eléctricas,2
+2007,1,2007-T1,3,Total,110167
+2007,2,2007-T2,6,Domiciliarios,107598
+2007,2,2007-T2,6,Comerciales,2661
+2007,2,2007-T2,6,Industriales,719
+2007,2,2007-T2,6,Entes oficiales,517
+2007,2,2007-T2,6,GNC,35
+2007,2,2007-T2,6,Centrales eléctricas,1
+2007,2,2007-T2,6,Total,111531
+2007,3,2007-T3,9,Domiciliarios,108854
+2007,3,2007-T3,9,Comerciales,2684
+2007,3,2007-T3,9,Industriales,715
+2007,3,2007-T3,9,Entes oficiales,522
+2007,3,2007-T3,9,GNC,35
+2007,3,2007-T3,9,Centrales eléctricas,1
+2007,3,2007-T3,9,Total,112811
+2007,4,2007-T4,12,Domiciliarios,110224
+2007,4,2007-T4,12,Comerciales,2712
+2007,4,2007-T4,12,Industriales,714
+2007,4,2007-T4,12,Entes oficiales,529
+2007,4,2007-T4,12,GNC,35
+2007,4,2007-T4,12,Centrales eléctricas,1
+2007,4,2007-T4,12,Total,114215
+2008,1,2008-T1,3,Domiciliarios,111519
+2008,1,2008-T1,3,Comerciales,2729
+2008,1,2008-T1,3,Industriales,711
+2008,1,2008-T1,3,Entes oficiales,531
+2008,1,2008-T1,3,GNC,35
+2008,1,2008-T1,3,Centrales eléctricas,1
+2008,1,2008-T1,3,Total,115526
+2008,2,2008-T2,6,Domiciliarios,112966
+2008,2,2008-T2,6,Comerciales,2745
+2008,2,2008-T2,6,Industriales,712
+2008,2,2008-T2,6,Entes oficiales,543
+2008,2,2008-T2,6,GNC,36
+2008,2,2008-T2,6,Centrales eléctricas,1
+2008,2,2008-T2,6,Total,117003
+2008,3,2008-T3,9,Domiciliarios,115067
+2008,3,2008-T3,9,Comerciales,2791
+2008,3,2008-T3,9,Industriales,710
+2008,3,2008-T3,9,Entes oficiales,547
+2008,3,2008-T3,9,GNC,36
+2008,3,2008-T3,9,Centrales eléctricas,1
+2008,3,2008-T3,9,Total,119152
+2008,4,2008-T4,12,Domiciliarios,115632
+2008,4,2008-T4,12,Comerciales,2994
+2008,4,2008-T4,12,Industriales,1011
+2008,4,2008-T4,12,Entes oficiales,625
+2008,4,2008-T4,12,GNC,39
+2008,4,2008-T4,12,Centrales eléctricas,1
+2008,4,2008-T4,12,Total,120302
+2009,1,2009-T1,3,Domiciliarios,116871
+2009,1,2009-T1,3,Comerciales,3016
+2009,1,2009-T1,3,Industriales,964
+2009,1,2009-T1,3,Entes oficiales,633
+2009,1,2009-T1,3,GNC,41
+2009,1,2009-T1,3,Centrales eléctricas,1
+2009,1,2009-T1,3,Total,121526
+2009,2,2009-T2,6,Domiciliarios,117863
+2009,2,2009-T2,6,Comerciales,3066
+2009,2,2009-T2,6,Industriales,970
+2009,2,2009-T2,6,Entes oficiales,642
+2009,2,2009-T2,6,GNC,41
+2009,2,2009-T2,6,Centrales eléctricas,1
+2009,2,2009-T2,6,Total,122583
+2009,3,2009-T3,9,Domiciliarios,119161
+2009,3,2009-T3,9,Comerciales,3079
+2009,3,2009-T3,9,Industriales,948
+2009,3,2009-T3,9,Entes oficiales,650
+2009,3,2009-T3,9,GNC,42
+2009,3,2009-T3,9,Centrales eléctricas,1
+2009,3,2009-T3,9,Total,123881
+2009,4,2009-T4,12,Domiciliarios,121156
+2009,4,2009-T4,12,Comerciales,3119
+2009,4,2009-T4,12,Industriales,953
+2009,4,2009-T4,12,Entes oficiales,659
+2009,4,2009-T4,12,GNC,42
+2009,4,2009-T4,12,Centrales eléctricas,1
+2009,4,2009-T4,12,Total,125930
+2010,1,2010-T1,3,Domiciliarios,123014
+2010,1,2010-T1,3,Comerciales,3136
+2010,1,2010-T1,3,Industriales,988
+2010,1,2010-T1,3,Entes oficiales,654
+2010,1,2010-T1,3,GNC,43
+2010,1,2010-T1,3,Centrales eléctricas,1
+2010,1,2010-T1,3,Total,127836
+2010,2,2010-T2,6,Domiciliarios,124974
+2010,2,2010-T2,6,Comerciales,3177
+2010,2,2010-T2,6,Industriales,990
+2010,2,2010-T2,6,Entes oficiales,659
+2010,2,2010-T2,6,GNC,43
+2010,2,2010-T2,6,Centrales eléctricas,1
+2010,2,2010-T2,6,Total,129844
+2010,3,2010-T3,9,Domiciliarios,127229
+2010,3,2010-T3,9,Comerciales,3208
+2010,3,2010-T3,9,Industriales,979
+2010,3,2010-T3,9,Entes oficiales,667
+2010,3,2010-T3,9,GNC,43
+2010,3,2010-T3,9,Centrales eléctricas,1
+2010,3,2010-T3,9,Total,132127
+2010,4,2010-T4,12,Domiciliarios,129145
+2010,4,2010-T4,12,Comerciales,3259
+2010,4,2010-T4,12,Industriales,969
+2010,4,2010-T4,12,Entes oficiales,671
+2010,4,2010-T4,12,GNC,43
+2010,4,2010-T4,12,Centrales eléctricas,1
+2010,4,2010-T4,12,Total,134088
+2011,1,2011-T1,3,Domiciliarios,130938
+2011,1,2011-T1,3,Comerciales,3251
+2011,1,2011-T1,3,Industriales,1002
+2011,1,2011-T1,3,Entes oficiales,670
+2011,1,2011-T1,3,GNC,44
+2011,1,2011-T1,3,Centrales eléctricas,2
+2011,1,2011-T1,3,Total,135907
+2011,2,2011-T2,6,Domiciliarios,133003
+2011,2,2011-T2,6,Comerciales,3291
+2011,2,2011-T2,6,Industriales,1038
+2011,2,2011-T2,6,Entes oficiales,671
+2011,2,2011-T2,6,GNC,45
+2011,2,2011-T2,6,Centrales eléctricas,2
+2011,2,2011-T2,6,Total,138050
+2011,3,2011-T3,9,Domiciliarios,135026
+2011,3,2011-T3,9,Comerciales,3313
+2011,3,2011-T3,9,Industriales,1036
+2011,3,2011-T3,9,Entes oficiales,679
+2011,3,2011-T3,9,GNC,46
+2011,3,2011-T3,9,Centrales eléctricas,2
+2011,3,2011-T3,9,Total,140102
+2011,4,2011-T4,12,Domiciliarios,136758
+2011,4,2011-T4,12,Comerciales,3355
+2011,4,2011-T4,12,Industriales,1049
+2011,4,2011-T4,12,Entes oficiales,684
+2011,4,2011-T4,12,GNC,46
+2011,4,2011-T4,12,Centrales eléctricas,2
+2011,4,2011-T4,12,Total,141894
+2012,1,2012-T1,3,Domiciliarios,138618
+2012,1,2012-T1,3,Comerciales,3374
+2012,1,2012-T1,3,Industriales,1047
+2012,1,2012-T1,3,Entes oficiales,700
+2012,1,2012-T1,3,GNC,46
+2012,1,2012-T1,3,Centrales eléctricas,2
+2012,1,2012-T1,3,Total,143787
+2012,2,2012-T2,6,Domiciliarios,140190
+2012,2,2012-T2,6,Comerciales,3392
+2012,2,2012-T2,6,Industriales,1051
+2012,2,2012-T2,6,Entes oficiales,702
+2012,2,2012-T2,6,GNC,46
+2012,2,2012-T2,6,Centrales eléctricas,2
+2012,2,2012-T2,6,Total,145383
+2012,3,2012-T3,9,Domiciliarios,142155
+2012,3,2012-T3,9,Comerciales,3454
+2012,3,2012-T3,9,Industriales,1052
+2012,3,2012-T3,9,Entes oficiales,718
+2012,3,2012-T3,9,GNC,46
+2012,3,2012-T3,9,Centrales eléctricas,2
+2012,3,2012-T3,9,Total,147427
+2012,4,2012-T4,12,Domiciliarios,144140
+2012,4,2012-T4,12,Comerciales,3475
+2012,4,2012-T4,12,Industriales,1051
+2012,4,2012-T4,12,Entes oficiales,716
+2012,4,2012-T4,12,GNC,46
+2012,4,2012-T4,12,Centrales eléctricas,2
+2012,4,2012-T4,12,Total,149430
+2013,1,2013-T1,3,Domiciliarios,146074
+2013,1,2013-T1,3,Comerciales,3496
+2013,1,2013-T1,3,Industriales,1052
+2013,1,2013-T1,3,Entes oficiales,722
+2013,1,2013-T1,3,GNC,46
+2013,1,2013-T1,3,Centrales eléctricas,2
+2013,1,2013-T1,3,Total,151392
+2013,2,2013-T2,6,Domiciliarios,147056
+2013,2,2013-T2,6,Comerciales,3506
+2013,2,2013-T2,6,Industriales,1050
+2013,2,2013-T2,6,Entes oficiales,723
+2013,2,2013-T2,6,GNC,46
+2013,2,2013-T2,6,Centrales eléctricas,2
+2013,2,2013-T2,6,Total,152383
+2013,3,2013-T3,9,Domiciliarios,149263
+2013,3,2013-T3,9,Comerciales,3534
+2013,3,2013-T3,9,Industriales,1052
+2013,3,2013-T3,9,Entes oficiales,729
+2013,3,2013-T3,9,GNC,47
+2013,3,2013-T3,9,Centrales eléctricas,1
+2013,3,2013-T3,9,Total,154626
+2013,4,2013-T4,12,Domiciliarios,151135
+2013,4,2013-T4,12,Comerciales,3555
+2013,4,2013-T4,12,Industriales,1052
+2013,4,2013-T4,12,Entes oficiales,743
+2013,4,2013-T4,12,GNC,47
+2013,4,2013-T4,12,Centrales eléctricas,1
+2013,4,2013-T4,12,Total,156533
+2014,1,2014-T1,3,Domiciliarios,152437
+2014,1,2014-T1,3,Comerciales,3566
+2014,1,2014-T1,3,Industriales,1058
+2014,1,2014-T1,3,Entes oficiales,747
+2014,1,2014-T1,3,GNC,47
+2014,1,2014-T1,3,Centrales eléctricas,1
+2014,1,2014-T1,3,Total,157856
+2014,2,2014-T2,6,Domiciliarios,153914
+2014,2,2014-T2,6,Comerciales,3567
+2014,2,2014-T2,6,Industriales,1058
+2014,2,2014-T2,6,Entes oficiales,778
+2014,2,2014-T2,6,GNC,47
+2014,2,2014-T2,6,Centrales eléctricas,1
+2014,2,2014-T2,6,Total,159365
+2014,3,2014-T3,9,Domiciliarios,155485
+2014,3,2014-T3,9,Comerciales,3581
+2014,3,2014-T3,9,Industriales,1063
+2014,3,2014-T3,9,Entes oficiales,802
+2014,3,2014-T3,9,GNC,48
+2014,3,2014-T3,9,Centrales eléctricas,1
+2014,3,2014-T3,9,Total,160980
+2014,4,2014-T4,12,Domiciliarios,157204
+2014,4,2014-T4,12,Comerciales,3608
+2014,4,2014-T4,12,Industriales,1067
+2014,4,2014-T4,12,Entes oficiales,818
+2014,4,2014-T4,12,GNC,47
+2014,4,2014-T4,12,Centrales eléctricas,1
+2014,4,2014-T4,12,Total,162745
+2015,1,2015-T1,3,Domiciliarios,158452
+2015,1,2015-T1,3,Comerciales,3639
+2015,1,2015-T1,3,Industriales,1076
+2015,1,2015-T1,3,Entes oficiales,823
+2015,1,2015-T1,3,GNC,48
+2015,1,2015-T1,3,Centrales eléctricas,1
+2015,1,2015-T1,3,Total,164039
+2015,2,2015-T2,6,Domiciliarios,159754
+2015,2,2015-T2,6,Comerciales,3678
+2015,2,2015-T2,6,Industriales,1077
+2015,2,2015-T2,6,Entes oficiales,833
+2015,2,2015-T2,6,GNC,49
+2015,2,2015-T2,6,Centrales eléctricas,1
+2015,2,2015-T2,6,Total,165392
+2015,3,2015-T3,9,Domiciliarios,161466
+2015,3,2015-T3,9,Comerciales,3719
+2015,3,2015-T3,9,Industriales,1082
+2015,3,2015-T3,9,Entes oficiales,836
+2015,3,2015-T3,9,GNC,52
+2015,3,2015-T3,9,Centrales eléctricas,1
+2015,3,2015-T3,9,Total,167156
+2015,4,2015-T4,12,Domiciliarios,162812
+2015,4,2015-T4,12,Comerciales,3750
+2015,4,2015-T4,12,Industriales,1086
+2015,4,2015-T4,12,Entes oficiales,844
+2015,4,2015-T4,12,GNC,52
+2015,4,2015-T4,12,Centrales eléctricas,1
+2015,4,2015-T4,12,Total,168545
+2016,1,2016-T1,3,Domiciliarios,163709
+2016,1,2016-T1,3,Comerciales,3772
+2016,1,2016-T1,3,Industriales,1091
+2016,1,2016-T1,3,Entes oficiales,849
+2016,1,2016-T1,3,GNC,52
+2016,1,2016-T1,3,Centrales eléctricas,1
+2016,1,2016-T1,3,Total,169474
+2016,2,2016-T2,6,Domiciliarios,164845
+2016,2,2016-T2,6,Comerciales,3810
+2016,2,2016-T2,6,Industriales,1089
+2016,2,2016-T2,6,Entes oficiales,859
+2016,2,2016-T2,6,GNC,52
+2016,2,2016-T2,6,Centrales eléctricas,1
+2016,2,2016-T2,6,Total,170656
+2016,3,2016-T3,9,Domiciliarios,165806
+2016,3,2016-T3,9,Comerciales,3827
+2016,3,2016-T3,9,Industriales,1088
+2016,3,2016-T3,9,Entes oficiales,862
+2016,3,2016-T3,9,GNC,52
+2016,3,2016-T3,9,Centrales eléctricas,1
+2016,3,2016-T3,9,Total,171636
+2016,4,2016-T4,12,Domiciliarios,166587
+2016,4,2016-T4,12,Comerciales,3863
+2016,4,2016-T4,12,Industriales,1097
+2016,4,2016-T4,12,Entes oficiales,867
+2016,4,2016-T4,12,GNC,53
+2016,4,2016-T4,12,Centrales eléctricas,1
+2016,4,2016-T4,12,Total,172468
+2017,1,2017-T1,3,Domiciliarios,167254
+2017,1,2017-T1,3,Comerciales,3902
+2017,1,2017-T1,3,Industriales,1104
+2017,1,2017-T1,3,Entes oficiales,872
+2017,1,2017-T1,3,GNC,52
+2017,1,2017-T1,3,Centrales eléctricas,1
+2017,1,2017-T1,3,Total,173185
+2017,2,2017-T2,6,Domiciliarios,167885
+2017,2,2017-T2,6,Comerciales,3911
+2017,2,2017-T2,6,Industriales,1106
+2017,2,2017-T2,6,Entes oficiales,878
+2017,2,2017-T2,6,GNC,52
+2017,2,2017-T2,6,Centrales eléctricas,1
+2017,2,2017-T2,6,Total,173833
+2017,3,2017-T3,9,Domiciliarios,168756
+2017,3,2017-T3,9,Comerciales,3930
+2017,3,2017-T3,9,Industriales,1106
+2017,3,2017-T3,9,Entes oficiales,883
+2017,3,2017-T3,9,GNC,53
+2017,3,2017-T3,9,Centrales eléctricas,1
+2017,3,2017-T3,9,Total,174729
+2017,4,2017-T4,12,Domiciliarios,169867
+2017,4,2017-T4,12,Comerciales,3929
+2017,4,2017-T4,12,Industriales,1108
+2017,4,2017-T4,12,Entes oficiales,901
+2017,4,2017-T4,12,GNC,53
+2017,4,2017-T4,12,Centrales eléctricas,1
+2017,4,2017-T4,12,Total,175859
+2018,1,2018-T1,3,Domiciliarios,171075
+2018,1,2018-T1,3,Comerciales,3927
+2018,1,2018-T1,3,Industriales,1106
+2018,1,2018-T1,3,Entes oficiales,905
+2018,1,2018-T1,3,GNC,53
+2018,1,2018-T1,3,Centrales eléctricas,1
+2018,1,2018-T1,3,Total,177067
+2018,2,2018-T2,6,Domiciliarios,172627
+2018,2,2018-T2,6,Comerciales,3926
+2018,2,2018-T2,6,Industriales,1103
+2018,2,2018-T2,6,Entes oficiales,918
+2018,2,2018-T2,6,GNC,53
+2018,2,2018-T2,6,Centrales eléctricas,1
+2018,2,2018-T2,6,Total,178628
+2018,3,2018-T3,9,Domiciliarios,173587
+2018,3,2018-T3,9,Comerciales,3922
+2018,3,2018-T3,9,Industriales,1101
+2018,3,2018-T3,9,Entes oficiales,921
+2018,3,2018-T3,9,GNC,53
+2018,3,2018-T3,9,Centrales eléctricas,1
+2018,3,2018-T3,9,Total,179585
+2018,4,2018-T4,12,Domiciliarios,174708
+2018,4,2018-T4,12,Comerciales,3933
+2018,4,2018-T4,12,Industriales,1104
+2018,4,2018-T4,12,Entes oficiales,930
+2018,4,2018-T4,12,GNC,53
+2018,4,2018-T4,12,Centrales eléctricas,1
+2018,4,2018-T4,12,Total,180729
+2019,1,2019-T1,3,Domiciliarios,175969
+2019,1,2019-T1,3,Comerciales,3938
+2019,1,2019-T1,3,Industriales,1109
+2019,1,2019-T1,3,Entes oficiales,929
+2019,1,2019-T1,3,GNC,53
+2019,1,2019-T1,3,Centrales eléctricas,1
+2019,1,2019-T1,3,Total,181999
+2019,2,2019-T2,6,Domiciliarios,177482
+2019,2,2019-T2,6,Comerciales,3928
+2019,2,2019-T2,6,Industriales,1113
+2019,2,2019-T2,6,Entes oficiales,937
+2019,2,2019-T2,6,GNC,54
+2019,2,2019-T2,6,Centrales eléctricas,1
+2019,2,2019-T2,6,Total,183515
+2019,3,2019-T3,9,Domiciliarios,179130
+2019,3,2019-T3,9,Comerciales,3895
+2019,3,2019-T3,9,Industriales,1108
+2019,3,2019-T3,9,Entes oficiales,943
+2019,3,2019-T3,9,GNC,54
+2019,3,2019-T3,9,Centrales eléctricas,1
+2019,3,2019-T3,9,Total,185131
+2019,4,2019-T4,12,Domiciliarios,180589
+2019,4,2019-T4,12,Comerciales,3879
+2019,4,2019-T4,12,Industriales,1099
+2019,4,2019-T4,12,Entes oficiales,946
+2019,4,2019-T4,12,GNC,54
+2019,4,2019-T4,12,Centrales eléctricas,1
+2019,4,2019-T4,12,Total,186568
+2020,1,2020-T1,3,Domiciliarios,181783
+2020,1,2020-T1,3,Comerciales,3865
+2020,1,2020-T1,3,Industriales,1100
+2020,1,2020-T1,3,Entes oficiales,942
+2020,1,2020-T1,3,GNC,54
+2020,1,2020-T1,3,Centrales eléctricas,1
+2020,1,2020-T1,3,Total,187745
+2020,2,2020-T2,6,Domiciliarios,181956
+2020,2,2020-T2,6,Comerciales,3877
+2020,2,2020-T2,6,Industriales,1100
+2020,2,2020-T2,6,Entes oficiales,946
+2020,2,2020-T2,6,GNC,54
+2020,2,2020-T2,6,Centrales eléctricas,1
+2020,2,2020-T2,6,Total,187934
+2020,3,2020-T3,9,Domiciliarios,182865
+2020,3,2020-T3,9,Comerciales,3893
+2020,3,2020-T3,9,Industriales,1100
+2020,3,2020-T3,9,Entes oficiales,942
+2020,3,2020-T3,9,GNC,54
+2020,3,2020-T3,9,Centrales eléctricas,2
+2020,3,2020-T3,9,Total,188856
+2020,4,2020-T4,12,Domiciliarios,183495
+2020,4,2020-T4,12,Comerciales,3901
+2020,4,2020-T4,12,Industriales,1102
+2020,4,2020-T4,12,Entes oficiales,936
+2020,4,2020-T4,12,GNC,54
+2020,4,2020-T4,12,Centrales eléctricas,2
+2020,4,2020-T4,12,Total,189490
+2021,1,2021-T1,3,Domiciliarios,184036
+2021,1,2021-T1,3,Comerciales,3856
+2021,1,2021-T1,3,Industriales,1100
+2021,1,2021-T1,3,Entes oficiales,932
+2021,1,2021-T1,3,GNC,54
+2021,1,2021-T1,3,Centrales eléctricas,1
+2021,1,2021-T1,3,Total,189979
+2021,2,2021-T2,6,Domiciliarios,184545
+2021,2,2021-T2,6,Comerciales,3849
+2021,2,2021-T2,6,Industriales,1099
+2021,2,2021-T2,6,Entes oficiales,933
+2021,2,2021-T2,6,GNC,54
+2021,2,2021-T2,6,Centrales eléctricas,2
+2021,2,2021-T2,6,Total,190482
+2021,3,2021-T3,9,Domiciliarios,184711
+2021,3,2021-T3,9,Comerciales,3817
+2021,3,2021-T3,9,Industriales,1097
+2021,3,2021-T3,9,Entes oficiales,937
+2021,3,2021-T3,9,GNC,55
+2021,3,2021-T3,9,Centrales eléctricas,2
+2021,3,2021-T3,9,Total,190619
+2021,4,2021-T4,12,Domiciliarios,184961
+2021,4,2021-T4,12,Comerciales,3808
+2021,4,2021-T4,12,Industriales,1096
+2021,4,2021-T4,12,Entes oficiales,937
+2021,4,2021-T4,12,GNC,56
+2021,4,2021-T4,12,Centrales eléctricas,2
+2021,4,2021-T4,12,Total,190860
+2022,1,2022-T1,3,Domiciliarios,185419
+2022,1,2022-T1,3,Comerciales,3824
+2022,1,2022-T1,3,Industriales,1111
+2022,1,2022-T1,3,Entes oficiales,941
+2022,1,2022-T1,3,GNC,56
+2022,1,2022-T1,3,Centrales eléctricas,2
+2022,1,2022-T1,3,Total,191353
+2022,2,2022-T2,6,Domiciliarios,185851
+2022,2,2022-T2,6,Comerciales,3804
+2022,2,2022-T2,6,Industriales,1110
+2022,2,2022-T2,6,Entes oficiales,940
+2022,2,2022-T2,6,GNC,56
+2022,2,2022-T2,6,Centrales eléctricas,3
+2022,2,2022-T2,6,Total,191764
+2022,3,2022-T3,9,Domiciliarios,186129
+2022,3,2022-T3,9,Comerciales,3787
+2022,3,2022-T3,9,Industriales,1107
+2022,3,2022-T3,9,Entes oficiales,949
+2022,3,2022-T3,9,GNC,56
+2022,3,2022-T3,9,Centrales eléctricas,3
+2022,3,2022-T3,9,Total,192031
+2022,4,2022-T4,12,Domiciliarios,186133
+2022,4,2022-T4,12,Comerciales,3768
+2022,4,2022-T4,12,Industriales,1103
+2022,4,2022-T4,12,Entes oficiales,950
+2022,4,2022-T4,12,GNC,56
+2022,4,2022-T4,12,Centrales eléctricas,3
+2022,4,2022-T4,12,Total,192013
+2023,1,2023-T1,3,Domiciliarios,186529
+2023,1,2023-T1,3,Comerciales,3779
+2023,1,2023-T1,3,Industriales,1106
+2023,1,2023-T1,3,Entes oficiales,943
+2023,1,2023-T1,3,GNC,56
+2023,1,2023-T1,3,Centrales eléctricas,3
+2023,1,2023-T1,3,Total,192416
+2023,2,2023-T2,6,Domiciliarios,187091
+2023,2,2023-T2,6,Comerciales,3791
+2023,2,2023-T2,6,Industriales,1107
+2023,2,2023-T2,6,Entes oficiales,944
+2023,2,2023-T2,6,GNC,56
+2023,2,2023-T2,6,Centrales eléctricas,3
+2023,2,2023-T2,6,Total,192992
+2023,3,2023-T3,9,Domiciliarios,187780
+2023,3,2023-T3,9,Comerciales,3796
+2023,3,2023-T3,9,Industriales,1102
+2023,3,2023-T3,9,Entes oficiales,946
+2023,3,2023-T3,9,GNC,57
+2023,3,2023-T3,9,Centrales eléctricas,3
+2023,3,2023-T3,9,Total,193684
+2023,4,2023-T4,12,Domiciliarios,187881
+2023,4,2023-T4,12,Comerciales,3843
+2023,4,2023-T4,12,Industriales,1094
+2023,4,2023-T4,12,Entes oficiales,949
+2023,4,2023-T4,12,GNC,57
+2023,4,2023-T4,12,Centrales eléctricas,3
+2023,4,2023-T4,12,Total,193827
+2024,1,2024-T1,3,Domiciliarios,188435
+2024,1,2024-T1,3,Comerciales,3839
+2024,1,2024-T1,3,Industriales,1084
+2024,1,2024-T1,3,Entes oficiales,957
+2024,1,2024-T1,3,GNC,57
+2024,1,2024-T1,3,Centrales eléctricas,2
+2024,1,2024-T1,3,Total,194374
+2024,2,2024-T2,6,Domiciliarios,188777
+2024,2,2024-T2,6,Comerciales,3820
+2024,2,2024-T2,6,Industriales,1077
+2024,2,2024-T2,6,Entes oficiales,958
+2024,2,2024-T2,6,GNC,57
+2024,2,2024-T2,6,Centrales eléctricas,3
+2024,2,2024-T2,6,Total,194692
+2024,3,2024-T3,9,Domiciliarios,189249
+2024,3,2024-T3,9,Comerciales,3809
+2024,3,2024-T3,9,Industriales,1068
+2024,3,2024-T3,9,Entes oficiales,959
+2024,3,2024-T3,9,GNC,57
+2024,3,2024-T3,9,Centrales eléctricas,3
+2024,3,2024-T3,9,Total,195145
+2024,4,2024-T4,12,Domiciliarios,189433
+2024,4,2024-T4,12,Comerciales,3789
+2024,4,2024-T4,12,Industriales,1060
+2024,4,2024-T4,12,Entes oficiales,960
+2024,4,2024-T4,12,GNC,57
+2024,4,2024-T4,12,Centrales eléctricas,3
+2024,4,2024-T4,12,Total,195302
+2025,1,2025-T1,3,Domiciliarios,189720
+2025,1,2025-T1,3,Comerciales,3770
+2025,1,2025-T1,3,Industriales,1054
+2025,1,2025-T1,3,Entes oficiales,966
+2025,1,2025-T1,3,GNC,57
+2025,1,2025-T1,3,Centrales eléctricas,3
+2025,1,2025-T1,3,Total,195570
+2025,2,2025-T2,6,Domiciliarios,190076
+2025,2,2025-T2,6,Comerciales,3739
+2025,2,2025-T2,6,Industriales,1056
+2025,2,2025-T2,6,Entes oficiales,973
+2025,2,2025-T2,6,GNC,58
+2025,2,2025-T2,6,Centrales eléctricas,3
+2025,2,2025-T2,6,Total,195905
+2025,3,2025-T3,9,Domiciliarios,190415
+2025,3,2025-T3,9,Comerciales,3724
+2025,3,2025-T3,9,Industriales,1036
+2025,3,2025-T3,9,Entes oficiales,974
+2025,3,2025-T3,9,GNC,60
+2025,3,2025-T3,9,Centrales eléctricas,3
+2025,3,2025-T3,9,Total,196212
+2025,4,2025-T4,12,Domiciliarios,190763
+2025,4,2025-T4,12,Comerciales,3719
+2025,4,2025-T4,12,Industriales,1031
+2025,4,2025-T4,12,Entes oficiales,966
+2025,4,2025-T4,12,GNC,60
+2025,4,2025-T4,12,Centrales eléctricas,3
+2025,4,2025-T4,12,Total,196542
+2026,1,2026-T1,3,Domiciliarios,191008
+2026,1,2026-T1,3,Comerciales,3724
+2026,1,2026-T1,3,Industriales,1017
+2026,1,2026-T1,3,Entes oficiales,968
+2026,1,2026-T1,3,GNC,60
+2026,1,2026-T1,3,Centrales eléctricas,3
+2026,1,2026-T1,3,Total,196780
+2026,2,2026-T2,6,Domiciliarios,191392
+2026,2,2026-T2,6,Comerciales,3710
+2026,2,2026-T2,6,Industriales,1003
+2026,2,2026-T2,6,Entes oficiales,974
+2026,2,2026-T2,6,GNC,60
+2026,2,2026-T2,6,Centrales eléctricas,3
+2026,2,2026-T2,6,Total,197142
+2026,3,2026-T3,9,Domiciliarios,191553
+2026,3,2026-T3,9,Comerciales,3707
+2026,3,2026-T3,9,Industriales,1009
+2026,3,2026-T3,9,Entes oficiales,975
+2026,3,2026-T3,9,GNC,60
+2026,3,2026-T3,9,Centrales eléctricas,3
+2026,3,2026-T3,9,Total,197307

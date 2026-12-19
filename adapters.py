@@ -4749,6 +4749,52 @@ def pdes_delitos():
 
 
 # Registro id_tema -> función adapter
+
+# ---------------------------------------------------------------------------
+# Gas natural por redes (ENARGAS, Datos operativos, GED.xlsx)
+# ---------------------------------------------------------------------------
+GAS_METRICAS = {
+    # Stock: usuarios a fin de período. Cada período tiene un único valor por tipo, así que el
+    # "mean" sólo evita que una agregación accidental sume trimestres.
+    "usuarios_gas": {"label": "Usuarios de gas natural por redes", "unidad": "usuarios", "agg": "mean"},
+}
+
+
+def gas_natural():
+    """Usuarios de gas natural por redes en Salta, por tipo de usuario, desde 2000.
+
+    El CSV ya trae el dato trimestral como el del último mes del trimestre (marzo, junio,
+    septiembre, diciembre). El anual es el de diciembre (= 4.º trimestre), sólo años cerrados.
+    """
+    df = pd.read_csv(_src("ENARGAS_Usuarios_Gas_Salta_trimestral.csv"), encoding="utf-8-sig")
+    df["usuarios"] = pd.to_numeric(df["usuarios"], errors="coerce")
+    df = df.dropna(subset=["usuarios"])
+    rows = []
+    for r in df.itertuples(index=False):
+        rows.append(["trimestral", "Salta", int(r.anio), r.periodo, r.tipo_usuario,
+                     "usuarios_gas", int(r.usuarios)])
+        if int(r.trimestre) == 4:
+            rows.append(["anual", "Salta", int(r.anio), "", r.tipo_usuario, "usuarios_gas",
+                         int(r.usuarios)])
+    trimestres = sorted({r[3] for r in rows if r[3]}, key=_trim_key)
+    orden = list(dict.fromkeys(df["tipo_usuario"]))
+    return {
+        "fields": ["grano", "departamento", "anio", "trimestre", "tipo_usuario", "metrica", "valor"],
+        "rows": rows,
+        "dims": {
+            "anio": sorted({int(r[2]) for r in rows}),
+            "trimestre": trimestres,
+            "tipo_usuario": orden,
+        },
+        "metricas": GAS_METRICAS,
+        "trims_completos": trimestres,
+        "notas": [
+            "gas-natural: usuarios en condiciones de ser facturados (ENARGAS, variable NroClientes), "
+            "Salta, distribuidora Gasnor. Es un stock: el trimestre toma el último mes (mar, jun, "
+            "sep, dic) y el año, diciembre; sólo períodos cerrados.",
+        ],
+    }
+
 ADAPTERS = {
     "aeropuerto": aeropuerto,
     "supermercados": supermercados,
@@ -4758,6 +4804,7 @@ ADAPTERS = {
     "azucar-alcohol": azucar_alcohol,
     "obras-publicas": obras_publicas,
     "consumo-electrico": consumo_electrico,
+    "gas-natural": gas_natural,
     "emisiones-gei": emisiones_gei,
     "mercado-laboral": mercado_laboral,
     "educacion": educacion,

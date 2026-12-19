@@ -65,7 +65,7 @@ GRILLA = [
     _g("Participación de renovables en la generación",
        [("energia-renovable", "Participación renovable en la generación")]),
     _g("Potencia instalada", [("energia-electrica", "Potencia instalada")]),
-    _g("Usuarios de gas natural por redes"),
+    _g("Usuarios de gas natural por redes", [("gas-natural", "Usuarios de gas natural por redes")]),
     # --- Minería
     _g("Empleo registrado en minas y canteras", [("empleo", "Empleo registrado en minas y canteras")]),
     _g("Empleo minero por rubro", [("mineria", "Empleo minero")],

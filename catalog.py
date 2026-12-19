@@ -3740,6 +3740,74 @@ TEMAS = [
     },
     # ======================================================================
     {
+        "id": "gas-natural",
+        "ciiu": "D",
+        "area": "energia",
+        "eje_pdes": "economico-productivo",
+        "title": "Gas natural por redes",
+        "resumen": (
+            "Cuántos usuarios de gas natural por redes hay en Salta y de qué tipo —hogares, "
+            "comercios, industrias, entes oficiales, estaciones de GNC y centrales eléctricas—, "
+            "según el ENARGAS, a fin de cada trimestre desde 2000."
+        ),
+        "resumen_corto": "Usuarios de gas natural por redes, por tipo de usuario.",
+        "advertencia": (
+            "Cuenta usuarios conectados en condiciones de ser facturados, no hogares: no es el "
+            "porcentaje de la población con gas de red, que sale del Censo. La fuente no abre "
+            "por departamento."
+        ),
+        "frecuencia": "Trimestral",
+        "fuente": "ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)",
+        "fuente_url": "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php",
+        "cobertura": "2000–2026",
+        "keywords": [
+            "gas", "gas natural", "red de gas", "gas por redes", "usuarios", "conexiones",
+            "Gasnor", "ENARGAS", "distribución de gas", "domiciliarios", "GNC", "servicios públicos",
+        ],
+        "tags": ["infraestructura-logistica"],
+        "kpis": [
+            {"tipo": "oferta", "label": "Usuarios de gas natural por redes",
+             "tabla_label": "Usuarios de gas natural por redes",
+             "tabla_nota": "Usuarios en condiciones de ser facturados a fin de año (diciembre), "
+                           "todos los tipos. Es un stock: el año toma el dato de diciembre.",
+             "metrica": "usuarios_gas",
+             "fixed": {"grano": "anual", "departamento": "Salta", "tipo_usuario": "Total"},
+             "year": "latest", "unidad": "usuarios", "format": "int", "grafico": "gas-usuarios",
+             "tabla_freq": "anual", "frecuencia": "Anual"},
+        ],
+        "charts": [
+            {"id": "gas-usuarios", "type": "line",
+             "title": "Usuarios de gas natural por redes",
+             "descr": "Total de usuarios a fin de cada trimestre (en la vista anual, a fin de "
+                      "diciembre). La red pasó de unos 92 mil usuarios en 2000 a casi 197 mil en "
+                      "2025; desde 2020 crece mucho más despacio.",
+             "x": "trimestre", "seriesBy": None, "metrica": "usuarios_gas",
+             "fixed": {"departamento": "Salta", "tipo_usuario": "Total"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "usuarios"},
+            {"id": "gas-usuarios-tipo", "type": "line",
+             "title": "Usuarios por tipo",
+             "descr": "Los domiciliarios son el 97% de los usuarios. Tocá «Domiciliarios» en la "
+                      "leyenda para ocultarlo y ver la evolución de comercios, industrias, entes "
+                      "oficiales, estaciones de GNC y centrales eléctricas. Los saltos de comienzos de "
+                      "2002 y de fines de 2008 son reclasificaciones entre tipos, no altas reales: "
+                      "el total no cambia.",
+             "x": "trimestre", "seriesBy": "tipo_usuario", "metrica": "usuarios_gas",
+             "fixed": {"departamento": "Salta"}, "seriesExclude": ["Total"],
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "usuarios"},
+        ],
+    },
+    # ======================================================================
+    {
         "id": "emisiones-gei",
         "ciiu": "",
         "area": "ambiente",
