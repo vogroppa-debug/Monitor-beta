@@ -337,7 +337,15 @@ def produccion_energia():
 EMPLEO_METRICAS = {
     "empleo":         {"label": "Empleo registrado",                        "unidad": "puestos", "agg": "sum"},
     "remun_real_idx": {"label": "Remuneración real (índice dic-2023 = 100)", "unidad": "índice",  "agg": "mean"},
+    "empresas":       {"label": "Empresas con empleo registrado",            "unidad": "empresas", "agg": "sum"},
+    # Empleo de una rama a 2 dígitos (hoy sólo informática). Métrica aparte de "empleo" para que
+    # no se apile sobre "Servicios", que ya la incluye.
+    "empleo_rama":    {"label": "Empleo registrado en la rama",              "unidad": "puestos", "agg": "sum"},
 }
+
+# Empresas por rama (OEDE, provinciales_serie_empresas1): código CIIU rev.3 -> rubro del tablero.
+# Industria y Comercio usan el mismo nombre que el empleo por rubro; Informática es la división 72.
+_EMPRESAS_RUBRO = {"D": "Industria manufacturera", "G": "Comercio", "72": "Informática"}
 
 # Nombres de sector (rubro) del archivo OEDE: se corrigen tildes/typos de origen.
 _RUBRO_LABEL = {
@@ -504,9 +512,37 @@ def empleo():
         for r in prov.groupby("anio", as_index=False)["idx"].mean().itertuples(index=False):
             rows.append(["anual", "Salta", int(r.anio), "", "Total", "remun_real_idx", round(float(r.idx), 1)])
 
+    # Rubros de los selectores: sólo los del empleo (Informática existe únicamente en empresas).
+    rubros = sorted({r[4] for r in rows if r[4] != "Total"})
+    # Último año con los 4 trimestres en el empleo por departamento: las series que siguen
+    # (empresas, informática) no deben mover el año por defecto de los mapas.
+    tq = {}
+    for r in rows:
+        if r[0] == "trimestral":
+            tq.setdefault(r[2], set()).add(r[3])
+    anio_completo = max((a for a, ts in tq.items() if len(ts) >= 4), default=None)
+
+    # ---- Empresas con empleo registrado, por rama (anual, provincial) -------
+    emp_ra = pd.read_csv(_src("OEDE_Empresas_Salta_rama_anual.csv"), encoding="utf-8-sig",
+                         dtype={"codigo": str})
+    emp_ra["empresas"] = pd.to_numeric(emp_ra["empresas"], errors="coerce")
+    for r in emp_ra.dropna(subset=["empresas"]).itertuples(index=False):
+        rows.append(["anual", "Salta", int(r.anio), "", _EMPRESAS_RUBRO[r.codigo], "empresas", int(r.empresas)])
+
+    # ---- Empleo registrado en informática (OEDE 2 dígitos, división 72) ----
+    inf = pd.read_csv(_src("OEDE_Empleo_Informatica_Salta_trimestral.csv"), encoding="utf-8-sig")
+    inf["empleo"] = pd.to_numeric(inf["empleo"], errors="coerce")
+    inf = inf.dropna(subset=["empleo"])
+    for r in inf.itertuples(index=False):
+        rows.append(["trimestral", "Salta", int(r.anio), f"{int(r.anio)}-T{int(r.trimestre)}",
+                     "Informática", "empleo_rama", int(r.empleo)])
+    # Anual = promedio de los cuatro trimestres; sólo años completos.
+    ga = inf.groupby("anio")["empleo"].agg(["mean", "count"])
+    for anio, g in ga[ga["count"] == 4].iterrows():
+        rows.append(["anual", "Salta", int(anio), "", "Informática", "empleo_rama", round(float(g["mean"]), 1)])
+
     fields = ["grano", "departamento", "anio", "trimestre", "rubro", "metrica", "valor"]
     deptos = [d for d in sorted({r[1] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
-    rubros = sorted({r[4] for r in rows if r[4] != "Total"})
     trimestres = sorted({r[3] for r in rows if r[3]}, key=_trim_key)
     anios = sorted({int(r[2]) for r in rows})
     notas = [
@@ -517,6 +553,12 @@ def empleo():
         "trimestre completo contra el mismo trimestre del año anterior.",
         "empleo: la remuneración real provincial es media ponderada por empleo "
         "(Σ empleo·salario / Σ empleo); no se suman promedios entre rubros ni departamentos.",
+        "empleo: empresas = firmas privadas con empleo asalariado registrado activas en el año "
+        "(OEDE, CIIU rev.3: D industria, G comercio, 72 informática), sólo provincial y anual. "
+        "Una firma con personal en varias provincias se cuenta en cada una.",
+        "empleo: empleo_rama = asalariados registrados del sector privado en informática "
+        "(OEDE, CIIU rev.3 división 72), trimestral y anual (promedio de los 4 trimestres, sólo "
+        "años completos); asignado a la provincia donde trabajan las personas.",
     ]
     return {
         "fields": fields,
@@ -529,6 +571,7 @@ def empleo():
         },
         "metricas": EMPLEO_METRICAS,
         "trims_completos": trims_completos,
+        "anio_completo": anio_completo,
         "notas": notas,
     }
 
@@ -4706,6 +4749,52 @@ def pdes_delitos():
 
 
 # Registro id_tema -> función adapter
+
+# ---------------------------------------------------------------------------
+# Gas natural por redes (ENARGAS, Datos operativos, GED.xlsx)
+# ---------------------------------------------------------------------------
+GAS_METRICAS = {
+    # Stock: usuarios a fin de período. Cada período tiene un único valor por tipo, así que el
+    # "mean" sólo evita que una agregación accidental sume trimestres.
+    "usuarios_gas": {"label": "Usuarios de gas natural por redes", "unidad": "usuarios", "agg": "mean"},
+}
+
+
+def gas_natural():
+    """Usuarios de gas natural por redes en Salta, por tipo de usuario, desde 2000.
+
+    El CSV ya trae el dato trimestral como el del último mes del trimestre (marzo, junio,
+    septiembre, diciembre). El anual es el de diciembre (= 4.º trimestre), sólo años cerrados.
+    """
+    df = pd.read_csv(_src("ENARGAS_Usuarios_Gas_Salta_trimestral.csv"), encoding="utf-8-sig")
+    df["usuarios"] = pd.to_numeric(df["usuarios"], errors="coerce")
+    df = df.dropna(subset=["usuarios"])
+    rows = []
+    for r in df.itertuples(index=False):
+        rows.append(["trimestral", "Salta", int(r.anio), r.periodo, r.tipo_usuario,
+                     "usuarios_gas", int(r.usuarios)])
+        if int(r.trimestre) == 4:
+            rows.append(["anual", "Salta", int(r.anio), "", r.tipo_usuario, "usuarios_gas",
+                         int(r.usuarios)])
+    trimestres = sorted({r[3] for r in rows if r[3]}, key=_trim_key)
+    orden = list(dict.fromkeys(df["tipo_usuario"]))
+    return {
+        "fields": ["grano", "departamento", "anio", "trimestre", "tipo_usuario", "metrica", "valor"],
+        "rows": rows,
+        "dims": {
+            "anio": sorted({int(r[2]) for r in rows}),
+            "trimestre": trimestres,
+            "tipo_usuario": orden,
+        },
+        "metricas": GAS_METRICAS,
+        "trims_completos": trimestres,
+        "notas": [
+            "gas-natural: usuarios en condiciones de ser facturados (ENARGAS, variable NroClientes), "
+            "Salta, distribuidora Gasnor. Es un stock: el trimestre toma el último mes (mar, jun, "
+            "sep, dic) y el año, diciembre; sólo períodos cerrados.",
+        ],
+    }
+
 ADAPTERS = {
     "aeropuerto": aeropuerto,
     "supermercados": supermercados,
@@ -4715,6 +4804,7 @@ ADAPTERS = {
     "azucar-alcohol": azucar_alcohol,
     "obras-publicas": obras_publicas,
     "consumo-electrico": consumo_electrico,
+    "gas-natural": gas_natural,
     "emisiones-gei": emisiones_gei,
     "mercado-laboral": mercado_laboral,
     "educacion": educacion,

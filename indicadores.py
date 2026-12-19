@@ -86,6 +86,25 @@ EXTRA = {
             ("Empleo registrado en minas y canteras", "Explotación de minas y canteras"),
             ("Empleo registrado en la industria manufacturera", "Industria manufacturera"),
             ("Empleo registrado en el comercio", "Comercio"))
+    ] + [
+        # Informática (división 72): métrica aparte para no apilarla sobre «Servicios».
+        {"label": "Empleo registrado en informática", "metrica": "empleo_rama",
+         "fixed": {"rubro": "Informática", "departamento": "Salta"}, "tabla_freq": "anual",
+         "unidad": "puestos", "sentido": "mayor_mejor", "grafico": "emp-informatica",
+         "tabla_nota": "Promedio anual de los cuatro trimestres; asalariados registrados del "
+                       "sector privado en actividades de informática (CIIU rev.3, división 72)."}
+    ] + [
+        # Empresas por rama (OEDE): indicadores de oferta de la grilla de priorizados.
+        {"label": nombre, "metrica": "empresas", "tipo": "oferta",
+         "fixed": {"rubro": rubro, "departamento": "Salta", "grano": "anual"},
+         "tabla_freq": "anual", "unidad": "empresas", "sentido": "mayor_mejor",
+         "grafico": "emp-empresas",
+         "tabla_nota": "Empresas privadas con al menos un asalariado registrado, activas en el "
+                       "año. Una empresa con personal en varias provincias se cuenta en cada una."}
+        for nombre, rubro in (
+            ("Empresas industriales", "Industria manufacturera"),
+            ("Empresas comerciales", "Comercio"),
+            ("Empresas de informática", "Informática"))
     ],
     # Participación de las manufacturas en lo exportado: cociente sobre el total del año.
     "exportaciones": [

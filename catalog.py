@@ -563,18 +563,20 @@ TEMAS = [
             "Cuántos puestos de trabajo registrados del sector privado hay en Salta, abiertos por "
             "rama de actividad (rubro) y por departamento, y cómo evolucionó el poder de compra del "
             "salario: la remuneración real, descontada la inflación del NOA (índice base dic-2023 = "
-            "100), desde 2019."
+            "100), desde 2019. Suma la cantidad de empresas con empleo registrado en industria, "
+            "comercio e informática, y el empleo registrado en informática, desde 2015."
         ),
         "resumen_corto": "Empleo registrado y salario real, por rubro y departamento.",
         "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo / Capital Humano)",
         "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
-        "cobertura": "2019–2025",
+        "cobertura": "2015–2025",
         "keywords": [
             "empleo", "puestos", "trabajo registrado", "asalariados", "sector privado", "salarios",
             "sueldos", "remuneraciones", "salario real", "remuneración real", "poder adquisitivo",
             "poder de compra", "rubro", "rama de actividad", "sector", "actividad", "OEDE",
             "Capital Humano", "comercio", "servicios", "industria manufacturera", "construcción",
-            "agricultura", "minas", "IPC", "inflación", "deflactor",
+            "agricultura", "minas", "IPC", "inflación", "deflactor", "empresas", "firmas",
+            "empleadores", "informática", "software", "tejido productivo",
         ],
         "tags": ["empleo-capacidades"],
         "kpis": [
@@ -638,6 +640,28 @@ TEMAS = [
              "unidad": "índice",
              "fuente": "OEDE (empleo y remuneraciones) e IPC NOA — INDEC (deflactor), vía datos.gob.ar",
              "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31"},
+            {"id": "emp-empresas", "type": "line",
+             "title": "Empresas por rama de actividad",
+             "descr": "Cantidad de empresas privadas con al menos un asalariado registrado en Salta, "
+                      "activas en cada año: industria manufacturera, comercio e informática. Una "
+                      "empresa con personal en varias provincias se cuenta en cada una. Tocá un rubro "
+                      "en la leyenda para ocultarlo y ver mejor los otros.",
+             "x": "anio", "seriesBy": "rubro", "metrica": "empresas",
+             "fixed": {"grano": "anual", "departamento": "Salta"},
+             "controls": [], "unidad": "empresas"},
+            {"id": "emp-informatica", "type": "line",
+             "title": "Empleo registrado en informática",
+             "descr": "Asalariados registrados del sector privado que trabajan en Salta en "
+                      "actividades de informática (desarrollo de software, servicios y consultoría "
+                      "informática). En la vista anual, promedio de los cuatro trimestres.",
+             "x": "trimestre", "seriesBy": None, "metrica": "empleo_rama",
+             "fixed": {"rubro": "Informática", "departamento": "Salta"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "puestos"},
         ],
     },
     # ======================================================================
@@ -3712,6 +3736,74 @@ TEMAS = [
                      {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
              ],
              "unidad": "MWh"},
+        ],
+    },
+    # ======================================================================
+    {
+        "id": "gas-natural",
+        "ciiu": "D",
+        "area": "energia",
+        "eje_pdes": "economico-productivo",
+        "title": "Gas natural por redes",
+        "resumen": (
+            "Cuántos usuarios de gas natural por redes hay en Salta y de qué tipo —hogares, "
+            "comercios, industrias, entes oficiales, estaciones de GNC y centrales eléctricas—, "
+            "según el ENARGAS, a fin de cada trimestre desde 2000."
+        ),
+        "resumen_corto": "Usuarios de gas natural por redes, por tipo de usuario.",
+        "advertencia": (
+            "Cuenta usuarios conectados en condiciones de ser facturados, no hogares: no es el "
+            "porcentaje de la población con gas de red, que sale del Censo. La fuente no abre "
+            "por departamento."
+        ),
+        "frecuencia": "Trimestral",
+        "fuente": "ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)",
+        "fuente_url": "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php",
+        "cobertura": "2000–2026",
+        "keywords": [
+            "gas", "gas natural", "red de gas", "gas por redes", "usuarios", "conexiones",
+            "Gasnor", "ENARGAS", "distribución de gas", "domiciliarios", "GNC", "servicios públicos",
+        ],
+        "tags": ["infraestructura-logistica"],
+        "kpis": [
+            {"tipo": "oferta", "label": "Usuarios de gas natural por redes",
+             "tabla_label": "Usuarios de gas natural por redes",
+             "tabla_nota": "Usuarios en condiciones de ser facturados a fin de año (diciembre), "
+                           "todos los tipos. Es un stock: el año toma el dato de diciembre.",
+             "metrica": "usuarios_gas",
+             "fixed": {"grano": "anual", "departamento": "Salta", "tipo_usuario": "Total"},
+             "year": "latest", "unidad": "usuarios", "format": "int", "grafico": "gas-usuarios",
+             "tabla_freq": "anual", "frecuencia": "Anual"},
+        ],
+        "charts": [
+            {"id": "gas-usuarios", "type": "line",
+             "title": "Usuarios de gas natural por redes",
+             "descr": "Total de usuarios a fin de cada trimestre (en la vista anual, a fin de "
+                      "diciembre). La red pasó de unos 92 mil usuarios en 2000 a casi 197 mil en "
+                      "2025; desde 2020 crece mucho más despacio.",
+             "x": "trimestre", "seriesBy": None, "metrica": "usuarios_gas",
+             "fixed": {"departamento": "Salta", "tipo_usuario": "Total"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "usuarios"},
+            {"id": "gas-usuarios-tipo", "type": "line",
+             "title": "Usuarios por tipo",
+             "descr": "Los domiciliarios son el 97% de los usuarios. Tocá «Domiciliarios» en la "
+                      "leyenda para ocultarlo y ver la evolución de comercios, industrias, entes "
+                      "oficiales, estaciones de GNC y centrales eléctricas. Los saltos de comienzos de "
+                      "2002 y de fines de 2008 son reclasificaciones entre tipos, no altas reales: "
+                      "el total no cambia.",
+             "x": "trimestre", "seriesBy": "tipo_usuario", "metrica": "usuarios_gas",
+             "fixed": {"departamento": "Salta"}, "seriesExclude": ["Total"],
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "usuarios"},
         ],
     },
     # ======================================================================

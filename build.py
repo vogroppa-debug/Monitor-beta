@@ -298,7 +298,8 @@ def construir_tema(tmeta):
     notas += qc_corr_real(fields, rows)
 
     a_latest = anio_latest(dims)
-    a_complete = anio_latest_complete(fields, rows) or a_latest
+    # Un adaptador puede fijar el último año completo cuando suma series con otra cobertura.
+    a_complete = data.get("anio_completo") or anio_latest_complete(fields, rows) or a_latest
 
     # KPIs: la comparación interanual del último dato se calcula en el navegador
     # (charts.js renderKpis), ligada a la frecuencia del gráfico conductor.

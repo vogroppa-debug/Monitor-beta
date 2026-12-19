@@ -53,7 +53,8 @@ GRILLA = [
     _g("Velocidad media de bajada de internet", [("conectividad", "Velocidad media de bajada")]),
     _g("Participación de fibra óptica en los accesos",
        [("conectividad", "Participación de la fibra óptica en los accesos a internet fijo")]),
-    _g("Empleo y empresas en informática"),
+    _g("Empleo y empresas en informática", [("empleo", "Empleo registrado en informática"),
+                                          ("empleo", "Empresas de informática")]),
     _g("Personal e inversión en I+D",
        [("id-innovacion", "Inversión en I+D (millones de $ de 2017)"),
         ("id-innovacion", "Investigadores/as y becarios/as")]),
@@ -64,7 +65,7 @@ GRILLA = [
     _g("Participación de renovables en la generación",
        [("energia-renovable", "Participación renovable en la generación")]),
     _g("Potencia instalada", [("energia-electrica", "Potencia instalada")]),
-    _g("Usuarios de gas natural por redes"),
+    _g("Usuarios de gas natural por redes", [("gas-natural", "Usuarios de gas natural por redes")]),
     # --- Minería
     _g("Empleo registrado en minas y canteras", [("empleo", "Empleo registrado en minas y canteras")]),
     _g("Empleo minero por rubro", [("mineria", "Empleo minero")],
@@ -80,7 +81,8 @@ GRILLA = [
     _g("Participación de industria y comercio en VAB",
        [("pbg", "Participación de industria y comercio en el VAB")],
        "Calculada sobre el VAB a precios de 2004, como en el documento PBG."),
-    _g("Empresas industriales y comerciales"),
+    _g("Empresas industriales y comerciales", [("empleo", "Empresas industriales"),
+                                             ("empleo", "Empresas comerciales")]),
     # --- Economía y Finanzas
     _g("Resultado fiscal APNF",
        [("resultado-fiscal", "Resultado financiero, en % del gasto primario"),
