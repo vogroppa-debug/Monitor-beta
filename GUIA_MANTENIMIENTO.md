@@ -135,9 +135,10 @@ python -m http.server 8000
 6. **Commitear y publicar.** Con GitHub Desktop, incluir `data/`, `tema/`, `index.html`, `descargas/` y `BUILD_NOTES.md`, además del código que haya cambiado.
 
 **Si cambia la selección del índice sintético:**
-1. Copiar la planilla de trabajo a `datos/Seleccion_indicadores_indice_sintetico.xlsx`.
-2. Correr `python build.py`.
-3. Para actualizar la copia de trabajo de `G:\Documents\CESS\`, correr `calcular_indice.py` (ver sección 6).
+1. Copiar la planilla de trabajo a `datos/Seleccion_indicadores_indice_sintetico.xlsx`. Se lee la hoja **«203»** (o la primera, si no existe): «X» en la columna A = índice provincial y en la B = departamental; las columnas «Indicador» y «Frecuencia» se buscan por encabezado.
+2. Si entra un indicador nuevo del eje Económico-productivo, asignarle rama del PBG en `RAMA_DE` (o `RAMA_POR_RUBRO`) de `indice_sintetico.py`; sin rama queda fuera y se informa en la planilla.
+3. Correr `python build.py`.
+4. Para actualizar la copia de trabajo de `G:\Documents\CESS\`, correr `calcular_indice.py` (ver sección 6).
 
 ---
 
@@ -245,7 +246,7 @@ Un año con trimestres faltantes queda afuera de la tabla hasta completarse. La 
 
 El índice identifica cada indicador por **ficha + nombre de tabla** (`tabla_label` o `label`, con la unidad). La selección (`datos/Seleccion_indicadores_indice_sintetico.xlsx`) usa esos mismos nombres.
 
-Si se cambia el nombre de un indicador seleccionado, el índice **deja de incluirlo** y lo informa como «Marcado en la selección pero no está en el sitio». Para evitarlo, cambiar el nombre también en la columna C de la selección, y en la copia de trabajo.
+Si se cambia el nombre de un indicador seleccionado, el índice **deja de incluirlo** y lo informa como «Marcado en la selección pero no está en el sitio». Para evitarlo, cambiar el nombre también en la columna «Indicador» de la selección, y en la copia de trabajo.
 
 Lo mismo vale para la ficha: si cambia el código, la selección deja de encontrarlo.
 
