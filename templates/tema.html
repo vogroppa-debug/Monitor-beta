@@ -106,7 +106,8 @@
   <section class="wrap section">
     <p class="tema-source-note muted">
       Datos oficiales de <strong>{{ tema.fuente }}</strong>.
-      {% if tema.fuente_url %}<a href="{{ tema.fuente_url }}" target="_blank" rel="noopener">Ir a la fuente ↗</a>{% endif %}
+      {% if tema.fuente_links %}{% for lab, url in tema.fuente_links %}<a href="{{ url }}" target="_blank" rel="noopener">{{ lab }} ↗</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      {% elif tema.fuente_url %}<a href="{{ tema.fuente_url }}" target="_blank" rel="noopener">Ir a la fuente ↗</a>{% endif %}
     </p>
   </section>
 

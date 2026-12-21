@@ -256,7 +256,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 65 indicadores en el índice provincial.
 - 42 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: escrita.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Monto contratado de las obras públicas finalizadas (millones de pesos corrientes) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — Potencia instalada (MW) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — D1.11 Índice de capacidades municipales (0-100, promedio de los 60) (provincial): Sin rango: el mejor y el peor valor coinciden.
@@ -266,6 +266,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): APN y Sistema Provincial de Áreas Protegidas, vía datos públicos de Salta
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)
+- Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)
 ### clase de los indicadores
 - 27 de 203 indicadores están clasificados como «De oferta o proceso»; los demás, como «De resultados» (`tipo` en el spec, ver catalog.py).
 - De oferta o proceso — Sociocultural / Salud: Consultas médicas por habitante
