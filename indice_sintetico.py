@@ -24,7 +24,8 @@ Reglas (acordadas con el usuario el 22-11-2026):
   cercano ANTERIOR a 2022 y, si no hay ninguno anterior, el primero disponible. Último dato: el último
   año completo.
 - Fuera: los neutros, los que no tienen rango y, en el departamental, los que no abren por
-  departamento. Un departamento sin dato en un indicador no se penaliza: no entra en su promedio.
+  departamento. Los de municipio (permisos de construcción del INDEC) se llevan al departamento de
+  su ciudad cabecera con la tabla de municipios de gestión municipal (`muni_depto`). Un departamento sin dato en un indicador no se penaliza: no entra en su promedio.
 """
 import re
 
@@ -98,6 +99,7 @@ RAMA_DE = {
     ("supermercados", "ventas_real"): "G",
     ("energia-electrica", "generacion_gwh"): "E",
     ("consumo-electrico", "consumo_mwh"): "E",
+    ("consumo-electrico", "usuarios"): "E",
     ("conectividad", "acc_100_hog"): "I",          # comunicaciones
     ("financiero", "monto_real"): "J",
     ("financiero", "pda_10m"): "J",
@@ -244,10 +246,44 @@ def serie_anual(payload, spec):
     return {int(k): v for k, v in res["mapa"].items() if v is not None and int(str(k)[:4]) <= ult}
 
 
+# Municipio -> departamento, de la tabla de municipios de gestión municipal (los 60 con su
+# cod_indec). Los alias traducen los nombres que usa el INDEC en permisos de construcción.
+_MUNI_ALIAS = {"Salta (ciudad)": "Salta", "Metán": "San José de Metán"}
+# La tabla de municipios abrevia el departamento de Tartagal.
+_DEPTO_ALIAS = {"General San Martín": "General José de San Martín"}
+_MUNI_DEPTO = None
+
+
+def muni_depto():
+    global _MUNI_DEPTO
+    if _MUNI_DEPTO is None:
+        import csv
+        with open(adapters._src("Gestion_Municipal_Salta_municipio_1985-2026.csv"),
+                  encoding="utf-8-sig") as fh:
+            _MUNI_DEPTO = {}
+            for r in csv.DictReader(fh):
+                d = adapters.norm_dept(r["departamento"].strip())
+                _MUNI_DEPTO[r["municipio"].strip()] = _DEPTO_ALIAS.get(d, d)
+    return _MUNI_DEPTO
+
+
 def specs_departamentales(payload, spec):
     """{depto: spec con el territorio cambiado}; {} si el indicador no abre por departamento."""
     fx = dict(spec.get("fixed") or {})
     ix = {k: i for i, k in enumerate(payload["fields"])}
+    if "municipio" in ix and "departamento" not in ix:
+        # Permisos de construcción (INDEC): relevan sólo la ciudad cabecera de algunos
+        # departamentos. El departamento toma el dato de su único municipio relevado.
+        md = muni_depto()
+        por_depto = {}
+        for m in {r[ix["municipio"]] for r in payload["rows"]}:
+            if m in ("Total Salta", "Salta"):
+                continue
+            if _MUNI_ALIAS.get(m, m) not in md:
+                raise ValueError("indice_sintetico: municipio sin departamento: %r" % m)
+            por_depto.setdefault(md[_MUNI_ALIAS.get(m, m)], []).append(m)
+        return {d: dict(spec, fixed=dict(fx, municipio=ms[0]))
+                for d, ms in por_depto.items() if len(ms) == 1 and d in DEPTOS}
     if "territorio" in ix and "nivel_geo" in ix:                       # tableros del PDES 2030
         return {d: dict(spec, fixed=dict(fx, nivel_geo="Departamento", territorio=d)) for d in DEPTOS}
     if "departamento" in ix:

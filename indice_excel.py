@@ -244,6 +244,13 @@ def escribir(inds, excluidos, prov, dept, salida):
         ("5. En el departamental, los totales (empleo, producción, consumo eléctrico) se miden contra la "
          "historia de cada departamento: el eje económico departamental dice si un departamento está "
          "cerca de su propio mejor momento, no si produce más que otro.", None),
+        ("6. Superficie autorizada a construir (INDEC) sólo releva la ciudad cabecera de cinco "
+         "departamentos: Capital (Salta), General Güemes, Metán, Orán (San Ramón de la Nueva Orán) y "
+         "General José de San Martín (Tartagal). En el departamental cada uno toma el dato de esa "
+         "ciudad, no del departamento entero; los demás departamentos no tienen el indicador.", None),
+        ("7. Consumo eléctrico no residencial y usuarios no residenciales empiezan en 2024: con dos "
+         "años completos (2024 y 2025) y postes de su propia serie, quedan en 0 o en 100. Pesan poco, "
+         "porque la rama Electricidad, gas y agua es el 1,3 % del VAB.", None),
     ]
     for t, _ in texto:
         ws.append([t])
