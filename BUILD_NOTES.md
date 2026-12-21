@@ -256,7 +256,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 59 indicadores en el índice provincial.
 - 38 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: sin cambios.
+- Planilla descargas/indice-sintetico.xlsx: escrita.
 - Fuera del índice — Consultas médicas por habitante (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Ocupación de camas en establecimientos públicos (%) (ambos): Neutro: no se puede decir si subir es mejor o peor.
 - Fuera del índice — Superficie autorizada a construir (m²) (departamental): No abre por departamento (sólo provincia o municipios).
@@ -339,7 +339,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `mercado-laboral`: 3000 filas, cobertura 2016–2025.
 - `aeropuerto`: 9170 filas, cobertura 2001–2026.
 - `supermercados`: 17160 filas, cobertura 2017–2026.
-- `cemento`: 2704 filas, cobertura 2017–2025.
+- `cemento`: 15392 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
 - `pdes-salud`: 480 filas, cobertura Trienios 2018-2020 y 2021-2023.
 - `pdes-educacion`: 2016 filas, cobertura 2018 y 2025.
