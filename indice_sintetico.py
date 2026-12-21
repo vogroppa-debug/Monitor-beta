@@ -6,8 +6,9 @@ Lo usa `build.py` para la sección «¿Cómo va el plan?» de la portada, y el s
 departamento). Los dos usan este módulo, así que no pueden diferir.
 
 Selección de indicadores: `datos/Seleccion_indicadores_indice_sintetico.xlsx`, copia de la planilla de
-trabajo del CESS (columna A = índice provincial, B = departamental). Para cambiar la selección, se edita
-la planilla y se vuelve a copiar a `datos/`.
+trabajo del CESS «Selección indicadores para Índice Sintético.xlsx», hoja «203» (columna A = índice
+provincial, B = departamental; «Indicador» y «Frecuencia» se ubican por encabezado). Para cambiar la
+selección, se edita la planilla y se vuelve a copiar a `datos/` con ese nombre.
 
 Reglas (acordadas con el usuario el 22-11-2026):
 - Normalización: (x − peor) / (mejor − peor) × 100, con la dirección del `sentido` del spec.
@@ -23,7 +24,8 @@ Reglas (acordadas con el usuario el 22-11-2026):
   cercano ANTERIOR a 2022 y, si no hay ninguno anterior, el primero disponible. Último dato: el último
   año completo.
 - Fuera: los neutros, los que no tienen rango y, en el departamental, los que no abren por
-  departamento. Un departamento sin dato en un indicador no se penaliza: no entra en su promedio.
+  departamento. Los de municipio (permisos de construcción del INDEC) se llevan al departamento de
+  su ciudad cabecera con la tabla de municipios de gestión municipal (`muni_depto`). Un departamento sin dato en un indicador no se penaliza: no entra en su promedio.
 """
 import re
 
@@ -58,8 +60,9 @@ PONDERACION = (
     "Salta de %d (Producto Bruto Geográfico, CESS). Cuando una rama tiene más de un indicador, su peso "
     "se reparte por igual entre ellos, porque no hay datos de participación dentro de cada rama. Las "
     "ramas sin indicadores (administración pública y servicio doméstico) quedan fuera y las demás se "
-    "reescalan. El empleo registrado entra abierto por rubro, cada uno en su rama, y las exportaciones "
-    "totales cuentan en agro, minería e industria. El índice departamental usa los mismos pesos, porque "
+    "reescalan. El empleo registrado entra abierto por rubro, cada uno en su rama; las exportaciones "
+    "(totales y destinos) cuentan en agro, minería e industria; la remuneración real, la desocupación "
+    "y los asalariados sin descuento jubilatorio cuentan en todas las ramas privadas. El índice departamental usa los mismos pesos, porque "
     "no hay PBG por departamento." % PBG_ANIO)
 RAMAS_PBG = {
     "A": ("Agricultura, ganadería, caza y silvicultura", 11.0),
@@ -96,11 +99,28 @@ RAMA_DE = {
     ("supermercados", "ventas_real"): "G",
     ("energia-electrica", "generacion_gwh"): "E",
     ("consumo-electrico", "consumo_mwh"): "E",
+    ("consumo-electrico", "usuarios"): "E",
     ("conectividad", "acc_100_hog"): "I",          # comunicaciones
     ("financiero", "monto_real"): "J",
     ("financiero", "pda_10m"): "J",
     ("id-innovacion", "inv_id_real"): "K",         # I+D: división 73, dentro de la rama K
     ("exportaciones", "fob_usd"): "ACD",           # bienes: primarios, MOA/MOI y combustibles
+    ("exportaciones", "destinos_equivalentes"): "ACD",
+    ("pbg", "vab_const"): "C",                     # VAB de minas y canteras
+    ("azucar-alcohol", "alcohol_m3"): "D",
+    ("obras-publicas", "monto_mill"): "F",
+    ("energia-electrica", "potencia_mw"): "E",
+    ("conectividad", "vel_mbps"): "I",             # comunicaciones
+    # Indicadores de toda la economía privada (selección del 21-12-2026): cuentan en todas las ramas
+    # privadas, las mismas que cubre el empleo registrado del OEDE (sin L ni P).
+    ("empleo", "remun_real_idx"): "ACDEFGHIJKMNO",
+    ("mercado-laboral", "tasa_desocupacion"): "ACDEFGHIJKMNO",
+    ("mercado-laboral", "sin_aporte_ocupados"): "ACDEFGHIJKMNO",
+}
+# Indicadores que comparten métrica y se distinguen por el rubro fijado en el spec.
+RAMA_POR_RUBRO = {
+    ("empleo", "empresas"): {"Industria manufacturera": "D", "Comercio": "G",
+                             "Informática": "K"},   # informática: división 72, dentro de la rama K
 }
 # Indicadores que entran al índice abiertos en una dimensión, una serie por rama. El empleo
 # registrado es del sector PRIVADO (OEDE): «Servicios» cubre H, I, J, K, M, N y O, no la
@@ -133,6 +153,9 @@ def variantes(tid, nombre, spec, eje):
         return [("%s — %s%s" % (cuerpo, rub, " " + par if par else ""),
                  dict(spec, fixed=dict(fx, **{dim: rub})), ramas)
                 for rub, ramas in mapa.items()]
+    rubro = (spec.get("fixed") or {}).get("rubro")
+    if clave in RAMA_POR_RUBRO and rubro in RAMA_POR_RUBRO[clave]:
+        return [(nombre, spec, RAMA_POR_RUBRO[clave][rubro])]
     return [(nombre, spec, RAMA_DE.get(clave, ""))]
 
 
@@ -148,12 +171,22 @@ def normalizar(nombre):
     return ficha, re.sub(r"\s+", " ", s).strip()
 
 
+HOJA_SELECCION = "203"
+
+
 def leer_seleccion(path):
-    """[((ficha, nombre), provincial, departamental)] de las filas de indicador marcadas."""
-    ws = openpyxl.load_workbook(path, data_only=True).worksheets[0]
+    """[((ficha, nombre), provincial, departamental)] de las filas de indicador marcadas.
+
+    Hoja «203» (o la primera, en planillas viejas); marcas en las columnas A y B; «Indicador» y
+    «Frecuencia» se buscan por encabezado porque la planilla agregó columnas entre ellas."""
+    wb = openpyxl.load_workbook(path, data_only=True)
+    ws = wb[HOJA_SELECCION] if HOJA_SELECCION in wb.sheetnames else wb.worksheets[0]
+    enc = [str(c).strip() if c is not None else "" for c in next(ws.iter_rows(values_only=True))]
+    ci, cf = enc.index("Indicador"), enc.index("Frecuencia")
+    marca = lambda v: str(v or "").strip().upper() == "X"      # noqa: E731
     sel = []
     for r in ws.iter_rows(min_row=2, values_only=True):
-        a, b, nombre, frec = r[0], r[1], r[2], r[3]
+        a, b, nombre, frec = marca(r[0]), marca(r[1]), r[ci], r[cf]
         if (a or b) and nombre and frec:                  # las filas de eje y subeje no tienen frecuencia
             sel.append((normalizar(nombre), bool(a), bool(b)))
     return sel
@@ -213,10 +246,44 @@ def serie_anual(payload, spec):
     return {int(k): v for k, v in res["mapa"].items() if v is not None and int(str(k)[:4]) <= ult}
 
 
+# Municipio -> departamento, de la tabla de municipios de gestión municipal (los 60 con su
+# cod_indec). Los alias traducen los nombres que usa el INDEC en permisos de construcción.
+_MUNI_ALIAS = {"Salta (ciudad)": "Salta", "Metán": "San José de Metán"}
+# La tabla de municipios abrevia el departamento de Tartagal.
+_DEPTO_ALIAS = {"General San Martín": "General José de San Martín"}
+_MUNI_DEPTO = None
+
+
+def muni_depto():
+    global _MUNI_DEPTO
+    if _MUNI_DEPTO is None:
+        import csv
+        with open(adapters._src("Gestion_Municipal_Salta_municipio_1985-2026.csv"),
+                  encoding="utf-8-sig") as fh:
+            _MUNI_DEPTO = {}
+            for r in csv.DictReader(fh):
+                d = adapters.norm_dept(r["departamento"].strip())
+                _MUNI_DEPTO[r["municipio"].strip()] = _DEPTO_ALIAS.get(d, d)
+    return _MUNI_DEPTO
+
+
 def specs_departamentales(payload, spec):
     """{depto: spec con el territorio cambiado}; {} si el indicador no abre por departamento."""
     fx = dict(spec.get("fixed") or {})
     ix = {k: i for i, k in enumerate(payload["fields"])}
+    if "municipio" in ix and "departamento" not in ix:
+        # Permisos de construcción (INDEC): relevan sólo la ciudad cabecera de algunos
+        # departamentos. El departamento toma el dato de su único municipio relevado.
+        md = muni_depto()
+        por_depto = {}
+        for m in {r[ix["municipio"]] for r in payload["rows"]}:
+            if m in ("Total Salta", "Salta"):
+                continue
+            if _MUNI_ALIAS.get(m, m) not in md:
+                raise ValueError("indice_sintetico: municipio sin departamento: %r" % m)
+            por_depto.setdefault(md[_MUNI_ALIAS.get(m, m)], []).append(m)
+        return {d: dict(spec, fixed=dict(fx, municipio=ms[0]))
+                for d, ms in por_depto.items() if len(ms) == 1 and d in DEPTOS}
     if "territorio" in ix and "nivel_geo" in ix:                       # tableros del PDES 2030
         return {d: dict(spec, fixed=dict(fx, nivel_geo="Departamento", territorio=d)) for d in DEPTOS}
     if "departamento" in ix:
