@@ -246,7 +246,7 @@ FUENTE_CORTA = {
         "OEDE y Minería",
     "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras":
         "Sec. Minería Salta",
-    "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC":
+    "Secretaría de Minería y Energía de Salta (portal de datos abiertos de Salta), en base a DGE e INDEC":
         "Sec. Minería Salta",
     "Secretaría de Minería de la Nación (aporte tributario del sector, nacional)":
         "Sec. Minería",
@@ -379,7 +379,7 @@ TEMAS = [
         ),
         "resumen_corto": "Alumnos, docentes y egresados del sistema educativo, por departamento.",
         "fuente": "Relevamiento Anual (RA) — Ministerio de Educación de la Nación",
-        "fuente_url": "https://www.argentina.gob.ar/educacion/evaluacion-informacion-educativa",
+        "fuente_url": "https://www.argentina.gob.ar/capital-humano/educacion/informacion-y-evaluacion-educativa",
         "cobertura": "2011–2024",
         "keywords": [
             "educación", "escuelas", "matrícula", "alumnos", "estudiantes", "docentes",
@@ -493,7 +493,7 @@ TEMAS = [
         ),
         "resumen_corto": "Producción de petróleo y gas por departamento y en el tiempo.",
         "fuente": "Secretaría de Energía de la Nación — datos abiertos (producción por pozo)",
-        "fuente_url": "http://datos.energia.gob.ar/dataset/produccion-de-petroleo-y-gas-por-pozo",
+        "fuente_url": "https://www.argentina.gob.ar/economia/energia/hidrocarburos/produccion-de-petroleo-y-gas",
         "cobertura": "2018–2026",
         "keywords": [
             "petróleo", "gas", "hidrocarburos", "energía", "pozos", "producción", "extracción",
@@ -1121,7 +1121,7 @@ TEMAS = [
         ),
         "resumen_corto": "Stock bovino por departamento y categoría de hacienda.",
         "fuente": "Existencias bovinas (SENASA) — Ministerio de Economía (MAGyP)",
-        "fuente_url": "https://datos.magyp.gob.ar/dataset/existencias-bovinas",
+        "fuente_url": "https://datos.magyp.gob.ar/dataset/senasa-existencias-bovinas",
         "cobertura": "2012–2025",
         "keywords": [
             "ganadería", "bovinos", "vacas", "novillos", "terneros", "vaquillonas", "toros",
@@ -1283,7 +1283,14 @@ TEMAS = [
         "resumen_corto": "Empleo, producción y exportaciones mineras de Salta, y aporte tributario del sector.",
         "fuente": "Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y "
                   "Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación",
-        "fuente_url": "https://www.argentina.gob.ar/economia/mineria",
+        "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025",
+        # Pie con un enlace por fuente: el tablero combina tres organismos.
+        "fuente_links": [
+            ("Empleo (OEDE)", "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"),
+            ("Producción minera (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025"),
+            ("Exportaciones mineras (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/exportaciones-mineras-grupo-rubro-salta-2019-2026"),
+            ("Recaudación (Secretaría de Minería de la Nación)", "https://www.argentina.gob.ar/economia/mineria"),
+        ],
         "cobertura": "2007–2025",
         "keywords": [
             "minería", "litio", "metalíferos", "no metalíferos", "rocas de aplicación", "empleo minero",
@@ -1339,7 +1346,9 @@ TEMAS = [
                      {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
                      {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
              ],
-             "unidad": "puestos"},
+             "unidad": "puestos",
+             "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)",
+             "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"},
             {"id": "min-empleo-genero", "type": "line",
              "title": "Empleo minero por género",
              "descr": "Puestos registrados en minería, por género.",
@@ -1350,7 +1359,9 @@ TEMAS = [
                      {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
                      {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
              ],
-             "unidad": "puestos"},
+             "unidad": "puestos",
+             "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)",
+             "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"},
             {"id": "min-recaud-impuesto", "type": "stacked-bar",
              "title": "Aporte tributario del sector por impuesto (nacional)",
              "descr": "Recaudación del sector minero por tipo de impuesto. Dato nacional, no atribuible a Salta.",
@@ -1359,7 +1370,8 @@ TEMAS = [
                  {"kind": "metric", "label": "Moneda", "options": ["recaud_ars", "recaud_usd"]},
              ],
              "unidad": "millones de $",
-             "fuente": "Secretaría de Minería de la Nación (aporte tributario del sector, nacional)"},
+             "fuente": "Secretaría de Minería de la Nación (aporte tributario del sector, nacional)",
+             "fuente_url": "https://www.argentina.gob.ar/economia/mineria"},
             # --- Producción declarada al canon minero: un gráfico por grupo y por unidad, porque
             # no hay total sumable entre sustancias (toneladas, m³, m², onzas, DMT).
             {"id": "min-prod-litio", "type": "line", "huecos": True,
@@ -1372,7 +1384,8 @@ TEMAS = [
              "x": "anio", "seriesBy": "sustancia", "metrica": "prod_tn",
              "fixed": {"grano": "anual", "clasificacion": "Litio"},
              "unidad": "toneladas",
-             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025"},
             {"id": "min-prod-nometal", "type": "line", "huecos": True,
              "title": "Producción de minerales no metalíferos",
              "descr": "Toneladas declaradas al canon minero, por sustancia. Los boratos son la serie "
@@ -1381,7 +1394,8 @@ TEMAS = [
              "x": "anio", "seriesBy": "sustancia", "metrica": "prod_tn",
              "fixed": {"grano": "anual", "clasificacion": "No metalíferos"},
              "unidad": "toneladas",
-             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025"},
             {"id": "min-prod-metal", "type": "line", "huecos": True,
              "title": "Producción de metalíferos",
              "descr": "Doré de oro y plata en onzas troy y concentrado de cobre en toneladas métricas "
@@ -1393,7 +1407,8 @@ TEMAS = [
                  {"kind": "metric", "label": "Producto", "options": ["prod_onzas", "prod_dmt"]},
              ],
              "unidad": "onzas troy",
-             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025"},
             {"id": "min-prod-rocas", "type": "line", "huecos": True,
              "title": "Producción de rocas de aplicación",
              "descr": "Volumen declarado al canon minero, separado por unidad de medida: áridos, "
@@ -1405,7 +1420,8 @@ TEMAS = [
                  {"kind": "metric", "label": "Unidad", "options": ["prod_m3", "prod_tn", "prod_m2"]},
              ],
              "unidad": "m³",
-             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras"},
+             "fuente": "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-rocas-aplicacion-salta-2016-2025"},
             # --- Exportaciones mineras (fuente provincial; el INDEC oculta el oro por secreto).
             {"id": "min-expo-grupo", "type": "stacked-bar",
              "title": "Exportaciones mineras por grupo, en dólares FOB",
@@ -1422,7 +1438,8 @@ TEMAS = [
                      {"value": "pct", "label": "% del total", "metric": "expo_min", "percent": True, "unidad": "%"}]},
              ],
              "unidad": "millones US$",
-             "fuente": "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC"},
+             "fuente": "Secretaría de Minería y Energía de Salta (portal de datos abiertos de Salta), en base a DGE e INDEC",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/exportaciones-mineras-grupo-rubro-salta-2019-2026"},
             {"id": "min-expo-rubro", "type": "barh",
              "title": "Exportaciones mineras por rubro",
              "descr": "Rubros ordenados por valor exportado en el año elegido, en millones de dólares "
@@ -1433,7 +1450,8 @@ TEMAS = [
                  {"dim": "anio", "label": "Año", "kind": "year"},
              ],
              "sort": "desc", "unidad": "millones US$",
-             "fuente": "Secretaría de Minería y Energía de Salta, en base a DGE y INDEC"},
+             "fuente": "Secretaría de Minería y Energía de Salta (portal de datos abiertos de Salta), en base a DGE e INDEC",
+             "fuente_url": "https://datospublicos.salta.gob.ar/dataset/exportaciones-mineras-grupo-rubro-salta-2019-2026"},
         ],
     },
     # ======================================================================
@@ -2502,7 +2520,7 @@ TEMAS = [
         ),
         "resumen_corto": "Inversión y personal en investigación y desarrollo.",
         "fuente": "RICyT / MINCyT — Indicadores de ciencia y tecnología",
-        "fuente_url": "https://www.argentina.gob.ar/ciencia/indicadorescti",
+        "fuente_url": "https://www.argentina.gob.ar/ciencia/indicadores-cti",
         "cobertura": "2003–2024",
         "keywords": [
             "I+D", "investigación", "desarrollo", "innovación", "ciencia", "tecnología", "CONICET",
@@ -3008,7 +3026,7 @@ TEMAS = [
         ),
         "resumen_corto": "Repitencia, egreso y resultados Aprender 2025, por departamento.",
         "fuente": "CESS sobre la base del Relevamiento Anual 2025 y Aprender 2025 (Ministerio de Educación de la Nación)",
-        "fuente_url": "https://www.argentina.gob.ar/educacion/evaluacion-informacion-educativa",
+        "fuente_url": "https://www.argentina.gob.ar/capital-humano/educacion/informacion-y-evaluacion-educativa",
         "cobertura": "2025",
         "keywords": [
             "educación", "aprendizajes", "Aprender", "pruebas Aprender", "lengua", "matemática",
