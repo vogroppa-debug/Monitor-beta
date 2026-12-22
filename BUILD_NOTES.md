@@ -32,8 +32,9 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### turismo
 - turismo: consolidado provincial de Salta (Ciudad de Salta + Cafayate) a partir de la EOH-INDEC; conteos sumados entre localidades y tasas (ocupación, estadía) recalculadas.
 - turismo: agregación trimestral/anual por suma de los meses (conteos); la EOH termina en noviembre de 2025 (serie discontinuada).
-- viajeros: 1 valor(es) a >1000× de la mediana (mediana=43624.5); revisar posible artefacto de parseo.
-- pernoctaciones: 2 valor(es) a >1000× de la mediana (mediana=85928.5); revisar posible artefacto de parseo.
+- turismo: 2019-2020 sumados el 22-12-2026 (datos/metodologia/Actualizar_Turismo_EOH_2019_2020.md): oferta de los cuadros del INDEC (dic-2019 y dic-2020) y viajeros y pernoctaciones de datos.gob.ar, que coinciden entre sí y con 2021-2025. Abril y mayo de 2020 no hubo encuesta (hoteles cerrados): conteos en 0 y sin ocupación. De junio a diciembre de 2020 el INDEC no publica residentes / no residentes: esos períodos no muestran la apertura.
+- viajeros: 1 valor(es) a >1000× de la mediana (mediana=44773); revisar posible artefacto de parseo.
+- pernoctaciones: 2 valor(es) a >1000× de la mediana (mediana=89271); revisar posible artefacto de parseo.
 ### agricultura
 - agricultura: campañas 2018/19–2025/26 (MAGyP); el año indica el inicio de campaña.
 - agricultura: 'Salta' es el total provincial (suma de departamentos); el rendimiento provincial se calcula como producción/superficie cosechada, no como promedio simple.
@@ -261,7 +262,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 65 indicadores en el índice provincial.
 - 42 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: escrita.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Monto contratado de las obras públicas finalizadas (millones de pesos corrientes) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — Potencia instalada (MW) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — D1.11 Índice de capacidades municipales (0-100, promedio de los 60) (provincial): Sin rango: el mejor y el peor valor coinciden.
@@ -308,7 +309,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `vitivinicultura`: 132 filas, cobertura 2015–2025.
 - `produccion-energia`: 3150 filas, cobertura 2018–2026.
 - `empleo`: 4432 filas, cobertura 2015–2025.
-- `turismo`: 738 filas, cobertura 2021–2025.
+- `turismo`: 996 filas, cobertura 2019–2025.
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.
 - `resultado-fiscal`: 1876 filas, cobertura 2021–2026.

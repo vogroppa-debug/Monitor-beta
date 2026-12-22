@@ -600,9 +600,13 @@ def turismo():
     df["n_mes"] = df["n_mes"].astype(int)
     df["trimestre"] = [_trim_label(a, m) for a, m in zip(df["anio"], df["n_mes"])]
     df["mes_lbl"] = [f"{a}-{m:02d}" for a, m in zip(df["anio"], df["n_mes"])]
+    # Jun-dic 2020: el INDEC no publica la apertura por residencia (hay total pero no
+    # residentes / no residentes). El período que contiene un mes así no emite esos segmentos:
+    # sumar sólo los meses con dato los mostraría como una caída.
+    df["falta_seg"] = (df["pernoctaciones_residentes"].isna() & (df["pernoctaciones"] > 0)).astype(int)
 
     # Consolidar las localidades de Salta por mes (sumar conteos).
-    mens = df.groupby(["anio", "n_mes", "mes_lbl", "trimestre"], as_index=False)[num].sum()
+    mens = df.groupby(["anio", "n_mes", "mes_lbl", "trimestre"], as_index=False)[num + ["falta_seg"]].sum()
 
     rows = []
     # segmentos de viajeros y pernoctaciones
@@ -613,9 +617,11 @@ def turismo():
         # sub: dict con columnas ya agregadas para el período (sumas de conteos)
         hd, ho = sub["habitaciones_disponibles"], sub["habitaciones_ocupadas"]
         for seg, col in SEG_V:
-            rows.append([grano, anio, mes_lbl, trim, seg, "viajeros", round(sub[col], 1)])
+            if seg == "Total" or not sub["falta_seg"]:
+                rows.append([grano, anio, mes_lbl, trim, seg, "viajeros", round(sub[col], 1)])
         for seg, col in SEG_P:
-            rows.append([grano, anio, mes_lbl, trim, seg, "pernoctaciones", round(sub[col], 1)])
+            if seg == "Total" or not sub["falta_seg"]:
+                rows.append([grano, anio, mes_lbl, trim, seg, "pernoctaciones", round(sub[col], 1)])
         if hd:
             rows.append([grano, anio, mes_lbl, trim, "Total", "ocupacion_hab", round(100.0 * ho / hd, 1)])
         if sub["viajeros"]:
@@ -629,7 +635,8 @@ def turismo():
     # Trimestral y anual: sumar conteos de los meses; establecimientos = promedio del período.
     def agg_group(keys, grano, mes_lbl_fn, trim_fn):
         g = mens.groupby(keys, as_index=False).agg(
-            {**{c: "sum" for c in num if c != "establecimientos"}, "establecimientos": "mean", "anio": "first"})
+            {**{c: "sum" for c in num if c != "establecimientos"}, "establecimientos": "mean",
+             "falta_seg": "max", "anio": "first"})
         for r in g.itertuples(index=False):
             d = r._asdict()
             push(grano, mes_lbl_fn(d), trim_fn(d), int(d["anio"]), d)
@@ -658,6 +665,11 @@ def turismo():
             "EOH-INDEC; conteos sumados entre localidades y tasas (ocupación, estadía) recalculadas.",
             "turismo: agregación trimestral/anual por suma de los meses (conteos); la EOH termina "
             "en noviembre de 2025 (serie discontinuada).",
+            "turismo: 2019-2020 sumados el 22-12-2026 (datos/metodologia/Actualizar_Turismo_EOH_2019_2020.md): "
+            "oferta de los cuadros del INDEC (dic-2019 y dic-2020) y viajeros y pernoctaciones de "
+            "datos.gob.ar, que coinciden entre sí y con 2021-2025. Abril y mayo de 2020 no hubo "
+            "encuesta (hoteles cerrados): conteos en 0 y sin ocupación. De junio a diciembre de 2020 "
+            "el INDEC no publica residentes / no residentes: esos períodos no muestran la apertura.",
         ],
     }
 

@@ -675,12 +675,17 @@ TEMAS = [
         "resumen": (
             "Actividad turística de Salta medida por la Encuesta de Ocupación Hotelera (EOH) del "
             "INDEC: viajeros, pernoctaciones, ocupación de habitaciones y estadía media, "
-            "consolidando la Ciudad de Salta y Cafayate, desde 2021."
+            "consolidando la Ciudad de Salta y Cafayate, desde 2019. En 2020 la actividad cayó por "
+            "el cierre de la pandemia: en abril y mayo no hubo encuesta."
         ),
         "resumen_corto": "Viajeros, pernoctaciones y ocupación hotelera de Salta.",
         "fuente": "Encuesta de Ocupación Hotelera (EOH) — INDEC",
         "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-56",
-        "cobertura": "2021–2025",
+        "fuente_links": [
+            ("Encuesta de Ocupación Hotelera, cuadros (INDEC)", "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-56"),
+            ("Viajeros y pernoctes por localidad (datos.gob.ar)", "https://datos.gob.ar/dataset/encuesta-ocupacion-hotelera-parahotelera-eoh"),
+        ],
+        "cobertura": "2019–2025",
         "keywords": [
             "turismo", "hotel", "hotelería", "ocupación hotelera", "viajeros", "turistas",
             "pernoctaciones", "estadía", "plazas", "habitaciones", "EOH", "Cafayate",
@@ -698,7 +703,8 @@ TEMAS = [
         "charts": [
             {"id": "tur-viajeros", "type": "line",
              "title": "Viajeros por tipo de residencia",
-             "descr": "Viajeros hospedados en Salta, según residentes y no residentes en el país.",
+             "descr": "Viajeros hospedados en Salta, según residentes y no residentes en el país."
+                      " En 2020, del segundo trimestre en adelante, el INDEC no publica la apertura por residencia (en abril y mayo no hubo encuesta): la línea pasa del primer trimestre de 2020 al de 2021.",
              "x": "trimestre", "seriesBy": "segmento", "metrica": "viajeros",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total"],
              "controls": [
@@ -722,7 +728,8 @@ TEMAS = [
              "unidad": "%"},
             {"id": "tur-pernoctaciones", "type": "stacked-area",
              "title": "Pernoctaciones por tipo de residencia",
-             "descr": "Noches de alojamiento (pernoctaciones), de residentes y no residentes.",
+             "descr": "Noches de alojamiento (pernoctaciones), de residentes y no residentes."
+                      " En 2020, del segundo trimestre en adelante, el INDEC no publica la apertura por residencia (en abril y mayo no hubo encuesta): la línea pasa del primer trimestre de 2020 al de 2021.",
              "x": "trimestre", "seriesBy": "segmento", "metrica": "pernoctaciones",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total"], "stack": True,
              "controls": [
