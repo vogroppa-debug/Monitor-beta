@@ -65,6 +65,8 @@ documentada en `datos/metodologia/` (`Metodologia_*.md` y `Actualizar_*.md`, uno
    - Conectividad (ENACOM): `python scripts/salta_enacom_conectividad.py` (series provinciales) y luego
      `python scripts/salta_enacom_localidades.py` (localidades y departamentos). ENACOM publica por
      localidad solo el ultimo trimestre: correrlo cada trimestre para que se acumule la serie.
+   - Índice compuesto de conectividad (ENACOM): script de `datos/metodologia/Actualizar_ENACOM_ICC_Salta.md`
+     con `--salida datos`; también acumula la apertura por departamento, así que va una vez por trimestre.
 2. Volver a correr `python build.py` (segundos, offline). El sitio queda actualizado.
 
 El build **no** re-descarga nada: lee los CSV ya generados. Ver `BUILD_NOTES.md` (se regenera en

@@ -1602,7 +1602,8 @@ TEMAS = [
             "habitantes, accesos por tecnología y velocidad media de bajada, trimestral desde 2015, con "
             "el total del país como referencia. Por departamento, accesos cada 100 hogares (base Censo "
             "2022) y participación de la fibra óptica, a partir de los datos por localidad de ENACOM "
-            "(desde 2026-T2)."
+            "(desde 2026-T2). El índice compuesto de conectividad, que resume velocidad y tecnología, "
+            "tiene su propio tablero."
         ),
         "resumen_corto": "Internet fijo: penetración, tecnologías, velocidad y brecha por departamento.",
         "fuente": "ENACOM (datos abiertos de internet) e INDEC (Censo 2022, hogares)",
@@ -1671,6 +1672,90 @@ TEMAS = [
              "fixed": {"grano": "anual", "ambito": "Salta", "tecnologia": "Total"},
              "controls": [{"dim": "anio", "label": "Año", "kind": "year"}],
              "sort": "desc", "unidad": "%"},
+        ],
+    },
+    # ======================================================================
+    {
+        "id": "conectividad-icc",
+        "area": "ciencia",
+        "eje_pdes": "economico-productivo",
+        "title": "Índice compuesto de conectividad (ICC)",
+        "resumen": (
+            "Calidad de la conexión a internet fijo en Salta, en un índice de 0 a 100 elaborado por el "
+            "CESS con datos de ENACOM: promedia un subíndice de velocidad (qué parte de los accesos "
+            "tiene velocidades altas) y uno de tecnología (qué parte usa fibra óptica, cablemódem u "
+            "otras tecnologías). Serie trimestral desde 2014 y apertura por departamento desde 2026-T2."
+        ),
+        "resumen_corto": "Índice de 0 a 100 de velocidad y tecnología de los accesos a internet fijo.",
+        "advertencia": (
+            "Mide la composición de los accesos fijos por velocidad contratada y tecnología, no la "
+            "velocidad real ni la cobertura de internet móvil. La serie provincial y la apertura por "
+            "departamento no ponderan igual el satelital (ver el gráfico por departamento)."
+        ),
+        "frecuencia": "Trimestral",
+        "fuente": "ENACOM (datos abiertos de internet); índice elaborado por el CESS",
+        "fuente_url": "https://indicadores.enacom.gob.ar/DatosAbiertos/Internet/default",
+        "fuente_links": [
+            ("Accesos por rango de velocidad, por provincia (ENACOM)", "https://indicadores.enacom.gob.ar/DatosAbiertos/Internet/accesos-velocidad-rango-provincias.aspx"),
+            ("Accesos por tecnología, por provincia (ENACOM)", "https://indicadores.enacom.gob.ar/DatosAbiertos/Internet/accesos-tecnologias-provincias.aspx"),
+            ("Accesos por velocidad, por localidad (ENACOM)", "https://indicadores.enacom.gob.ar/DatosAbiertos/Internet/accesos-velocidad-localidades.aspx"),
+            ("Accesos por tecnología, por localidad (ENACOM)", "https://indicadores.enacom.gob.ar/DatosAbiertos/Internet/accesos-tecnologias-localidades.aspx"),
+        ],
+        "cobertura": "2014–2026 (por departamento, desde 2026)",
+        "keywords": [
+            "índice compuesto de conectividad", "ICC", "conectividad", "internet", "banda ancha",
+            "velocidad", "Mbps", "fibra óptica", "cablemódem", "satelital", "ENACOM", "brecha digital",
+            "economía del conocimiento", "calidad de internet",
+        ],
+        "tags": ["infraestructura-logistica"],
+        "kpis": [
+            {"label": "Índice compuesto de conectividad", "metrica": "icc",
+             "fixed": {"grano": "trimestral", "departamento": "Salta",
+                       "indice": "Índice compuesto (ICC)"},
+             "cmp": "quarter", "year": "latest", "unidad": "puntos (0-100)", "format": "dec1",
+             "display": "nivel", "sentido": "mayor_mejor", "grafico": "icc-serie",
+             "tabla_nota": "Promedio de los subíndices de velocidad y de tecnología de los accesos a internet fijo, de 0 a 100. La variación va en puntos."},
+            {"label": "Subíndice de velocidad de internet fijo", "metrica": "icc",
+             "fixed": {"grano": "trimestral", "departamento": "Salta",
+                       "indice": "Subíndice de velocidad"},
+             "cmp": "quarter", "year": "latest", "unidad": "puntos (0-100)", "format": "dec1",
+             "display": "nivel", "sentido": "mayor_mejor", "grafico": "icc-serie",
+             "tabla_nota": "Accesos ponderados por rango de velocidad: hasta 1 Mbps pesa 0, de 1 a 10 Mbps 0,25, de 10 a 30 Mbps 0,60 y más de 30 Mbps 1. La variación va en puntos."},
+            {"label": "Subíndice de tecnología de internet fijo", "metrica": "icc",
+             "fixed": {"grano": "trimestral", "departamento": "Salta",
+                       "indice": "Subíndice de tecnología"},
+             "cmp": "quarter", "year": "latest", "unidad": "puntos (0-100)", "format": "dec1",
+             "display": "nivel", "sentido": "mayor_mejor", "grafico": "icc-serie",
+             "tabla_nota": "Accesos ponderados por tecnología: fibra óptica 1, cablemódem 0,75, wireless 0,45, ADSL 0,15 y otras (incluido el satelital) 0. La variación va en puntos."},
+        ],
+        "charts": [
+            {"id": "icc-serie", "type": "line",
+             "title": "Índice compuesto de conectividad y sus subíndices",
+             "descr": "Serie provincial, de 0 a 100. El índice es el promedio de los dos subíndices. "
+                      "En 2024-T3 ENACOM repite los accesos por velocidad de 2023-T4, por eso el "
+                      "subíndice de velocidad baja ese trimestre; en 2024-T4 salta de 61 a 78 por un "
+                      "cambio en los rangos informados.",
+             "x": "trimestre", "seriesBy": "indice", "metrica": "icc",
+             "fixed": {"departamento": "Salta"},
+             "controls": [
+                 {"kind": "freq", "label": "Frecuencia", "default": "trimestral", "options": [
+                     {"value": "trimestral", "label": "Trimestral", "x": "trimestre", "grano": "trimestral"},
+                     {"value": "anual", "label": "Anual (promedio)", "x": "anio", "grano": "anual"}]},
+             ],
+             "unidad": "puntos (0-100)"},
+            {"id": "icc-depto", "type": "barh",
+             "title": "Índice compuesto de conectividad por departamento",
+             "descr": "Último trimestre disponible del año, desde la tabla de ENACOM por localidad. "
+                      "Acá el satelital pesa 0,45; en la serie provincial ENACOM lo incluye en "
+                      "«otros», que pesa 0. Por eso el total de Salta con esta ponderación es más "
+                      "alto que el de la serie: en {icc_trim_loc}, {icc_loc_salta} contra "
+                      "{icc_prov_salta}.",
+             "x": "departamento", "seriesBy": None, "metrica": "icc_loc",
+             "fixed": {"grano": "anual"},
+             "controls": [{"dim": "indice", "label": "Índice", "kind": "select",
+                           "default": "Índice compuesto (ICC)"},
+                          {"dim": "anio", "label": "Año", "kind": "year"}],
+             "sort": "desc", "unidad": "puntos (0-100)"},
         ],
     },
     # ======================================================================

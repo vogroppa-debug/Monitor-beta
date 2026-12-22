@@ -314,6 +314,10 @@ def construir_tema(tmeta):
     charts = []
     for ch in tmeta["charts"]:
         ch = json.loads(json.dumps(ch))  # copia profunda
+        # Marcadores {clave} del texto del gráfico que resuelve el adaptador con el último dato
+        # (`textos`), para que la descripción no quede vieja en cada actualización.
+        for k, v in data.get("textos", {}).items():
+            ch["descr"] = ch.get("descr", "").replace("{%s}" % k, v)
         anio_def = a_complete if ch.get("grano") == "anual" or "grano" in ch.get("fixed", {}) else a_latest
         if ch.get("grano") == "mensual" or ch.get("fixed", {}).get("grano") == "mensual":
             anio_def = a_latest

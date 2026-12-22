@@ -2273,6 +2273,94 @@ def conectividad():
     }
 
 
+
+# Índice compuesto de conectividad (ICC) de ENACOM. Los CSV los genera
+# `datos/metodologia/Actualizar_ENACOM_ICC_Salta.md`; la metodología está en
+# `Metodologia_ENACOM_ICC_Salta.md`. Dos bases que NO se mezclan:
+#   - «provincial» (métrica `icc`): serie trimestral desde 2014 con la tabla provincial de ENACOM, que suma el
+#     satelital dentro de «otros» (peso 0);
+#   - «localidades» (métrica `icc_loc`): último trimestre de la tabla por localidad (se acumula desde 2026-T2), con el
+#     satelital en 0,45; trae los departamentos y su propio total provincial («Salta»).
+ICC_METRICAS = {
+    "icc": {"label": "Índice compuesto de conectividad (serie provincial)", "unidad": "puntos (0-100)", "agg": "mean"},
+    "icc_loc": {"label": "Índice compuesto de conectividad (desde localidades)", "unidad": "puntos (0-100)",
+                "agg": "mean"},
+}
+ICC_INDICES = {"ICC": "Índice compuesto (ICC)", "IV": "Subíndice de velocidad", "IT": "Subíndice de tecnología"}
+
+
+def _coma(x, d=1):
+    return f"{x:.{d}f}".replace(".", ",")
+
+
+def icc_conectividad():
+    rows = []
+
+    # La base va en la métrica (no en una dimensión) para que el selector de año del ranking por
+    # departamento ofrezca sólo los años que tienen datos por localidad.
+    def add(grano, y, t, depto, base, ind, v):
+        if pd.notna(v):
+            met = "icc" if base == "provincial" else "icc_loc"
+            rows.append([grano, int(y), t, depto, ICC_INDICES[ind], met, round(float(v), 2)])
+
+    s = pd.read_csv(_src("ENACOM_ICC_Salta_trimestral.csv"), encoding="utf-8-sig")
+    for r in s.itertuples(index=False):
+        for ind in ICC_INDICES:
+            add("trimestral", r.anio, f"{r.anio}-T{r.trimestre}", "Salta", "provincial", ind, getattr(r, ind))
+    # Anual = promedio de los trimestres del año (como `conectividad`)
+    for y, g in s.groupby("anio"):
+        for ind in ICC_INDICES:
+            add("anual", y, "", "Salta", "provincial", ind, g[ind].mean())
+
+    dep = pd.read_csv(_src("ENACOM_ICC_Salta_departamentos.csv"), encoding="utf-8-sig", dtype={"depto_cod": str})
+    dep = dep[dep["depto_cod"] != "66000"]          # accesos sin departamento identificado
+    dep["departamento"] = [("Salta" if c == "66" else norm_dept(d)) for c, d in zip(dep.depto_cod, dep.departamento)]
+    # 'anual' = último trimestre disponible de cada año (es un corte, como en `conectividad`)
+    ult = dep.groupby("anio")["trimestre"].transform("max") == dep["trimestre"]
+    for grano, sub in (("trimestral", dep), ("anual", dep[ult])):
+        for r in sub.itertuples(index=False):
+            t = f"{r.anio}-T{r.trimestre}" if grano == "trimestral" else ""
+            for ind in ICC_INDICES:
+                add(grano, r.anio, t, r.departamento, "localidades", ind, getattr(r, ind))
+
+    fields = ["grano", "anio", "trimestre", "departamento", "indice", "metrica", "valor"]
+    deptos = [d for d in sorted({r[3] for r in rows}) if d not in NON_GEO and d not in PROVINCIAL_TOKENS]
+    trimestres = sorted({r[2] for r in rows if r[2]}, key=_trim_key)
+    p0, us = s.iloc[0], s.iloc[-1]
+    ud = dep[dep.depto_cod == "66"].sort_values(["anio", "trimestre"]).iloc[-1]
+    it_prov = s[(s.anio == ud["anio"]) & (s.trimestre == ud["trimestre"])]["IT"].iloc[0]
+    return {
+        "fields": fields,
+        "rows": rows,
+        "dims": {
+            "anio": sorted({int(r[1]) for r in rows}),
+            "trimestre": trimestres,
+            "departamento": deptos,
+            "indice": list(ICC_INDICES.values()),
+        },
+        "metricas": ICC_METRICAS,
+        "trims_completos": trimestres,
+        # Para la descripción del ranking por departamento (ver `build.construir_tema`).
+        "textos": {
+            "icc_trim_loc": "%d-T%d" % (ud["anio"], ud["trimestre"]),
+            "icc_loc_salta": _coma(ud["ICC"]),
+            "icc_prov_salta": _coma(s[(s.anio == ud["anio"]) & (s.trimestre == ud["trimestre"])]["ICC"].iloc[0]),
+        },
+        "notas": [
+            "conectividad-icc: índice compuesto de conectividad = 0,5 × subíndice de velocidad + 0,5 × "
+            "subíndice de tecnología, ambos de 0 a 100, con accesos a internet fijo de ENACOM. Serie "
+            "provincial %d-T%d a %d-T%d (ICC %s en el último trimestre)." % (
+                p0["anio"], p0["trimestre"], us["anio"], us["trimestre"], _coma(us["ICC"], 2)),
+            "conectividad-icc: por departamento, desde la tabla de ENACOM por localidad (sólo el último "
+            "trimestre; se acumula en cada actualización), con el satelital en 0,45. En la serie "
+            "provincial ENACOM lo suma a «otros» (peso 0): en %d-T%d el subíndice de tecnología da "
+            "%s desde localidades y %s en la serie provincial." % (ud["anio"], ud["trimestre"], _coma(ud["IT"]), _coma(it_prov)),
+            "conectividad-icc: ENACOM publica para 2024-T3 los mismos accesos por velocidad que en "
+            "2023-T4 (el subíndice de velocidad baja ese trimestre), y en 2024-T4 los rangos de "
+            "velocidad cambian de golpe (de 61 a 78 puntos).",
+        ],
+    }
+
 # ==========================================================================
 # TEMAS SOCIALES — Dimensiones I a IV de las notas técnicas de indicadores sociales
 # (xlsx estáticos elaborados por el CESS, en datos-drive/). Casi todo es UN corte por
@@ -5193,6 +5281,7 @@ ADAPTERS = {
     "exportaciones": exportaciones,
     "salud": salud,
     "conectividad": conectividad,
+    "conectividad-icc": icc_conectividad,
     "condiciones-vida": condiciones_vida,
     "salud-reproduccion": salud_reproduccion,
     "educacion-aprendizajes": educacion_aprendizajes,
