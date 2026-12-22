@@ -221,6 +221,12 @@ PDES_FUENTE_SNIC = ("Sistema Nacional de Información Criminal (SNIC, Ministerio
 # Una fuente nueva
 # sin forma corta se muestra completa y queda anotada en BUILD_NOTES.md para agregarla acá.
 FUENTE_CORTA = {
+    "BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)": "BCRA",
+    "APN y Sistema Provincial de Áreas Protegidas, vía datos públicos de Salta": "APN y Salta",
+    "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)": "OEDE",
+    "ENACOM (datos abiertos de internet); índice elaborado por el CESS": "ENACOM y CESS",
+    "ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)": "ENARGAS",
+    "Permisos de edificación — INDEC; DGE y Censo (2019-2020)": "INDEC y DGE",
     "CESS sobre la base del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC/REDATAM)":
         "CNPV 2022",
     "CESS sobre la base de defunciones y nacimientos 2021-2023 (DEIS, Ministerio de Salud) y "
