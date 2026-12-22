@@ -7,12 +7,17 @@ con un 1 en la columna F («estratégicos»). `MATRIZ` repite esas filas EN EL M
 indicador original) y dice qué filas de la tabla maestra los cubren, con el mismo formato de
 clave que `priorizados.GRILLA`. `nota` marca los equivalentes aproximados («≈» en la tabla).
 
+Se suman los del área sociocultural: `datos/Tabla_1_estrategicos_sociocultural.xlsx` (copia de
+«Tabla 1.xlsx» del Drive, carpeta Monitor/09 10; Hoja1). Ahí son estratégicos TODOS los indicadores
+de la columna F («Indicador»), en orden; `MATRIZ_SOCIO` los repite con sus filas de la tabla.
+
 Es el primer botón del filtro de la portada («Indicadores estratégicos»); el segundo, «Base
 diagnóstica», son los 61 de `priorizados.py`.
 
 Controles (cortan el build):
 - `cargar`: las filas marcadas en el Excel y `MATRIZ` deben coincidir (N° e indicador original).
   Si alguien marca o desmarca un indicador, hay que reflejarlo acá.
+- `cargar_socio`: los textos de la columna F de la Tabla 1 y `MATRIZ_SOCIO` deben coincidir.
 - `marcar`: cada clave de `filas` tiene que existir en la tabla.
 """
 import openpyxl
@@ -23,6 +28,10 @@ from programas_pdes import nombre_clave
 ARCHIVO = "Matriz_indicadores_estrategicos.xlsx"
 HOJA = "Indicadores"
 COL_ESTRATEGICO = 5          # columna F
+
+ARCHIVO_SOCIO = "Tabla_1_estrategicos_sociocultural.xlsx"
+HOJA_SOCIO = "Hoja1"
+COL_SOCIO_INDICADOR = 5      # columna F
 
 
 def _e(n, original, filas=(), nota=""):
@@ -91,6 +100,51 @@ MATRIZ = [
 ]
 
 
+# Área sociocultural (Tabla 1): `n` es el orden en la planilla y `original`, el texto de la columna F.
+MATRIZ_SOCIO = [
+    # --- Desarrollo sociocultural
+    _e(1, "Porcentaje de población en hogares con necesidades básicas insatisfechas (NBI).",
+       [("pdes-privacion", "Personas en hogares con NBI")]),
+    _e(2, "Porcentaje de personas en hogares con acceso a agua de red.",
+       [("pdes-privacion", "Personas en hogares sin agua de red pública")],
+       "La matriz propone el porcentaje de personas en hogares CON acceso a agua de red; la tabla "
+       "muestra el complemento, las personas en hogares sin agua de red pública."),
+    _e(3, "Porcentaje de población indígena u originaria que reside en hogares con NBI.",
+       [("pdes-privacion", "Personas indígenas en hogares con NBI")]),
+    # --- Salud (DEIS, trienios)
+    _e(4, "Tasa de mortalidad infantil por 1.000 nacidos vivos.",
+       [("pdes-salud", "Tasa de mortalidad infantil")]),
+    _e(5, "Porcentaje de nacidos vivos con bajo peso al nacer (<2.500 g).",
+       [("pdes-salud", "Nacidos vivos con bajo peso al nacer")]),
+    _e(6, "Tasa de fecundidad de mujeres de 15 a 19 años por 1.000 mujeres de esa edad.",
+       [("pdes-salud", "Fecundidad adolescente (15 a 19)")]),
+    # --- Educación
+    _e(7, "Tasa de asistencia escolar de la población de 3 a 17 años.",
+       [("pdes-asistencia", "Tasa de asistencia escolar, 3 a 17 años")]),
+    _e(8, "Porcentaje de estudiantes con desempeño satisfactorio o avanzado en Matemática.",
+       [("pdes-educacion", "Aprender 6.º grado, Matemática: alumnos en nivel satisfactorio o avanzado")]),
+    _e(9, "Porcentaje de estudiantes con desempeño satisfactorio o avanzado en Lengua.",
+       [("educacion-aprendizajes", "Aprender 6.º grado, Lengua: alumnos en nivel satisfactorio o avanzado")]),
+    _e(10, "Tasa de asistencia escolar de población indígena de 4 a 17 años.",
+       [("pdes-asistencia", "Tasa de asistencia escolar de la población indígena, 4 a 17 años")]),
+    # --- Trabajo
+    _e(11, "Tasa de empleo de la población de 18 a 64 años.",
+       [("pdes-trabajo", "Tasa de empleo, 18 a 64 años")]),
+    _e(12, "Tasa de desocupación de la población de 18 años y más.",
+       [("pdes-trabajo", "Tasa de desocupación, 18 años y más")]),
+    _e(13, "Tasa de informalidad de personas ocupadas entre 18 y 64 años de edad",
+       [("pdes-trabajo", "Informalidad laboral, ocupados de 18 a 64 años")]),
+    _e(14, "Brecha de participación: tasa de actividad de varones de 18 a 64 años menos la de "
+           "mujeres, en puntos porcentuales. Se incluyen las tasas por sexo y la informalidad por "
+           "sexo como indicadores complementarios.",
+       [("pdes-trabajo", "Brecha de participación varones-mujeres, 18 a 64 años"),
+        ("pdes-trabajo", "Tasa de actividad de mujeres, 18 a 64 años"),
+        ("pdes-trabajo", "Tasa de actividad de varones, 18 a 64 años")],
+       "La matriz suma como complementarias las tasas de actividad por sexo (en la tabla) y la "
+       "informalidad por sexo, que todavía no está en el sitio."),
+]
+
+
 def cargar(xlsx_path):
     """Lee la matriz, toma las filas marcadas como estratégicas y las completa con `MATRIZ`.
     Corta si no coinciden."""
@@ -110,6 +164,33 @@ def cargar(xlsx_path):
             "Excel, %d en MATRIZ. Diferencias (N°, indicador original): %s"
             % (ARCHIVO, len(leidos), len(esperados), dif[:6]))
     return [dict(e, sector=_txt(r[1]), propuesto=_txt(r[3])) for e, r in zip(MATRIZ, marcadas)]
+
+
+def cargar_socio(xlsx_path):
+    """Lee la Tabla 1 (área sociocultural): todos los indicadores de la columna F son estratégicos.
+    El sector (columna A) viene en celdas combinadas: se arrastra hacia abajo. Corta si no coincide
+    con `MATRIZ_SOCIO`."""
+    ws = openpyxl.load_workbook(xlsx_path, read_only=True, data_only=True)[HOJA_SOCIO]
+    filas, sector, en_datos = [], "", False
+    for r in ws.iter_rows(values_only=True):
+        if not r or len(r) <= COL_SOCIO_INDICADOR:
+            continue
+        if not en_datos:            # los datos empiezan debajo del encabezado «Indicador»
+            en_datos = _txt(r[COL_SOCIO_INDICADOR]) == "Indicador"
+            continue
+        if _txt(r[0]):
+            sector = _txt(r[0])
+        if _txt(r[COL_SOCIO_INDICADOR]):
+            filas.append((sector, _txt(r[COL_SOCIO_INDICADOR])))
+    leidos = [ind for _, ind in filas]
+    esperados = [_txt(e["original"]) for e in MATRIZ_SOCIO]
+    if leidos != esperados:
+        dif = sorted(set(leidos) ^ set(esperados))
+        raise RuntimeError(
+            "La Tabla 1 de estratégicos socioculturales (%s) no coincide con "
+            "estrategicos.MATRIZ_SOCIO: %d indicadores en el Excel, %d en MATRIZ_SOCIO. "
+            "Diferencias: %s" % (ARCHIVO_SOCIO, len(leidos), len(esperados), dif[:6]))
+    return [dict(e, sector=sector, propuesto="") for e, (sector, _) in zip(MATRIZ_SOCIO, filas)]
 
 
 def marcar(matriz, tabla):

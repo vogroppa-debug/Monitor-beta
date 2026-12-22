@@ -468,9 +468,12 @@ def main():
     # cubren cada uno de los 61 de la grilla y arma el listado de los que faltan.
     prior = priorizados.marcar(priorizados.cargar(adapters._src(priorizados.ARCHIVO)), tabla_ind)
     # Indicadores estratégicos (estrategicos.py): primer botón del filtro de la tabla.
-    estr = estrategicos.marcar(estrategicos.cargar(adapters._src(estrategicos.ARCHIVO)), tabla_ind)
+    # Dos planillas: la matriz económico-productiva y la Tabla 1 del área sociocultural.
+    estr = estrategicos.marcar(
+        estrategicos.cargar(adapters._src(estrategicos.ARCHIVO))
+        + estrategicos.cargar_socio(adapters._src(estrategicos.ARCHIVO_SOCIO)), tabla_ind)
     todas_notas["indicadores estratégicos"] = [
-        "%d estratégicos (matriz del eje económico-productivo): %d en el sitio (%d aproximados, con "
+        "%d estratégicos (matrices de las áreas económico-productiva y sociocultural): %d en el sitio (%d aproximados, con "
         "nota) en %d filas de la tabla; %d faltan." % (estr["n"], estr["en_sitio"], estr["aproximados"],
                                                       estr["n_filas"], estr["faltan"])]
     todas_notas["indicadores priorizados"] = [
