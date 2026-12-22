@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1797967415">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797969312">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -206,11 +206,16 @@
 <!-- Filtro de la Tabla de indicadores. Oculto sin JavaScript: sin él, la tabla se ve entera. -->
 <section class="wrap section prior-switch" id="priorizados" hidden>
   <div class="prior-switch-box">
-    <button type="button" class="prior-toggle" role="switch" aria-checked="true" aria-describedby="prior-descr">
-      <span class="prior-toggle-track" aria-hidden="true"><span class="prior-toggle-thumb"></span></span>
-      <span class="prior-toggle-label">Indicadores priorizados</span>
-    </button>
-    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los 61 indicadores priorizados por el CESS.</p>
+    <div class="seg prior-vistas" role="group" aria-label="Indicadores que muestra la tabla">
+      <button type="button" data-vista="estrategicos" aria-pressed="true">Indicadores estratégicos <span class="prior-vista-n">27</span></button>
+      <button type="button" data-vista="base" aria-pressed="false">Base diagnóstica <span class="prior-vista-n">61</span></button>
+      <button type="button" data-vista="total" aria-pressed="false">Total indicadores <span class="prior-vista-n">206</span></button>
+    </div>
+    <p class="prior-descr muted" id="prior-descr" aria-live="polite">
+      <span data-vista-descr="estrategicos">La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los 27 indicadores estratégicos.</span>
+      <span data-vista-descr="base" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los 61 indicadores de la base diagnóstica del CESS.</span>
+      <span data-vista-descr="total" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra todos los indicadores del monitor.</span>
+    </p>
   </div>
 </section>
 
@@ -1148,7 +1153,7 @@
 
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="91" data-prior="18">91</span></h3>
+    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="91" data-prior="18" data-estr="0">91</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -2768,7 +2773,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Económico-productivo <span class="eje-count" data-total="91" data-prior="43">91</span></h3>
+    <h3 class="eje-title">Económico-productivo <span class="eje-count" data-total="91" data-prior="43" data-estr="32">91</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -2812,7 +2817,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.3</span>Rendimiento de soja <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -2829,7 +2834,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/ganaderia.html" title="Ver el tablero: Ganadería bovina"><span class="tabla-ind-ficha">I.4</span>Stock bovino total <span class="tabla-ind-par">(cabezas)</span></a>
             </th>
@@ -2931,7 +2936,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.10</span>Producción de gas <span class="tabla-ind-par">(miles de m³)</span></a>
             </th>
@@ -2948,7 +2953,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/produccion-energia.html" title="Ver el tablero: Producción de petróleo y gas"><span class="tabla-ind-ficha">I.11</span>Producción de petróleo <span class="tabla-ind-par">(m³)</span></a>
             </th>
@@ -3016,7 +3021,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de maíz <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -3033,7 +3038,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de poroto <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -3050,7 +3055,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Rendimiento de trigo <span class="tabla-ind-par">(kg/ha)</span></a>
             </th>
@@ -3067,9 +3072,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-estr="1">
             <th scope="row">
-              <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Producción de boratos <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="Producción declarada al canon minero provincial.">ⓘ</abbr>
+              <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Producción de boratos <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-nota" title="Producción declarada al canon minero provincial.">ⓘ</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Volumen anual de producción de minerales». La matriz propone el volumen anual de producción de minerales; la tabla muestra sólo los boratos. La producción de cada mineral está en el tablero de Minería.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Minería · D.5 Valor agregado · D.5.a Generación de valor agregado">D.5.a</abbr></td>
             
@@ -3084,7 +3089,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pbg.html" title="Ver el tablero: Producto Bruto Geográfico (estructura productiva)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>VAB de minas y canteras <span class="tabla-ind-par">(millones de $ de 2004)</span></a><abbr class="tabla-ind-nota" title="Valor agregado de la rama a precios constantes de 2004, que permiten comparar años: mide volumen, no valor corriente.">ⓘ</abbr>
             </th>
@@ -3118,7 +3123,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pbg.html" title="Ver el tablero: Producto Bruto Geográfico (estructura productiva)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación de industria y comercio en el VAB <span class="tabla-ind-par">(% del VAB)</span></a><abbr class="tabla-ind-nota" title="Industria manufacturera (13,3 % en 2023) más comercio (13,1 %).">ⓘ</abbr><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Participación de industria y comercio en VAB». Calculada sobre el VAB a precios de 2004, como en el documento PBG.">≈</abbr>
             </th>
@@ -3308,7 +3313,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/agricultura.html" title="Ver el tablero: Agricultura por departamento"><span class="tabla-ind-ficha">I.2</span>Superficie sembrada <span class="tabla-ind-par">(ha)</span></a>
             </th>
@@ -3418,7 +3423,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en minas y canteras <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
             </th>
@@ -3435,7 +3440,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en la industria manufacturera <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
             </th>
@@ -3452,7 +3457,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empleo registrado en el comercio <span class="tabla-ind-par">(puestos)</span></a><abbr class="tabla-ind-nota" title="Promedio anual de los cuatro trimestres, sumando los departamentos que publica la fuente.">ⓘ</abbr>
             </th>
@@ -3557,7 +3562,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empresas industriales</a><abbr class="tabla-ind-nota" title="Empresas privadas con al menos un asalariado registrado, activas en el año. Una empresa con personal en varias provincias se cuenta en cada una.">ⓘ</abbr>
             </th>
@@ -3574,7 +3579,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empresas comerciales</a><abbr class="tabla-ind-nota" title="Empresas privadas con al menos un asalariado registrado, activas en el año. Una empresa con personal en varias provincias se cuenta en cada una.">ⓘ</abbr>
             </th>
@@ -3591,7 +3596,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/empleo.html" title="Ver el tablero: Empleo registrado y remuneraciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Empresas de informática</a><abbr class="tabla-ind-nota" title="Empresas privadas con al menos un asalariado registrado, activas en el año. Una empresa con personal en varias provincias se cuenta en cada una.">ⓘ</abbr>
             </th>
@@ -3633,9 +3638,9 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
-              <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.3</span>Resultado financiero, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales, no en %: es un cociente. En el acumulado, la comparación válida es contra el mismo mes del año anterior.">ⓘ</abbr>
+              <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.3</span>Resultado financiero, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Gasto primario = gastos totales − intereses de la deuda. La variación va en puntos porcentuales, no en %: es un cociente. En el acumulado, la comparación válida es contra el mismo mes del año anterior.">ⓘ</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Resultado fiscal devengado en moneda constante». La matriz propone el resultado fiscal devengado en moneda constante; la tabla lo muestra en % del gasto primario. Ingresos y gastos en pesos constantes están en el tablero.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
@@ -3650,9 +3655,9 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
-              <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.4</span>Resultado primario, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Excluye los intereses de la deuda de ambos lados del cociente. La variación va en puntos porcentuales.">ⓘ</abbr>
+              <a href="./tema/resultado-fiscal.html" title="Ver el tablero: Resultado fiscal provincial"><span class="tabla-ind-ficha">III.4</span>Resultado primario, en % del gasto primario</a><abbr class="tabla-ind-nota" title="Excluye los intereses de la deuda de ambos lados del cociente. La variación va en puntos porcentuales.">ⓘ</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Resultado fiscal devengado en moneda constante». La matriz propone el resultado fiscal devengado en moneda constante; la tabla lo muestra en % del gasto primario. Ingresos y gastos en pesos constantes están en el tablero.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.4 Régimen tributario · G.4.a Reforma tributaria integral">G.4.a</abbr></td>
             
@@ -3718,7 +3723,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/financiero.html" title="Ver el tablero: Crédito y depósitos (BCRA)"><span class="tabla-ind-ficha">III.12</span>Préstamos al sector privado <span class="tabla-ind-par">(pesos constantes, oct-2026)</span></a>
             </th>
@@ -3786,7 +3791,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Recursos tributarios propios <span class="tabla-ind-par">(% de ingresos totales)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP). Grado de autonomía fiscal: recaudación provincial sobre ingresos totales. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -3925,7 +3930,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/gobierno.html" title="Ver el tablero: Finanzas públicas provinciales"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Inversión real directa <span class="tabla-ind-par">(% del gasto primario)</span></a><abbr class="tabla-ind-nota" title="Esquema AIF (DNAP): obra pública y bienes de capital. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -4052,7 +4057,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/conectividad.html" title="Ver el tablero: Conectividad: internet fijo (ENACOM)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Accesos a internet fijo cada 100 hogares</a>
             </th>
@@ -4086,7 +4091,7 @@
             
           </tr>
           
-          <tr>
+          <tr data-estr="1">
             <th scope="row">
               <a href="./tema/conectividad-icc.html" title="Ver el tablero: Índice compuesto de conectividad (ICC)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Índice compuesto de conectividad (puntos (0-100))</a><abbr class="tabla-ind-nota" title="Promedio de los subíndices de velocidad y de tecnología de los accesos a internet fijo, de 0 a 100. La variación va en puntos.">ⓘ</abbr>
             </th>
@@ -4140,7 +4145,7 @@
           
           <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/energia-electrica.html" title="Ver el tablero: Energía eléctrica"><span class="tabla-ind-ficha">IV.2</span>Potencia instalada <span class="tabla-ind-par">(MW)</span></a><abbr class="tabla-ind-nota" title="Es un stock (fotografía), no un flujo: no corresponde variación interanual. Incluye los 40 MW de El Tabacal (biomasa), que CAMMESA registra como autogenerador: potencia instalada no firme para el mercado.">ⓘ</abbr>
             </th>
@@ -4157,7 +4162,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/gas-natural.html" title="Ver el tablero: Gas natural por redes"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Usuarios de gas natural por redes</a><abbr class="tabla-ind-nota" title="Usuarios en condiciones de ser facturados a fin de año (diciembre), todos los tipos. Es un stock: el año toma el dato de diciembre.">ⓘ</abbr>
             </th>
@@ -4216,7 +4221,7 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.1</span>Exportaciones totales <span class="tabla-ind-par">(USD)</span></a>
             </th>
@@ -4233,9 +4238,9 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
-              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.2</span>Volumen exportado <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Volumen exportado y valor unitario». La tabla publica el volumen; el valor unitario no se calcula todavía.">≈</abbr>
+              <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha">V.2</span>Volumen exportado <span class="tabla-ind-par">(toneladas)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Volumen exportado y valor unitario». La tabla publica el volumen; el valor unitario no se calcula todavía.">≈</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Índice de Sofisticación y diversificación ponderada de las exportaciones (ISDP)». La matriz propone el Índice de Sofisticación y diversificación ponderada de las exportaciones (ISDP), que todavía no se calcula; mientras tanto se usa el volumen exportado, el indicador original.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Económico-productivo · Economía y finanzas · G.1 Crecimiento económico · G.1.a Crecimiento elevado de la productividad">G.1.a</abbr></td>
             
@@ -4250,7 +4255,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/mineria.html" title="Ver el tablero: Minería"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones mineras <span class="tabla-ind-par">(millones US$)</span></a><abbr class="tabla-ind-nota" title="Millones de dólares FOB corrientes, fuente provincial. Incluye el oro, que el INDEC oculta por secreto estadístico. Cifras provisorias desde 2024.">ⓘ</abbr>
             </th>
@@ -4284,7 +4289,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOA <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -4301,7 +4306,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Exportaciones MOI <span class="tabla-ind-par">(% del total)</span></a><abbr class="tabla-ind-nota" title="Valor FOB del rubro sobre el total exportado en el año. La variación va en puntos porcentuales.">ⓘ</abbr>
             </th>
@@ -4318,7 +4323,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/exportaciones.html" title="Ver el tablero: Exportaciones"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Destinos equivalentes de las exportaciones</a><abbr class="tabla-ind-nota" title="Inversa del índice de Herfindahl-Hirschman por país de destino: la cantidad de mercados de igual tamaño que daría la misma concentración. Más destinos equivalentes, exportaciones más diversificadas.">ⓘ</abbr>
             </th>
@@ -4397,7 +4402,7 @@
   </div>
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count" data-total="24" data-prior="10">24</span></h3>
+    <h3 class="eje-title">Territorio, ambiente y turismo <span class="eje-count" data-total="24" data-prior="10" data-estr="1">24</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -4673,7 +4678,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/energia-renovable.html" title="Ver el tablero: Energías renovables"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Participación renovable en la generación <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -7349,11 +7354,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1797967415";</script>
-<script src="./assets/js/app.js?v=1797967415"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797969312";</script>
+<script src="./assets/js/app.js?v=1797969312"></script>
 
-<script src="./assets/js/search.js?v=1797967415"></script>
-<script src="./assets/js/indice.js?v=1797967415"></script>
+<script src="./assets/js/search.js?v=1797969312"></script>
+<script src="./assets/js/indice.js?v=1797969312"></script>
 
 </body>
 </html>

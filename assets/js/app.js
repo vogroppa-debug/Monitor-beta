@@ -92,46 +92,59 @@
     });
   }
 
-  /* ---- Filtro «Indicadores priorizados» (portada) ----
-     Va DESPUÉS del bloque de subejes: los anchos de columna ya quedaron fijados con la tabla
-     entera. Encendido por defecto; `?priorizados=0` en la dirección lo deja apagado. */
+  /* ---- Filtro de la Tabla de indicadores (portada): tres botones excluyentes ----
+     «Indicadores estratégicos» (filas `data-estr`), «Base diagnóstica» (los priorizados,
+     `data-prior`) y «Total indicadores». Va DESPUÉS del bloque de subejes: los anchos de
+     columna ya quedaron fijados con la tabla entera. Por defecto, estratégicos; `?vista=base`
+     o `?vista=total` en la dirección eligen otra (y `?priorizados=0`, el enlace viejo, el total). */
   var priorSec = document.getElementById("priorizados");
   var tablaSec = document.getElementById("tabla-indicadores");
   if (priorSec && tablaSec) {
-    var priorBtn = priorSec.querySelector(".prior-toggle");
+    var vistaBtns = priorSec.querySelectorAll("[data-vista]");
     var priorFaltan = document.getElementById("priorizados-faltan");
-    var aplicarPrior = function (on, url) {
-      tablaSec.classList.toggle("solo-prior", on);
-      priorBtn.setAttribute("aria-checked", String(on));
-      if (priorFaltan) priorFaltan.hidden = !on;
+    var ATTR = { estrategicos: "data-estr", base: "data-prior" };
+    var CLASE = { estrategicos: "solo-estr", base: "solo-prior" };
+    var disponibles = Array.prototype.map.call(vistaBtns, function (b) { return b.getAttribute("data-vista"); });
+    var defecto = disponibles[0];
+    var aplicarVista = function (vista, url) {
+      if (disponibles.indexOf(vista) < 0) vista = defecto;
+      var attr = ATTR[vista];                      // undefined = total
+      tablaSec.classList.toggle("solo-estr", vista === "estrategicos");
+      tablaSec.classList.toggle("solo-prior", vista === "base");
+      vistaBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-vista") === vista)); });
+      priorSec.querySelectorAll("[data-vista-descr]").forEach(function (d) { d.hidden = d.getAttribute("data-vista-descr") !== vista; });
+      if (priorFaltan) priorFaltan.hidden = vista !== "base";
       tablaSec.querySelectorAll(".tabla-ind tbody").forEach(function (tb) {
-        tb.classList.toggle("prior-sin", on && !tb.querySelector("tr[data-prior]"));
+        tb.classList.toggle("vista-sin", !!attr && !tb.querySelector("tr[" + attr + "]"));
         tb.querySelectorAll(".tipo-row").forEach(function (tr) {
           var n = tr.nextElementSibling, alguna = false;
           while (n && !n.classList.contains("tipo-row")) {
-            if (n.hasAttribute("data-prior")) { alguna = true; break; }
+            if (attr && n.hasAttribute(attr)) { alguna = true; break; }
             n = n.nextElementSibling;
           }
-          tr.classList.toggle("prior-sin", on && !alguna);
+          tr.classList.toggle("vista-sin", !!attr && !alguna);
         });
       });
       tablaSec.querySelectorAll(".tabla-ind-block").forEach(function (bl) {
         var c = bl.querySelector(".eje-count[data-total]");
         if (!c) return;
-        c.textContent = c.getAttribute(on ? "data-prior" : "data-total");
-        bl.hidden = on && c.getAttribute("data-prior") === "0";
+        var n = c.getAttribute(attr || "data-total");
+        c.textContent = n;
+        bl.hidden = !!attr && n === "0";
       });
       if (url && window.history && history.replaceState) {
         var u = new URL(location.href);
-        if (on) u.searchParams.delete("priorizados"); else u.searchParams.set("priorizados", "0");
+        u.searchParams.delete("priorizados");
+        if (vista === defecto) u.searchParams.delete("vista"); else u.searchParams.set("vista", vista);
         history.replaceState(history.state, "", u.toString());
       }
     };
     priorSec.hidden = false;
-    priorBtn.addEventListener("click", function () {
-      aplicarPrior(priorBtn.getAttribute("aria-checked") !== "true", true);
+    vistaBtns.forEach(function (b) {
+      b.addEventListener("click", function () { aplicarVista(b.getAttribute("data-vista"), true); });
     });
-    aplicarPrior(new URLSearchParams(location.search).get("priorizados") !== "0", false);
+    var q = new URLSearchParams(location.search);
+    aplicarVista(q.get("vista") || (q.get("priorizados") === "0" ? "total" : defecto), false);
   }
 
   /* ---- Enlaces a un <details> (p. ej. el listado de indicadores del índice): lo abren ---- */
