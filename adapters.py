@@ -4505,16 +4505,24 @@ def _pdes_leer(archivo, periodos, columnas, derivadas=None):
     return rows
 
 
-def _pdes_cambios(rows, metricas):
+def _pdes_cambios(rows, metricas, tramos=None):
     """Agrega, por territorio, la diferencia entre el último período y el primero (`<m>_dif`):
-    alimenta el gráfico de cambio, porque el ranking horizontal descarta valores negativos."""
+    alimenta el gráfico de cambio, porque el ranking horizontal descarta valores negativos.
+    `tramos` = ((años iniciales), (años finales)): resta promedios de esos años en vez de dos
+    períodos sueltos (más estable cuando el dato es anual y los casos son pocos)."""
     por = {}
     for anio, _per, niv, ter, met, val in rows:
         if met in metricas:
             por.setdefault((niv, ter, met), {})[anio] = val
     extra = []
     for (niv, ter, met), serie in por.items():
-        if len(serie) >= 2:
+        if tramos:
+            ini = [serie[a] for a in tramos[0] if a in serie]
+            fin = [serie[a] for a in tramos[1] if a in serie]
+            if len(ini) == len(tramos[0]) and len(fin) == len(tramos[1]):
+                extra.append([max(tramos[1]), "Cambio", niv, ter, met + "_dif",
+                              round(sum(fin) / len(fin) - sum(ini) / len(ini), 4)])
+        elif len(serie) >= 2:
             a0, a1 = min(serie), max(serie)
             extra.append([a1, "Cambio", niv, ter, met + "_dif", round(serie[a1] - serie[a0], 4)])
     return rows + extra
@@ -4528,7 +4536,7 @@ def _pdes_payload(rows, metricas, notas):
         "rows": rows,
         "dims": {
             "anio": sorted({r[0] for r in rows}),
-            "periodo": sorted({r[1] for r in rows if r[1] != "Cambio"}),
+            "periodo": [p for _a, p in sorted({(r[0], r[1]) for r in rows if r[1] != "Cambio"})],
             "nivel_geo": ["Departamento", "Región"],
             "territorio": territorios,
         },
@@ -4601,8 +4609,26 @@ PDES_SALUD_METRICAS = {
 }
 
 
+# Trienios de la serie anual: la columna es el año CENTRAL del trienio (2022 = 2021-2023), y se
+# guarda con su ÚLTIMO año, como en la planilla regional (2021-2023 -> 2023).
+def _trienios(centrales):
+    return {c: (c + 1, "%d-%d" % (c - 1, c + 1)) for c in centrales}
+
+
+PDES_SALUD_TRIENIOS = _trienios(range(2004, 2023, 3))      # 2003-2005 ... 2021-2023
+PDES_SALUD_TRIENIOS_TFA = _trienios(range(2010, 2023, 3))  # 2009-2011 ... 2021-2023
+PDES_SALUD_ANUALES = {2024: (2024, "2024"), 2025: (2025, "2025")}  # sólo total provincial
+
+
 def pdes_salud():
-    rows = _pdes_leer(PDES_SALUD_ARCHIVO, [
+    serie = _pdes_leer_series(PDES_SERIES_ARCHIVO, {
+        "tmi": "sal_tmi", "bajo_peso": "sal_bpn", "natalidad": "sal_tbn"}, PDES_SALUD_TRIENIOS)
+    serie += _pdes_leer_series(PDES_SERIES_ARCHIVO, {"tfa_15_19": "sal_tfa"},
+                               PDES_SALUD_TRIENIOS_TFA)
+    anual = _pdes_leer_series(PDES_SERIES_ARCHIVO, {
+        "tmi": "sal_tmi", "bajo_peso": "sal_bpn", "natalidad": "sal_tbn"}, PDES_SALUD_ANUALES,
+        territorios={"Salta"})
+    regional = _pdes_leer(PDES_SALUD_ARCHIVO, [
         (2020, "2018-2020", "Salud 2018-20", "Salud 2018-20 Reg"),
         (2023, "2021-2023", "Salud 2021-23", "Salud 2021-23 Reg"),
     ], {
@@ -4612,14 +4638,24 @@ def pdes_salud():
         "natalidad": "Tasa bruta de natalidad (por 1.000 hab.)",
         "nv_sin_peso": "% NV sin peso especificado",
     })
-    rows = _pdes_cambios(rows, PDES_SALUD_METRICAS)
+    _pdes_cotejar(serie, regional, {"tmi", "bajo_peso", "tfa_15_19", "natalidad"})
+    # De la planilla regional queda sólo lo que la serie no trae (nv_sin_peso). El cambio es entre trienios (primero y último), sin los años sueltos provinciales.
+    rows = _pdes_cambios(serie + [r for r in regional if r[4] == "nv_sin_peso"],
+                         PDES_SALUD_METRICAS) + anual
     return _pdes_payload(rows, _con_dif(PDES_SALUD_METRICAS), [
-        "pdes-salud: estadísticas vitales de la DEIS por residencia, trienios 2018-2020 y "
-        "2021-2023 (el año del trienio se guarda como su último año: 2020 y 2023).",
+        "pdes-salud: estadísticas vitales de la DEIS por residencia, en trienios de 2003-2005 a "
+        "2021-2023 (fecundidad adolescente, desde 2009-2011). El año del trienio se guarda como "
+        "su último año. Hoja sal_* de las series anuales: sólo los años observados (los "
+        "intermedios de la fuente son interpolados).",
+        "pdes-salud: 2024 y 2025 son datos anuales SÓLO del total provincial (DEIS, bases "
+        "anuales e Información básica 2025), con población base Censo 2022: el salto respecto "
+        "del último trienio mezcla el cambio real con el cambio de base.",
+        "pdes-salud: nacidos vivos sin peso especificado, sólo trienios 2018-2020 y 2021-2023 "
+        "(planilla regional del PDES).",
         "pdes-salud: la TMI departamental es inestable en La Poma, Los Andes, Guachipas, La "
         "Caldera y Molinos aun agregando tres años; en Puna y Pre-Puna descansa en pocos casos.",
-        "pdes-salud: la población de los denominadores son proyecciones del INDEC base 2010, que "
-        "el propio INDEC recomienda usar con reservas para Salta.",
+        "pdes-salud: los trienios usan proyecciones de población del INDEC base 2010, que el "
+        "propio INDEC recomienda usar con reservas para Salta.",
         "pdes-salud: " + _PDES_NOTA_REGIONES,
     ])
 
@@ -4669,6 +4705,18 @@ PDES_EDU_METRICAS = {
 }
 
 
+PDES_EDU_SERIES_RA = {
+    "sobreedad_pri": "edu_sobpri", "sobreedad_sec": "edu_sobsec",
+    "repitencia_pri": "edu_reppri", "repitencia_sec": "edu_repsec",
+    "secciones_multiples": "edu_multpri",
+}
+PDES_EDU_SERIES_APRENDER = {
+    "mat_debajo_basico": "edu_debajo", "mat_satisf_avanzado": "edu_satav",
+    "jardin_sala3": "edu_jardin", "madre_secundaria": "edu_madre", "sin_libros": "edu_sinlib",
+}
+PDES_EDU_OPERATIVOS = (2018, 2021, 2023, 2025)
+
+
 def pdes_educacion():
     ra = _pdes_leer(PDES_EDU_ARCHIVO, [
         (2018, "2018", "RA 2018", "RA 2018 Reg"),
@@ -4702,14 +4750,27 @@ def pdes_educacion():
         "sin_libros": "% sin libros en el hogar",
         "madre_secundaria": "% con madre con secundaria completa o más",
     })
-    rows = _pdes_cambios(ra + aprender, PDES_EDU_METRICAS)
+    # Series anuales: Relevamiento Anual 2011-2025 y Aprender en sus cuatro operativos. Reemplazan,
+    # para estas métricas, los dos cortes de la planilla regional, con la que se cotejan.
+    serie = _pdes_leer_series(PDES_SERIES_ARCHIVO, PDES_EDU_SERIES_RA, range(2011, 2026))
+    serie += _pdes_leer_series(PDES_SERIES_ARCHIVO, PDES_EDU_SERIES_APRENDER,
+                               PDES_EDU_OPERATIVOS)
+    _pdes_cotejar(serie, ra + aprender, set(PDES_EDU_SERIES_RA) | set(PDES_EDU_SERIES_APRENDER),
+                  tol=0.05)
+    resto = [r for r in ra + aprender
+             if r[4] not in PDES_EDU_SERIES_RA and r[4] not in PDES_EDU_SERIES_APRENDER]
+    rows = _pdes_cambios(serie + resto, PDES_EDU_METRICAS)
     return _pdes_payload(rows, _con_dif(PDES_EDU_METRICAS, {
         "matricula_prim_sec": "alumnos", "matricula_inicial": "alumnos",
         "matricula_primaria": "alumnos", "matricula_secundaria": "alumnos",
         "alumnos_seccion_pri": "alumnos", "alumnos_seccion_sec": "alumnos",
     }), [
-        "pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado, "
-        "2018 y 2025 (DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.",
+        "pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado "
+        "(DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.",
+        "pdes-educacion: repitencia, sobreedad y secciones múltiples son anuales 2011-2025, y los "
+        "indicadores de Aprender cubren los operativos 2018, 2021, 2023 y 2025 (hojas edu_* de "
+        "las series anuales). Matrícula, alumnos por sección, sector, ámbito y los demás niveles "
+        "de Aprender quedan con 2018 y 2025 (planilla regional del PDES).",
         "pdes-educacion: la fuente enmascara las combinaciones sector × ámbito con pocos casos y "
         "esos casos entran sólo al total: la matrícula departamental está subestimada.",
         "pdes-educacion: Aprender compara dos cohortes distintas (no sigue a los mismos "
@@ -4725,8 +4786,13 @@ PDES_SERIES_ARCHIVO = "Series_anuales_indicadores_Salta.xlsx"
 PDES_ANIOS_CENSO = (2010, 2022)
 
 
-def _pdes_leer_series(archivo, hojas, anios=PDES_ANIOS_CENSO):
-    """hojas: {metrica: nombre de hoja}. Devuelve filas PDES_FIELDS con sólo `anios`."""
+def _pdes_leer_series(archivo, hojas, anios=PDES_ANIOS_CENSO, territorios=None):
+    """hojas: {metrica: nombre de hoja}. `anios`: columnas a leer, como tupla de años (el período
+    es el año) o como {columna: (anio, etiqueta del período)}. Las celdas vacías se saltean.
+    `territorios`: si se da, sólo esos (p. ej. {"Salta"} para los años sólo provinciales).
+    Devuelve filas PDES_FIELDS."""
+    if not isinstance(anios, dict):
+        anios = {a: (a, str(a)) for a in anios}
     libro = _soc_libro(archivo)
     rows = []
     for metrica, hoja in hojas.items():
@@ -4752,14 +4818,29 @@ def _pdes_leer_series(archivo, hojas, anios=PDES_ANIOS_CENSO):
             if t is None:
                 continue
             n += 1
-            for a in anios:
+            if territorios is not None and t[1] not in territorios:
+                continue
+            for a, (anio, etiqueta) in anios.items():
                 v = _soc_num(f[col[a]])
                 if v is not None:
-                    rows.append([a, str(a), t[0], t[1], metrica, round(v, 4)])
+                    rows.append([anio, etiqueta, t[0], t[1], metrica, round(v, 4)])
         if n != 32:
             raise ValueError("%s / %s: %d territorios (se esperaban 23 + 8 + Salta)"
                              % (archivo, hoja, n))
     return rows
+
+
+def _pdes_cotejar(nuevas, viejas, metricas, tol=0.01):
+    """Las filas de la serie anual deben coincidir con las de la planilla regional en los
+    períodos que comparten: si no, alguna de las dos cambió y el build corta."""
+    idx = {(r[0], r[3], r[4]): r[5] for r in viejas if r[4] in metricas}
+    malas = [(k, v, r[5]) for r in nuevas
+             for k in [(r[0], r[3], r[4])] if k in idx for v in [idx[k]] if abs(v - r[5]) > tol]
+    if malas:
+        raise ValueError("Serie anual y planilla regional no coinciden: %s" % malas[:5])
+    comunes = sum(1 for r in nuevas if (r[0], r[3], r[4]) in idx)
+    if not comunes:
+        raise ValueError("Serie anual y planilla regional no comparten ningún período")
 
 
 # -- Trabajo: censos 2010 y 2022 --------------------------------------------
@@ -4846,8 +4927,20 @@ PDES_SNIC_METRICAS = {
 }
 
 
+PDES_SNIC_SERIES = {"homicidio": "seg_hom", "robos": "seg_rob", "lesiones": "seg_les",
+                    "abusos": "seg_abu"}
+PDES_SNIC_ANIOS = range(2013, 2026)
+# El cambio compara promedios de tres años, no dos años sueltos: en un departamento chico un
+# hecho más o menos mueve mucho la tasa anual.
+PDES_SNIC_TRAMOS = ((2013, 2014, 2015), (2023, 2024, 2025))
+
+
 def pdes_delitos():
-    rows = _pdes_leer(PDES_SNIC_ARCHIVO, [
+    rows = _pdes_leer_series(PDES_SERIES_ARCHIVO, PDES_SNIC_SERIES, PDES_SNIC_ANIOS)
+    # Cotejo con la planilla regional (trienios): el promedio anual de la serie debe dar la tasa
+    # del trienio. Lo es de forma aproximada, porque la planilla divide la suma de hechos por la
+    # suma de población, así que se controla sólo el total provincial con tolerancia.
+    regional = _pdes_leer(PDES_SNIC_ARCHIVO, [
         (2015, "2013-2015", "Trienio 2013-2015", "Regiones 2013-2015"),
         (2023, "2021-2023", "Trienio 2021-2023", "Regiones 2021-2023"),
     ], {
@@ -4856,10 +4949,26 @@ def pdes_delitos():
         "lesiones": "(3) Tasa de lesiones dolosas",
         "abusos": "(4) Tasa de abusos sexuales con acceso carnal",
     })
-    rows = _pdes_cambios(rows, PDES_SNIC_METRICAS)
+    prom = {}
+    for r in rows:
+        if r[3] == "Salta":
+            for fin in (2015, 2023):
+                if fin - 2 <= r[0] <= fin:
+                    prom.setdefault((fin, r[4]), []).append(r[5])
+    for r in regional:
+        if r[3] == "Salta":
+            v = sum(prom[(r[0], r[4])]) / 3
+            if abs(v - r[5]) > 0.03 * r[5]:
+                raise ValueError("pdes-delitos: %s %s, serie anual %.2f vs trienio %.2f"
+                                 % (r[4], r[1], v, r[5]))
+    rows = _pdes_cambios(rows, PDES_SNIC_METRICAS, PDES_SNIC_TRAMOS)
     return _pdes_payload(rows, _con_dif(PDES_SNIC_METRICAS), [
         "pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar "
-        "del hecho, tasas anuales promedio por trienio (el año del trienio es su último año).",
+        "del hecho, tasas anuales 2013-2025 por cien mil habitantes (hojas seg_* de las series "
+        "anuales).",
+        "pdes-delitos: en los departamentos chicos un hecho más o menos mueve mucho la tasa de un "
+        "año (un homicidio en Cachi son 11 por cien mil); por eso el gráfico de cambio compara "
+        "promedios de tres años: 2023-2025 contra 2013-2015.",
         "pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar "
         "menos denuncias y menor presencia policial; el homicidio es el más comparable.",
         "pdes-delitos: " + _PDES_NOTA_REGIONES,

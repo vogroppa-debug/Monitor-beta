@@ -225,12 +225,15 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-privacion: la NBI indígena cambia de pregunta entre censos (2010 por hogar, 2022 autorreconocimiento individual): la variación no es la de una misma población.
 - pdes-privacion: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-salud
-- pdes-salud: estadísticas vitales de la DEIS por residencia, trienios 2018-2020 y 2021-2023 (el año del trienio se guarda como su último año: 2020 y 2023).
+- pdes-salud: estadísticas vitales de la DEIS por residencia, en trienios de 2003-2005 a 2021-2023 (fecundidad adolescente, desde 2009-2011). El año del trienio se guarda como su último año. Hoja sal_* de las series anuales: sólo los años observados (los intermedios de la fuente son interpolados).
+- pdes-salud: 2024 y 2025 son datos anuales SÓLO del total provincial (DEIS, bases anuales e Información básica 2025), con población base Censo 2022: el salto respecto del último trienio mezcla el cambio real con el cambio de base.
+- pdes-salud: nacidos vivos sin peso especificado, sólo trienios 2018-2020 y 2021-2023 (planilla regional del PDES).
 - pdes-salud: la TMI departamental es inestable en La Poma, Los Andes, Guachipas, La Caldera y Molinos aun agregando tres años; en Puna y Pre-Puna descansa en pocos casos.
-- pdes-salud: la población de los denominadores son proyecciones del INDEC base 2010, que el propio INDEC recomienda usar con reservas para Salta.
+- pdes-salud: los trienios usan proyecciones de población del INDEC base 2010, que el propio INDEC recomienda usar con reservas para Salta.
 - pdes-salud: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-educacion
-- pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado, 2018 y 2025 (DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.
+- pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado (DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.
+- pdes-educacion: repitencia, sobreedad y secciones múltiples son anuales 2011-2025, y los indicadores de Aprender cubren los operativos 2018, 2021, 2023 y 2025 (hojas edu_* de las series anuales). Matrícula, alumnos por sección, sector, ámbito y los demás niveles de Aprender quedan con 2018 y 2025 (planilla regional del PDES).
 - pdes-educacion: la fuente enmascara las combinaciones sector × ámbito con pocos casos y esos casos entran sólo al total: la matrícula departamental está subestimada.
 - pdes-educacion: Aprender compara dos cohortes distintas (no sigue a los mismos alumnos) y usa ponderadores; en Guachipas, La Poma y Cachi hay pocos evaluados.
 - pdes-educacion: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
@@ -245,7 +248,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-trabajo: la informalidad mide sólo la falta de protección contributiva (ocupados sin descuento ni aporte jubilatorio); la desocupación se lee junto con la actividad.
 - pdes-trabajo: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-delitos
-- pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar del hecho, tasas anuales promedio por trienio (el año del trienio es su último año).
+- pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar del hecho, tasas anuales 2013-2025 por cien mil habitantes (hojas seg_* de las series anuales).
+- pdes-delitos: en los departamentos chicos un hecho más o menos mueve mucho la tasa de un año (un homicidio en Cachi son 11 por cien mil); por eso el gráfico de cambio compara promedios de tres años: 2023-2025 contra 2013-2015.
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### programas del PDES
@@ -256,7 +260,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 65 indicadores en el índice provincial.
 - 42 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: sin cambios.
+- Planilla descargas/indice-sintetico.xlsx: escrita.
 - Fuera del índice — Monto contratado de las obras públicas finalizadas (millones de pesos corrientes) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — Potencia instalada (MW) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — D1.11 Índice de capacidades municipales (0-100, promedio de los 60) (provincial): Sin rango: el mejor y el peor valor coinciden.
@@ -340,8 +344,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `supermercados`: 17160 filas, cobertura 2017–2026.
 - `cemento`: 15392 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
-- `pdes-salud`: 480 filas, cobertura Trienios 2018-2020 y 2021-2023.
-- `pdes-educacion`: 2016 filas, cobertura 2018 y 2025.
+- `pdes-salud`: 1062 filas, cobertura Trienios 2003-2005 a 2021-2023; provincia, 2024 y 2025.
+- `pdes-educacion`: 4411 filas, cobertura 2011–2025.
 - `pdes-asistencia`: 192 filas, cobertura Censos 2010 y 2022.
 - `pdes-trabajo`: 768 filas, cobertura Censos 2010 y 2022.
-- `pdes-delitos`: 384 filas, cobertura Trienios 2013-2015 y 2021-2023.
+- `pdes-delitos`: 1792 filas, cobertura 2013–2025.
