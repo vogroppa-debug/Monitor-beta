@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1797973127">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797979476">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -207,12 +207,12 @@
 <section class="wrap section prior-switch" id="priorizados" hidden>
   <div class="prior-switch-box">
     <div class="seg prior-vistas" role="group" aria-label="Indicadores que muestra la tabla">
-      <button type="button" data-vista="estrategicos" aria-pressed="true">Indicadores estratégicos <span class="prior-vista-n">27</span></button>
+      <button type="button" data-vista="estrategicos" aria-pressed="true">Indicadores estratégicos <span class="prior-vista-n">41</span></button>
       <button type="button" data-vista="base" aria-pressed="false">Base diagnóstica <span class="prior-vista-n">61</span></button>
       <button type="button" data-vista="total" aria-pressed="false">Total indicadores <span class="prior-vista-n">206</span></button>
     </div>
     <p class="prior-descr muted" id="prior-descr" aria-live="polite">
-      <span data-vista-descr="estrategicos">La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los 27 indicadores estratégicos.</span>
+      <span data-vista-descr="estrategicos">La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los 41 indicadores estratégicos.</span>
       <span data-vista-descr="base" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los 61 indicadores de la base diagnóstica del CESS.</span>
       <span data-vista-descr="total" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra todos los indicadores del monitor.</span>
     </p>
@@ -1153,7 +1153,7 @@
 
   
   <div class="tabla-ind-block">
-    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="91" data-prior="18" data-estr="0">91</span></h3>
+    <h3 class="eje-title">Sociocultural <span class="eje-count" data-total="91" data-prior="18" data-estr="16">91</span></h3>
     <div class="tabla-ind-scroll">
       
       
@@ -1401,7 +1401,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares con NBI <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -1418,9 +1418,9 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
-              <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares sin agua de red pública <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Porcentaje de personas en hogares con acceso a agua de red». La tabla publica el complemento: personas en hogares SIN agua de red pública.">≈</abbr>
+              <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas en hogares sin agua de red pública <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «Porcentaje de personas en hogares con acceso a agua de red». La tabla publica el complemento: personas en hogares SIN agua de red pública.">≈</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Porcentaje de personas en hogares con acceso a agua de red.». La matriz propone el porcentaje de personas en hogares CON acceso a agua de red; la tabla muestra el complemento, las personas en hogares sin agua de red pública.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Desarrollo sociocultural · A.2 Condiciones socioeconómicas básicas · A.2.b Vivienda, saneamiento básico y ambiente">A.2.b</abbr></td>
             
@@ -1435,7 +1435,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-privacion.html" title="Ver el tablero: Privación por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Personas indígenas en hogares con NBI <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="La pregunta cambia entre censos (por hogar en 2010, autorreconocimiento individual en 2022): la variación no es la de una misma población.">ⓘ</abbr>
             </th>
@@ -1579,7 +1579,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.8</span>Tasa de mortalidad infantil <span class="tabla-ind-par">(c/ mil nacidos vivos)</span></a>
             </th>
@@ -1613,7 +1613,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.10</span>Nacidos vivos con bajo peso al nacer <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Menos de 2.500 g, sobre los nacidos vivos con peso informado.">ⓘ</abbr>
             </th>
@@ -1749,7 +1749,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-salud.html" title="Ver el tablero: Salud materno-infantil por departamento y región"><span class="tabla-ind-ficha">II.18</span>Fecundidad adolescente (15 a 19) <span class="tabla-ind-par">(c/ mil mujeres)</span></a>
             </th>
@@ -2083,7 +2083,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/educacion-aprendizajes.html" title="Ver el tablero: Trayectorias y aprendizajes por departamento"><span class="tabla-ind-ficha">III.7</span>Aprender 6.º grado, Lengua: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2100,7 +2100,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-educacion.html" title="Ver el tablero: Trayectorias y aprendizajes, 2011-2025"><span class="tabla-ind-ficha">III.8</span>Aprender 6.º grado, Matemática: alumnos en nivel satisfactorio o avanzado <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2152,7 +2152,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-asistencia.html" title="Ver el tablero: Asistencia escolar por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de asistencia escolar, 3 a 17 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Población de 3 a 17 años que asiste a un establecimiento educativo.">ⓘ</abbr>
             </th>
@@ -2169,7 +2169,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-asistencia.html" title="Ver el tablero: Asistencia escolar por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de asistencia escolar de la población indígena, 4 a 17 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="La pregunta indígena cambia entre censos.">ⓘ</abbr>
             </th>
@@ -2369,7 +2369,7 @@
           
           <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de empleo, 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Ocupados sobre la población de 18 a 64 años con condición de actividad conocida.">ⓘ</abbr>
             </th>
@@ -2386,7 +2386,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de desocupación, 18 años y más <span class="tabla-ind-par">(%)</span></a>
             </th>
@@ -2403,7 +2403,7 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
               <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Informalidad laboral, ocupados de 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-nota" title="Ocupados sin descuento ni aporte jubilatorio.">ⓘ</abbr>
             </th>
@@ -2420,9 +2420,9 @@
             
           </tr>
           
-          <tr data-prior="1">
+          <tr data-prior="1" data-estr="1">
             <th scope="row">
-              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Brecha de participación varones-mujeres, 18 a 64 años <span class="tabla-ind-par">(p.p.)</span></a><abbr class="tabla-ind-nota" title="Tasa de actividad de varones menos la de mujeres.">ⓘ</abbr>
+              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Brecha de participación varones-mujeres, 18 a 64 años <span class="tabla-ind-par">(p.p.)</span></a><abbr class="tabla-ind-nota" title="Tasa de actividad de varones menos la de mujeres.">ⓘ</abbr><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Brecha de participación: tasa de actividad de varones de 18 a 64 años menos la de mujeres, en puntos porcentuales. Se incluyen las tasas por sexo y la informalidad por sexo como indicadores complementarios.». La matriz suma como complementarias las tasas de actividad por sexo (en la tabla) y la informalidad por sexo, que todavía no está en el sitio.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
@@ -2437,9 +2437,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-estr="1">
             <th scope="row">
-              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de mujeres, 18 a 64 años <span class="tabla-ind-par">(%)</span></a>
+              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de mujeres, 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Brecha de participación: tasa de actividad de varones de 18 a 64 años menos la de mujeres, en puntos porcentuales. Se incluyen las tasas por sexo y la informalidad por sexo como indicadores complementarios.». La matriz suma como complementarias las tasas de actividad por sexo (en la tabla) y la informalidad por sexo, que todavía no está en el sitio.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
@@ -2454,9 +2454,9 @@
             
           </tr>
           
-          <tr>
+          <tr data-estr="1">
             <th scope="row">
-              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de varones, 18 a 64 años <span class="tabla-ind-par">(%)</span></a>
+              <a href="./tema/pdes-trabajo.html" title="Ver el tablero: Trabajo por departamento y región (censos 2010 y 2022)"><span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>Tasa de actividad de varones, 18 a 64 años <span class="tabla-ind-par">(%)</span></a><abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «Brecha de participación: tasa de actividad de varones de 18 a 64 años menos la de mujeres, en puntos porcentuales. Se incluyen las tasas por sexo y la informalidad por sexo como indicadores complementarios.». La matriz suma como complementarias las tasas de actividad por sexo (en la tabla) y la informalidad por sexo, que todavía no está en el sitio.">≈</abbr>
             </th>
             <td class="tabla-ind-prog"><abbr title="Sociocultural · Trabajo · D.2 Promoción y generación de trabajo decente · D.2.a Promoción del trabajo decente">D.2.a</abbr></td>
             
@@ -7360,11 +7360,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1797973127";</script>
-<script src="./assets/js/app.js?v=1797973127"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797979476";</script>
+<script src="./assets/js/app.js?v=1797979476"></script>
 
-<script src="./assets/js/search.js?v=1797973127"></script>
-<script src="./assets/js/indice.js?v=1797973127"></script>
+<script src="./assets/js/search.js?v=1797979476"></script>
+<script src="./assets/js/indice.js?v=1797979476"></script>
 
 </body>
 </html>
