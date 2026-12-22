@@ -1673,12 +1673,19 @@ TEMAS = [
         "resumen": (
             "Permisos de edificación privada y superficie autorizada en los principales municipios "
             "de Salta (Ciudad de Salta, Orán, Tartagal, General Güemes y Metán), según el relevamiento "
-            "del INDEC, y la participación de la provincia en el total nacional, desde 2021."
+            "del INDEC, y la participación de la provincia en el total nacional, desde 2021. Para 2019 y "
+            "2020 se suman el total provincial anual y la Ciudad de Salta, del portal de datos "
+            "abiertos de Salta (DGE y Censo)."
         ),
         "resumen_corto": "Permisos y superficie autorizada para construir, por municipio.",
-        "fuente": "Permisos de edificación — INDEC",
+        "fuente": "Permisos de edificación — INDEC; DGE y Censo (2019-2020)",
         "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-3-42",
-        "cobertura": "2021–2026",
+        "fuente_links": [
+            ("Permisos de edificación, desde 2021 (INDEC)", "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-3-42"),
+            ("Total provincial 2019-2020 (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/permisos-edificacion-superficie-destino-salta-2014-2025"),
+            ("Ciudad de Salta 2019-2020 (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/permisos-construccion-trimestral-ciudad-salta-2014-2025"),
+        ],
+        "cobertura": "2019–2026 (por municipio, desde 2021)",
         "keywords": [
             "construcción", "permisos", "edificación", "obra privada", "superficie", "m2",
             "metros cuadrados", "vivienda", "INDEC", "Tartagal", "Orán", "Güemes", "Metán",
@@ -1698,7 +1705,9 @@ TEMAS = [
         "charts": [
             {"id": "constr-superficie", "type": "stacked-area",
              "title": "Superficie autorizada por municipio",
-             "descr": "Metros cuadrados autorizados en permisos de edificación, apilados por municipio.",
+             "descr": "Metros cuadrados autorizados en permisos de edificación, apilados por municipio. "
+                      "En 2019 y 2020 sólo hay dato de la Ciudad de Salta: los demás municipios "
+                      "empiezan en 2021.",
              "x": "trimestre", "seriesBy": "municipio", "metrica": "superficie_m2",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total Salta"], "stack": True,
              "controls": [

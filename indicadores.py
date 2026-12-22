@@ -436,8 +436,11 @@ def _calcular(payload, ix, spec, freq):
             for p in fxs:
                 cnt[str(p)[:4]] = cnt.get(str(p)[:4], 0) + 1
             if cnt:
-                maxc = max(cnt.values())
-                xs = [y for y in xs if cnt.get(str(y), 0) >= maxc]
+                # Los años anteriores al primero con dato fino son historia sólo anual (otra
+                # fuente, como construcción 2019-2020): no están incompletos. Espejo de charts.js.
+                maxc, primero = max(cnt.values()), min(cnt)
+                xs = [y for y in xs if cnt.get(str(y), 0) >= maxc
+                      or (str(y) not in cnt and str(y) < primero)]
 
     ult = xs[-1] if xs else None
     ahora = mapa.get(ult) if ult is not None else None

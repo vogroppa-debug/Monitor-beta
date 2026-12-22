@@ -1301,6 +1301,8 @@ def construccion():
     # No emitir trimestres/años incompletos (último período parcial => caída ficticia).
     trims_ok, anios_ok, trims_completos = _completos(muni, mes_col="mes_lbl")
     rows = _keep_completos(rows, trims_ok, anios_ok, gi=0, ai=1, ti=3)
+    previos, notas_dge = _constr_dge_previos(muni)
+    rows = previos + rows
 
     fields = ["grano", "anio", "mes", "trimestre", "municipio", "metrica", "valor"]
     munis = [m for m in sorted({r[4] for r in rows}) if m not in NON_GEO and m not in PROVINCIAL_TOKENS]
@@ -1319,8 +1321,63 @@ def construccion():
         "notas": [
             "construccion: permisos de edificación privada informados a INDEC por 5 municipios de "
             "Salta (mensual); los flujos se SUMAN por trimestre/año. La superficie es intención de "
-            "construir, no obra ejecutada; 'Salta' suma los municipios."],
+            "construir, no obra ejecutada; 'Salta' suma los municipios."] + notas_dge,
     }
+
+
+# Años anteriores al relevamiento mensual del INDEC (2021): portal de datos abiertos de Salta
+# (DGE y Censo, con los mismos 5 municipios). El total provincial sólo es anual; la Ciudad de
+# Salta, trimestral. Los demás municipios no tienen dato en esos años.
+CONSTR_DGE_ANIOS = (2019, 2020)
+CONSTR_DGE_TOTAL = "Salta_permisos_edificacion_DGE_destino_anual_2014_2025.csv"
+CONSTR_DGE_CIUDAD = "Salta_permisos_construccion_DGE_ciudad_trimestral_2014_2025.csv"
+CONSTR_DGE_CONTROL = (2022, 2024)    # años en que el portal y el INDEC deben coincidir (±1 %)
+_ROMANO = {"I": 1, "II": 2, "III": 3, "IV": 4}
+
+
+def _constr_dge_previos(muni):
+    tot = pd.read_csv(_src(CONSTR_DGE_TOTAL), encoding="utf-8-sig")
+    tot = tot.groupby("anio")[["permisos_otorgados", "superficie_cubierta_m2"]].sum()
+    ciu = pd.read_csv(_src(CONSTR_DGE_CIUDAD), encoding="utf-8-sig")
+    ciu["permisos"] = ciu["nuevas_permisos"] + ciu["ampliaciones_permisos"]
+    ciu["superficie_m2"] = ciu["nuevas_superficie_total_m2"] + ciu["ampliaciones_superficie_m2"]
+    ciu["trimestre"] = [_trim_label(int(a), 3 * _ROMANO[str(t).strip()])
+                        for a, t in zip(ciu["anio"], ciu["trimestre"])]
+    ciu_a = ciu.groupby("anio")[["permisos", "superficie_m2"]].sum()
+
+    # Control contra el INDEC en años de superposición.
+    ind_tot = muni.groupby("anio")[["permisos_otorgados", "superficie_autorizada_m2"]].sum()
+    ind_ciu = (muni[muni["municipio"] == "Salta (ciudad)"]
+               .groupby("anio")[["permisos_otorgados", "superficie_autorizada_m2"]].sum())
+    for a in CONSTR_DGE_CONTROL:
+        for nombre, dge, ind in (("total", tot.loc[a, "superficie_cubierta_m2"],
+                                  ind_tot.loc[a, "superficie_autorizada_m2"]),
+                                 ("Ciudad de Salta", ciu_a.loc[a, "superficie_m2"],
+                                  ind_ciu.loc[a, "superficie_autorizada_m2"])):
+            if abs(dge / ind - 1) > 0.01:
+                raise ValueError("construccion %d (%s): portal DGE %.0f m² vs INDEC %.0f m²"
+                                 % (a, nombre, dge, ind))
+
+    rows = []
+    for a in CONSTR_DGE_ANIOS:
+        rows.append(["anual", a, "", "", "Total Salta", "permisos",
+                     round(float(tot.loc[a, "permisos_otorgados"]), 1)])
+        rows.append(["anual", a, "", "", "Total Salta", "superficie_m2",
+                     round(float(tot.loc[a, "superficie_cubierta_m2"]), 1)])
+        for met in ("permisos", "superficie_m2"):
+            rows.append(["anual", a, "", "", "Salta (ciudad)", met, round(float(ciu_a.loc[a, met]), 1)])
+            for r in ciu[ciu["anio"] == a].itertuples(index=False):
+                rows.append(["trimestral", a, "", r.trimestre, "Salta (ciudad)", met,
+                             round(float(getattr(r, met)), 1)])
+    notas = [
+        "construccion: %s — portal de datos abiertos de Salta (DGE y Censo): total provincial "
+        "anual de los 5 municipios (`%s`, suma de destinos) y Ciudad de Salta trimestral "
+        "(`%s`, obras nuevas más ampliaciones). Coinciden con el INDEC en %s (±1 %%). Los otros "
+        "4 municipios no tienen dato esos años; el total provincial no abre por trimestre. "
+        "No se usa el portal para 2021: su total de ese año cubre sólo la Ciudad de Salta."
+        % ("-".join(map(str, CONSTR_DGE_ANIOS)), CONSTR_DGE_TOTAL, CONSTR_DGE_CIUDAD,
+           " y ".join(map(str, CONSTR_DGE_CONTROL)))]
+    return rows, notas
 
 
 # ==========================================================================

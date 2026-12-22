@@ -81,6 +81,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - conectividad: la apertura por departamento parte de la tabla de ENACOM por localidad, que solo publica el último trimestre (serie desde 2026-T2, se acumula en cada actualización); la tasa usa hogares del Censo 2022 (no comparable estrictamente con la provincial de ENACOM).
 ### construccion
 - construccion: permisos de edificación privada informados a INDEC por 5 municipios de Salta (mensual); los flujos se SUMAN por trimestre/año. La superficie es intención de construir, no obra ejecutada; 'Salta' suma los municipios.
+- construccion: 2019-2020 — portal de datos abiertos de Salta (DGE y Censo): total provincial anual de los 5 municipios (`Salta_permisos_edificacion_DGE_destino_anual_2014_2025.csv`, suma de destinos) y Ciudad de Salta trimestral (`Salta_permisos_construccion_DGE_ciudad_trimestral_2014_2025.csv`, obras nuevas más ampliaciones). Coinciden con el INDEC en 2022 y 2024 (±1 %). Los otros 4 municipios no tienen dato esos años; el total provincial no abre por trimestre. No se usa el portal para 2021: su total de ese año cubre sólo la Ciudad de Salta.
 ### recursos-municipios
 - recursos-municipios: transferencias a municipios de Salta (Contaduría Gral.), mensual desde 2021, sumadas por trimestre/año. Cada MES se deflacta con el IPC NOA de ese mes antes de sumar, y el resultado queda en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él. Grupos: Coparticipación, Regalías, Canon, Fondo compensador, Otros.
 - monto_corr: 278 valor(es) a >1000× de la mediana (mediana=1.94172e+07); revisar posible artefacto de parseo.
@@ -271,6 +272,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)
+- Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): Permisos de edificación — INDEC; DGE y Censo (2019-2020)
 ### clase de los indicadores
 - 27 de 203 indicadores están clasificados como «De oferta o proceso»; los demás, como «De resultados» (`tipo` en el spec, ver catalog.py).
 - De oferta o proceso — Sociocultural / Salud: Consultas médicas por habitante
@@ -316,7 +318,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `mineria`: 3204 filas, cobertura 2007–2025.
 - `financiero`: 2731 filas, cobertura 2019–2026.
 - `conectividad`: 837 filas, cobertura 2015–2026.
-- `construccion`: 1813 filas, cobertura 2021–2026.
+- `construccion`: 1837 filas, cobertura 2019–2026 (por municipio, desde 2021).
 - `recursos-municipios`: 10044 filas, cobertura 2021–2026.
 - `energia-renovable`: 238 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
