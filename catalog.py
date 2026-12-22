@@ -4651,12 +4651,13 @@ TEMAS = [
 INTERCENSAL = {"frecuencia": "Intercensal", "var": "anterior"}
 # Trienios de la DEIS (se guardan con su último año) y, desde 2024, años sueltos del total
 # provincial: el período previo del último dato es el año o el trienio anterior.
-TRIENIOS_SALUD = {"frecuencia": "Trienios (anual en la provincia desde 2024)", "var": "anterior",
+TRIENIOS_SALUD = {"frecuencia": "Trienios\n(anual en la provincia\ndesde 2024)", "var": "anterior",
                   "periodos": {str(a): "%d-%s" % (a - 2, str(a)[2:])
                                for a in range(2005, 2024, 3)}}
 ANUAL_SNIC = {"frecuencia": "Anual", "var": "anterior"}
 ANUAL_RA = {"frecuencia": "Anual", "var": "anterior"}
-OPERATIVOS_APRENDER = {"frecuencia": "Operativos 2018, 2021, 2023 y 2025", "var": "anterior"}
+# El salto de línea parte la celda de la tabla en dos renglones (la columna usa `white-space: pre`).
+OPERATIVOS_APRENDER = {"frecuencia": "Operativos\n’18, ’21, ’23 y ’25", "var": "anterior"}
 ENTRE_2018_2025 = {"frecuencia": "Entre 2018 y 2025", "var": "anterior"}
 
 

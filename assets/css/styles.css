@@ -339,7 +339,7 @@ p { margin: 0 0 1em; }
 .tabla-ind tbody th a { color: var(--ink); }
 .tabla-ind tbody th a:hover { color: var(--accent-600); }
 .tabla-ind td.num { text-align: right; white-space: nowrap; }
-.tabla-ind-frec { white-space: nowrap; }                 /* "Mensual acumulado" en una linea */
+.tabla-ind-frec { white-space: pre; }   /* "Mensual acumulado" en una linea; un \n de catalog.py parte el renglon */
 .tabla-ind-geo { white-space: nowrap; }                  /* "Área operativa" en una linea */
 /* Fuente: forma corta en una sola línea; el texto completo aparece al pasar el mouse. Partida
    en dos, alargaba casi todas las filas de la tabla. */
