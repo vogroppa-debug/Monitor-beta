@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=1797954329">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=1797954673">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -187,7 +187,7 @@
   <nav>
     <ul>
       <li><a href="#como-estamos">Indicador sintético</a></li>
-      <li><a href="#semaforo">Semáforo de metas</a></li>
+      
       <li><a href="#tabla-indicadores">Tabla de indicadores</a></li>
       <li><a href="#explorar">Explorar por eje</a></li>
     </ul>
@@ -1135,133 +1135,6 @@
 
 
 
-<section class="wrap section" id="semaforo">
-  <h2 class="section-title">Semáforo de metas 2030</h2>
-
-  <div class="sem-tiles">
-    
-    <div class="sem-tile">
-      <p class="sem-tile-label"><span class="sem-ico sem-verde" aria-hidden="true"></span>En camino</p>
-      <p class="sem-tile-valor">3</p>
-      <p class="sem-tile-regla">90 % de avance o más</p>
-    </div>
-    
-    <div class="sem-tile">
-      <p class="sem-tile-label"><span class="sem-ico sem-amarillo" aria-hidden="true"></span>Atención</p>
-      <p class="sem-tile-valor">0</p>
-      <p class="sem-tile-regla">entre 70 y 89 %</p>
-    </div>
-    
-    <div class="sem-tile">
-      <p class="sem-tile-label"><span class="sem-ico sem-rojo" aria-hidden="true"></span>Rezago</p>
-      <p class="sem-tile-valor">13</p>
-      <p class="sem-tile-regla">menos de 70 %</p>
-    </div>
-    
-    <div class="sem-tile">
-      <p class="sem-tile-label"><span class="sem-ico sem-gris" aria-hidden="true"></span>Sin información</p>
-      <p class="sem-tile-valor">187</p>
-      <p class="sem-tile-regla">falta la meta, la línea de base o el dato</p>
-    </div>
-    
-  </div>
-
-  <p class="sem-nota muted">
-    El avance mide cuánto recorrió cada indicador desde su línea de base hacia la meta 2030 del PDES, y sólo se calcula cuando tiene las tres cosas: línea de base, meta y dato.
-    Hoy eso ocurre en <strong>16 de 203</strong> indicadores; de los 187 restantes, 181 sin meta cuantificada y 6 con meta, pero sin línea de base.
-  </p>
-
-  <div class="sem-ejes">
-    
-    <div class="sem-eje">
-      <span class="sem-eje-label">Sociocultural</span>
-      <span class="sem-bar" role="img" aria-label="Sociocultural: 1 en camino, 0 atención, 0 rezago, 90 sin información" title="En camino: 1 · Atención: 0 · Rezago: 0 · Sin información: 90"><i class="sem-seg sem-verde" style="flex-grow: 1"></i><i class="sem-seg sem-gris" style="flex-grow: 90"></i></span>
-      <span class="sem-eje-num">1 de 91 con avance</span>
-    </div>
-    
-    <div class="sem-eje">
-      <span class="sem-eje-label">Económico-productivo</span>
-      <span class="sem-bar" role="img" aria-label="Económico-productivo: 2 en camino, 0 atención, 13 rezago, 73 sin información" title="En camino: 2 · Atención: 0 · Rezago: 13 · Sin información: 73"><i class="sem-seg sem-verde" style="flex-grow: 2"></i><i class="sem-seg sem-rojo" style="flex-grow: 13"></i><i class="sem-seg sem-gris" style="flex-grow: 73"></i></span>
-      <span class="sem-eje-num">15 de 88 con avance</span>
-    </div>
-    
-    <div class="sem-eje">
-      <span class="sem-eje-label">Territorio, ambiente y turismo</span>
-      <span class="sem-bar" role="img" aria-label="Territorio, ambiente y turismo: 0 en camino, 0 atención, 0 rezago, 24 sin información" title="En camino: 0 · Atención: 0 · Rezago: 0 · Sin información: 24"><i class="sem-seg sem-gris" style="flex-grow: 24"></i></span>
-      <span class="sem-eje-num">0 de 24 con avance</span>
-    </div>
-    
-  </div>
-
-  <div class="sem-listas">
-    <div class="sem-lista">
-      <h3 class="sem-lista-title">Mejores desempeños</h3>
-      
-      <ul>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/condiciones-vida.html#grafico-cv-ranking">Hogares: sin inodoro con descarga de agua (%)</a><small>Sociocultural · Condiciones de vida</small></span>
-          <span class="sem-chip" title="El último dato ya cumple la meta 2030. No tiene línea de base cargada, pero no hace falta para afirmarlo."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/agricultura.html#grafico-agri-rendimiento">Rendimiento de maíz (kg/ha)</a><small>Económico-productivo · Actividad y productividad</small></span>
-          <span class="sem-chip" title="El último dato ya cumple la meta 2030."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/exportaciones.html#grafico-expo-gran-rubro">Exportaciones MOI (% del total)</a><small>Económico-productivo · Innovación y mercados</small></span>
-          <span class="sem-chip" title="El último dato ya cumple la meta 2030."><span class="sem-ico sem-verde" aria-hidden="true"></span>Meta alcanzada</span>
-        </li>
-        
-      </ul>
-      
-    </div>
-    <div class="sem-lista">
-      <h3 class="sem-lista-title">Mayores rezagos</h3>
-      
-      <ul>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/mineria.html#grafico-min-empleo-rubro">Empleo minero (puestos)</a><small>Económico-productivo · Empleo y capacidades</small></span>
-          <span class="sem-chip" title="Recorrió el −23 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−23 %</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/gobierno.html#grafico-gob-personal-primario">Gasto en personal (% del gasto primario)</a><small>Económico-productivo · Inversión y financiamiento</small></span>
-          <span class="sem-chip" title="Recorrió el −8 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−8 %</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/produccion-energia.html#grafico-prod-pet-mensual">Producción de petróleo (m³)</a><small>Económico-productivo · Actividad y productividad</small></span>
-          <span class="sem-chip" title="Recorrió el −7 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−7 %</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/exportaciones.html#grafico-expo-gran-rubro">Exportaciones MOA (% del total)</a><small>Económico-productivo · Innovación y mercados</small></span>
-          <span class="sem-chip" title="Recorrió el −3 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−3 %</span>
-        </li>
-        
-        <li>
-          <span class="sem-lista-nombre"><a href="./tema/gobierno.html#grafico-gob-ird-primario">Inversión real directa (% del gasto primario)</a><small>Económico-productivo · Inversión y financiamiento</small></span>
-          <span class="sem-chip" title="Recorrió el −3 % del camino entre la línea de base y la meta 2030."><span class="sem-ico sem-rojo" aria-hidden="true"></span>−3 %</span>
-        </li>
-        
-      </ul>
-      
-    </div>
-  </div>
-</section>
-
-<script>
-  /* Semáforo oculto temporalmente (presentación): reaparece solo desde el sábado 28/11/2026, 00:00 hora de Argentina.
-     Pasada esa fecha este bloque no hace nada y se puede borrar. */
-  (function () {
-    if (Date.now() >= Date.parse("2026-11-28T00:00:00-03:00")) return;
-    var s = document.getElementById("semaforo"); if (s) s.remove();
-    var a = document.querySelector('.side-menu a[href="#semaforo"]'); if (a && a.parentNode) a.parentNode.remove();
-  })();
-</script>
 
 <section class="wrap section" id="tabla-indicadores">
   <h2 class="section-title">Tabla de indicadores</h2>
@@ -1289,16 +1162,16 @@
             <th scope="col">Último dato</th>
             <th scope="col">Período</th>
             <th scope="col"><abbr title="Contra el período que indica la columna Frecuencia: el año anterior en las series anuales, el mismo trimestre o mes del año anterior en las trimestrales y mensuales, el censo anterior en las intercensales y el trienio anterior en las de trienios. Los porcentajes, en puntos porcentuales.">Variación</abbr></th>
-            <th scope="col" class="tabla-ind-meta-ini"><abbr title="Dato de 2024, en el mismo período del año que el último dato (si el último es 2T2026, la base es 2T2024). Vacía cuando la serie no tiene dato en ese período.">Línea de base 2024</abbr></th>
+            
             
             
           </tr>
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Condiciones de vida</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Condiciones de vida</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -1312,7 +1185,7 @@
             <td class="num tabla-ind-dato">14,2</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1329,7 +1202,7 @@
             <td class="num tabla-ind-dato">4,68</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1346,7 +1219,7 @@
             <td class="num tabla-ind-dato">2,42</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1363,7 +1236,7 @@
             <td class="num tabla-ind-dato">0,96</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1380,7 +1253,7 @@
             <td class="num tabla-ind-dato">46,4</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1397,7 +1270,7 @@
             <td class="num tabla-ind-dato">15,1</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1414,7 +1287,7 @@
             <td class="num tabla-ind-dato">16,6</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1431,7 +1304,7 @@
             <td class="num tabla-ind-dato">29,6</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1448,7 +1321,7 @@
             <td class="num tabla-ind-dato">53,1</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1465,7 +1338,7 @@
             <td class="num tabla-ind-dato">37,3</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1482,7 +1355,7 @@
             <td class="num tabla-ind-dato">17,9</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1499,7 +1372,7 @@
             <td class="num tabla-ind-dato">69,3</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up">▲ 7,2 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1516,7 +1389,7 @@
             <td class="num tabla-ind-dato">315</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 556,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">48</abbr></td>
+            
             
             
           </tr>
@@ -1533,7 +1406,7 @@
             <td class="num tabla-ind-dato">16,9</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 8,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1550,7 +1423,7 @@
             <td class="num tabla-ind-dato">8,32</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 0,3 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1567,7 +1440,7 @@
             <td class="num tabla-ind-dato">32,3</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 17,3 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1576,9 +1449,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Salud</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Salud</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -1592,7 +1465,7 @@
             <td class="num tabla-ind-dato">76</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1609,7 +1482,7 @@
             <td class="num tabla-ind-dato">6,55</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1626,7 +1499,7 @@
             <td class="num tabla-ind-dato">6,55</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1643,7 +1516,7 @@
             <td class="num tabla-ind-dato">17,3</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1660,7 +1533,7 @@
             <td class="num tabla-ind-dato">557,2</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1677,7 +1550,7 @@
             <td class="num tabla-ind-dato">5.586</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1694,7 +1567,7 @@
             <td class="num tabla-ind-dato">82,1</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1711,7 +1584,7 @@
             <td class="num tabla-ind-dato">9,61</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 4,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">10,1</abbr></td>
+            
             
             
           </tr>
@@ -1728,7 +1601,7 @@
             <td class="num tabla-ind-dato">11,7</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1745,7 +1618,7 @@
             <td class="num tabla-ind-dato">8,30</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 0,3 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">8,60</abbr></td>
+            
             
             
           </tr>
@@ -1762,7 +1635,7 @@
             <td class="num tabla-ind-dato">136,8</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1779,7 +1652,7 @@
             <td class="num tabla-ind-dato">97,2</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1796,7 +1669,7 @@
             <td class="num tabla-ind-dato">24,9</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1813,7 +1686,7 @@
             <td class="num tabla-ind-dato">1,59</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1830,7 +1703,7 @@
             <td class="num tabla-ind-dato">48,0</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1847,7 +1720,7 @@
             <td class="num tabla-ind-dato">78,2</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1864,7 +1737,7 @@
             <td class="num tabla-ind-dato">1,38</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1881,7 +1754,7 @@
             <td class="num tabla-ind-dato">34,6</td>
             <td class="num">2021-23</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 37,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1898,7 +1771,7 @@
             <td class="num tabla-ind-dato">11,8</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1915,7 +1788,7 @@
             <td class="num tabla-ind-dato">28,4</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -1932,7 +1805,7 @@
             <td class="num tabla-ind-dato">13.941</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down neutro">▼ 2,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">14.316</abbr></td>
+            
             
             
           </tr>
@@ -1949,7 +1822,7 @@
             <td class="num tabla-ind-dato">8.204</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 6,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">8.734</abbr></td>
+            
             
             
           </tr>
@@ -1966,7 +1839,7 @@
             <td class="num tabla-ind-dato">9,61</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 4,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">9,22</abbr></td>
+            
             
             
           </tr>
@@ -1983,7 +1856,7 @@
             <td class="num tabla-ind-dato">9,38</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down neutro">▼ 3,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">9,67</abbr></td>
+            
             
             
           </tr>
@@ -2000,7 +1873,7 @@
             <td class="num tabla-ind-dato">5,52</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 6,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">5,90</abbr></td>
+            
             
             
           </tr>
@@ -2017,7 +1890,7 @@
             <td class="num tabla-ind-dato">5,02</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 2,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">4,89</abbr></td>
+            
             
             
           </tr>
@@ -2034,7 +1907,7 @@
             <td class="num tabla-ind-dato">78,8</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2051,13 +1924,13 @@
             <td class="num tabla-ind-dato">73,1</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
@@ -2071,7 +1944,7 @@
             <td class="num tabla-ind-dato">2,21</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down neutro">▼ 5,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2,34</abbr></td>
+            
             
             
           </tr>
@@ -2088,7 +1961,7 @@
             <td class="num tabla-ind-dato">63,8</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up neutro">▲ 0,8 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">63,0</abbr></td>
+            
             
             
           </tr>
@@ -2105,7 +1978,7 @@
             <td class="num tabla-ind-dato">130.649</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 5,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">124.262</abbr></td>
+            
             
             
           </tr>
@@ -2122,7 +1995,7 @@
             <td class="num tabla-ind-dato">2.451</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 4,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2.354</abbr></td>
+            
             
             
           </tr>
@@ -2131,9 +2004,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Educación</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Educación</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -2147,7 +2020,7 @@
             <td class="num tabla-ind-dato">308.460</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down neutro">▼ 1,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2164,7 +2037,7 @@
             <td class="num tabla-ind-dato">11,4</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 0,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">10,8</abbr></td>
+            
             
             
           </tr>
@@ -2181,7 +2054,7 @@
             <td class="num tabla-ind-dato">10,3</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2198,7 +2071,7 @@
             <td class="num tabla-ind-dato">0,23</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2215,7 +2088,7 @@
             <td class="num tabla-ind-dato">74,5</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2232,7 +2105,7 @@
             <td class="num tabla-ind-dato">51,0</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2249,7 +2122,7 @@
             <td class="num tabla-ind-dato">88,6</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2266,7 +2139,7 @@
             <td class="num tabla-ind-dato">23,6</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2283,7 +2156,7 @@
             <td class="num tabla-ind-dato">90,4</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up">▲ 4,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2300,7 +2173,7 @@
             <td class="num tabla-ind-dato">88,6</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,0 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2317,7 +2190,7 @@
             <td class="num tabla-ind-dato">360.078</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">360.078</abbr></td>
+            
             
             
           </tr>
@@ -2334,7 +2207,7 @@
             <td class="num tabla-ind-dato">13.075</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 9,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">13.075</abbr></td>
+            
             
             
           </tr>
@@ -2351,7 +2224,7 @@
             <td class="num tabla-ind-dato">1,23</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var flat invertido">≈ 0,0 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1,25</abbr></td>
+            
             
             
           </tr>
@@ -2368,7 +2241,7 @@
             <td class="num tabla-ind-dato">4,66</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 0,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">5,06</abbr></td>
+            
             
             
           </tr>
@@ -2385,7 +2258,7 @@
             <td class="num tabla-ind-dato">29,3</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 1,5 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">30,8</abbr></td>
+            
             
             
           </tr>
@@ -2402,7 +2275,7 @@
             <td class="num tabla-ind-dato">22,6</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 2,1 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2419,13 +2292,13 @@
             <td class="num tabla-ind-dato">45,2</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
@@ -2439,7 +2312,7 @@
             <td class="num tabla-ind-dato">362,0</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2456,7 +2329,7 @@
             <td class="num tabla-ind-dato">23,3</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2473,7 +2346,7 @@
             <td class="num tabla-ind-dato">39.547</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 23,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">39.547</abbr></td>
+            
             
             
           </tr>
@@ -2482,9 +2355,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Trabajo</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Trabajo</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -2498,7 +2371,7 @@
             <td class="num tabla-ind-dato">66,9</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up">▲ 2,8 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2515,7 +2388,7 @@
             <td class="num tabla-ind-dato">7,91</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 0,2 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2532,7 +2405,7 @@
             <td class="num tabla-ind-dato">45,6</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 3,7 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2549,7 +2422,7 @@
             <td class="num tabla-ind-dato">17,5</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 8,8 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2566,7 +2439,7 @@
             <td class="num tabla-ind-dato">64,1</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up">▲ 8,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2583,7 +2456,7 @@
             <td class="num tabla-ind-dato">81,7</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down neutro">▼ 0,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2592,9 +2465,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Seguridad</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Seguridad</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -2608,7 +2481,7 @@
             <td class="num tabla-ind-dato">13,5</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2625,7 +2498,7 @@
             <td class="num tabla-ind-dato">12,8</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">12,8</abbr></td>
+            
             
             
           </tr>
@@ -2642,7 +2515,7 @@
             <td class="num tabla-ind-dato">20,8</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">20,8</abbr></td>
+            
             
             
           </tr>
@@ -2659,7 +2532,7 @@
             <td class="num tabla-ind-dato">3,98</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">3,98</abbr></td>
+            
             
             
           </tr>
@@ -2676,7 +2549,7 @@
             <td class="num tabla-ind-dato">16,2</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">16,2</abbr></td>
+            
             
             
           </tr>
@@ -2693,7 +2566,7 @@
             <td class="num tabla-ind-dato">22,3</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">22,3</abbr></td>
+            
             
             
           </tr>
@@ -2710,7 +2583,7 @@
             <td class="num tabla-ind-dato">89,8</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">89,8</abbr></td>
+            
             
             
           </tr>
@@ -2727,7 +2600,7 @@
             <td class="num tabla-ind-dato">79,2</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">79,2</abbr></td>
+            
             
             
           </tr>
@@ -2744,7 +2617,7 @@
             <td class="num tabla-ind-dato">12,5</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 2,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">12,5</abbr></td>
+            
             
             
           </tr>
@@ -2761,7 +2634,7 @@
             <td class="num tabla-ind-dato">11,1</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2778,7 +2651,7 @@
             <td class="num tabla-ind-dato">3,16</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 31,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">4,59</abbr></td>
+            
             
             
           </tr>
@@ -2795,7 +2668,7 @@
             <td class="num tabla-ind-dato">1.150</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 18,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.404</abbr></td>
+            
             
             
           </tr>
@@ -2812,7 +2685,7 @@
             <td class="num tabla-ind-dato">901,4</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 6,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">848,1</abbr></td>
+            
             
             
           </tr>
@@ -2829,7 +2702,7 @@
             <td class="num tabla-ind-dato">20,5</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 1,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">20,1</abbr></td>
+            
             
             
           </tr>
@@ -2846,7 +2719,7 @@
             <td class="num tabla-ind-dato">130</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 7,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">140</abbr></td>
+            
             
             
           </tr>
@@ -2863,7 +2736,7 @@
             <td class="num tabla-ind-dato">8,70</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 8,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">9,50</abbr></td>
+            
             
             
           </tr>
@@ -2880,7 +2753,7 @@
             <td class="num tabla-ind-dato">63</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 38,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -2909,16 +2782,16 @@
             <th scope="col">Último dato</th>
             <th scope="col">Período</th>
             <th scope="col"><abbr title="Contra el período que indica la columna Frecuencia: el año anterior en las series anuales, el mismo trimestre o mes del año anterior en las trimestrales y mensuales, el censo anterior en las intercensales y el trienio anterior en las de trienios. Los porcentajes, en puntos porcentuales.">Variación</abbr></th>
-            <th scope="col" class="tabla-ind-meta-ini"><abbr title="Dato de 2024, en el mismo período del año que el último dato (si el último es 2T2026, la base es 2T2024). Vacía cuando la serie no tiene dato en ese período.">Línea de base 2024</abbr></th>
+            
             
             
           </tr>
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Actividad y productividad</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Actividad y productividad</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -2932,7 +2805,7 @@
             <td class="num tabla-ind-dato">3.103.824</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 9,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">3.103.824</abbr></td>
+            
             
             
           </tr>
@@ -2949,7 +2822,7 @@
             <td class="num tabla-ind-dato">2.405</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 6,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2.405</abbr></td>
+            
             
             
           </tr>
@@ -2966,7 +2839,7 @@
             <td class="num tabla-ind-dato">1.073.532</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.083.617</abbr></td>
+            
             
             
           </tr>
@@ -2983,7 +2856,7 @@
             <td class="num tabla-ind-dato">423.850</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 2,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">436.229</abbr></td>
+            
             
             
           </tr>
@@ -3000,7 +2873,7 @@
             <td class="num tabla-ind-dato">277.153</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 20,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">230.818</abbr></td>
+            
             
             
           </tr>
@@ -3017,7 +2890,7 @@
             <td class="num tabla-ind-dato">219.983</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 23,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">178.130</abbr></td>
+            
             
             
           </tr>
@@ -3034,7 +2907,7 @@
             <td class="num tabla-ind-dato">13.811</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 13,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">13.811</abbr></td>
+            
             
             
           </tr>
@@ -3051,7 +2924,7 @@
             <td class="num tabla-ind-dato">31.174</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 9,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">31.174</abbr></td>
+            
             
             
           </tr>
@@ -3068,7 +2941,7 @@
             <td class="num tabla-ind-dato">1.115.435</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 9,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.228.863</abbr></td>
+            
             
             
           </tr>
@@ -3085,7 +2958,7 @@
             <td class="num tabla-ind-dato">130.864</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 20,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">163.704</abbr></td>
+            
             
             
           </tr>
@@ -3102,7 +2975,7 @@
             <td class="num tabla-ind-dato">37.379</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 49,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">63.160</abbr></td>
+            
             
             
           </tr>
@@ -3119,7 +2992,7 @@
             <td class="num tabla-ind-dato">123</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 43,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">217</abbr></td>
+            
             
             
           </tr>
@@ -3136,7 +3009,7 @@
             <td class="num tabla-ind-dato">0,95</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 45,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">1,55</abbr></td>
+            
             
             
           </tr>
@@ -3153,7 +3026,7 @@
             <td class="num tabla-ind-dato">6.136</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 41,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">6.136</abbr></td>
+            
             
             
           </tr>
@@ -3170,7 +3043,7 @@
             <td class="num tabla-ind-dato">1.188</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 56,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.188</abbr></td>
+            
             
             
           </tr>
@@ -3187,7 +3060,7 @@
             <td class="num tabla-ind-dato">1.359</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 28,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.359</abbr></td>
+            
             
             
           </tr>
@@ -3204,7 +3077,7 @@
             <td class="num tabla-ind-dato">96.087</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 27,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">132.507</abbr></td>
+            
             
             
           </tr>
@@ -3221,7 +3094,7 @@
             <td class="num tabla-ind-dato">1.081</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var up">▲ 26,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -3238,7 +3111,7 @@
             <td class="num tabla-ind-dato">8</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,0 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -3255,7 +3128,7 @@
             <td class="num tabla-ind-dato">26,4</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,5 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -3272,7 +3145,7 @@
             <td class="num tabla-ind-dato">85.896</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 18,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">105.354</abbr></td>
+            
             
             
           </tr>
@@ -3289,7 +3162,7 @@
             <td class="num tabla-ind-dato">124.367</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 5,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">118.305</abbr></td>
+            
             
             
           </tr>
@@ -3306,7 +3179,7 @@
             <td class="num tabla-ind-dato">2.531.169</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2.556.838</abbr></td>
+            
             
             
           </tr>
@@ -3323,7 +3196,7 @@
             <td class="num tabla-ind-dato">65.717</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 15,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">77.689</abbr></td>
+            
             
             
           </tr>
@@ -3340,7 +3213,7 @@
             <td class="num tabla-ind-dato">22.373</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 13,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">25.918</abbr></td>
+            
             
             
           </tr>
@@ -3357,7 +3230,7 @@
             <td class="num tabla-ind-dato">12.108</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 23,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">9.583</abbr></td>
+            
             
             
           </tr>
@@ -3374,7 +3247,7 @@
             <td class="num tabla-ind-dato">9.183</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 48,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">5.599</abbr></td>
+            
             
             
           </tr>
@@ -3391,7 +3264,7 @@
             <td class="num tabla-ind-dato">374.320</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">354.834</abbr></td>
+            
             
             
           </tr>
@@ -3408,7 +3281,7 @@
             <td class="num tabla-ind-dato">140,1 mil M</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 6,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">161,9 mil M</abbr></td>
+            
             
             
           </tr>
@@ -3425,13 +3298,13 @@
             <td class="num tabla-ind-dato">3.409.718</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">3.811.262</abbr></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -3445,7 +3318,7 @@
             <td class="num tabla-ind-dato">1.253.058</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.253.058</abbr></td>
+            
             
             
           </tr>
@@ -3462,7 +3335,7 @@
             <td class="num tabla-ind-dato">2.238</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 16,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">2.684</abbr></td>
+            
             
             
           </tr>
@@ -3471,9 +3344,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Empleo y capacidades</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Empleo y capacidades</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -3487,7 +3360,7 @@
             <td class="num tabla-ind-dato">119.731</td>
             <td class="num">2T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">124.437</abbr></td>
+            
             
             
           </tr>
@@ -3504,7 +3377,7 @@
             <td class="num tabla-ind-dato">98,2</td>
             <td class="num">2T2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 6,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">92</abbr></td>
+            
             
             
           </tr>
@@ -3521,7 +3394,7 @@
             <td class="num tabla-ind-dato">5.548</td>
             <td class="num">1T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 7,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 1T2024">6.015</abbr></td>
+            
             
             
           </tr>
@@ -3538,7 +3411,7 @@
             <td class="num tabla-ind-dato">14.265</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 0,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">14.265</abbr></td>
+            
             
             
           </tr>
@@ -3555,7 +3428,7 @@
             <td class="num tabla-ind-dato">4.806</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 14,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">4.806</abbr></td>
+            
             
             
           </tr>
@@ -3572,7 +3445,7 @@
             <td class="num tabla-ind-dato">18.501</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">18.501</abbr></td>
+            
             
             
           </tr>
@@ -3589,7 +3462,7 @@
             <td class="num tabla-ind-dato">23.033</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 2,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">23.033</abbr></td>
+            
             
             
           </tr>
@@ -3606,7 +3479,7 @@
             <td class="num tabla-ind-dato">430,8</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">414,5</abbr></td>
+            
             
             
           </tr>
@@ -3623,7 +3496,7 @@
             <td class="num tabla-ind-dato">5,40</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 1,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">5,30</abbr></td>
+            
             
             
           </tr>
@@ -3640,7 +3513,7 @@
             <td class="num tabla-ind-dato">31,9</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down invertido">▼ 12,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">36,6</abbr></td>
+            
             
             
           </tr>
@@ -3657,7 +3530,7 @@
             <td class="num tabla-ind-dato">40,6</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">40,9</abbr></td>
+            
             
             
           </tr>
@@ -3674,13 +3547,13 @@
             <td class="num tabla-ind-dato">42,9</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">43,3</abbr></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -3694,7 +3567,7 @@
             <td class="num tabla-ind-dato">706</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var up">▲ 0,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">706</abbr></td>
+            
             
             
           </tr>
@@ -3711,7 +3584,7 @@
             <td class="num tabla-ind-dato">3.021</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 2,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">3.021</abbr></td>
+            
             
             
           </tr>
@@ -3728,7 +3601,7 @@
             <td class="num tabla-ind-dato">65</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 7,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">65</abbr></td>
+            
             
             
           </tr>
@@ -3737,9 +3610,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Inversión y financiamiento</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Inversión y financiamiento</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -3753,7 +3626,7 @@
             <td class="num tabla-ind-dato">2,8 B</td>
             <td class="num">ago-2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de ago-2024">2,6 B</abbr></td>
+            
             
             
           </tr>
@@ -3770,7 +3643,7 @@
             <td class="num tabla-ind-dato">6,15</td>
             <td class="num">ago-2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,3 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de ago-2024">11,9</abbr></td>
+            
             
             
           </tr>
@@ -3787,7 +3660,7 @@
             <td class="num tabla-ind-dato">8,27</td>
             <td class="num">ago-2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 1,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de ago-2024">13,8</abbr></td>
+            
             
             
           </tr>
@@ -3804,7 +3677,7 @@
             <td class="num tabla-ind-dato">125,2 mil M</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 5,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">165,3 mil M</abbr></td>
+            
             
             
           </tr>
@@ -3821,7 +3694,7 @@
             <td class="num tabla-ind-dato">40,5 mil M</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">58,8 mil M</abbr></td>
+            
             
             
           </tr>
@@ -3838,7 +3711,7 @@
             <td class="num tabla-ind-dato">637,7</td>
             <td class="num">2023</td>
             <td class="num"><span class="tabla-ind-var up">▲ 9,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -3855,7 +3728,7 @@
             <td class="num tabla-ind-dato">2,2 B</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 6,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">1,4 B</abbr></td>
+            
             
             
           </tr>
@@ -3872,7 +3745,7 @@
             <td class="num tabla-ind-dato">1,6 B</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">1,5 B</abbr></td>
+            
             
             
           </tr>
@@ -3889,7 +3762,7 @@
             <td class="num tabla-ind-dato">329,4 mil M</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 126,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">145,3 mil M</abbr></td>
+            
             
             
           </tr>
@@ -3906,7 +3779,7 @@
             <td class="num tabla-ind-dato">13,7</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up neutro">▲ 1,7 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">12,0</abbr></td>
+            
             
             
           </tr>
@@ -3923,13 +3796,13 @@
             <td class="num tabla-ind-dato">23,2</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,8 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">25</abbr></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
@@ -3943,7 +3816,7 @@
             <td class="num tabla-ind-dato">2,6 B</td>
             <td class="num">ago-2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 4,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de ago-2024">2,3 B</abbr></td>
+            
             
             
           </tr>
@@ -3960,7 +3833,7 @@
             <td class="num tabla-ind-dato">4,9 B</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 2,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">5,0 B</abbr></td>
+            
             
             
           </tr>
@@ -3977,7 +3850,7 @@
             <td class="num tabla-ind-dato">2,6 B</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 0,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2,6 B</abbr></td>
+            
             
             
           </tr>
@@ -3994,7 +3867,7 @@
             <td class="num tabla-ind-dato">112,5 mil M</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">120,3 mil M</abbr></td>
+            
             
             
           </tr>
@@ -4011,7 +3884,7 @@
             <td class="num tabla-ind-dato">97,9 mil M</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 4,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">113,5 mil M</abbr></td>
+            
             
             
           </tr>
@@ -4028,7 +3901,7 @@
             <td class="num tabla-ind-dato">6,81</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">6,67</abbr></td>
+            
             
             
           </tr>
@@ -4045,7 +3918,7 @@
             <td class="num tabla-ind-dato">57,9</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 0,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">57,3</abbr></td>
+            
             
             
           </tr>
@@ -4062,7 +3935,7 @@
             <td class="num tabla-ind-dato">5</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">5,40</abbr></td>
+            
             
             
           </tr>
@@ -4071,9 +3944,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Infraestructura y logística</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Infraestructura y logística</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4087,7 +3960,7 @@
             <td class="num tabla-ind-dato">4.181</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 11,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">3.765</abbr></td>
+            
             
             
           </tr>
@@ -4104,7 +3977,7 @@
             <td class="num tabla-ind-dato">61.389</td>
             <td class="num">sep-2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de sep-2024">62.014</abbr></td>
+            
             
             
           </tr>
@@ -4121,7 +3994,7 @@
             <td class="num tabla-ind-dato">32.231</td>
             <td class="num">jun-2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 2,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de jun-2024">33.022</abbr></td>
+            
             
             
           </tr>
@@ -4138,7 +4011,7 @@
             <td class="num tabla-ind-dato">2.389</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4155,7 +4028,7 @@
             <td class="num tabla-ind-dato">150.566</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4172,7 +4045,7 @@
             <td class="num tabla-ind-dato">314</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4189,7 +4062,7 @@
             <td class="num tabla-ind-dato">73,8</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 59,9 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">46,9</abbr></td>
+            
             
             
           </tr>
@@ -4206,13 +4079,13 @@
             <td class="num tabla-ind-dato">319.688</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 60,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">201.341</abbr></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4226,7 +4099,7 @@
             <td class="num tabla-ind-dato">1.495</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4243,7 +4116,7 @@
             <td class="num tabla-ind-dato">196.542</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 0,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">195.302</abbr></td>
+            
             
             
           </tr>
@@ -4260,7 +4133,7 @@
             <td class="num tabla-ind-dato">176,2</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 23,2 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">87,0</abbr></td>
+            
             
             
           </tr>
@@ -4277,7 +4150,7 @@
             <td class="num tabla-ind-dato">44,6</td>
             <td class="num">2T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,6 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2T2024">32,1</abbr></td>
+            
             
             
           </tr>
@@ -4286,9 +4159,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Innovación y mercados</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Innovación y mercados</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4302,7 +4175,7 @@
             <td class="num tabla-ind-dato">1,4 mil M</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 28,8 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1,1 mil M</abbr></td>
+            
             
             
           </tr>
@@ -4319,7 +4192,7 @@
             <td class="num tabla-ind-dato">1.990.906</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 13,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.751.637</abbr></td>
+            
             
             
           </tr>
@@ -4336,7 +4209,7 @@
             <td class="num tabla-ind-dato">502,5</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 59,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">316,1</abbr></td>
+            
             
             
           </tr>
@@ -4353,7 +4226,7 @@
             <td class="num tabla-ind-dato">134,3</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 222,1 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">41,7</abbr></td>
+            
             
             
           </tr>
@@ -4370,7 +4243,7 @@
             <td class="num tabla-ind-dato">7,60</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">7,99</abbr></td>
+            
             
             
           </tr>
@@ -4387,7 +4260,7 @@
             <td class="num tabla-ind-dato">34,7</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 6,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">28,3</abbr></td>
+            
             
             
           </tr>
@@ -4404,7 +4277,7 @@
             <td class="num tabla-ind-dato">10,1</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 6,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">10,7</abbr></td>
+            
             
             
           </tr>
@@ -4421,13 +4294,13 @@
             <td class="num tabla-ind-dato">64,0</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up neutro">▲ 1,4 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">62,6</abbr></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4441,7 +4314,7 @@
             <td class="num tabla-ind-dato">408</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 14,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">408</abbr></td>
+            
             
             
           </tr>
@@ -4458,7 +4331,7 @@
             <td class="num tabla-ind-dato">925</td>
             <td class="num">2024</td>
             <td class="num"><span class="tabla-ind-var down">▼ 1,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">925</abbr></td>
+            
             
             
           </tr>
@@ -4487,16 +4360,16 @@
             <th scope="col">Último dato</th>
             <th scope="col">Período</th>
             <th scope="col"><abbr title="Contra el período que indica la columna Frecuencia: el año anterior en las series anuales, el mismo trimestre o mes del año anterior en las trimestrales y mensuales, el censo anterior en las intercensales y el trienio anterior en las de trienios. Los porcentajes, en puntos porcentuales.">Variación</abbr></th>
-            <th scope="col" class="tabla-ind-meta-ini"><abbr title="Dato de 2024, en el mismo período del año que el último dato (si el último es 2T2026, la base es 2T2024). Vacía cuando la serie no tiene dato en ese período.">Línea de base 2024</abbr></th>
+            
             
             
           </tr>
         </thead>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Territorio</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Territorio</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4510,7 +4383,7 @@
             <td class="num tabla-ind-dato">2</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var flat">≈ 0,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">2</abbr></td>
+            
             
             
           </tr>
@@ -4527,7 +4400,7 @@
             <td class="num tabla-ind-dato">5</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var flat">≈ 0,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">3</abbr></td>
+            
             
             
           </tr>
@@ -4544,7 +4417,7 @@
             <td class="num tabla-ind-dato">26</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 30,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">20</abbr></td>
+            
             
             
           </tr>
@@ -4561,7 +4434,7 @@
             <td class="num tabla-ind-dato">22</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var flat">≈ 0,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">22</abbr></td>
+            
             
             
           </tr>
@@ -4578,7 +4451,7 @@
             <td class="num tabla-ind-dato">24,2</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4595,13 +4468,13 @@
             <td class="num tabla-ind-dato">70</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
           
           
-          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="9" scope="colgroup">De oferta o proceso</th></tr>
+          <tr class="tipo-row tipo-oferta"><th class="tipo-row-head" colspan="8" scope="colgroup">De oferta o proceso</th></tr>
           
           <tr>
             <th scope="row">
@@ -4615,7 +4488,7 @@
             <td class="num tabla-ind-dato">17</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var none">sin base</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4624,9 +4497,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Ambiente</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Ambiente</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr data-prior="1">
             <th scope="row">
@@ -4640,7 +4513,7 @@
             <td class="num tabla-ind-dato">7.436.194</td>
             <td class="num">2021</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4657,7 +4530,7 @@
             <td class="num tabla-ind-dato">33.638</td>
             <td class="num">2021</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 24,4 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4674,7 +4547,7 @@
             <td class="num tabla-ind-dato">17.504</td>
             <td class="num">2021</td>
             <td class="num"><span class="tabla-ind-var down">▼ 35,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4691,7 +4564,7 @@
             <td class="num tabla-ind-dato">47,9</td>
             <td class="num">2021</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4708,7 +4581,7 @@
             <td class="num tabla-ind-dato">12.923.057</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 17,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4725,7 +4598,7 @@
             <td class="num tabla-ind-dato">6.923.010</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 7,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4742,7 +4615,7 @@
             <td class="num tabla-ind-dato">3,22</td>
             <td class="num">2022</td>
             <td class="num"><span class="tabla-ind-var up invertido">▲ 16,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><span class="tabla-ind-vacio" title="La serie no tiene dato en 2024 para este período">—</span></td>
+            
             
             
           </tr>
@@ -4759,7 +4632,7 @@
             <td class="num tabla-ind-dato">29,7</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,6 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">31,6</abbr></td>
+            
             
             
           </tr>
@@ -4776,7 +4649,7 @@
             <td class="num tabla-ind-dato">1.063</td>
             <td class="num">2025</td>
             <td class="num"><span class="tabla-ind-var up">▲ 2,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.035</abbr></td>
+            
             
             
           </tr>
@@ -4793,7 +4666,7 @@
             <td class="num tabla-ind-dato">1.818.270</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var flat">≈ 0,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">1.818.270</abbr></td>
+            
             
             
           </tr>
@@ -4810,7 +4683,7 @@
             <td class="num tabla-ind-dato">11,7</td>
             <td class="num">2026</td>
             <td class="num"><span class="tabla-ind-var flat">≈ 0,0 p.p.</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 2024">11,7</abbr></td>
+            
             
             
           </tr>
@@ -4819,9 +4692,9 @@
         </tbody>
         
         <tbody>
-          <tr class="subeje-row"><th class="subeje-row-head" colspan="9" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Turismo</button></th></tr>
+          <tr class="subeje-row"><th class="subeje-row-head" colspan="8" scope="colgroup"><button type="button" class="subeje-toggle" aria-expanded="true"><span class="subeje-chev" aria-hidden="true"></span>Turismo</button></th></tr>
           
-          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="9" scope="colgroup">De resultados</th></tr>
+          <tr class="tipo-row tipo-resultado"><th class="tipo-row-head" colspan="8" scope="colgroup">De resultados</th></tr>
           
           <tr>
             <th scope="row">
@@ -4835,7 +4708,7 @@
             <td class="num tabla-ind-dato">198.631</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var up">▲ 3,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">175.931</abbr></td>
+            
             
             
           </tr>
@@ -4852,7 +4725,7 @@
             <td class="num tabla-ind-dato">2.622</td>
             <td class="num">3T2026</td>
             <td class="num"><span class="tabla-ind-var down">▼ 11,7 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">2.709</abbr></td>
+            
             
             
           </tr>
@@ -4869,7 +4742,7 @@
             <td class="num tabla-ind-dato">39,3</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">40,5</abbr></td>
+            
             
             
           </tr>
@@ -4886,7 +4759,7 @@
             <td class="num tabla-ind-dato">168.320</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 2,3 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">172.356</abbr></td>
+            
             
             
           </tr>
@@ -4903,7 +4776,7 @@
             <td class="num tabla-ind-dato">333.274</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 3,0 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">343.688</abbr></td>
+            
             
             
           </tr>
@@ -4920,7 +4793,7 @@
             <td class="num tabla-ind-dato">1,98</td>
             <td class="num">3T2025</td>
             <td class="num"><span class="tabla-ind-var down">▼ 0,5 %</span></td>
-            <td class="num tabla-ind-meta-ini"><abbr title="Dato de 3T2024">1,99</abbr></td>
+            
             
             
           </tr>
@@ -4935,28 +4808,6 @@
 
   
 </section>
-<script>
-  /* Columnas «Línea de base» y «Meta 2030» ocultas temporalmente (presentación): reaparecen solas desde el
-     sábado 28/11/2026, 00:00 hora de Argentina. Pasada esa fecha este bloque no hace nada y se puede borrar. */
-  (function () {
-    if (Date.now() >= Date.parse("2026-11-28T00:00:00-03:00")) return;
-    document.querySelectorAll("#tabla-indicadores table.tabla-ind").forEach(function (tb) {
-      var head = tb.tHead && tb.tHead.rows[0]; if (!head) return;
-      var n = head.cells.length, idx = [];
-      Array.prototype.forEach.call(head.cells, function (c, i) {
-        if (/^\s*(Línea de base|Meta 2030)/.test(c.textContent)) idx.push(i);
-      });
-      if (!idx.length) return;
-      Array.prototype.forEach.call(tb.rows, function (r) {
-        if (r.cells.length === n) {
-          for (var k = idx.length - 1; k >= 0; k--) r.deleteCell(idx[k]);
-        } else if (r.cells.length === 1 && r.cells[0].colSpan === n) {
-          r.cells[0].colSpan = n - idx.length;
-        }
-      });
-    });
-  })();
-</script>
 
 <section class="wrap section" id="explorar">
   <h2 class="section-title">Explorar por eje del PDES</h2>
@@ -7412,11 +7263,11 @@
 
 <script src="./assets/vendor/echarts.min.js"></script>
 <script src="./assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = "."; window.CESS_VER = "1797954329";</script>
-<script src="./assets/js/app.js?v=1797954329"></script>
+<script>window.CESS_BASE = "."; window.CESS_VER = "1797954673";</script>
+<script src="./assets/js/app.js?v=1797954673"></script>
 
-<script src="./assets/js/search.js?v=1797954329"></script>
-<script src="./assets/js/indice.js?v=1797954329"></script>
+<script src="./assets/js/search.js?v=1797954673"></script>
+<script src="./assets/js/indice.js?v=1797954673"></script>
 
 </body>
 </html>
