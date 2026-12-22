@@ -4651,7 +4651,7 @@ TEMAS = [
 INTERCENSAL = {"frecuencia": "Intercensal", "var": "anterior"}
 # Trienios de la DEIS (se guardan con su último año) y, desde 2024, años sueltos del total
 # provincial: el período previo del último dato es el año o el trienio anterior.
-TRIENIOS_SALUD = {"frecuencia": "Trienios\n(anual en la provincia\ndesde 2024)", "var": "anterior",
+TRIENIOS_SALUD = {"frecuencia": "Trienios", "var": "anterior",
                   "periodos": {str(a): "%d-%s" % (a - 2, str(a)[2:])
                                for a in range(2005, 2024, 3)}}
 ANUAL_SNIC = {"frecuencia": "Anual", "var": "anterior"}
