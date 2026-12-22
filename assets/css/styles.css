@@ -89,11 +89,6 @@ p { margin: 0 0 1em; }
   padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border);
 }
 .brand-text { display: flex; flex-direction: column; font-weight: 700; font-size: .98rem; line-height: 1.1; }
-.brand-beta {
-  display: inline-block; font-size: .62rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .06em; color: var(--accent-ink); background: var(--accent);
-  padding: 1px 7px; border-radius: 999px; vertical-align: middle; margin-left: 2px;
-}
 .brand-text small { font-weight: 500; color: var(--ink-2); font-size: .72rem; margin-top: 2px; }
 .mainnav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .nav-link {

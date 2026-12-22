@@ -358,7 +358,7 @@ CIIU_SECCIONES = {
 }
 
 SITE = {
-    "nombre": "Monitor de Indicadores (versión Beta)",
+    "nombre": "Monitor de Indicadores",
     "subtitulo": "Seguimiento del Plan de Desarrollo Estratégico de Salta (PDES 2030)",
     "institucion": "Consejo Económico y Social de Salta (CESS)",
 }
