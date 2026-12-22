@@ -192,7 +192,8 @@ MOSTRAR_META_2030 = False
 # queda vacía. Un `base_valor` escrito a mano en el spec manda sobre el cálculo. Es también la
 # base que usa el semáforo. (El bloque de MOSTRAR_METAS trae su propia columna de base: no
 # prender los dos a la vez.)
-MOSTRAR_LINEA_BASE = True
+# 2026-12-22: columna oculta a pedido, igual que las metas; volver a True la repone.
+MOSTRAR_LINEA_BASE = False
 BASE_ANIO = 2024
 
 # Columna CIIU (sección de actividad) en la tabla del eje económico-productivo. Oculta por pedido;
@@ -306,7 +307,9 @@ INDICE_SELECCION = "Seleccion_indicadores_indice_sintetico.xlsx"
 # spec, y un dato publicado). Lo que no se puede calcular queda en gris, CONTADO y con su
 # motivo: es un esqueleto, y que se vea cuánto falta cargar es parte de lo que muestra.
 # La regla completa está en `indicadores._avance`.
-MOSTRAR_SEMAFORO = True
+# 2026-12-22: oculto a pedido (sección y entrada del menú lateral) hasta que se definan las metas;
+# el cálculo sigue en `indicadores.py` y volver a True lo repone.
+MOSTRAR_SEMAFORO = False
 SEMAFORO_UMBRALES = {"verde": 90, "amarillo": 70}   # % de avance: >= verde, >= amarillo, resto rojo
 SEMAFORO_TOP = 5                                    # largo de «Mejores desempeños» / «Mayores rezagos»
 
