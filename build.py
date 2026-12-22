@@ -29,6 +29,7 @@ import indice_excel
 import adapters
 import programas_pdes
 import priorizados
+import estrategicos
 import mapas
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -466,6 +467,12 @@ def main():
     # Indicadores priorizados por el CESS (priorizados.py): marca las filas de la tabla que
     # cubren cada uno de los 61 de la grilla y arma el listado de los que faltan.
     prior = priorizados.marcar(priorizados.cargar(adapters._src(priorizados.ARCHIVO)), tabla_ind)
+    # Indicadores estratégicos (estrategicos.py): primer botón del filtro de la tabla.
+    estr = estrategicos.marcar(estrategicos.cargar(adapters._src(estrategicos.ARCHIVO)), tabla_ind)
+    todas_notas["indicadores estratégicos"] = [
+        "%d estratégicos (matriz del eje económico-productivo): %d en el sitio (%d aproximados, con "
+        "nota) en %d filas de la tabla; %d faltan." % (estr["n"], estr["en_sitio"], estr["aproximados"],
+                                                      estr["n_filas"], estr["faltan"])]
     todas_notas["indicadores priorizados"] = [
         "%d priorizados: %d en el sitio (%d aproximados, con nota) en %d filas de la tabla; "
         "%d faltan: %s." % (prior["n"], prior["en_sitio"], prior["aproximados"], prior["n_filas"],
@@ -538,7 +545,8 @@ def main():
                                  mostrar_linea_base=catalog.MOSTRAR_LINEA_BASE,
                                  base_anio=catalog.BASE_ANIO,
                                  meta_2030_titulo=catalog.META_2030_TITULO,
-                                 semaforo=sem, indice=indice, priorizados=prior))
+                                 semaforo=sem, indice=indice, priorizados=prior,
+                                 estrategicos=estr))
 
     # tema/<id>.html
     tpl_tema = env.get_template("tema.html")

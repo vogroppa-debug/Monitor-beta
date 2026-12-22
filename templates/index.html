@@ -51,11 +51,16 @@
 <!-- Filtro de la Tabla de indicadores. Oculto sin JavaScript: sin él, la tabla se ve entera. -->
 <section class="wrap section prior-switch" id="priorizados" hidden>
   <div class="prior-switch-box">
-    <button type="button" class="prior-toggle" role="switch" aria-checked="true" aria-describedby="prior-descr">
-      <span class="prior-toggle-track" aria-hidden="true"><span class="prior-toggle-thumb"></span></span>
-      <span class="prior-toggle-label">Indicadores priorizados</span>
-    </button>
-    <p class="prior-descr muted" id="prior-descr">Encendido, la <a href="#tabla-indicadores">Tabla de indicadores</a> muestra sólo los {{ priorizados.n }} indicadores priorizados por el CESS.</p>
+    <div class="seg prior-vistas" role="group" aria-label="Indicadores que muestra la tabla">
+      {% if estrategicos %}<button type="button" data-vista="estrategicos" aria-pressed="true">Indicadores estratégicos <span class="prior-vista-n">{{ estrategicos.n }}</span></button>{% endif %}
+      <button type="button" data-vista="base" aria-pressed="false">Base diagnóstica <span class="prior-vista-n">{{ priorizados.n }}</span></button>
+      <button type="button" data-vista="total" aria-pressed="false">Total indicadores <span class="prior-vista-n">{{ n_indicadores }}</span></button>
+    </div>
+    <p class="prior-descr muted" id="prior-descr" aria-live="polite">
+      {% if estrategicos %}<span data-vista-descr="estrategicos">La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los {{ estrategicos.n }} indicadores estratégicos.</span>{% endif %}
+      <span data-vista-descr="base" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra los {{ priorizados.n }} indicadores de la base diagnóstica del CESS.</span>
+      <span data-vista-descr="total" hidden>La <a href="#tabla-indicadores">Tabla de indicadores</a> muestra todos los indicadores del monitor.</span>
+    </p>
   </div>
 </section>
 {% endif %}
@@ -223,7 +228,7 @@
 
   {% for g in tabla %}
   <div class="tabla-ind-block">
-    <h3 class="eje-title">{{ g.label }} <span class="eje-count" data-total="{{ g.filas|length }}" data-prior="{{ g.filas|selectattr('priorizado')|list|length }}">{{ g.filas|length }}</span></h3>
+    <h3 class="eje-title">{{ g.label }} <span class="eje-count" data-total="{{ g.filas|length }}" data-prior="{{ g.filas|selectattr('priorizado')|list|length }}" data-estr="{{ g.filas|selectattr('estrategico')|list|length }}">{{ g.filas|length }}</span></h3>
     <div class="tabla-ind-scroll">
       {% set con_ciiu = g.has_ciiu and mostrar_ciiu %}
       {% set ncols = (9 if con_ciiu else 8) +(6 if mostrar_metas else 0) + (1 if mostrar_meta_2030 else 0) + (1 if mostrar_linea_base else 0) %}
@@ -257,9 +262,9 @@
           {% for tp in sg.tipos %}
           <tr class="tipo-row tipo-{{ tp.id }}"><th class="tipo-row-head" colspan="{{ ncols }}" scope="colgroup">{{ tp.label }}</th></tr>
           {% for f in tp.filas %}
-          <tr{% if f.priorizado %} data-prior="1"{% endif %}>
+          <tr{% if f.priorizado %} data-prior="1"{% endif %}{% if f.estrategico %} data-estr="1"{% endif %}>
             <th scope="row">
-              <a href="{{ base }}/tema/{{ f.tema_id }}.html" title="Ver el tablero: {{ f.tema_title }}">{% if f.ficha %}<span class="tabla-ind-ficha">{{ f.ficha }}</span>{% else %}<span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>{% endif %}{{ f.indicador_cuerpo }}{% if f.indicador_par %} <span class="tabla-ind-par">{{ f.indicador_par }}</span>{% endif %}</a>{% if f.nota %}<abbr class="tabla-ind-nota" title="{{ f.nota }}">ⓘ</abbr>{% endif %}{% if f.prior_nota %}<abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «{{ f.prior_ind }}». {{ f.prior_nota }}">≈</abbr>{% endif %}
+              <a href="{{ base }}/tema/{{ f.tema_id }}.html" title="Ver el tablero: {{ f.tema_title }}">{% if f.ficha %}<span class="tabla-ind-ficha">{{ f.ficha }}</span>{% else %}<span class="tabla-ind-ficha tabla-ind-vacio" title="Todavía sin ficha en las notas técnicas">—</span>{% endif %}{{ f.indicador_cuerpo }}{% if f.indicador_par %} <span class="tabla-ind-par">{{ f.indicador_par }}</span>{% endif %}</a>{% if f.nota %}<abbr class="tabla-ind-nota" title="{{ f.nota }}">ⓘ</abbr>{% endif %}{% if f.prior_nota %}<abbr class="tabla-ind-prior-nota" title="Equivalente aproximado del indicador priorizado «{{ f.prior_ind }}». {{ f.prior_nota }}">≈</abbr>{% endif %}{% if f.estr_nota %}<abbr class="tabla-ind-estr-nota" title="Equivalente aproximado del indicador estratégico «{{ f.estr_ind }}». {{ f.estr_nota }}">≈</abbr>{% endif %}
             </th>
             <td class="tabla-ind-prog">{% if f.programa %}<abbr title="{{ f.programa_titulo }}">{{ f.programa }}</abbr>{% else %}<span class="tabla-ind-vacio" title="Todavía sin programa del PDES asignado">—</span>{% endif %}</td>
             {% if con_ciiu %}<td class="tabla-ind-ciiu">{% if f.ciiu %}<abbr title="{{ f.ciiu }} — {{ f.ciiu_label }}">{{ f.ciiu }}</abbr>{% else %}<span class="tabla-ind-vacio" title="Sin sección de actividad asignable">—</span>{% endif %}</td>{% endif %}
