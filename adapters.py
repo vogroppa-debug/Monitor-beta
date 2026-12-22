@@ -1763,6 +1763,9 @@ def recaudacion():
 # "1,4 K" (ambiguo, son 1.447 millones) mientras que 1.447.687.147 lo abrevia "1447,7 M".
 EXPO_METRICAS = {
     "fob_usd": {"label": "Exportaciones (USD FOB)", "unidad": "USD", "agg": "sum"},
+    # Total provincial desde 2002 (una fila por año, de Salta_exportaciones_HHI_...csv): la misma
+    # base del INDEC, sin apertura por rubro ni destino. Alimenta el KPI y el índice sintético.
+    "fob_usd_total": {"label": "Exportaciones totales (USD FOB)", "unidad": "USD", "agg": "sum"},
     "peso_ton": {"label": "Volumen exportado (toneladas)", "unidad": "toneladas", "agg": "sum"},
     # Concentración por país de destino (una fila por año, de Salta_exportaciones_HHI_...csv)
     "ihh_destinos": {"label": "Índice de Herfindahl-Hirschman por destino (0 a 10.000)",
@@ -1903,7 +1906,15 @@ def exportaciones():
     if os.path.exists(_ihh):
         hh = pd.read_csv(_ihh, encoding="utf-8-sig")
         hh = hh[hh["dimension"] == "País de destino"]
+        tot_fob = df.groupby("anio")["fob_usd"].sum()
         for r in hh.itertuples(index=False):
+            # El total de la base anual coincide con la suma de las filas atómicas donde se
+            # superponen (2021 en adelante); si no, alguna de las dos cambió y el build corta.
+            a = int(r.anio)
+            if a in tot_fob.index and abs(tot_fob[a] - r.fob_usd_total) > 1:
+                raise ValueError("exportaciones %d: total HHI %.0f vs suma por rubro %.0f"
+                                 % (a, r.fob_usd_total, tot_fob[a]))
+            rows.append([a, "", "", "", "", "fob_usd_total", round(float(r.fob_usd_total), 2)])
             for met, val, dec in (("ihh_destinos", r.hhi_10000, 1),
                                   ("destinos_equivalentes", r.n_equivalente, 2),
                                   ("n_destinos", r.n_categorias, 0)):

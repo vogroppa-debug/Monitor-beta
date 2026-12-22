@@ -2579,7 +2579,9 @@ TEMAS = [
         ],
         "tags": ["innovacion-mercados", "actividad-productividad"],
         "kpis": [
-            {"ficha": "V.1", "label": "Exportaciones totales", "metrica": "fob_usd",
+            # Total provincial desde 2002 (base anual del INDEC): el detalle por rubro y destino
+            # empieza en 2021, pero el total tiene la serie larga.
+            {"ficha": "V.1", "label": "Exportaciones totales", "metrica": "fob_usd_total",
              "fixed": {}, "year": "latest", "unidad": "USD", "format": "int",
              "meta_2030": 2144000000,
              "meta_2030_nota": "Meta del PDES 2018: 2.144 millones de dólares FOB."},

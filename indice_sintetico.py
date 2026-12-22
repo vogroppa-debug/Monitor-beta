@@ -12,7 +12,11 @@ selección, se edita la planilla y se vuelve a copiar a `datos/` con ese nombre.
 
 Reglas (acordadas con el usuario el 22-11-2026):
 - Normalización: (x − peor) / (mejor − peor) × 100, con la dirección del `sentido` del spec.
-- Postes históricos:
+- Ventana común (pedido del usuario el 22-12-2026): todas las series empiezan en ANIO_INICIO (2019).
+  De cada serie se usan los datos desde 2019 más el último anterior que sigue vigente en 2019 (el
+  Censo 2010, Aprender 2018); lo anterior no entra ni a los postes ni a la línea. Las series que
+  empiezan después de 2019 conservan el relleno: antes de su primer dato vale ese primer dato.
+- Postes históricos (dentro de la ventana):
     * TASAS Y PORCENTAJES: mínimo y máximo de todos los valores observados, en todos los años, en la
       provincia y en los 23 departamentos (así las series de dos puntos no quedan clavadas en 0 y 100).
     * TOTALES (toneladas, puestos, pesos...): la historia de la PROPIA serie —la provincial para el
@@ -20,9 +24,9 @@ Reglas (acordadas con el usuario el 22-11-2026):
 - Ponderación: 1/3 por eje; dentro del eje, igual peso por SUBEJE; dentro del subeje, por indicador.
   Excepción (02-12-2026): el eje Económico-productivo pondera por RAMA según su participación en el
   VAB 2023 (ver RAMAS_PBG en indice_sintetico.py).
-- Base: 2022; si no hay, 2021 (un trienio que contiene el año cuenta); si tampoco, el período más
-  cercano ANTERIOR a 2022 y, si no hay ninguno anterior, el primero disponible. Último dato: el último
-  año completo.
+- Base: 2019 (un trienio que contiene el año cuenta: 2018-20 vale como 2019); si no hay, el período
+  más cercano ANTERIOR a 2019 (el que sigue vigente) y, si no hay ninguno anterior, el primero
+  disponible. Último dato: el último año completo. Hasta el 22-12-2026 la base fue 2022.
 - Fuera: los neutros, los que no tienen rango y, en el departamental, los que no abren por
   departamento. Los de municipio (permisos de construcción del INDEC) se llevan al departamento de
   su ciudad cabecera con la tabla de municipios de gestión municipal (`muni_depto`). Un departamento sin dato en un indicador no se penaliza: no entra en su promedio.
@@ -35,8 +39,8 @@ import adapters
 import catalog
 import indicadores as I
 
-ANIO_BASE, ANIO_BASE_ALT = 2022, 2021
-ANIO_INICIO = 2018          # primer año de la línea del tablero (actualización 2018 del PDES)
+ANIO_INICIO = 2019          # año en que empiezan todas las series del índice (y la línea)
+ANIO_BASE = 2019            # período base de las tarjetas
 EJES = [(k, v["label"]) for k, v in sorted(catalog.EJES_PDES.items(), key=lambda kv: kv[1]["orden"])]
 EJE_LABEL = dict(EJES)
 DEPTOS = sorted(adapters._SOC_DEPTOS)
@@ -104,7 +108,7 @@ RAMA_DE = {
     ("financiero", "monto_real"): "J",
     ("financiero", "pda_10m"): "J",
     ("id-innovacion", "inv_id_real"): "K",         # I+D: división 73, dentro de la rama K
-    ("exportaciones", "fob_usd"): "ACD",           # bienes: primarios, MOA/MOI y combustibles
+    ("exportaciones", "fob_usd_total"): "ACD",           # bienes: primarios, MOA/MOI y combustibles
     ("exportaciones", "destinos_equivalentes"): "ACD",
     ("pbg", "vab_const"): "C",                     # VAB de minas y canteras
     ("azucar-alcohol", "alcohol_m3"): "D",
@@ -311,17 +315,27 @@ def cobertura(spec, anio):
 
 def elegir_base(spec, serie):
     """(año, etiqueta, regla) del período base de una serie."""
-    for objetivo in (ANIO_BASE, ANIO_BASE_ALT):
-        for a in sorted(serie):
-            rango, lab = cobertura(spec, a)
-            if objetivo in rango:
-                return a, lab, str(objetivo) if lab == str(objetivo) else "trienio que contiene %d" % objetivo
+    for a in sorted(serie):
+        rango, lab = cobertura(spec, a)
+        if ANIO_BASE in rango:
+            return a, lab, str(ANIO_BASE) if lab == str(ANIO_BASE) else "trienio que contiene %d" % ANIO_BASE
     antes = [a for a in serie if a < ANIO_BASE]
     if antes:
         a = max(antes)
-        return a, cobertura(spec, a)[1], "anterior más cercano a 2022"
+        return a, cobertura(spec, a)[1], "anterior más cercano a %d" % ANIO_BASE
     a = min(serie)
-    return a, cobertura(spec, a)[1], "primer dato disponible (posterior a 2022)"
+    return a, cobertura(spec, a)[1], "primer dato disponible (posterior a %d)" % ANIO_BASE
+
+
+def ventana(spec, serie):
+    """La serie desde ANIO_INICIO: los períodos que terminan en 2019 o después, más el último
+    anterior, que es el que sigue vigente en 2019 (un censo vale hasta el próximo)."""
+    if not serie:
+        return serie
+    fin = {a: cobertura(spec, a)[0][-1] for a in serie}
+    previos = [a for a in serie if fin[a] < ANIO_INICIO]
+    vigente = max(previos) if previos else None
+    return {a: v for a, v in serie.items() if fin[a] >= ANIO_INICIO or a == vigente}
 
 
 def puntos(spec, serie, peor, mejor):
@@ -340,8 +354,8 @@ def trayectoria(spec, serie, peor, mejor, anios):
 
     Cada dato vale desde el primer año que cubre (el trienio 2021-23 rige desde 2021) hasta el
     siguiente dato: un censo vale hasta el próximo censo. Antes del primer dato se usa ese primer
-    dato. Es la misma regla de la base —2022, 2021, el anterior más cercano o el primero—, así
-    que en 2022 la línea pasa por la base de las tarjetas y en el último año por el último dato.
+    dato. Es la misma regla de la base —2019, el anterior más cercano o el primero—, así que en
+    2019 la línea pasa por la base de las tarjetas y en el último año por el último dato.
     """
     if not serie or peor == mejor:
         return None
@@ -401,19 +415,19 @@ def _medir(p, g, f, clave, nombre, spec, ramas, en_a, en_b, excluidos):
         excluidos.append(dict(m, indice="ambos", motivo="Sin rama del PBG asignada "
                                                         "(indice_sintetico.RAMA_DE)."))
         return None
-    m["prov"] = serie_anual(p, spec)
-    m["dept"] = {d: s for d, s in ((d, serie_anual(p, s))
+    m["prov"] = ventana(spec, serie_anual(p, spec))
+    m["dept"] = {d: s for d, s in ((d, ventana(spec, serie_anual(p, s)))
                  for d, s in specs_departamentales(p, spec).items()) if s}
 
     # Postes
     if m["tasa"]:
         pool = list(m["prov"].values()) + [v for s in m["dept"].values() for v in s.values()]
-        m["origen_postes"] = ("provincia y %d departamentos, todos los años" % len(m["dept"])
-                              if m["dept"] else "serie provincial, todos los años")
+        m["origen_postes"] = ("provincia y %d departamentos, desde %d" % (len(m["dept"]), ANIO_INICIO)
+                              if m["dept"] else "serie provincial, desde %d" % ANIO_INICIO)
         m["postes_prov"] = postes(sentido, pool) if pool else (0, 0)
         m["postes_dept"] = {d: m["postes_prov"] for d in m["dept"]}
     else:
-        m["origen_postes"] = "su propia serie (total)"
+        m["origen_postes"] = "su propia serie (total), desde %d" % ANIO_INICIO
         m["postes_prov"] = postes(sentido, list(m["prov"].values())) if m["prov"] else (0, 0)
         m["postes_dept"] = {d: postes(sentido, list(s.values())) for d, s in m["dept"].items()}
 

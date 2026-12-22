@@ -326,7 +326,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `habitat`: 673 filas, cobertura Censos 2010 y 2022; EPH 2021–2025; IPV 2017–2025.
 - `energia-electrica`: 238 filas, cobertura 2019–2026.
 - `id-innovacion`: 54 filas, cobertura 2003–2024.
-- `exportaciones`: 5383 filas, cobertura 2021–2025.
+- `exportaciones`: 5407 filas, cobertura 2021–2025.
 - `salud`: 652 filas, cobertura 2020–2025.
 - `condiciones-vida`: 528 filas, cobertura 2022 (Censo).
 - `salud-reproduccion`: 770 filas, cobertura 2021–2023 (trienio).
