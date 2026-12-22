@@ -268,7 +268,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 65 indicadores en el índice provincial.
 - 42 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: escrita.
+- Planilla descargas/indice-sintetico.xlsx: sin cambios.
 - Fuera del índice — Monto contratado de las obras públicas finalizadas (millones de pesos corrientes) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — Potencia instalada (MW) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — D1.11 Índice de capacidades municipales (0-100, promedio de los 60) (provincial): Sin rango: el mejor y el peor valor coinciden.
