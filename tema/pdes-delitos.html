@@ -9,7 +9,7 @@
     /* fija el tema antes de pintar para evitar flash */
     (function(){try{var t=localStorage.getItem('cess-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=1797878550">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=1797954329">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a78d6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>C</text></svg>">
 </head>
 <body>
@@ -62,7 +62,7 @@
             
             <a role="menuitem" href="../tema/educacion-aprendizajes.html">Trayectorias y aprendizajes por departamento</a>
             
-            <a role="menuitem" href="../tema/pdes-educacion.html">Trayectorias y aprendizajes, 2018 y 2025</a>
+            <a role="menuitem" href="../tema/pdes-educacion.html">Trayectorias y aprendizajes, 2011-2025</a>
             
           </div>
           
@@ -168,13 +168,13 @@
     <span class="card-area">Social</span>
     <h1>Delitos registrados por departamento y región</h1>
     
-    <p class="tema-resumen">Homicidios, robos, lesiones y abusos sexuales registrados, por trienio.</p>
+    <p class="tema-resumen">Homicidios, robos, lesiones y abusos sexuales registrados, 2013-2025.</p>
     
-    <p class="tema-aviso" role="note">Son delitos registrados, por lugar del hecho: dependen de cuánto se denuncia y de la presencia policial, y las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden deberse en parte a subregistro. El homicidio es el indicador más comparable. Los departamentos sin casos no aparecen en el ranking. Las regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán.</p>
+    <p class="tema-aviso" role="note">Son delitos registrados, por lugar del hecho: dependen de cuánto se denuncia y de la presencia policial, y las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden deberse en parte a subregistro. El homicidio es el indicador más comparable. En los departamentos chicos un hecho más o menos mueve mucho la tasa de un año, por eso el cambio se mide entre promedios de tres años. Los departamentos sin casos no aparecen en el ranking. Las regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán.</p>
     
     <p class="tema-meta muted">
-      <strong>Fuente:</strong> Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz) ·
-      <strong>Cobertura:</strong> Trienios 2013-2015 y 2021-2023
+      <strong>Fuente:</strong> Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz) ·
+      <strong>Cobertura:</strong> 2013–2025
     </p>
   </header>
 
@@ -195,35 +195,35 @@
         <summary>Ver datos en tabla</summary>
         <div class="chart-table-body"></div>
       </details>
-      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)</p>
+      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz)</p>
     </article>
     
     <article class="chart-card" id="grafico-pd-comparacion" data-chart-id="pd-comparacion">
       <div class="chart-card-head">
-        <h2 class="chart-title">Comparación entre los dos períodos</h2>
-        <p class="chart-descr">El indicador en cada período, para la provincia, un departamento o una región.</p>
+        <h2 class="chart-title">Evolución</h2>
+        <p class="chart-descr">El indicador en cada período, para la provincia, un departamento o una región. Los indicadores con menos datos muestran sólo los períodos que tienen.</p>
       </div>
       <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
-      <div class="chart-plot" role="img" aria-label="Comparación entre los dos períodos"></div>
+      <div class="chart-plot" role="img" aria-label="Evolución"></div>
       <details class="chart-table">
         <summary>Ver datos en tabla</summary>
         <div class="chart-table-body"></div>
       </details>
-      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)</p>
+      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz)</p>
     </article>
     
     <article class="chart-card" id="grafico-pd-cambio" data-chart-id="pd-cambio">
       <div class="chart-card-head">
-        <h2 class="chart-title">Cambio entre los dos períodos</h2>
-        <p class="chart-descr">Último período menos el primero, por departamento o región: los porcentajes, en puntos porcentuales. Que un indicador de privación baje es una mejora.</p>
+        <h2 class="chart-title">Cambio entre el primer y el último período</h2>
+        <p class="chart-descr">Promedio 2023-2025 menos promedio 2013-2015, por departamento o región: con tres años se suaviza el salto de un hecho más o menos en los departamentos chicos.</p>
       </div>
       <div class="chart-controls" role="group" aria-label="Filtros del gráfico"></div>
-      <div class="chart-plot" role="img" aria-label="Cambio entre los dos períodos"></div>
+      <div class="chart-plot" role="img" aria-label="Cambio entre el primer y el último período"></div>
       <details class="chart-table">
         <summary>Ver datos en tabla</summary>
         <div class="chart-table-body"></div>
       </details>
-      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)</p>
+      <p class="chart-source muted">Fuente: Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz)</p>
     </article>
     
   </section>
@@ -232,7 +232,7 @@
 
   <section class="wrap section">
     <p class="tema-source-note muted">
-      Datos oficiales de <strong>Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)</strong>.
+      Datos oficiales de <strong>Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz)</strong>.
       
     </p>
   </section>
@@ -317,7 +317,7 @@
       
       <a class="card card-sm" href="../tema/pdes-educacion.html">
         <span class="card-area">Sociocultural · Social</span>
-        <h4 class="card-title">Trayectorias y aprendizajes, 2018 y 2025</h4>
+        <h4 class="card-title">Trayectorias y aprendizajes, 2011-2025</h4>
       </a>
       
       
@@ -534,10 +534,10 @@
 
 <script src="../assets/vendor/echarts.min.js"></script>
 <script src="../assets/vendor/minisearch.min.js"></script>
-<script>window.CESS_BASE = ".."; window.CESS_VER = "1797878550";</script>
-<script src="../assets/js/app.js?v=1797878550"></script>
+<script>window.CESS_BASE = ".."; window.CESS_VER = "1797954329";</script>
+<script src="../assets/js/app.js?v=1797954329"></script>
 
-<script src="../assets/js/charts.js?v=1797878550"></script>
+<script src="../assets/js/charts.js?v=1797954329"></script>
 
 </body>
 </html>

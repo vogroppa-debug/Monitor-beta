@@ -210,26 +210,24 @@ def escribir(inds, excluidos, prov, dept, salida):
          "pobreza, desocupación), el mejor es el mínimo histórico; si más es mejor, el máximo. La "
          "dirección es la que tiene cada indicador en el Monitor.", None),
         ("Postes (mejor y peor)", None),
-        ("Tasas y porcentajes: el mínimo y el máximo de todos los valores observados, en todos los años, "
+        ("Todas las series empiezan en 2019: se usan sus datos desde 2019 más el último anterior que "
+         "sigue vigente ese año (el Censo 2010, Aprender 2018); lo anterior no entra. "
+         "Tasas y porcentajes: el mínimo y el máximo de todos los valores observados desde 2019, "
          "en la provincia y en los 23 departamentos. Totales (toneladas, puestos, pesos, cabezas...): la "
-         "historia de su propia serie —la provincial para el índice provincial y la de cada departamento "
+         "historia de su propia serie desde 2019 —la provincial para el índice provincial y la de cada departamento "
          "para el departamental—. Mezclar escalas pondría siempre arriba al total provincial y abajo al "
          "departamento más chico.", None),
         ("Ponderación", None),
         (PONDERACION + " El peso efectivo de cada indicador está en la hoja Indicadores; el de "
          "cada rama, en Ramas PBG.", None),
         ("Período base y último dato", None),
-        ("Base: 2022 (censo); si la serie no lo tiene, 2021; un trienio que contiene el año cuenta "
-         "(2021-23 vale como 2022). Si no hay ninguno, el período más cercano anterior a 2022 "
-         "(educación: 2018); y si la serie empieza después, su primer dato. El último dato es el último "
-         "año completo: las series trimestrales y mensuales se llevan a año calendario, como en la "
-         "frecuencia anual del sitio.", None),
+        ('Base: 2019, año en que empiezan todas las series del índice; un trienio que contiene el año cuenta (2018-20 vale como 2019). Si la serie no tiene dato en 2019, el período anterior que sigue vigente (censo 2010; Aprender 2018); y si la serie empieza después, su primer dato, que se repite hacia atrás hasta 2019. El último dato es el último año completo: las series trimestrales y mensuales se llevan a año calendario, como en la frecuencia anual del sitio.', None),
         ("Exclusiones", None),
         ("Indicadores neutros (consultas por habitante, ocupación de camas), indicadores sin rango, y en "
          "el departamental los que no abren por departamento. Un departamento sin dato en un indicador "
          "(no produce gas, por ejemplo) no se penaliza: el indicador no entra en su promedio.", None),
         ("Advertencias", None),
-        ("1. En lo social el índice se mueve poco desde 2022, debido a que en los indicadores de "
+        ("1. En lo social el índice se mueve poco desde 2019, debido a que en los indicadores de "
          "fuente censal, los definidos por trienio y los de un solo año tienen el mismo período como base"
          " y último dato, por lo que su cambio es cero hasta la próxima medición. El cambio lo explican "
          "sobre todo las series anuales y trimestrales.", None),

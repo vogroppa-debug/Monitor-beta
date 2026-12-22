@@ -557,8 +557,9 @@ def main():
     print(f"  {len(catalogo)} temas | {n_ind} indicadores en la tabla maestra"
           f" | index.html + {len(catalogo)} páginas de tema")
     if indice:
-        print("  índice sintético: general %s (base 2022: %s), %d indicadores" % (
-            indice["tarjetas"][0]["actual"], indice["tarjetas"][0]["base"], indice["n_indicadores"]))
+        print("  índice sintético: general %s (base %d: %s), %d indicadores" % (
+            indice["tarjetas"][0]["actual"], indice_sintetico.ANIO_BASE, indice["tarjetas"][0]["base"],
+            indice["n_indicadores"]))
     if sem:
         print("  semáforo: avance calculado en %d de %d indicadores (%s)" % (
             sem["calculados"], sem["n"],

@@ -206,11 +206,12 @@ META_2030_TITULO = "Meta 2030 (PDES 2024)"
 PDES_FUENTE_CENSO = ("Censos Nacionales de Población, Hogares y Viviendas 2010 y 2022 (INDEC), "
                      "procesamiento de microdatos para el PDES 2030 (J. Paz)")
 PDES_FUENTE_SALUD = ("Estadísticas vitales (DEIS, Ministerio de Salud de la Nación), trienios "
-                     "2018-2020 y 2021-2023, procesadas para el PDES 2030 (J. Paz)")
-PDES_FUENTE_EDUCACION = ("Relevamiento Anual y Aprender 2018 y 2025 (DiNIEE, Ministerio de Capital "
-                         "Humano), procesados para el PDES 2030 (J. Paz)")
+                     "2003-2005 a 2021-2023 y años 2024-2025 del total provincial, procesadas "
+                     "para el PDES 2030 (J. Paz)")
+PDES_FUENTE_EDUCACION = ("Relevamiento Anual 2011-2025 y Aprender 2018-2025 (DiNIEE, Ministerio de "
+                         "Capital Humano), procesados para el PDES 2030 (J. Paz)")
 PDES_FUENTE_SNIC = ("Sistema Nacional de Información Criminal (SNIC, Ministerio de Seguridad de la "
-                    "Nación), trienios 2013-2015 y 2021-2023, procesado para el PDES 2030 (J. Paz)")
+                    "Nación), tasas anuales 2013-2025, procesado para el PDES 2030 (J. Paz)")
 
 # Forma corta de cada fuente para la columna «Fuente» de la tabla de la portada. La clave es el
 # texto COMPLETO de la fuente tal como lo declara el tema (o el gráfico, cuando tiene una propia);
@@ -674,12 +675,17 @@ TEMAS = [
         "resumen": (
             "Actividad turística de Salta medida por la Encuesta de Ocupación Hotelera (EOH) del "
             "INDEC: viajeros, pernoctaciones, ocupación de habitaciones y estadía media, "
-            "consolidando la Ciudad de Salta y Cafayate, desde 2021."
+            "consolidando la Ciudad de Salta y Cafayate, desde 2019. En 2020 la actividad cayó por "
+            "el cierre de la pandemia: en abril y mayo no hubo encuesta."
         ),
         "resumen_corto": "Viajeros, pernoctaciones y ocupación hotelera de Salta.",
         "fuente": "Encuesta de Ocupación Hotelera (EOH) — INDEC",
         "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-56",
-        "cobertura": "2021–2025",
+        "fuente_links": [
+            ("Encuesta de Ocupación Hotelera, cuadros (INDEC)", "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-56"),
+            ("Viajeros y pernoctes por localidad (datos.gob.ar)", "https://datos.gob.ar/dataset/encuesta-ocupacion-hotelera-parahotelera-eoh"),
+        ],
+        "cobertura": "2019–2025",
         "keywords": [
             "turismo", "hotel", "hotelería", "ocupación hotelera", "viajeros", "turistas",
             "pernoctaciones", "estadía", "plazas", "habitaciones", "EOH", "Cafayate",
@@ -697,7 +703,8 @@ TEMAS = [
         "charts": [
             {"id": "tur-viajeros", "type": "line",
              "title": "Viajeros por tipo de residencia",
-             "descr": "Viajeros hospedados en Salta, según residentes y no residentes en el país.",
+             "descr": "Viajeros hospedados en Salta, según residentes y no residentes en el país."
+                      " En 2020, del segundo trimestre en adelante, el INDEC no publica la apertura por residencia (en abril y mayo no hubo encuesta): la línea pasa del primer trimestre de 2020 al de 2021.",
              "x": "trimestre", "seriesBy": "segmento", "metrica": "viajeros",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total"],
              "controls": [
@@ -721,7 +728,8 @@ TEMAS = [
              "unidad": "%"},
             {"id": "tur-pernoctaciones", "type": "stacked-area",
              "title": "Pernoctaciones por tipo de residencia",
-             "descr": "Noches de alojamiento (pernoctaciones), de residentes y no residentes.",
+             "descr": "Noches de alojamiento (pernoctaciones), de residentes y no residentes."
+                      " En 2020, del segundo trimestre en adelante, el INDEC no publica la apertura por residencia (en abril y mayo no hubo encuesta): la línea pasa del primer trimestre de 2020 al de 2021.",
              "x": "trimestre", "seriesBy": "segmento", "metrica": "pernoctaciones",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total"], "stack": True,
              "controls": [
@@ -1672,12 +1680,19 @@ TEMAS = [
         "resumen": (
             "Permisos de edificación privada y superficie autorizada en los principales municipios "
             "de Salta (Ciudad de Salta, Orán, Tartagal, General Güemes y Metán), según el relevamiento "
-            "del INDEC, y la participación de la provincia en el total nacional, desde 2021."
+            "del INDEC, y la participación de la provincia en el total nacional, desde 2021. Para 2019 y "
+            "2020 se suman el total provincial anual y la Ciudad de Salta, del portal de datos "
+            "abiertos de Salta (DGE y Censo)."
         ),
         "resumen_corto": "Permisos y superficie autorizada para construir, por municipio.",
-        "fuente": "Permisos de edificación — INDEC",
+        "fuente": "Permisos de edificación — INDEC; DGE y Censo (2019-2020)",
         "fuente_url": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-3-42",
-        "cobertura": "2021–2026",
+        "fuente_links": [
+            ("Permisos de edificación, desde 2021 (INDEC)", "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-3-42"),
+            ("Total provincial 2019-2020 (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/permisos-edificacion-superficie-destino-salta-2014-2025"),
+            ("Ciudad de Salta 2019-2020 (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/permisos-construccion-trimestral-ciudad-salta-2014-2025"),
+        ],
+        "cobertura": "2019–2026 (por municipio, desde 2021)",
         "keywords": [
             "construcción", "permisos", "edificación", "obra privada", "superficie", "m2",
             "metros cuadrados", "vivienda", "INDEC", "Tartagal", "Orán", "Güemes", "Metán",
@@ -1697,7 +1712,9 @@ TEMAS = [
         "charts": [
             {"id": "constr-superficie", "type": "stacked-area",
              "title": "Superficie autorizada por municipio",
-             "descr": "Metros cuadrados autorizados en permisos de edificación, apilados por municipio.",
+             "descr": "Metros cuadrados autorizados en permisos de edificación, apilados por municipio. "
+                      "En 2019 y 2020 sólo hay dato de la Ciudad de Salta: los demás municipios "
+                      "empiezan en 2021.",
              "x": "trimestre", "seriesBy": "municipio", "metrica": "superficie_m2",
              "fixed": {"grano": "trimestral"}, "seriesExclude": ["Total Salta"], "stack": True,
              "controls": [
@@ -2578,7 +2595,9 @@ TEMAS = [
         ],
         "tags": ["innovacion-mercados", "actividad-productividad"],
         "kpis": [
-            {"ficha": "V.1", "label": "Exportaciones totales", "metrica": "fob_usd",
+            # Total provincial desde 2002 (base anual del INDEC): el detalle por rubro y destino
+            # empieza en 2021, pero el total tiene la serie larga.
+            {"ficha": "V.1", "label": "Exportaciones totales", "metrica": "fob_usd_total",
              "fixed": {}, "year": "latest", "unidad": "USD", "format": "int",
              "meta_2030": 2144000000,
              "meta_2030_nota": "Meta del PDES 2018: 2.144 millones de dólares FOB."},
@@ -4536,10 +4555,14 @@ TEMAS = [
 # Frecuencia + base de la variación. Cada spec despliega una con **: la frecuencia dice contra qué
 # período se compara, porque la tabla de la portada no lo aclara en el encabezado.
 INTERCENSAL = {"frecuencia": "Intercensal", "var": "anterior"}
-ENTRE_TRIENIOS_SALUD = {"frecuencia": "Entre trienios", "var": "anterior",
-                        "periodos": {"2020": "2018-20", "2023": "2021-23"}}
-ENTRE_TRIENIOS_SNIC = {"frecuencia": "Entre trienios", "var": "anterior",
-                       "periodos": {"2015": "2013-15", "2023": "2021-23"}}
+# Trienios de la DEIS (se guardan con su último año) y, desde 2024, años sueltos del total
+# provincial: el período previo del último dato es el año o el trienio anterior.
+TRIENIOS_SALUD = {"frecuencia": "Trienios (anual en la provincia desde 2024)", "var": "anterior",
+                  "periodos": {str(a): "%d-%s" % (a - 2, str(a)[2:])
+                               for a in range(2005, 2024, 3)}}
+ANUAL_SNIC = {"frecuencia": "Anual", "var": "anterior"}
+ANUAL_RA = {"frecuencia": "Anual", "var": "anterior"}
+OPERATIVOS_APRENDER = {"frecuencia": "Operativos 2018, 2021, 2023 y 2025", "var": "anterior"}
 ENTRE_2018_2025 = {"frecuencia": "Entre 2018 y 2025", "var": "anterior"}
 
 
@@ -4556,8 +4579,33 @@ def _pdes_kpi(label, metrica, unidad, sentido, frecuencia, **extra):
     return spec
 
 
-def _pdes_graficos(pref, base, opciones, periodo_ultimo, unidad, nota_ranking=""):
-    """Los tres gráficos de cada tablero del PDES. `opciones`: métricas que se pueden elegir."""
+def _pdes_graficos(pref, base, opciones, periodo_ultimo, unidad, nota_ranking="",
+                   evolucion=False, cambio_descr=""):
+    """Los tres gráficos de cada tablero del PDES. `opciones`: métricas que se pueden elegir.
+    `evolucion`: el tablero tiene más de dos períodos, así que el segundo gráfico es una línea en
+    el tiempo en vez de dos barras; `cambio_descr` explica qué se resta en el gráfico de cambio."""
+    comparacion = (
+        {"id": pref + "-comparacion", "type": "line",
+         "title": "Evolución",
+         "descr": ("El indicador en cada período, para la provincia, un departamento o una región. "
+                   "Los indicadores con menos datos muestran sólo los períodos que tienen."),
+         "x": "periodo", "seriesBy": None, "metrica": base, "fixed": {},
+         "controls": [
+             {"kind": "metric", "label": "Indicador", "options": opciones},
+             {"dim": "territorio", "label": "Territorio", "kind": "select",
+              "all": True, "allValue": "Salta", "allLabel": "Salta (provincia)"},
+         ],
+         "unidad": unidad} if evolucion else
+        {"id": pref + "-comparacion", "type": "bar",
+         "title": "Comparación entre los dos períodos",
+         "descr": "El indicador en cada período, para la provincia, un departamento o una región.",
+         "x": "periodo", "seriesBy": None, "metrica": base, "fixed": {},
+         "controls": [
+             {"kind": "metric", "label": "Indicador", "options": opciones},
+             {"dim": "territorio", "label": "Territorio", "kind": "select",
+              "all": True, "allValue": "Salta", "allLabel": "Salta (provincia)"},
+         ],
+         "unidad": unidad})
     return [
         {"id": pref + "-ranking", "type": "barh",
          "title": "Ranking por departamento o región",
@@ -4571,19 +4619,12 @@ def _pdes_graficos(pref, base, opciones, periodo_ultimo, unidad, nota_ranking=""
              {"dim": "periodo", "label": "Período", "kind": "select", "default": periodo_ultimo},
          ],
          "sort": "desc", "unidad": unidad},
-        {"id": pref + "-comparacion", "type": "bar",
-         "title": "Comparación entre los dos períodos",
-         "descr": "El indicador en cada período, para la provincia, un departamento o una región.",
-         "x": "periodo", "seriesBy": None, "metrica": base, "fixed": {},
-         "controls": [
-             {"kind": "metric", "label": "Indicador", "options": opciones},
-             {"dim": "territorio", "label": "Territorio", "kind": "select",
-              "all": True, "allValue": "Salta", "allLabel": "Salta (provincia)"},
-         ],
-         "unidad": unidad},
+        comparacion,
         {"id": pref + "-cambio", "type": "bar",
-         "title": "Cambio entre los dos períodos",
-         "descr": ("Último período menos el primero, por departamento o región: los porcentajes, "
+         "title": ("Cambio entre el primer y el último período" if evolucion
+                   else "Cambio entre los dos períodos"),
+         "descr": (cambio_descr or
+                   "Último período menos el primero, por departamento o región: los porcentajes, "
                    "en puntos porcentuales. Que un indicador de privación baje es una mejora."),
          "x": "territorio", "seriesBy": None, "metrica": base + "_dif", "fixed": {},
          "exclude": ["Salta"],
@@ -4653,37 +4694,44 @@ TEMAS += [
         "eje_pdes": "sociocultural",
         "title": "Salud materno-infantil por departamento y región",
         "resumen": (
-            "Mortalidad infantil, bajo peso al nacer, fecundidad adolescente y natalidad en los "
-            "trienios 2018-2020 y 2021-2023, por departamento y por las 8 regiones del PDES 2030, "
-            "según las estadísticas vitales de la DEIS. La mortalidad infantil bajó de 10,9 a 9,1 "
-            "por mil nacidos vivos y la fecundidad adolescente, de 55,1 a 34,6 por mil."
+            "Mortalidad infantil, bajo peso al nacer, fecundidad adolescente y natalidad en siete "
+            "trienios, de 2003-2005 a 2021-2023, por departamento y por las 8 regiones del PDES "
+            "2030, según las estadísticas vitales de la DEIS, más los años 2024 y 2025 del total "
+            "provincial. La mortalidad infantil bajó de 15,5 a 9,1 por mil nacidos vivos entre el "
+            "primer y el último trienio (9,6 en 2025) y la fecundidad adolescente, de 71,2 a 34,6 "
+            "por mil entre 2009-2011 y 2021-2023."
         ),
-        "resumen_corto": "Mortalidad infantil, bajo peso y fecundidad adolescente por trienio.",
+        "resumen_corto": "Mortalidad infantil, bajo peso y fecundidad adolescente, 2003-2025.",
         "advertencia": (
             "Los trienios agregan tres años de casos, pero en departamentos chicos (La Poma, Los "
             "Andes, Guachipas, La Caldera, Molinos) la mortalidad infantil sigue siendo inestable: "
             "una o dos defunciones mueven la tasa. La fecundidad adolescente no es el porcentaje de "
-            "adolescentes que fueron madres y no incluye a las menores de 15. "
-            + _PDES_AVISO_REGIONES
+            "adolescentes que fueron madres y no incluye a las menores de 15. 2024 y 2025 son "
+            "datos anuales sólo del total provincial, con otra base de población: el salto "
+            "respecto del último trienio no es todo cambio real. " + _PDES_AVISO_REGIONES
         ),
         "fuente": PDES_FUENTE_SALUD, "fuente_url": "",
-        "cobertura": "Trienios 2018-2020 y 2021-2023",
+        "cobertura": "Trienios 2003-2005 a 2021-2023; provincia, 2024 y 2025",
         "keywords": ["mortalidad infantil", "TMI", "bajo peso al nacer", "fecundidad adolescente",
                      "embarazo adolescente", "natalidad", "nacidos vivos", "DEIS", "trienio",
                      "regiones", "salud materno-infantil"],
         "tags": [],
         "kpis": [
             _pdes_kpi("Tasa de mortalidad infantil", "tmi", "por mil nacidos vivos",
-                      "menor_mejor", ENTRE_TRIENIOS_SALUD, ficha="II.8"),
+                      "menor_mejor", TRIENIOS_SALUD, ficha="II.8"),
             _pdes_kpi("Nacidos vivos con bajo peso al nacer", "bajo_peso", "%", "menor_mejor",
-                      ENTRE_TRIENIOS_SALUD, ficha="II.10",
+                      TRIENIOS_SALUD, ficha="II.10",
                       tabla_nota="Menos de 2.500 g, sobre los nacidos vivos con peso informado."),
             _pdes_kpi("Fecundidad adolescente (15 a 19)", "tfa_15_19", "por mil mujeres",
-                      "menor_mejor", ENTRE_TRIENIOS_SALUD, ficha="II.18"),
+                      "menor_mejor", TRIENIOS_SALUD, ficha="II.18"),
         ],
         "charts": _pdes_graficos("ps", "tmi", ["tmi", "bajo_peso", "tfa_15_19", "natalidad",
                                                "nv_sin_peso"], "2021-2023",
-                                 "por mil nacidos vivos"),
+                                 "por mil nacidos vivos", evolucion=True,
+                                 cambio_descr=("Último trienio menos el primero (2021-2023 menos "
+                                               "2003-2005; fecundidad adolescente, desde "
+                                               "2009-2011), por departamento o región. Los "
+                                               "porcentajes, en puntos porcentuales.")),
     },
     # ======================================================================
     {
@@ -4691,22 +4739,26 @@ TEMAS += [
         "subeje": "Educación",
         "area": "social",
         "eje_pdes": "sociocultural",
-        "title": "Trayectorias y aprendizajes, 2018 y 2025",
+        "title": "Trayectorias y aprendizajes, 2011-2025",
         "resumen": (
-            "Matrícula, repitencia y sobreedad del Relevamiento Anual, y desempeño en Matemática "
-            "de 6.º grado en Aprender, en 2018 y 2025, por departamento y por las 8 regiones del "
-            "PDES 2030. La sobreedad en secundaria bajó de 41,1 % a 29,3 %; los alumnos con "
-            "desempeño satisfactorio o avanzado en Matemática, de 59,9 % a 51,0 %."
+            "Repitencia, sobreedad y secciones múltiples del Relevamiento Anual, año por año "
+            "desde 2011, y desempeño en Matemática de 6.º grado en los operativos Aprender 2018, "
+            "2021, 2023 y 2025, por departamento y por las 8 regiones del PDES 2030; la matrícula "
+            "se compara entre 2018 y 2025. La sobreedad en secundaria bajó de 45,2 % en 2011 a "
+            "29,3 % en 2025; los alumnos con desempeño satisfactorio o avanzado en Matemática, de "
+            "59,9 % en 2018 a 51,0 % en 2025."
         ),
-        "resumen_corto": "Repitencia, sobreedad y Aprender Matemática entre 2018 y 2025.",
+        "resumen_corto": "Repitencia y sobreedad desde 2011; Aprender Matemática, 2018-2025.",
         "advertencia": (
             "La fuente enmascara las combinaciones con pocos casos y esos alumnos entran sólo al "
-            "total: la matrícula por departamento está subestimada. Aprender compara dos cohortes "
+            "total: la matrícula por departamento está subestimada. Aprender compara cohortes "
             "distintas, no a los mismos alumnos, y en Guachipas, La Poma y Cachi hay pocos "
-            "evaluados. " + _PDES_AVISO_REGIONES
+            "evaluados. Matrícula, alumnos por sección, sector, ámbito y los niveles básico, "
+            "satisfactorio y avanzado por separado sólo tienen 2018 y 2025. "
+            + _PDES_AVISO_REGIONES
         ),
         "fuente": PDES_FUENTE_EDUCACION, "fuente_url": "",
-        "cobertura": "2018 y 2025",
+        "cobertura": "2011–2025",
         "keywords": ["educación", "matrícula", "repitencia", "sobreedad", "Aprender",
                      "matemática", "desempeño", "jardín", "nivel inicial", "secciones múltiples",
                      "escuela rural", "regiones", "trayectorias escolares"],
@@ -4715,30 +4767,34 @@ TEMAS += [
             _pdes_kpi("Matrícula de primaria y secundaria", "matricula_prim_sec", "alumnos",
                       "neutro", ENTRE_2018_2025, ficha="III.1"),
             _pdes_kpi("Repitencia en secundaria", "repitencia_sec", "% de la matrícula",
-                      "menor_mejor", ENTRE_2018_2025, ficha="III.2"),
+                      "menor_mejor", ANUAL_RA, ficha="III.2"),
             _pdes_kpi("Aprender Matemática 6.º: satisfactorio o avanzado", "mat_satisf_avanzado",
-                      "% de alumnos", "mayor_mejor", ENTRE_2018_2025, ficha="III.8",
+                      "% de alumnos", "mayor_mejor", OPERATIVOS_APRENDER, ficha="III.8",
                       tabla_label="Aprender 6.º grado, Matemática: alumnos en nivel satisfactorio "
                                   "o avanzado"),
             _pdes_kpi("Repitencia en primaria", "repitencia_pri", "% de la matrícula",
-                      "menor_mejor", ENTRE_2018_2025),
+                      "menor_mejor", ANUAL_RA),
             _pdes_kpi("Sobreedad en primaria", "sobreedad_pri", "% de la matrícula",
-                      "menor_mejor", ENTRE_2018_2025),
+                      "menor_mejor", ANUAL_RA),
             _pdes_kpi("Sobreedad en secundaria", "sobreedad_sec", "% de la matrícula",
-                      "menor_mejor", ENTRE_2018_2025),
+                      "menor_mejor", ANUAL_RA),
             _pdes_kpi("Aprender Matemática 6.º: por debajo del nivel básico", "mat_debajo_basico",
-                      "% de alumnos", "menor_mejor", ENTRE_2018_2025,
+                      "% de alumnos", "menor_mejor", OPERATIVOS_APRENDER,
                       tabla_label="Aprender 6.º grado, Matemática: alumnos por debajo del nivel "
                                   "básico"),
             _pdes_kpi("Alumnos de 6.º que asistieron al jardín desde sala de 3", "jardin_sala3",
-                      "% de alumnos", "mayor_mejor", ENTRE_2018_2025),
+                      "% de alumnos", "mayor_mejor", OPERATIVOS_APRENDER),
         ],
         "charts": _pdes_graficos("pe", "repitencia_sec", [
             "repitencia_sec", "repitencia_pri", "sobreedad_sec", "sobreedad_pri",
             "mat_satisf_avanzado", "mat_debajo_basico", "jardin_sala3", "sin_libros",
             "madre_secundaria", "matricula_prim_sec", "matricula_inicial", "alumnos_seccion_pri",
             "alumnos_seccion_sec", "secciones_multiples", "pct_estatal", "pct_rural"], "2025",
-            "% de la matrícula"),
+            "% de la matrícula", evolucion=True,
+            cambio_descr=("Último año menos el primero de cada indicador (repitencia, sobreedad y "
+                          "secciones múltiples: 2025 menos 2011; Aprender, matrícula y los demás: "
+                          "2025 menos 2018), por departamento o región. Los porcentajes, en puntos "
+                          "porcentuales.")),
     },
     # ======================================================================
     {
@@ -4838,37 +4894,43 @@ TEMAS += [
         "eje_pdes": "sociocultural",
         "title": "Delitos registrados por departamento y región",
         "resumen": (
-            "Tasas de víctimas de homicidio doloso, robos, lesiones dolosas y abusos sexuales con "
-            "acceso carnal registrados por el SNIC en los trienios 2013-2015 y 2021-2023, por "
-            "departamento y por las 8 regiones del PDES 2030. La tasa de homicidios bajó de 5,8 a "
-            "4,1 por cien mil habitantes."
+            "Tasas anuales de víctimas de homicidio doloso, robos, lesiones dolosas y abusos "
+            "sexuales con acceso carnal registrados por el SNIC entre 2013 y 2025, por "
+            "departamento y por las 8 regiones del PDES 2030. La tasa de homicidios promedió 5,8 "
+            "por cien mil habitantes en 2013-2015 y 4,0 en 2023-2025; en 2025 fue de 3,2."
         ),
-        "resumen_corto": "Homicidios, robos, lesiones y abusos sexuales registrados, por trienio.",
+        "resumen_corto": "Homicidios, robos, lesiones y abusos sexuales registrados, 2013-2025.",
         "advertencia": (
             "Son delitos registrados, por lugar del hecho: dependen de cuánto se denuncia y de la "
             "presencia policial, y las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden "
-            "deberse en parte a subregistro. El homicidio es el indicador más comparable. Los "
-            "departamentos sin casos no aparecen en el ranking. " + _PDES_AVISO_REGIONES
+            "deberse en parte a subregistro. El homicidio es el indicador más comparable. En los "
+            "departamentos chicos un hecho más o menos mueve mucho la tasa de un año, por eso el "
+            "cambio se mide entre promedios de tres años. Los departamentos sin casos no aparecen "
+            "en el ranking. " + _PDES_AVISO_REGIONES
         ),
         "fuente": PDES_FUENTE_SNIC, "fuente_url": "",
-        "cobertura": "Trienios 2013-2015 y 2021-2023",
+        "cobertura": "2013–2025",
         "keywords": ["delitos", "homicidios", "robos", "lesiones", "abuso sexual", "violencia",
-                     "inseguridad", "SNIC", "criminalidad", "trienio", "regiones"],
+                     "inseguridad", "SNIC", "criminalidad", "regiones"],
         "tags": [],
         "kpis": [
             _pdes_kpi("Víctimas de homicidio doloso", "homicidio", "por cien mil hab.",
-                      "menor_mejor", ENTRE_TRIENIOS_SNIC),
+                      "menor_mejor", ANUAL_SNIC),
             _pdes_kpi("Robos y tentativas de robo", "robos", "por cien mil hab.", "menor_mejor",
-                      ENTRE_TRIENIOS_SNIC),
+                      ANUAL_SNIC),
             _pdes_kpi("Lesiones dolosas", "lesiones", "por cien mil hab.", "menor_mejor",
-                      ENTRE_TRIENIOS_SNIC),
+                      ANUAL_SNIC),
             _pdes_kpi("Abusos sexuales con acceso carnal", "abusos", "por cien mil hab.",
-                      "menor_mejor", ENTRE_TRIENIOS_SNIC,
+                      "menor_mejor", ANUAL_SNIC,
                       tabla_nota="Hechos registrados, no víctimas mujeres: entre un tercio y la "
                                  "mitad de las víctimas no tiene sexo registrado."),
         ],
         "charts": _pdes_graficos("pd", "homicidio", ["homicidio", "robos", "lesiones", "abusos"],
-                                 "2021-2023", "por cien mil hab."),
+                                 "2025", "por cien mil hab.", evolucion=True,
+                                 cambio_descr=("Promedio 2023-2025 menos promedio 2013-2015, por "
+                                               "departamento o región: con tres años se suaviza "
+                                               "el salto de un hecho más o menos en los "
+                                               "departamentos chicos.")),
     },
 ]
 

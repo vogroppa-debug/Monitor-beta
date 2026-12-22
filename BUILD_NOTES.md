@@ -32,8 +32,9 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### turismo
 - turismo: consolidado provincial de Salta (Ciudad de Salta + Cafayate) a partir de la EOH-INDEC; conteos sumados entre localidades y tasas (ocupación, estadía) recalculadas.
 - turismo: agregación trimestral/anual por suma de los meses (conteos); la EOH termina en noviembre de 2025 (serie discontinuada).
-- viajeros: 1 valor(es) a >1000× de la mediana (mediana=43624.5); revisar posible artefacto de parseo.
-- pernoctaciones: 2 valor(es) a >1000× de la mediana (mediana=85928.5); revisar posible artefacto de parseo.
+- turismo: 2019-2020 sumados el 22-12-2026 (datos/metodologia/Actualizar_Turismo_EOH_2019_2020.md): oferta de los cuadros del INDEC (dic-2019 y dic-2020) y viajeros y pernoctaciones de datos.gob.ar, que coinciden entre sí y con 2021-2025. Abril y mayo de 2020 no hubo encuesta (hoteles cerrados): conteos en 0 y sin ocupación. De junio a diciembre de 2020 el INDEC no publica residentes / no residentes: esos períodos no muestran la apertura.
+- viajeros: 1 valor(es) a >1000× de la mediana (mediana=44773); revisar posible artefacto de parseo.
+- pernoctaciones: 2 valor(es) a >1000× de la mediana (mediana=89271); revisar posible artefacto de parseo.
 ### agricultura
 - agricultura: campañas 2018/19–2025/26 (MAGyP); el año indica el inicio de campaña.
 - agricultura: 'Salta' es el total provincial (suma de departamentos); el rendimiento provincial se calcula como producción/superficie cosechada, no como promedio simple.
@@ -81,6 +82,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - conectividad: la apertura por departamento parte de la tabla de ENACOM por localidad, que solo publica el último trimestre (serie desde 2026-T2, se acumula en cada actualización); la tasa usa hogares del Censo 2022 (no comparable estrictamente con la provincial de ENACOM).
 ### construccion
 - construccion: permisos de edificación privada informados a INDEC por 5 municipios de Salta (mensual); los flujos se SUMAN por trimestre/año. La superficie es intención de construir, no obra ejecutada; 'Salta' suma los municipios.
+- construccion: 2019-2020 — portal de datos abiertos de Salta (DGE y Censo): total provincial anual de los 5 municipios (`Salta_permisos_edificacion_DGE_destino_anual_2014_2025.csv`, suma de destinos) y Ciudad de Salta trimestral (`Salta_permisos_construccion_DGE_ciudad_trimestral_2014_2025.csv`, obras nuevas más ampliaciones). Coinciden con el INDEC en 2022 y 2024 (±1 %). Los otros 4 municipios no tienen dato esos años; el total provincial no abre por trimestre. No se usa el portal para 2021: su total de ese año cubre sólo la Ciudad de Salta.
 ### recursos-municipios
 - recursos-municipios: transferencias a municipios de Salta (Contaduría Gral.), mensual desde 2021, sumadas por trimestre/año. Cada MES se deflacta con el IPC NOA de ese mes antes de sumar, y el resultado queda en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él. Grupos: Coparticipación, Regalías, Canon, Fondo compensador, Otros.
 - monto_corr: 278 valor(es) a >1000× de la mediana (mediana=1.94172e+07); revisar posible artefacto de parseo.
@@ -225,12 +227,15 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-privacion: la NBI indígena cambia de pregunta entre censos (2010 por hogar, 2022 autorreconocimiento individual): la variación no es la de una misma población.
 - pdes-privacion: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-salud
-- pdes-salud: estadísticas vitales de la DEIS por residencia, trienios 2018-2020 y 2021-2023 (el año del trienio se guarda como su último año: 2020 y 2023).
+- pdes-salud: estadísticas vitales de la DEIS por residencia, en trienios de 2003-2005 a 2021-2023 (fecundidad adolescente, desde 2009-2011). El año del trienio se guarda como su último año. Hoja sal_* de las series anuales: sólo los años observados (los intermedios de la fuente son interpolados).
+- pdes-salud: 2024 y 2025 son datos anuales SÓLO del total provincial (DEIS, bases anuales e Información básica 2025), con población base Censo 2022: el salto respecto del último trienio mezcla el cambio real con el cambio de base.
+- pdes-salud: nacidos vivos sin peso especificado, sólo trienios 2018-2020 y 2021-2023 (planilla regional del PDES).
 - pdes-salud: la TMI departamental es inestable en La Poma, Los Andes, Guachipas, La Caldera y Molinos aun agregando tres años; en Puna y Pre-Puna descansa en pocos casos.
-- pdes-salud: la población de los denominadores son proyecciones del INDEC base 2010, que el propio INDEC recomienda usar con reservas para Salta.
+- pdes-salud: los trienios usan proyecciones de población del INDEC base 2010, que el propio INDEC recomienda usar con reservas para Salta.
 - pdes-salud: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-educacion
-- pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado, 2018 y 2025 (DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.
+- pdes-educacion: Relevamiento Anual (educación común) y Aprender Matemática 6.º grado (DiNIEE). Primaria = 1.º a 7.º y secundaria = 8.º a 12.º y 13.º/14.º.
+- pdes-educacion: repitencia, sobreedad y secciones múltiples son anuales 2011-2025, y los indicadores de Aprender cubren los operativos 2018, 2021, 2023 y 2025 (hojas edu_* de las series anuales). Matrícula, alumnos por sección, sector, ámbito y los demás niveles de Aprender quedan con 2018 y 2025 (planilla regional del PDES).
 - pdes-educacion: la fuente enmascara las combinaciones sector × ámbito con pocos casos y esos casos entran sólo al total: la matrícula departamental está subestimada.
 - pdes-educacion: Aprender compara dos cohortes distintas (no sigue a los mismos alumnos) y usa ponderadores; en Guachipas, La Poma y Cachi hay pocos evaluados.
 - pdes-educacion: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
@@ -245,7 +250,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - pdes-trabajo: la informalidad mide sólo la falta de protección contributiva (ocupados sin descuento ni aporte jubilatorio); la desocupación se lee junto con la actividad.
 - pdes-trabajo: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### pdes-delitos
-- pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar del hecho, tasas anuales promedio por trienio (el año del trienio es su último año).
+- pdes-delitos: SNIC (Ministerio de Seguridad de la Nación), delitos REGISTRADOS por lugar del hecho, tasas anuales 2013-2025 por cien mil habitantes (hojas seg_* de las series anuales).
+- pdes-delitos: en los departamentos chicos un hecho más o menos mueve mucho la tasa de un año (un homicidio en Cachi son 11 por cien mil); por eso el gráfico de cambio compara promedios de tres años: 2023-2025 contra 2013-2015.
 - pdes-delitos: las tasas bajas de Puna, Pre-Puna y Valles Calchaquíes pueden reflejar menos denuncias y menor presencia policial; el homicidio es el más comparable.
 - pdes-delitos: las 8 regiones del PDES se aproximan con departamentos completos: Puna es sólo Los Andes y Yungas sólo Orán. Las regiones son sumas de conteos departamentales con el indicador recalculado, no promedios; los casos sin departamento entran sólo al total provincial.
 ### programas del PDES
@@ -267,6 +273,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)
 - Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)
+- Fuente sin forma corta en catalog.FUENTE_CORTA (la tabla la muestra completa): Permisos de edificación — INDEC; DGE y Censo (2019-2020)
 ### clase de los indicadores
 - 27 de 203 indicadores están clasificados como «De oferta o proceso»; los demás, como «De resultados» (`tipo` en el spec, ver catalog.py).
 - De oferta o proceso — Sociocultural / Salud: Consultas médicas por habitante
@@ -302,7 +309,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `vitivinicultura`: 132 filas, cobertura 2015–2025.
 - `produccion-energia`: 3150 filas, cobertura 2018–2026.
 - `empleo`: 4432 filas, cobertura 2015–2025.
-- `turismo`: 738 filas, cobertura 2021–2025.
+- `turismo`: 996 filas, cobertura 2019–2025.
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.
 - `resultado-fiscal`: 1876 filas, cobertura 2021–2026.
@@ -312,7 +319,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `mineria`: 3204 filas, cobertura 2007–2025.
 - `financiero`: 2731 filas, cobertura 2019–2026.
 - `conectividad`: 837 filas, cobertura 2015–2026.
-- `construccion`: 1813 filas, cobertura 2021–2026.
+- `construccion`: 1837 filas, cobertura 2019–2026 (por municipio, desde 2021).
 - `recursos-municipios`: 10044 filas, cobertura 2021–2026.
 - `energia-renovable`: 238 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
@@ -322,7 +329,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `habitat`: 673 filas, cobertura Censos 2010 y 2022; EPH 2021–2025; IPV 2017–2025.
 - `energia-electrica`: 238 filas, cobertura 2019–2026.
 - `id-innovacion`: 54 filas, cobertura 2003–2024.
-- `exportaciones`: 5383 filas, cobertura 2021–2025.
+- `exportaciones`: 5407 filas, cobertura 2021–2025.
 - `salud`: 652 filas, cobertura 2020–2025.
 - `condiciones-vida`: 528 filas, cobertura 2022 (Censo).
 - `salud-reproduccion`: 770 filas, cobertura 2021–2023 (trienio).
@@ -340,8 +347,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `supermercados`: 17160 filas, cobertura 2017–2026.
 - `cemento`: 15392 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
-- `pdes-salud`: 480 filas, cobertura Trienios 2018-2020 y 2021-2023.
-- `pdes-educacion`: 2016 filas, cobertura 2018 y 2025.
+- `pdes-salud`: 1062 filas, cobertura Trienios 2003-2005 a 2021-2023; provincia, 2024 y 2025.
+- `pdes-educacion`: 4411 filas, cobertura 2011–2025.
 - `pdes-asistencia`: 192 filas, cobertura Censos 2010 y 2022.
 - `pdes-trabajo`: 768 filas, cobertura Censos 2010 y 2022.
-- `pdes-delitos`: 384 filas, cobertura Trienios 2013-2015 y 2021-2023.
+- `pdes-delitos`: 1792 filas, cobertura 2013–2025.

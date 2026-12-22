@@ -560,7 +560,13 @@
           var cnt = {}, maxc = 0;
           fs.xs.forEach(function (p) { var y = String(p).slice(0, 4); cnt[y] = (cnt[y] || 0) + 1; });
           Object.keys(cnt).forEach(function (y) { if (cnt[y] > maxc) maxc = cnt[y]; });
-          if (maxc > 0) ser.xs = ser.xs.filter(function (y) { return (cnt[String(y)] || 0) >= maxc; });
+          // Los años anteriores al primero con dato fino son historia sólo anual (otra fuente,
+          // como construcción 2019-2020): no están incompletos y se conservan.
+          var primero = Object.keys(cnt).sort()[0];
+          if (maxc > 0) ser.xs = ser.xs.filter(function (y) {
+            var c = cnt[String(y)] || 0;
+            return c >= maxc || (c === 0 && String(y) < primero);
+          });
         }
       }
       var last = ser.xs.length ? ser.xs[ser.xs.length - 1] : null;

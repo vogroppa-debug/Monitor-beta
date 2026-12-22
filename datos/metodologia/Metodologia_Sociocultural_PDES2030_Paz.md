@@ -18,7 +18,8 @@ por su tamaño (4,4 MB).
 | `Indicadores_salud_Salta_2018_2023_regiones.xlsx` | DEIS, estadísticas vitales | trienios 2018-2020, 2021-2023 | mortalidad infantil; bajo peso al nacer; fecundidad 15-19; natalidad; NV sin peso |
 | `Indicadores_educativos_Salta_2018_2025_regiones.xlsx` | DiNIEE: Relevamiento Anual y Aprender Matemática 6.º | 2018, 2025 | matrícula, repitencia, sobreedad, secciones; niveles de Aprender, jardín, libros, educación de la madre |
 | `Indicadores_trabajo_Salta_2010_2022.xlsx` | INDEC, CNPV 2010 y 2022 (microdatos) | 2010, 2022 | desocupación; informalidad; actividad y brecha por sexo |
-| `Indicadores_seguridad_Salta_2013_2023.xlsx` | SNIC, Ministerio de Seguridad de la Nación | trienios 2013-2015, 2021-2023 | homicidio doloso; robos; lesiones dolosas; abuso sexual con acceso carnal |
+| `Indicadores_seguridad_Salta_2013_2023.xlsx` | SNIC, Ministerio de Seguridad de la Nación | trienios 2013-2015, 2021-2023 | sólo control de la serie anual (ver abajo) |
+| `Series_anuales_indicadores_Salta.xlsx` | las mismas fuentes, en series por año | ver «Series anuales» | delitos anuales; trienios de salud y 2024-2025 provincial; Relevamiento Anual 2011-2025 y Aprender 2018-2025 |
 
 No se incorporan `Tabla 1.xlsx` (matriz de planificación, sin datos) ni
 `Indicadores_dimensiones_Salta_departamentos.xlsx` (índice sintético exploratorio del informe):
@@ -35,11 +36,52 @@ el índice «¿Cómo vamos?» del Monitor se define en reunión del CESS.
 - El encabezado de la matrícula usa el ordinal «º» (1.º–7.º), no el signo de grado «°».
 - Se descartan las filas «Departamento sin especificar», «Departamento sin determinar» y «Celdas
   enmascaradas»: como en la fuente, sólo cuentan en el total provincial.
-- Los trienios se guardan con su último año (2020, 2023; 2015, 2023) y se muestran como
-  «2018-20», «2021-23».
+- Los trienios se guardan con su último año (2020, 2023) y se muestran como «2018-20»,
+  «2021-23».
 - La variación se calcula contra el **período anterior con dato** (`var: "anterior"`); los
   porcentajes, en puntos porcentuales. La frecuencia de la tabla dice qué se compara:
-  «Intercensal», «Entre trienios», «Entre 2018 y 2025».
+  «Intercensal», «Trienios (anual en la provincia desde 2024)», «Anual», «Operativos 2018, 2021,
+  2023 y 2025» o «Entre 2018 y 2025».
+
+## Series anuales
+
+Desde diciembre de 2026, tres tableros toman la serie más larga disponible de
+`Series_anuales_indicadores_Salta.xlsx`. La misma información está en
+`Base_larga_indicadores_Salta.csv` (Drive, carpeta Economía), en formato largo. Cada hoja trae
+una fila por territorio: 23 departamentos, 8 regiones y «Total Salta». Las celdas amarillas son
+interpolaciones de la fuente y **no se leen**: el adapter pide sólo las columnas observadas.
+
+| Tablero | Hojas | Columnas que se leen | Se guarda como |
+|---|---|---|---|
+| `pdes-delitos` | `seg_hom`, `seg_rob`, `seg_les`, `seg_abu` | 2013 a 2025, todas observadas | año |
+| `pdes-salud` | `sal_tmi`, `sal_bpn`, `sal_tbn` | 2004, 2007, … 2022 (año central de cada trienio) | trienio, con su último año (2022 → «2021-2023», año 2023) |
+| `pdes-salud` | `sal_tfa` | 2010, 2013, … 2022 | ídem (fecundidad adolescente desde 2009-2011) |
+| `pdes-salud` | `sal_tmi`, `sal_bpn`, `sal_tbn` | 2024 y 2025, **sólo «Total Salta»** | año |
+| `pdes-educacion` | `edu_sobpri`, `edu_sobsec`, `edu_reppri`, `edu_repsec`, `edu_multpri` | 2011 a 2025 | año |
+| `pdes-educacion` | `edu_debajo`, `edu_satav`, `edu_jardin`, `edu_madre`, `edu_sinlib` | 2018, 2021, 2023, 2025 (operativos Aprender) | año |
+
+**Controles** (cortan el build si fallan):
+
+- Salud y educación: en los períodos que comparten con la planilla regional, la serie tiene que
+  dar el mismo valor en todos los territorios (tolerancia 0,01 y 0,05).
+- Delitos: el promedio de los tres años de la serie tiene que dar la tasa del trienio de la
+  planilla regional para el total provincial, con un desvío de hasta 3 %. No da exacto porque la
+  planilla divide la suma de hechos por la suma de población.
+
+**Lo que no cambia:** nacidos vivos sin peso, la matrícula, alumnos por sección, sector, ámbito y
+los niveles básico, satisfactorio y avanzado de Aprender siguen con los dos cortes de las
+planillas regionales.
+
+**Advertencias propias de las series:**
+
+- 2024 y 2025 de salud son bases anuales de la DEIS con población base Censo 2022. Los trienios
+  usan proyecciones base 2010. El salto entre 2021-2023 y 2024 mezcla cambio real y cambio de
+  base: por ejemplo, la natalidad pasa de 12,8 a 9,7 por mil.
+- La tasa anual de delitos de un departamento chico salta con uno o dos hechos: un homicidio en
+  Cachi son 11 por cien mil. El gráfico de cambio de `pdes-delitos` compara promedios de tres
+  años, 2023-2025 contra 2013-2015, no dos años sueltos.
+- El gráfico de cambio de salud resta el primer trienio del último; el de educación, el primer
+  año con dato del último (2011 o 2018 contra 2025).
 
 ## Regiones del PDES
 
