@@ -21,6 +21,11 @@ cambiaron valores ya publicados, los informa. Después, copiar el CSV a `datos/`
 **Si la descarga falla:** bajar el archivo con el navegador, guardarlo en `fuentes/empleo_minero/`
 con su nombre original y correr sin `--refrescar`.
 
+**La fuente revisa hacia atrás.** El 23-12-2026 la serie pasó de febrero a agosto de 2026 y cambiaron
+577 de 2.784 valores: puestos que pasaron a litio desde «Minerales no clasificados previamente» y
+metalíferos, y totales hasta 1,8 % mayores en los últimos meses. La meta 2030 de `catalog.py` parte
+del promedio de 2024: si ese promedio vuelve a cambiar, recalcularla (promedio × 1,05^6).
+
 La serie inicial (hasta febrero de 2026) salió de la hoja «Empleo» de `CESS_Mineria.xlsx`, que el
 sitio ya no lee. De esa planilla se siguen usando los impuestos pagados, que se cargan a mano.
 
