@@ -9881,73 +9881,73 @@
 2026,6,2026-06-01,2026-06,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,DEFINITIVO
 2026,6,2026-06-01,2026-06,Salta - Tucumán,ruta,Cabotaje,pasajeros,0,DEFINITIVO
 2026,6,2026-06-01,2026-06,Salta - Tucumán,ruta,Cabotaje,vuelos,1,DEFINITIVO
-2026,7,2026-07-01,2026-07,Aeroparque - Salta,ruta,Cabotaje,pasajeros,63066,PROVISORIO
-2026,7,2026-07-01,2026-07,Aeroparque - Salta,ruta,Cabotaje,vuelos,419,PROVISORIO
-2026,7,2026-07-01,2026-07,Córdoba - Salta,ruta,Cabotaje,pasajeros,6094,PROVISORIO
-2026,7,2026-07-01,2026-07,Córdoba - Salta,ruta,Cabotaje,vuelos,54,PROVISORIO
-2026,7,2026-07-01,2026-07,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
-2026,7,2026-07-01,2026-07,El Palomar - Salta,ruta,Cabotaje,vuelos,0,PROVISORIO
-2026,7,2026-07-01,2026-07,Ezeiza - Salta,ruta,Cabotaje,pasajeros,22275,PROVISORIO
-2026,7,2026-07-01,2026-07,Ezeiza - Salta,ruta,Cabotaje,vuelos,153,PROVISORIO
-2026,7,2026-07-01,2026-07,Iguazú - Salta,ruta,Cabotaje,pasajeros,2502,PROVISORIO
-2026,7,2026-07-01,2026-07,Iguazú - Salta,ruta,Cabotaje,vuelos,20,PROVISORIO
-2026,7,2026-07-01,2026-07,Jujuy - Salta,ruta,Cabotaje,pasajeros,86,PROVISORIO
-2026,7,2026-07-01,2026-07,Jujuy - Salta,ruta,Cabotaje,vuelos,4,PROVISORIO
-2026,7,2026-07-01,2026-07,Mendoza - Salta,ruta,Cabotaje,pasajeros,5716,PROVISORIO
-2026,7,2026-07-01,2026-07,Mendoza - Salta,ruta,Cabotaje,vuelos,47,PROVISORIO
-2026,7,2026-07-01,2026-07,Neuquén - Salta,ruta,Cabotaje,vuelos,43,PROVISORIO
-2026,7,2026-07-01,2026-07,Rosario - Salta,ruta,Cabotaje,pasajeros,2132,PROVISORIO
-2026,7,2026-07-01,2026-07,Rosario - Salta,ruta,Cabotaje,vuelos,16,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Cabotaje,movimientos,802,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Cabotaje,pasajeros,111614,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Internacional,movimientos,117,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Internacional,pasajeros,7741,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Total,movimientos,919,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta,aeropuerto,Total,pasajeros,119355,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Asunción,ruta,Internacional,pasajeros,401,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Iquique,ruta,Internacional,pasajeros,0,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Lima,ruta,Internacional,pasajeros,2856,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Lima,ruta,Internacional,vuelos,26,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Panamá,ruta,Internacional,vuelos,28,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Punta Cana,ruta,Internacional,vuelos,0,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,0,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Tucumán,ruta,Cabotaje,pasajeros,229,PROVISORIO
-2026,7,2026-07-01,2026-07,Salta - Tucumán,ruta,Cabotaje,vuelos,3,PROVISORIO
-2026,8,2026-08-01,2026-08,Aeroparque - Salta,ruta,Cabotaje,pasajeros,63336,PROVISORIO
-2026,8,2026-08-01,2026-08,Aeroparque - Salta,ruta,Cabotaje,vuelos,388,PROVISORIO
-2026,8,2026-08-01,2026-08,Córdoba - Salta,ruta,Cabotaje,pasajeros,6396,PROVISORIO
-2026,8,2026-08-01,2026-08,Córdoba - Salta,ruta,Cabotaje,vuelos,54,PROVISORIO
-2026,8,2026-08-01,2026-08,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
-2026,8,2026-08-01,2026-08,El Palomar - Salta,ruta,Cabotaje,vuelos,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Ezeiza - Salta,ruta,Cabotaje,pasajeros,20057,PROVISORIO
-2026,8,2026-08-01,2026-08,Ezeiza - Salta,ruta,Cabotaje,vuelos,128,PROVISORIO
-2026,8,2026-08-01,2026-08,Iguazú - Salta,ruta,Cabotaje,pasajeros,2350,PROVISORIO
-2026,8,2026-08-01,2026-08,Iguazú - Salta,ruta,Cabotaje,vuelos,17,PROVISORIO
-2026,8,2026-08-01,2026-08,Jujuy - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Jujuy - Salta,ruta,Cabotaje,vuelos,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Mendoza - Salta,ruta,Cabotaje,pasajeros,4279,PROVISORIO
-2026,8,2026-08-01,2026-08,Mendoza - Salta,ruta,Cabotaje,vuelos,39,PROVISORIO
-2026,8,2026-08-01,2026-08,Neuquén - Salta,ruta,Cabotaje,vuelos,33,PROVISORIO
-2026,8,2026-08-01,2026-08,Rosario - Salta,ruta,Cabotaje,pasajeros,2219,PROVISORIO
-2026,8,2026-08-01,2026-08,Rosario - Salta,ruta,Cabotaje,vuelos,17,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Cabotaje,movimientos,760,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Cabotaje,pasajeros,107157,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Internacional,movimientos,108,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Internacional,pasajeros,5729,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Total,movimientos,868,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta,aeropuerto,Total,pasajeros,112886,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Asunción,ruta,Internacional,pasajeros,130,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Iquique,ruta,Internacional,pasajeros,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Lima,ruta,Internacional,pasajeros,1984,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Lima,ruta,Internacional,vuelos,28,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Panamá,ruta,Internacional,vuelos,26,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Punta Cana,ruta,Internacional,vuelos,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Tucumán,ruta,Cabotaje,pasajeros,685,PROVISORIO
-2026,8,2026-08-01,2026-08,Salta - Tucumán,ruta,Cabotaje,vuelos,7,PROVISORIO
-2026,9,2026-09-01,2026-09,Aeroparque - Salta,ruta,Cabotaje,pasajeros,80805,PROVISORIO
+2026,7,2026-07-01,2026-07,Aeroparque - Salta,ruta,Cabotaje,pasajeros,63066,DEFINITIVO
+2026,7,2026-07-01,2026-07,Aeroparque - Salta,ruta,Cabotaje,vuelos,419,DEFINITIVO
+2026,7,2026-07-01,2026-07,Córdoba - Salta,ruta,Cabotaje,pasajeros,6094,DEFINITIVO
+2026,7,2026-07-01,2026-07,Córdoba - Salta,ruta,Cabotaje,vuelos,54,DEFINITIVO
+2026,7,2026-07-01,2026-07,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,El Palomar - Salta,ruta,Cabotaje,vuelos,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,Ezeiza - Salta,ruta,Cabotaje,pasajeros,22275,DEFINITIVO
+2026,7,2026-07-01,2026-07,Ezeiza - Salta,ruta,Cabotaje,vuelos,153,DEFINITIVO
+2026,7,2026-07-01,2026-07,Iguazú - Salta,ruta,Cabotaje,pasajeros,2502,DEFINITIVO
+2026,7,2026-07-01,2026-07,Iguazú - Salta,ruta,Cabotaje,vuelos,20,DEFINITIVO
+2026,7,2026-07-01,2026-07,Jujuy - Salta,ruta,Cabotaje,pasajeros,86,DEFINITIVO
+2026,7,2026-07-01,2026-07,Jujuy - Salta,ruta,Cabotaje,vuelos,4,DEFINITIVO
+2026,7,2026-07-01,2026-07,Mendoza - Salta,ruta,Cabotaje,pasajeros,5716,DEFINITIVO
+2026,7,2026-07-01,2026-07,Mendoza - Salta,ruta,Cabotaje,vuelos,47,DEFINITIVO
+2026,7,2026-07-01,2026-07,Neuquén - Salta,ruta,Cabotaje,vuelos,43,DEFINITIVO
+2026,7,2026-07-01,2026-07,Rosario - Salta,ruta,Cabotaje,pasajeros,2132,DEFINITIVO
+2026,7,2026-07-01,2026-07,Rosario - Salta,ruta,Cabotaje,vuelos,16,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Cabotaje,movimientos,802,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Cabotaje,pasajeros,111614,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Internacional,movimientos,117,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Internacional,pasajeros,7741,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Total,movimientos,919,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta,aeropuerto,Total,pasajeros,119355,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Asunción,ruta,Internacional,pasajeros,401,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Iquique,ruta,Internacional,pasajeros,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Lima,ruta,Internacional,pasajeros,2856,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Lima,ruta,Internacional,vuelos,26,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Panamá,ruta,Internacional,vuelos,28,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Punta Cana,ruta,Internacional,vuelos,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Tucumán,ruta,Cabotaje,pasajeros,229,DEFINITIVO
+2026,7,2026-07-01,2026-07,Salta - Tucumán,ruta,Cabotaje,vuelos,3,DEFINITIVO
+2026,8,2026-08-01,2026-08,Aeroparque - Salta,ruta,Cabotaje,pasajeros,63336,DEFINITIVO
+2026,8,2026-08-01,2026-08,Aeroparque - Salta,ruta,Cabotaje,vuelos,388,DEFINITIVO
+2026,8,2026-08-01,2026-08,Córdoba - Salta,ruta,Cabotaje,pasajeros,6396,DEFINITIVO
+2026,8,2026-08-01,2026-08,Córdoba - Salta,ruta,Cabotaje,vuelos,54,DEFINITIVO
+2026,8,2026-08-01,2026-08,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,El Palomar - Salta,ruta,Cabotaje,vuelos,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Ezeiza - Salta,ruta,Cabotaje,pasajeros,20057,DEFINITIVO
+2026,8,2026-08-01,2026-08,Ezeiza - Salta,ruta,Cabotaje,vuelos,128,DEFINITIVO
+2026,8,2026-08-01,2026-08,Iguazú - Salta,ruta,Cabotaje,pasajeros,2350,DEFINITIVO
+2026,8,2026-08-01,2026-08,Iguazú - Salta,ruta,Cabotaje,vuelos,17,DEFINITIVO
+2026,8,2026-08-01,2026-08,Jujuy - Salta,ruta,Cabotaje,pasajeros,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Jujuy - Salta,ruta,Cabotaje,vuelos,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Mendoza - Salta,ruta,Cabotaje,pasajeros,4279,DEFINITIVO
+2026,8,2026-08-01,2026-08,Mendoza - Salta,ruta,Cabotaje,vuelos,39,DEFINITIVO
+2026,8,2026-08-01,2026-08,Neuquén - Salta,ruta,Cabotaje,vuelos,33,DEFINITIVO
+2026,8,2026-08-01,2026-08,Rosario - Salta,ruta,Cabotaje,pasajeros,2219,DEFINITIVO
+2026,8,2026-08-01,2026-08,Rosario - Salta,ruta,Cabotaje,vuelos,17,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Cabotaje,movimientos,760,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Cabotaje,pasajeros,107157,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Internacional,movimientos,108,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Internacional,pasajeros,5729,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Total,movimientos,868,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta,aeropuerto,Total,pasajeros,112886,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Asunción,ruta,Internacional,pasajeros,130,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Iquique,ruta,Internacional,pasajeros,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Lima,ruta,Internacional,pasajeros,1984,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Lima,ruta,Internacional,vuelos,28,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Panamá,ruta,Internacional,vuelos,26,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Punta Cana,ruta,Internacional,vuelos,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Tucumán,ruta,Cabotaje,pasajeros,685,DEFINITIVO
+2026,8,2026-08-01,2026-08,Salta - Tucumán,ruta,Cabotaje,vuelos,7,DEFINITIVO
+2026,9,2026-09-01,2026-09,Aeroparque - Salta,ruta,Cabotaje,pasajeros,80806,PROVISORIO
 2026,9,2026-09-01,2026-09,Aeroparque - Salta,ruta,Cabotaje,vuelos,519,PROVISORIO
 2026,9,2026-09-01,2026-09,Córdoba - Salta,ruta,Cabotaje,pasajeros,6102,PROVISORIO
 2026,9,2026-09-01,2026-09,Córdoba - Salta,ruta,Cabotaje,vuelos,54,PROVISORIO
@@ -9964,13 +9964,13 @@
 2026,9,2026-09-01,2026-09,Neuquén - Salta,ruta,Cabotaje,vuelos,44,PROVISORIO
 2026,9,2026-09-01,2026-09,Rosario - Salta,ruta,Cabotaje,pasajeros,1925,PROVISORIO
 2026,9,2026-09-01,2026-09,Rosario - Salta,ruta,Cabotaje,vuelos,18,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Cabotaje,movimientos,994,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Cabotaje,pasajeros,136043,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Internacional,movimientos,119,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Internacional,pasajeros,7027,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Total,movimientos,1113,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta,aeropuerto,Total,pasajeros,143070,PROVISORIO
-2026,9,2026-09-01,2026-09,Salta - Asunción,ruta,Internacional,pasajeros,196,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Cabotaje,movimientos,1000,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Cabotaje,pasajeros,136138,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Internacional,movimientos,122,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Internacional,pasajeros,7044,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Total,movimientos,1122,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta,aeropuerto,Total,pasajeros,143182,PROVISORIO
+2026,9,2026-09-01,2026-09,Salta - Asunción,ruta,Internacional,pasajeros,210,PROVISORIO
 2026,9,2026-09-01,2026-09,Salta - Iquique,ruta,Internacional,pasajeros,0,PROVISORIO
 2026,9,2026-09-01,2026-09,Salta - Lima,ruta,Internacional,pasajeros,2527,PROVISORIO
 2026,9,2026-09-01,2026-09,Salta - Lima,ruta,Internacional,vuelos,26,PROVISORIO
@@ -9980,3 +9980,69 @@
 2026,9,2026-09-01,2026-09,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,1,PROVISORIO
 2026,9,2026-09-01,2026-09,Salta - Tucumán,ruta,Cabotaje,pasajeros,7,PROVISORIO
 2026,9,2026-09-01,2026-09,Salta - Tucumán,ruta,Cabotaje,vuelos,3,PROVISORIO
+2026,10,2026-10-01,2026-10,Aeroparque - Salta,ruta,Cabotaje,pasajeros,71080,PROVISORIO
+2026,10,2026-10-01,2026-10,Aeroparque - Salta,ruta,Cabotaje,vuelos,464,PROVISORIO
+2026,10,2026-10-01,2026-10,Córdoba - Salta,ruta,Cabotaje,pasajeros,6397,PROVISORIO
+2026,10,2026-10-01,2026-10,Córdoba - Salta,ruta,Cabotaje,vuelos,59,PROVISORIO
+2026,10,2026-10-01,2026-10,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
+2026,10,2026-10-01,2026-10,El Palomar - Salta,ruta,Cabotaje,vuelos,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Ezeiza - Salta,ruta,Cabotaje,pasajeros,27498,PROVISORIO
+2026,10,2026-10-01,2026-10,Ezeiza - Salta,ruta,Cabotaje,vuelos,164,PROVISORIO
+2026,10,2026-10-01,2026-10,Iguazú - Salta,ruta,Cabotaje,pasajeros,5253,PROVISORIO
+2026,10,2026-10-01,2026-10,Iguazú - Salta,ruta,Cabotaje,vuelos,40,PROVISORIO
+2026,10,2026-10-01,2026-10,Jujuy - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Jujuy - Salta,ruta,Cabotaje,vuelos,1,PROVISORIO
+2026,10,2026-10-01,2026-10,Mendoza - Salta,ruta,Cabotaje,pasajeros,9019,PROVISORIO
+2026,10,2026-10-01,2026-10,Mendoza - Salta,ruta,Cabotaje,vuelos,81,PROVISORIO
+2026,10,2026-10-01,2026-10,Neuquén - Salta,ruta,Cabotaje,vuelos,63,PROVISORIO
+2026,10,2026-10-01,2026-10,Rosario - Salta,ruta,Cabotaje,pasajeros,2266,PROVISORIO
+2026,10,2026-10-01,2026-10,Rosario - Salta,ruta,Cabotaje,vuelos,18,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Cabotaje,movimientos,971,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Cabotaje,pasajeros,135020,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Internacional,movimientos,107,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Internacional,pasajeros,7168,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Total,movimientos,1078,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta,aeropuerto,Total,pasajeros,142188,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Asunción,ruta,Internacional,pasajeros,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Iquique,ruta,Internacional,pasajeros,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Lima,ruta,Internacional,pasajeros,2867,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Lima,ruta,Internacional,vuelos,28,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Panamá,ruta,Internacional,vuelos,26,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Punta Cana,ruta,Internacional,vuelos,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,0,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Tucumán,ruta,Cabotaje,pasajeros,18,PROVISORIO
+2026,10,2026-10-01,2026-10,Salta - Tucumán,ruta,Cabotaje,vuelos,4,PROVISORIO
+2026,11,2026-11-01,2026-11,Aeroparque - Salta,ruta,Cabotaje,pasajeros,63523,PROVISORIO
+2026,11,2026-11-01,2026-11,Aeroparque - Salta,ruta,Cabotaje,vuelos,419,PROVISORIO
+2026,11,2026-11-01,2026-11,Córdoba - Salta,ruta,Cabotaje,pasajeros,6967,PROVISORIO
+2026,11,2026-11-01,2026-11,Córdoba - Salta,ruta,Cabotaje,vuelos,59,PROVISORIO
+2026,11,2026-11-01,2026-11,El Palomar - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
+2026,11,2026-11-01,2026-11,El Palomar - Salta,ruta,Cabotaje,vuelos,0,PROVISORIO
+2026,11,2026-11-01,2026-11,Ezeiza - Salta,ruta,Cabotaje,pasajeros,22657,PROVISORIO
+2026,11,2026-11-01,2026-11,Ezeiza - Salta,ruta,Cabotaje,vuelos,142,PROVISORIO
+2026,11,2026-11-01,2026-11,Iguazú - Salta,ruta,Cabotaje,pasajeros,5400,PROVISORIO
+2026,11,2026-11-01,2026-11,Iguazú - Salta,ruta,Cabotaje,vuelos,39,PROVISORIO
+2026,11,2026-11-01,2026-11,Jujuy - Salta,ruta,Cabotaje,pasajeros,0,PROVISORIO
+2026,11,2026-11-01,2026-11,Jujuy - Salta,ruta,Cabotaje,vuelos,1,PROVISORIO
+2026,11,2026-11-01,2026-11,Mendoza - Salta,ruta,Cabotaje,pasajeros,6325,PROVISORIO
+2026,11,2026-11-01,2026-11,Mendoza - Salta,ruta,Cabotaje,vuelos,43,PROVISORIO
+2026,11,2026-11-01,2026-11,Neuquén - Salta,ruta,Cabotaje,vuelos,58,PROVISORIO
+2026,11,2026-11-01,2026-11,Rosario - Salta,ruta,Cabotaje,pasajeros,1874,PROVISORIO
+2026,11,2026-11-01,2026-11,Rosario - Salta,ruta,Cabotaje,vuelos,16,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Cabotaje,movimientos,850,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Cabotaje,pasajeros,117540,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Internacional,movimientos,127,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Internacional,pasajeros,9000,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Total,movimientos,977,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta,aeropuerto,Total,pasajeros,126540,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Asunción,ruta,Internacional,pasajeros,0,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Iquique,ruta,Internacional,pasajeros,0,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Lima,ruta,Internacional,pasajeros,4203,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Lima,ruta,Internacional,vuelos,36,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Panamá,ruta,Internacional,vuelos,26,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Punta Cana,ruta,Internacional,vuelos,0,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Santa Cruz de la Sierra,ruta,Internacional,pasajeros,62,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Santa Cruz de la Sierra,ruta,Internacional,vuelos,2,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Tucumán,ruta,Cabotaje,pasajeros,2,PROVISORIO
+2026,11,2026-11-01,2026-11,Salta - Tucumán,ruta,Cabotaje,vuelos,1,PROVISORIO
