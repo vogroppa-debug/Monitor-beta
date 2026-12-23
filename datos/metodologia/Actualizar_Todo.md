@@ -4,8 +4,8 @@ Corre en orden los 47 scripts de actualización de la carpeta de scripts —uno 
 `Actualizar_*.md`—, copia a la carpeta `datos/` del sitio los archivos que el sitio lee y, si alguno
 cambió, reconstruye el sitio con `build.py`. Un script que falla no frena a los demás.
 
-Vive en el repositorio, en `datos/metodologia/`, junto a los runbooks; los `.py` de cada fuente se
-guardan en esa misma carpeta. Por ejemplo:
+Vive en el repositorio, en `datos/metodologia/`, junto a los runbooks y a los `.py` de cada fuente
+(el de bosques, en `bosques/`): todo se baja con `git pull`. Por ejemplo:
 
 ```powershell
 cd C:\Users\HP\Documents\CESS\Monitor-beta\datos\metodologia
@@ -36,9 +36,16 @@ setx CESS_SITIO "C:\Users\...\Monitor-beta"
 
 (`setx` vale para las consolas que se abran después.) Si no encuentra el sitio, corta y lo dice.
 
-Git no sube lo que generan los scripts en `datos/metodologia/` (`fuentes/`, `logs/`, los `.csv`,
-`.xlsx` y los `.py` de cada fuente: ver `.gitignore`); sólo los runbooks y este orquestador. Lo que
-el sitio lee se copia a `datos/` y eso sí va al repositorio.
+Git no sube lo que generan los scripts en `datos/metodologia/` (`fuentes/`, `logs/`, los `.csv` y
+`.xlsx`: ver `.gitignore`); sí los runbooks y los `.py`. Las fuentes que se bajan a mano (los
+documentos de salud, las planillas de gestión municipal, etc.) van en `datos/metodologia/fuentes/`,
+como antes en `datos-drive/fuentes/`. Lo que el sitio lee se copia a `datos/` y eso sí va al
+repositorio.
+
+Los scripts que leen algo del sitio (supermercados, el IPC NOA; ENACOM internet, la serie
+departamental para continuarla) lo buscan con la misma regla, y este orquestador les pasa su
+carpeta en la variable `CESS_SITIO`. Los comandos `Copy-Item G:\...` que quedan en algunos runbooks
+son del procedimiento manual anterior: este orquestador los reemplaza.
 
 Al terminar imprime un resumen y lo deja en `logs\<fecha_hora>\resumen.md`, junto con un log por
 script. Sale con código 1 si algún script falló; una fuente manual pendiente no cuenta como falla.
@@ -762,8 +769,10 @@ def argumentos(e, args):
     a = list(e["args"])
     if e["refresco"] == "flag" and not args.sin_refrescar:
         a.append("--refrescar")
-    if e["clave"] == "supermercados" and not (args.sin_ipc or args.sin_copiar):
-        a.append("--actualizar-ipc")
+    if e["clave"] == "supermercados":
+        a += ["--ipc", IPC_SITIO]
+        if not (args.sin_ipc or args.sin_copiar):
+            a.append("--actualizar-ipc")
     if e["clave"] == "bosques":
         a += ["--proyecto", gee_proyecto(args)] if gee_proyecto(args) else ["--solo-oficial"]
     return a
@@ -920,7 +929,9 @@ def actualizar(args):
         movidos = apartar(rutas_a_apartar(e, args), ya_apartado)
         sembrados = sembrar(e)
         cmd = [sys.executable, os.path.join(AQUI, e["script"])] + argumentos(e, args)
-        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
+        # CESS_SITIO: los scripts que leen algo del sitio (el IPC, una serie para continuar) usan la
+        # misma carpeta que este proceso.
+        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1", CESS_SITIO=SITIO)
         t0 = time.time()
         with open(r["log"], "wb") as log:
             log.write(("$ %s\n(cwd %s)\n%s\n" % (" ".join(cmd), cwd, "".join(

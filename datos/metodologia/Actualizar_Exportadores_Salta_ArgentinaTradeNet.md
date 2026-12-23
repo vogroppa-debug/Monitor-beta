@@ -335,7 +335,7 @@ def relevar():
 
 
 # ======================= construccion del CSV =======================
-PADRON_MUNI = r'G:\Documents\CESS\Indicadores\datos-drive\Salta_recursos_municipios_mensual.csv'
+PADRON_MUNI = os.path.join(HERE, 'Salta_recursos_municipios_mensual.csv')
 SALIDA = 'Exportadores_Salta_ArgentinaTradeNet.csv'
 
 
