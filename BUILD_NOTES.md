@@ -54,8 +54,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### recaudacion
 - recaudacion: Impuesto a las Actividades Económicas (Ingresos Brutos), régimen CONVENIO MULTILATERAL únicamente (no incluye contribuyentes locales/directos); por sector de actividad (CIIU). Fuente: DGR / Ministerio de Economía de Salta.
 - recaudacion: mensual desde 2021, sumada por trimestre/año; cada mes se deflacta con el IPC NOA de ese mes y queda en pesos de octubre de 2026 (la base es el último mes publicado del IPC y se mueve con él). No se emite el último período incompleto.
-- recaud_corr: 69 valor(es) a >1000× de la mediana (mediana=2.86524e+08); revisar posible artefacto de parseo.
-- recaud_real: 65 valor(es) a >1000× de la mediana (mediana=1.18727e+09); revisar posible artefacto de parseo.
+- recaud_corr: 70 valor(es) a >1000× de la mediana (mediana=2.8986e+08); revisar posible artefacto de parseo.
+- recaud_real: 66 valor(es) a >1000× de la mediana (mediana=1.18442e+09); revisar posible artefacto de parseo.
 ### ganaderia
 - ganaderia: existencias bovinas al 31/12 de cada año (MAGyP), 2012–2025; 'Salta' es el total provincial (suma de departamentos).
 - stock_bovino: 30 valor(es) a >1000× de la mediana (mediana=1993); revisar posible artefacto de parseo.
@@ -89,8 +89,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - construccion: 2019-2020 — portal de datos abiertos de Salta (DGE y Censo): total provincial anual de los 5 municipios (`Salta_permisos_edificacion_DGE_destino_anual_2014_2025.csv`, suma de destinos) y Ciudad de Salta trimestral (`Salta_permisos_construccion_DGE_ciudad_trimestral_2014_2025.csv`, obras nuevas más ampliaciones). Coinciden con el INDEC en 2022 y 2024 (±1 %). Los otros 4 municipios no tienen dato esos años; el total provincial no abre por trimestre. No se usa el portal para 2021: su total de ese año cubre sólo la Ciudad de Salta.
 ### recursos-municipios
 - recursos-municipios: transferencias a municipios de Salta (Contaduría Gral.), mensual desde 2021, sumadas por trimestre/año. Cada MES se deflacta con el IPC NOA de ese mes antes de sumar, y el resultado queda en pesos de octubre de 2026; la base es el último mes publicado del IPC y se mueve con él. Grupos: Coparticipación, Regalías, Canon, Fondo compensador, Otros.
-- monto_corr: 278 valor(es) a >1000× de la mediana (mediana=1.94172e+07); revisar posible artefacto de parseo.
-- monto_real: 270 valor(es) a >1000× de la mediana (mediana=1.2227e+08); revisar posible artefacto de parseo.
+- monto_corr: 283 valor(es) a >1000× de la mediana (mediana=2.01175e+07); revisar posible artefacto de parseo.
+- monto_real: 274 valor(es) a >1000× de la mediana (mediana=1.18582e+08); revisar posible artefacto de parseo.
 ### energia-renovable
 - energia-renovable: generación eléctrica de Salta (CAMMESA), MWh convertidos a GWh; los flujos se suman por trimestre/año. 'Renovable' = régimen Ley 27.191; la potencia instalada es una foto al último mes disponible.
 - energia-electrica: la potencia instalada suma las dos hojas de CAMMESA: la del MEM y la de autogeneradores, donde figura El Tabacal (biomasa, 40 MW). CAMMESA aclara que la de autogeneradores no es potencia firme para el mercado.
@@ -215,8 +215,8 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - aeropuerto: dos productos de la ANAC en un mismo tablero. Los aterrizajes (2019-) son sólo los arribos a Salta, abiertos por clasificación, clase de vuelo y aerolínea; la serie histórica (2001-) cuenta movimientos y pasajeros con otra definición y otro corte horario. No cierran entre sí y no se suman ni se empalman: ver `datos/metodologia/Metodologia_Salta_aeropuerto_ANAC.md`.
 - aeropuerto: el ranking publica las 10 aerolíneas con más pasajeros y agrupa el resto en «Otras» (el dataset trae 239 explotadores, casi todos de aviación general). Las rutas se emiten en grano trimestral y anual.
 - aeropuerto: el control automático de saltos de magnitud marca valores a >1000× de la mediana. NO es un artefacto de parseo: una misma métrica convive en varias aperturas, y la mediana cae sobre las categorías chicas (un vuelo escuela sin pasajeros, una ruta con doce pasajeros al año) mientras el total anual supera los 760.000. Verificado contra el CSV: el total coincide con la suma de cada apertura, al pasajero.
-- pax_arribos: 32 valor(es) a >1000× de la mediana (mediana=2841.5); revisar posible artefacto de parseo.
-- pax_serie: 32 valor(es) a >1000× de la mediana (mediana=49680); revisar posible artefacto de parseo.
+- pax_arribos: 34 valor(es) a >1000× de la mediana (mediana=2843); revisar posible artefacto de parseo.
+- pax_serie: 32 valor(es) a >1000× de la mediana (mediana=49934); revisar posible artefacto de parseo.
 - pax_ruta: 38 valor(es) a >1000× de la mediana (mediana=4267); revisar posible artefacto de parseo.
 ### supermercados
 - supermercados: Encuesta de Supermercados del INDEC, panel NO probabilístico de empresas con alguna boca de al menos 200 m² de salón de ventas. El propio INDEC advierte que las ventas «no se deben considerar aisladamente como un indicador macroeconómico del consumo». La cantidad de bocas no se publica: es el tamaño del panel, no el universo.
@@ -268,7 +268,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 ### índice sintético
 - 65 indicadores en el índice provincial.
 - 42 indicadores en el departamental; 23 departamentos en el tablero, Los Andes con 2 ejes.
-- Planilla descargas/indice-sintetico.xlsx: sin cambios.
+- Planilla descargas/indice-sintetico.xlsx: escrita.
 - Fuera del índice — Monto contratado de las obras públicas finalizadas (millones de pesos corrientes) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — Potencia instalada (MW) (provincial): Sin rango: el mejor y el peor valor coinciden.
 - Fuera del índice — D1.11 Índice de capacidades municipales (0-100, promedio de los 60) (provincial): Sin rango: el mejor y el peor valor coinciden.
@@ -313,7 +313,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `agricultura`: 3932 filas, cobertura campañas 2018/19–2024/25.
 - `gobierno`: 269 filas, cobertura 2015–2025.
 - `resultado-fiscal`: 1876 filas, cobertura 2021–2026.
-- `recaudacion`: 3492 filas, cobertura 2021–2026.
+- `recaudacion`: 3528 filas, cobertura 2021–2026.
 - `ganaderia`: 3323 filas, cobertura 2012–2025.
 - `pbg`: 760 filas, cobertura 2004–2023.
 - `mineria`: 3204 filas, cobertura 2007–2025.
@@ -321,7 +321,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `conectividad`: 837 filas, cobertura 2015–2026.
 - `conectividad-icc`: 333 filas, cobertura 2014–2026 (por departamento, desde 2026).
 - `construccion`: 1837 filas, cobertura 2019–2026 (por municipio, desde 2021).
-- `recursos-municipios`: 10044 filas, cobertura 2021–2026.
+- `recursos-municipios`: 10488 filas, cobertura 2021–2026.
 - `energia-renovable`: 238 filas, cobertura 2019–2026.
 - `bosques`: 8472 filas, cobertura 1985–2025 (consolidado hasta 2021).
 - `areas-protegidas`: 420 filas, cobertura 1948–2026.
@@ -344,7 +344,7 @@ Los códigos `I.1`…`V.4` de la Tabla de indicadores son los de las **notas té
 - `gas-natural`: 931 filas, cobertura 2000–2026.
 - `emisiones-gei`: 990 filas, cobertura 2010–2022.
 - `mercado-laboral`: 3000 filas, cobertura 2016–2025.
-- `aeropuerto`: 9170 filas, cobertura 2001–2026.
+- `aeropuerto`: 9254 filas, cobertura 2001–2026.
 - `supermercados`: 17160 filas, cobertura 2017–2026.
 - `cemento`: 15392 filas, cobertura 2017–2025.
 - `pdes-privacion`: 288 filas, cobertura Censos 2010 y 2022.
