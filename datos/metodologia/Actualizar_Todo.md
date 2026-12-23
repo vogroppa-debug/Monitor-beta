@@ -4,8 +4,8 @@ Corre en orden los 47 scripts de actualización de la carpeta de scripts —uno 
 `Actualizar_*.md`—, copia a la carpeta `datos/` del sitio los archivos que el sitio lee y, si alguno
 cambió, reconstruye el sitio con `build.py`. Un script que falla no frena a los demás.
 
-Vive en el repositorio, en `datos/metodologia/`, junto a los runbooks y a los `.py` de cada fuente
-(el de bosques, en `bosques/`): todo se baja con `git pull`. Por ejemplo:
+Vive en el repositorio, en `datos/metodologia/`, junto a los runbooks y a los `.py` de cada fuente:
+todo se baja con `git pull`. Por ejemplo:
 
 ```powershell
 cd C:\Users\HP\Documents\CESS\Monitor-beta\datos\metodologia
@@ -643,7 +643,7 @@ REGISTRO = [
     S("areas_protegidas", "Actualizar_Areas_Protegidas_Salta.md", "actualizar_areas_protegidas_salta.py",
       "sitio", ["Areas_Protegidas_Salta.csv"], refresco="flag", modulos=["pandas"],
       nota="avisa si cambia la cantidad de areas: revisar las nuevas a mano"),
-    S("bosques", "Actualizar_Bosques_MapBiomas_Salta.md", "bosques/mapbiomas_bosques_salta.py", "sitio",
+    S("bosques", "Actualizar_Bosques_MapBiomas_Salta.md", "mapbiomas_bosques_salta.py", "sitio",
       ["MapBiomas_Cobertura_Salta_provincia_1985-2025.csv"],
       opcionales=["MapBiomas_Bosques_Salta_departamento_1987-2025.csv"], modulos=["openpyxl"], minutos=60,
       nota="sin --gee-proyecto solo rehace la serie provincial; una coleccion nueva se configura a mano"),

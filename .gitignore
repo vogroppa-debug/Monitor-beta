@@ -3,11 +3,7 @@ __pycache__/
 Monitor-CESS/
 
 # Lo que generan los scripts de actualización en datos/metodologia/ (salidas, descargas en
-# fuentes/, logs/). Van al repositorio los runbooks .md y los scripts .py (también el de
-# bosques/); lo que el sitio lee se copia a datos/.
+# fuentes/, logs/). Van al repositorio los runbooks .md y los scripts .py; lo que el sitio lee se copia a datos/.
 datos/metodologia/*
 !datos/metodologia/*.md
 !datos/metodologia/*.py
-!datos/metodologia/bosques/
-datos/metodologia/bosques/*
-!datos/metodologia/bosques/*.py
