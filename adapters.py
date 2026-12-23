@@ -953,27 +953,16 @@ _MIN_IMP = {2: "Ganancias (sociedades)", 3: "Derechos de exportación", 4: "Segu
             5: "Créditos y débitos", 6: "Regalías y canon", 7: "Tasa ambiental"}
 
 
-def _sq(v):
-    """Quita comillas envolventes de los strings del bloque Empleo del xlsx."""
-    return str(v).strip().strip('"').strip() if v is not None else v
-
-
 def mineria():
     wb = openpyxl.load_workbook(_drv("CESS_Mineria.xlsx"), read_only=True, data_only=True)
     rows = []
 
     # ---- Empleo minero mensual (Salta) por rubro y género -------------------
-    emp = list(wb["Empleo"].iter_rows(values_only=True))
+    emp = pd.read_csv(_src("Empleo_Minero_Salta_mensual.csv"), encoding="utf-8-sig")
     recs = []
-    for r in emp[1:]:
-        if not r or r[0] is None:
-            continue
-        fecha = r[0]
-        anio, mes = fecha.year, fecha.month
-        genero, rubro, cant = _sq(r[2]), _sq(r[3]), r[4]
-        if cant is None:
-            continue
-        recs.append((anio, mes, _trim_label(anio, mes), genero, rubro, float(cant)))
+    for r in emp.itertuples(index=False):
+        anio, mes = int(r.mes[:4]), int(r.mes[5:7])
+        recs.append((anio, mes, _trim_label(anio, mes), r.genero, r.rubro, float(r.puestos)))
     emp_df = pd.DataFrame(recs, columns=["anio", "mes", "trimestre", "genero", "rubro", "cant"])
 
     frames = []

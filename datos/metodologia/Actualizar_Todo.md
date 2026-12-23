@@ -1,6 +1,6 @@
 # Actualización — todos los tableros de una vez (`actualizar_todo.py`)
 
-Corre en orden los 48 scripts de actualización de la carpeta de scripts —uno por cada runbook
+Corre en orden los 49 scripts de actualización de la carpeta de scripts —uno por cada runbook
 `Actualizar_*.md`—, copia a la carpeta `datos/` del sitio los archivos que el sitio lee y, si alguno
 cambió, reconstruye el sitio con `build.py`. Un script que falla no frena a los demás.
 
@@ -99,7 +99,7 @@ Las siguientes corridas reusan lo que no cambia y sólo vuelven a bajar lo recie
 
 | refresco | scripts | qué pasa |
 |---|---|---|
-| `flag` | cemento, azúcar, electricidad, emisiones, mercado laboral, obras públicas, seguridad vial, vehículos, producción minera, exportaciones INDEC y mineras, permisos de construcción, AIF DNAP, BCRA (depósitos, puntos de acceso y préstamos agropecuarios), ENACOM (internet e ICC), ENARGAS, OEDE (empresas y empleo en informática), áreas protegidas, agricultura, generación CAMMESA, recursos a municipios | se les pasa `--refrescar` |
+| `flag` | cemento, azúcar, electricidad, emisiones, mercado laboral, obras públicas, seguridad vial, vehículos, producción minera, exportaciones INDEC y mineras, permisos de construcción, AIF DNAP, BCRA (depósitos, puntos de acceso y préstamos agropecuarios), ENACOM (internet e ICC), ENARGAS, OEDE (empresas y empleo en informática), áreas protegidas, agricultura, empleo minero, generación CAMMESA, recursos a municipios | se les pasa `--refrescar` |
 | `auto` | supermercados, aeropuerto, recaudación AAEE, resultado fiscal | el script decide solo: rebaja los años recientes, o lee el índice de la fuente y baja sólo los informes que faltan |
 | `aparta` | ganadería, OEDE, vitivinicultura, energía, exportadores | su caché no sabía refrescarse: se renombra a `.anterior` antes de correr. Si el script anda, lo viejo se borra; si falla, se restituye tal como estaba |
 | — | presupuesto (3), educación, bosques, salud, transparencia, gestión municipal, hábitat (cloacas e IPV), PBG, IHH de exportaciones | fuentes de años cerrados, que se agregan a mano o, en el IHH, derivadas de la base que acaba de bajar exportaciones INDEC |
@@ -175,7 +175,7 @@ siendo manuales y el resumen lo recuerda en cada corrida.
 | archivo | tema |
 |---|---|
 | `Salta_turismo_EOH_mensual.csv` | turismo (la EOH del INDEC se discontinuó en 2025-11) |
-| `CESS_Agricultura.xlsx`, `CESS_Mineria.xlsx` | agricultura, minería |
+| `CESS_Mineria.xlsx` | minería: impuestos pagados |
 | `Dimension_*_vf.xlsx`, `Indicadores_*.xlsx`, `Seleccion_indicadores_indice_sintetico.xlsx` | temas `pdes-*` e índice sintético |
 | `Series_anuales_indicadores_Salta.xlsx` | asistencia escolar y tasa de empleo de los censos |
 | `EOH_pernoctes_*_datosgobar.csv`, `EOH_viajeros_*_datosgobar.csv` | turismo 2019-2020 (carga única) |
@@ -389,7 +389,7 @@ PIP = {"pandas": "pandas", "openpyxl": "openpyxl", "xlrd": "xlrd", "pdfplumber":
 # actualiza. Se listan para que no se den por actualizados.
 SIN_SCRIPT = [
     ("Salta_turismo_EOH_mensual.csv", "turismo"),
-    ("CESS_Mineria.xlsx", "mineria: empleo e impuestos"),
+    ("CESS_Mineria.xlsx", "mineria: impuestos pagados"),
     ("Dimension_*_vf.xlsx, Indicadores_*.xlsx, Seleccion_indicadores_indice_sintetico.xlsx",
      "temas pdes-* e indice sintetico"),
     ("Series_anuales_indicadores_Salta.xlsx", "asistencia escolar y tasa de empleo de los censos"),
@@ -646,6 +646,9 @@ REGISTRO = [
     S("agricultura", "Actualizar_Agricultura_Salta.md", "actualizar_agricultura_salta.py", "sitio",
       ["CESS_Agricultura.xlsx"], refresco="flag", modulos=["openpyxl"],
       nota="conserva las campañas que la planilla tiene y la fuente todavia no publica"),
+    S("empleo_minero", "Actualizar_Empleo_Minero_Salta.md", "actualizar_empleo_minero_salta.py", "sitio",
+      ["Empleo_Minero_Salta_mensual.csv"], refresco="flag",
+      nota="el servidor solo responde a computadoras locales, no a la nube"),
     S("bosques", "Actualizar_Bosques_MapBiomas_Salta.md", "mapbiomas_bosques_salta.py", "sitio",
       ["MapBiomas_Cobertura_Salta_provincia_1985-2025.csv"],
       opcionales=["MapBiomas_Bosques_Salta_departamento_1987-2025.csv"], modulos=["openpyxl"], minutos=60,
