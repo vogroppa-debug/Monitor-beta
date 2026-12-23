@@ -59,7 +59,9 @@ Para ver todas las diferencias del cotejo en vez de las primeras diez:
 python actualizar_mercado_laboral_eph_tu.py --detalle-cotejo
 ```
 
-Opciones: `--salida DIR`, `--fuentes DIR`, `--refrescar`, `--excel RUTA`, `--detalle-cotejo`.
+Opciones: `--salida DIR`, `--fuentes DIR`, `--refrescar`, `--excel RUTA`, `--detalle-cotejo`. El Excel de
+referencia también se puede indicar con la variable `CESS_EPH_EXCEL`; si no, se busca en una carpeta
+`EPH` al lado del sitio o dos niveles arriba del script (el esquema viejo, `CESS\EPH\`).
 
 ## 3. Verificar antes de dar por buena la actualización
 
@@ -220,6 +222,30 @@ except Exception:
     pass
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
+
+
+def _carpeta_sitio(desde):
+    """Carpeta del sitio (la que tiene build.py), sin rutas fijas: la variable CESS_SITIO (la
+    fija actualizar_todo.py); si no, la primera carpeta hacia arriba de `desde` con build.py y
+    catalog.py (Monitor-beta/datos/metodologia -> Monitor-beta/); si no, una carpeta hermana
+    sitio-indicadores o Monitor-beta (el esquema viejo datos-drive/ + sitio-indicadores/)."""
+    if os.environ.get("CESS_SITIO"):
+        return os.path.abspath(os.environ["CESS_SITIO"])
+
+    def es_sitio(d):
+        return os.path.isfile(os.path.join(d, "build.py")) and os.path.isfile(os.path.join(d, "catalog.py"))
+    d = os.path.abspath(desde)
+    while True:
+        if es_sitio(d):
+            return d
+        if os.path.dirname(d) == d:
+            break
+        d = os.path.dirname(d)
+    for nombre in ("sitio-indicadores", "Monitor-beta"):
+        d = os.path.join(os.path.dirname(os.path.abspath(desde)), nombre)
+        if es_sitio(d):
+            return d
+    return os.path.join(os.path.dirname(os.path.abspath(desde)), "sitio-indicadores")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; CESS-Indicadores/1.0)"}
 
 BASE_URL = ("https://www.indec.gob.ar/ftp/cuadros/menusuperior/eahu/"
@@ -231,10 +257,14 @@ CAMPOS = ["anio", "trimestre", "dominio", "aglomerado_cod", "universo", "indicad
           "valor", "casos", "poblacion_expandida"]
 
 # El Excel de referencia del CESS, para el cotejo. Si no esta, el script avisa y sigue.
-# datos-drive -> Indicadores -> CESS, y de ahi a la carpeta EPH donde el CESS guarda la
-# sintaxis de Stata y su Excel de resultados.
-EXCEL_REF = os.path.join(os.path.dirname(os.path.dirname(RAIZ)), "EPH",
-                         "Mercado Laboral EPH TOT URB.xlsx")
+# Se indica con --excel o con la variable CESS_EPH_EXCEL; si no, se busca una carpeta EPH (donde
+# el CESS guarda la sintaxis de Stata y su Excel de resultados) al lado del sitio o dos niveles
+# arriba de este script (el esquema viejo: datos-drive -> Indicadores -> CESS/EPH).
+EXCEL_NOMBRE = "Mercado Laboral EPH TOT URB.xlsx"
+_CANDIDATOS_EXCEL = [os.path.join(os.path.dirname(_carpeta_sitio(RAIZ)), "EPH", EXCEL_NOMBRE),
+                     os.path.join(os.path.dirname(os.path.dirname(RAIZ)), "EPH", EXCEL_NOMBRE)]
+EXCEL_REF = os.environ.get("CESS_EPH_EXCEL") or next(
+    (p for p in _CANDIDATOS_EXCEL if os.path.exists(p)), _CANDIDATOS_EXCEL[-1])
 
 # Los dos aglomerados de Salta en la base Total Urbano, y el total provincial urbano.
 GRAN_SALTA = 23
@@ -728,7 +758,7 @@ def escribir_csv(ruta, campos, filas):
 def main():
     ap = argparse.ArgumentParser(
         description="Mercado laboral de Salta segun la EPH Total Urbano (terceros trimestres)")
-    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, datos-drive/)")
+    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, la del script)")
     ap.add_argument("--fuentes", default=os.path.join(RAIZ, "fuentes", "eph_total_urbano"),
                     help="Cache de las bases usuarias")
     ap.add_argument("--refrescar", action="store_true",
