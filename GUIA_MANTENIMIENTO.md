@@ -102,6 +102,7 @@ git push -u origin main
 1. **Actualizar las fuentes.** Bajar el archivo nuevo desde la fuente oficial o desde Drive, y reemplazar el de `datos/` con **el mismo nombre**. Si cambia el nombre, cambiarlo también en `adapters.py`.
    El procedimiento de cada dataset está en `datos/metodologia/Actualizar_*.md`.
    Algunos datasets se elaboran con un script fuera del repositorio, en `G:\Documents\CESS\Indicadores\datos-drive\` (por ejemplo `actualizar_produccion_minera_salta.py` y `actualizar_exportaciones_mineras_salta.py`). El script deja el CSV en esa carpeta. Hay que copiarlo a `datos/` con el mismo nombre, junto con su `Metodologia_*.md` y su `Actualizar_*.md`, que van a `datos/metodologia/`.
+   **Todo junto:** `datos/metodologia/actualizar_todo.py` corre los scripts de cada fuente, copia a `datos/` lo que cambió y reconstruye el sitio (`python actualizar_todo.py --simular` primero; ver `datos/metodologia/Actualizar_Todo.md`). Los `.py` de cada fuente se guardan en `datos/metodologia/`, junto al orquestador; git no los sube, ni lo que generan (ver `.gitignore`): el código está en el bloque «Script completo» de cada runbook. No tiene rutas fijas: encuentra solo la carpeta del sitio subiendo desde la suya, así que sigue funcionando si el repositorio se clona en otra computadora o con otra ruta. Si los scripts están en otra carpeta, `--sitio DIR` o la variable `CESS_SITIO` indican el sitio.
    El IPC (base de los pesos constantes) se baja de la URL de `BUILD_NOTES.md`
    y se guarda como `datos/ipc_noa_mensual.csv`.
 
