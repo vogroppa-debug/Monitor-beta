@@ -1,6 +1,6 @@
 # Metodología — Bosque nativo, desmonte y regeneración en Salta (MapBiomas Argentina)
 
-Módulo: `bosques/` · Script: `mapbiomas_bosques_salta.py` · Fecha de obtención: 2026-11-04.
+Script: `mapbiomas_bosques_salta.py` · Fecha de obtención: 2026-11-04.
 
 ## Resultado en una línea
 
@@ -174,5 +174,5 @@ Los cuatro primeros concentran el **82,4 %** del desmonte de 1987-2021.
   estimar desmonte en zonas prohibidas. No se encontró una capa pública del ordenamiento de
   Salta.
 - **Versión del dato.** Colección 3, `v1`. Cuando MapBiomas publique una colección nueva hay
-  que cambiar `ASSET`, `URL_OFICIAL` y `ANIO_FIN`, y borrar `bosques/cache/`: toda la serie se
+  que cambiar `ASSET`, `URL_OFICIAL` y `ANIO_FIN`, y borrar `fuentes/bosques/cache/`: toda la serie se
   recalcula, no solo el año nuevo.

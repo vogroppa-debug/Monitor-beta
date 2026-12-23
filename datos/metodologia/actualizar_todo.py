@@ -378,7 +378,7 @@ REGISTRO = [
     S("areas_protegidas", "Actualizar_Areas_Protegidas_Salta.md", "actualizar_areas_protegidas_salta.py",
       "sitio", ["Areas_Protegidas_Salta.csv"], refresco="flag", modulos=["pandas"],
       nota="avisa si cambia la cantidad de areas: revisar las nuevas a mano"),
-    S("bosques", "Actualizar_Bosques_MapBiomas_Salta.md", "bosques/mapbiomas_bosques_salta.py", "sitio",
+    S("bosques", "Actualizar_Bosques_MapBiomas_Salta.md", "mapbiomas_bosques_salta.py", "sitio",
       ["MapBiomas_Cobertura_Salta_provincia_1985-2025.csv"],
       opcionales=["MapBiomas_Bosques_Salta_departamento_1987-2025.csv"], modulos=["openpyxl"], minutos=60,
       nota="sin --gee-proyecto solo rehace la serie provincial; una coleccion nueva se configura a mano"),

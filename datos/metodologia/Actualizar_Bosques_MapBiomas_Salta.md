@@ -6,11 +6,10 @@ Script reproducible en Python que arma la serie de **bosque nativo de Salta** y 
 resultados, está en
 [`Metodologia_Bosques_MapBiomas_Salta.md`](Metodologia_Bosques_MapBiomas_Salta.md).
 
-> **Dónde está el script.** A diferencia del resto de los datasets, acá el código no va
-> embebido en este archivo: vive en `Indicadores/bosques/mapbiomas_bosques_salta.py`, fuera
-> del repositorio del sitio, junto a su `cache/`. Necesita credenciales de Google Earth Engine
-> y **no** es entrada de `build.py`: el build sólo lee los dos CSV ya generados que están en
-> `datos/`.
+> **Dónde está el script.** Como el resto, en `datos/metodologia/mapbiomas_bosques_salta.py`;
+> su caché va en `fuentes/bosques/cache/`. Necesita credenciales de Google Earth Engine para la
+> serie departamental y **no** es entrada de `build.py`: el build sólo lee los dos CSV ya
+> generados que están en `datos/`.
 
 > ## Leer esto antes de usar la salida
 >
@@ -64,7 +63,7 @@ resultados, está en
   Engine; se hace por departamento, en la proyección nativa del ráster y en lotes de 5 años
   (con más, Earth Engine responde *Too many concurrent aggregations*). Son ~5 min en total.
 - Los resultados crudos de Earth Engine se cachean por departamento en
-  `bosques/cache/gee/`; una corrida interrumpida retoma donde quedó.
+  `fuentes/bosques/cache/gee/`; una corrida interrumpida retoma donde quedó.
 - La serie de transiciones arranca en **1987** (1985-1986 son calentamiento de las reglas
   del producto).
 - Falta el cruce con las categorías del **OTBN** (roja / amarilla / verde): no se encontró una
@@ -85,18 +84,18 @@ earthengine authenticate
 Serie completa (provincial + departamental):
 
 ```bash
-python bosques/mapbiomas_bosques_salta.py --proyecto TU-PROYECTO-GEE
+python mapbiomas_bosques_salta.py --proyecto TU-PROYECTO-GEE
 ```
 
 Solo la serie provincial oficial, sin Earth Engine:
 
 ```bash
-python bosques/mapbiomas_bosques_salta.py --solo-oficial
+python mapbiomas_bosques_salta.py --solo-oficial
 ```
 
 **Actualizar:** cuando MapBiomas publique una colección nueva (suele ser anual, en
 septiembre), cambiar en el script `URL_OFICIAL`, `ASSET` y `ANIO_FIN`, **borrar
-`bosques/cache/`** y volver a correr. Toda la serie se recalcula —las colecciones nuevas
+`fuentes/bosques/cache/`** y volver a correr. Toda la serie se recalcula —las colecciones nuevas
 reprocesan los años anteriores—, así que no se debe pegar el año nuevo sobre la serie vieja.
 
 ---
@@ -129,8 +128,8 @@ como -6.000 ha. Por eso B se calcula desde el producto de transiciones, que
 separa la pérdida bruta de la ganancia.
 
 Uso:
-    python bosques/mapbiomas_bosques_salta.py --proyecto NOMBRE_DEL_PROYECTO   # o la variable CESS_GEE_PROYECTO
-    python bosques/mapbiomas_bosques_salta.py --solo-oficial      # solo A, sin GEE
+    python mapbiomas_bosques_salta.py --proyecto NOMBRE_DEL_PROYECTO   # o la variable CESS_GEE_PROYECTO
+    python mapbiomas_bosques_salta.py --solo-oficial      # solo A, sin GEE
 
 Formato de salida (convención del repo): decimal '.', sin separador de miles,
 CSV con ',', UTF-8 con BOM.
@@ -152,8 +151,8 @@ import urllib.request
 import zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-RAIZ = os.path.dirname(AQUI)
-CACHE = os.path.join(AQUI, "cache")
+RAIZ = AQUI
+CACHE = os.path.join(AQUI, "fuentes", "bosques", "cache")
 
 URL_OFICIAL = ("https://argentina.mapbiomas.org/wp-content/uploads/sites/8/2026/09/"
                "Estadisticas_por_Provincia.zip")
@@ -497,7 +496,7 @@ def main():
     ap.add_argument("--proyecto", help="Proyecto Cloud de Earth Engine (requerido sin --solo-oficial)")
     ap.add_argument("--solo-oficial", action="store_true",
                     help="Solo la serie provincial de la planilla, sin Earth Engine")
-    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, la raíz del repo)")
+    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, la del script)")
     args = ap.parse_args()
     if not args.solo_oficial and not args.proyecto:
         ap.error("--proyecto es obligatorio salvo con --solo-oficial")
