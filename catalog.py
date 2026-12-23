@@ -223,7 +223,8 @@ PDES_FUENTE_SNIC = ("Sistema Nacional de Información Criminal (SNIC, Ministerio
 FUENTE_CORTA = {
     "BCRA — Préstamos por actividad y provincia (series estadísticas, vol3_ser)": "BCRA",
     "APN y Sistema Provincial de Áreas Protegidas, vía datos públicos de Salta": "APN y Salta",
-    "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)": "OEDE",
+    "Ministerio de Economía de la Nación — empleo minero por provincia, rubro y género":
+        "Min. Economía",
     "ENACOM (datos abiertos de internet); índice elaborado por el CESS": "ENACOM y CESS",
     "ENARGAS — Ente Nacional Regulador del Gas (Datos operativos)": "ENARGAS",
     "Permisos de edificación — INDEC; DGE y Censo (2019-2020)": "INDEC y DGE",
@@ -249,9 +250,9 @@ FUENTE_CORTA = {
         "OEDE",
     "OEDE (empleo y remuneraciones) e IPC NOA — INDEC (deflactor), vía datos.gob.ar":
         "OEDE e INDEC",
-    "Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y "
+    "Empleo: Ministerio de Economía de la Nación. Producción y exportaciones: Secretaría de Minería y "
     "Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación":
-        "OEDE y Minería",
+        "Min. Economía y Minería",
     "Secretaría de Minería y Energía de Salta, Subprograma Canon y Estadísticas Mineras":
         "Sec. Minería Salta",
     "Secretaría de Minería y Energía de Salta (portal de datos abiertos de Salta), en base a DGE e INDEC":
@@ -1298,17 +1299,17 @@ TEMAS = [
             "impuesto, 2019–2023."
         ),
         "resumen_corto": "Empleo, producción y exportaciones mineras de Salta, y aporte tributario del sector.",
-        "fuente": "Empleo: OEDE (Min. de Trabajo). Producción y exportaciones: Secretaría de Minería y "
+        "fuente": "Empleo: Ministerio de Economía de la Nación. Producción y exportaciones: Secretaría de Minería y "
                   "Energía de Salta (datos abiertos). Recaudación: Secretaría de Minería de la Nación",
         "fuente_url": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025",
         # Pie con un enlace por fuente: el tablero combina tres organismos.
         "fuente_links": [
-            ("Empleo (OEDE)", "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"),
+            ("Empleo (Ministerio de Economía de la Nación)", "https://www.mecon.gob.ar/dataset/Empleo-rubro-genero-prov.csv"),
             ("Producción minera (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025"),
             ("Exportaciones mineras (portal de datos abiertos de Salta)", "https://datospublicos.salta.gob.ar/dataset/exportaciones-mineras-grupo-rubro-salta-2019-2026"),
             ("Recaudación (Secretaría de Minería de la Nación)", "https://www.argentina.gob.ar/economia/mineria"),
         ],
-        "cobertura": "2007–2025",
+        "cobertura": "2007–2026",
         "keywords": [
             "minería", "litio", "metalíferos", "no metalíferos", "rocas de aplicación", "empleo minero",
             "puestos", "regalías", "recaudación", "impuestos", "canon", "exportación", "salares",
@@ -1324,12 +1325,12 @@ TEMAS = [
              "cmp": "quarter", "year": "latest", "unidad": "puestos", "format": "int",
              # Actualización 2024 del PDES (cuadro 125): «incremento mínimo de 5 % anual en los puestos
              # de trabajo de la actividad minera». La tasa se lleva a 2030 desde el promedio de 2024
-             # (6.004,75 puestos × 1,05^6). El PDES 2018 partía de 735 puestos (2016) y sólo contaba
+             # (6.022 puestos × 1,05^6; serie revisada, descargada el 23-12-2026). El PDES 2018 partía de 735 puestos (2016) y sólo contaba
              # extracción; esta serie suma servicios mineros, pero la tasa se aplica a la misma serie.
-             "meta_2030": 8047,
+             "meta_2030": 8070,
              "meta_2030_nota": "La actualización 2024 del PDES fija un crecimiento mínimo del 5 % "
                                "anual; la meta lleva esa tasa a 2030 desde el promedio de 2024 "
-                               "(6.005 puestos)."},
+                               "(6.022 puestos)."},
             {"ficha": "III.9", "label": "Recaudación del sector (USD, nacional)",
              "tabla_label": "Recaudación del sector minero", "subeje": "Inversión y financiamiento",
              "tabla_nota": "Dato nacional del sector, no atribuible a Salta.",
@@ -1364,8 +1365,8 @@ TEMAS = [
                      {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
              ],
              "unidad": "puestos",
-             "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)",
-             "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"},
+             "fuente": "Ministerio de Economía de la Nación — empleo minero por provincia, rubro y género",
+             "fuente_url": "https://www.mecon.gob.ar/dataset/Empleo-rubro-genero-prov.csv"},
             {"id": "min-empleo-genero", "type": "line",
              "title": "Empleo minero por género",
              "descr": "Puestos registrados en minería, por género.",
@@ -1377,8 +1378,8 @@ TEMAS = [
                      {"value": "anual", "label": "Anual", "x": "anio", "grano": "anual"}]},
              ],
              "unidad": "puestos",
-             "fuente": "OEDE — Observatorio de Empleo y Dinámica Empresarial (Min. de Trabajo)",
-             "fuente_url": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales"},
+             "fuente": "Ministerio de Economía de la Nación — empleo minero por provincia, rubro y género",
+             "fuente_url": "https://www.mecon.gob.ar/dataset/Empleo-rubro-genero-prov.csv"},
             {"id": "min-recaud-impuesto", "type": "stacked-bar",
              "title": "Aporte tributario del sector por impuesto (nacional)",
              "descr": "Recaudación del sector minero por tipo de impuesto. Dato nacional, no atribuible a Salta.",
