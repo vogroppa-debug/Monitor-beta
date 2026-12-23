@@ -1,0 +1,561 @@
+﻿provincia,anio,estrato,metrica,valor
+Salta,2012,Entre 1001 y 2000,cantidad_up,91.0
+Salta,2012,Entre 1001 y 2000,establecimientos,86.0
+Salta,2012,Entre 1001 y 2000,total_bovinos,131154.0
+Salta,2012,Entre 1001 y 2000,vacas,53907.0
+Salta,2012,Entre 101 y 250,cantidad_up,956.0
+Salta,2012,Entre 101 y 250,establecimientos,744.0
+Salta,2012,Entre 101 y 250,total_bovinos,144176.0
+Salta,2012,Entre 101 y 250,vacas,58924.0
+Salta,2012,Entre 2001 y 4000,cantidad_up,43.0
+Salta,2012,Entre 2001 y 4000,establecimientos,43.0
+Salta,2012,Entre 2001 y 4000,total_bovinos,115948.0
+Salta,2012,Entre 2001 y 4000,vacas,47667.0
+Salta,2012,Entre 21 y 100,cantidad_up,5372.0
+Salta,2012,Entre 21 y 100,establecimientos,2414.0
+Salta,2012,Entre 21 y 100,total_bovinos,241120.0
+Salta,2012,Entre 21 y 100,vacas,98344.0
+Salta,2012,Entre 251 y 500,cantidad_up,242.0
+Salta,2012,Entre 251 y 500,establecimientos,228.0
+Salta,2012,Entre 251 y 500,total_bovinos,84625.0
+Salta,2012,Entre 251 y 500,vacas,38650.0
+Salta,2012,Entre 501 y 750,cantidad_up,71.0
+Salta,2012,Entre 501 y 750,establecimientos,70.0
+Salta,2012,Entre 501 y 750,total_bovinos,43659.0
+Salta,2012,Entre 501 y 750,vacas,20126.0
+Salta,2012,Entre 751 y 1000,cantidad_up,38.0
+Salta,2012,Entre 751 y 1000,establecimientos,36.0
+Salta,2012,Entre 751 y 1000,total_bovinos,33111.0
+Salta,2012,Entre 751 y 1000,vacas,16325.0
+Salta,2012,Hasta 20,cantidad_up,4823.0
+Salta,2012,Hasta 20,establecimientos,1592.0
+Salta,2012,Hasta 20,total_bovinos,53503.0
+Salta,2012,Hasta 20,vacas,21729.0
+Salta,2012,Más de 4000,cantidad_up,20.0
+Salta,2012,Más de 4000,establecimientos,20.0
+Salta,2012,Más de 4000,total_bovinos,194223.0
+Salta,2012,Más de 4000,vacas,76174.0
+Salta,2012,Total,cantidad_up,11656.0
+Salta,2012,Total,establecimientos,5233.0
+Salta,2012,Total,total_bovinos,1041519.0
+Salta,2012,Total,vacas,431846.0
+Salta,2013,Entre 1001 y 2000,cantidad_up,84.0
+Salta,2013,Entre 1001 y 2000,establecimientos,83.0
+Salta,2013,Entre 1001 y 2000,total_bovinos,118588.0
+Salta,2013,Entre 1001 y 2000,vacas,52426.0
+Salta,2013,Entre 101 y 250,cantidad_up,955.0
+Salta,2013,Entre 101 y 250,establecimientos,753.0
+Salta,2013,Entre 101 y 250,total_bovinos,143286.0
+Salta,2013,Entre 101 y 250,vacas,59644.0
+Salta,2013,Entre 2001 y 4000,cantidad_up,35.0
+Salta,2013,Entre 2001 y 4000,establecimientos,35.0
+Salta,2013,Entre 2001 y 4000,total_bovinos,93012.0
+Salta,2013,Entre 2001 y 4000,vacas,46354.0
+Salta,2013,Entre 21 y 100,cantidad_up,5122.0
+Salta,2013,Entre 21 y 100,establecimientos,2306.0
+Salta,2013,Entre 21 y 100,total_bovinos,232031.0
+Salta,2013,Entre 21 y 100,vacas,94389.0
+Salta,2013,Entre 251 y 500,cantidad_up,245.0
+Salta,2013,Entre 251 y 500,establecimientos,227.0
+Salta,2013,Entre 251 y 500,total_bovinos,84957.0
+Salta,2013,Entre 251 y 500,vacas,37589.0
+Salta,2013,Entre 501 y 750,cantidad_up,71.0
+Salta,2013,Entre 501 y 750,establecimientos,70.0
+Salta,2013,Entre 501 y 750,total_bovinos,43738.0
+Salta,2013,Entre 501 y 750,vacas,23136.0
+Salta,2013,Entre 751 y 1000,cantidad_up,38.0
+Salta,2013,Entre 751 y 1000,establecimientos,36.0
+Salta,2013,Entre 751 y 1000,total_bovinos,32966.0
+Salta,2013,Entre 751 y 1000,vacas,12955.0
+Salta,2013,Hasta 20,cantidad_up,3706.0
+Salta,2013,Hasta 20,establecimientos,1439.0
+Salta,2013,Hasta 20,total_bovinos,42681.0
+Salta,2013,Hasta 20,vacas,17239.0
+Salta,2013,Más de 4000,cantidad_up,17.0
+Salta,2013,Más de 4000,establecimientos,17.0
+Salta,2013,Más de 4000,total_bovinos,132403.0
+Salta,2013,Más de 4000,vacas,54438.0
+Salta,2013,Total,cantidad_up,10273.0
+Salta,2013,Total,establecimientos,4966.0
+Salta,2013,Total,total_bovinos,923662.0
+Salta,2013,Total,vacas,398170.0
+Salta,2014,Entre 1001 y 2000,cantidad_up,84.0
+Salta,2014,Entre 1001 y 2000,establecimientos,83.0
+Salta,2014,Entre 1001 y 2000,total_bovinos,116639.0
+Salta,2014,Entre 1001 y 2000,vacas,50811.0
+Salta,2014,Entre 101 y 250,cantidad_up,899.0
+Salta,2014,Entre 101 y 250,establecimientos,714.0
+Salta,2014,Entre 101 y 250,total_bovinos,135063.0
+Salta,2014,Entre 101 y 250,vacas,56948.0
+Salta,2014,Entre 2001 y 4000,cantidad_up,34.0
+Salta,2014,Entre 2001 y 4000,establecimientos,34.0
+Salta,2014,Entre 2001 y 4000,total_bovinos,97668.0
+Salta,2014,Entre 2001 y 4000,vacas,46186.0
+Salta,2014,Entre 21 y 100,cantidad_up,5055.0
+Salta,2014,Entre 21 y 100,establecimientos,2279.0
+Salta,2014,Entre 21 y 100,total_bovinos,226329.0
+Salta,2014,Entre 21 y 100,vacas,93160.0
+Salta,2014,Entre 251 y 500,cantidad_up,232.0
+Salta,2014,Entre 251 y 500,establecimientos,220.0
+Salta,2014,Entre 251 y 500,total_bovinos,82060.0
+Salta,2014,Entre 251 y 500,vacas,37097.0
+Salta,2014,Entre 501 y 750,cantidad_up,76.0
+Salta,2014,Entre 501 y 750,establecimientos,73.0
+Salta,2014,Entre 501 y 750,total_bovinos,45783.0
+Salta,2014,Entre 501 y 750,vacas,22844.0
+Salta,2014,Entre 751 y 1000,cantidad_up,32.0
+Salta,2014,Entre 751 y 1000,establecimientos,32.0
+Salta,2014,Entre 751 y 1000,total_bovinos,27538.0
+Salta,2014,Entre 751 y 1000,vacas,13252.0
+Salta,2014,Hasta 20,cantidad_up,3896.0
+Salta,2014,Hasta 20,establecimientos,1523.0
+Salta,2014,Hasta 20,total_bovinos,44679.0
+Salta,2014,Hasta 20,vacas,18120.0
+Salta,2014,Más de 4000,cantidad_up,20.0
+Salta,2014,Más de 4000,establecimientos,20.0
+Salta,2014,Más de 4000,total_bovinos,170745.0
+Salta,2014,Más de 4000,vacas,57137.0
+Salta,2014,Total,cantidad_up,10328.0
+Salta,2014,Total,establecimientos,4978.0
+Salta,2014,Total,total_bovinos,946504.0
+Salta,2014,Total,vacas,395555.0
+Salta,2015,Entre 1001 y 2000,cantidad_up,81.0
+Salta,2015,Entre 1001 y 2000,establecimientos,79.0
+Salta,2015,Entre 1001 y 2000,total_bovinos,114052.0
+Salta,2015,Entre 1001 y 2000,vacas,48476.0
+Salta,2015,Entre 101 y 250,cantidad_up,914.0
+Salta,2015,Entre 101 y 250,establecimientos,743.0
+Salta,2015,Entre 101 y 250,total_bovinos,138004.0
+Salta,2015,Entre 101 y 250,vacas,59845.0
+Salta,2015,Entre 2001 y 4000,cantidad_up,39.0
+Salta,2015,Entre 2001 y 4000,establecimientos,39.0
+Salta,2015,Entre 2001 y 4000,total_bovinos,106596.0
+Salta,2015,Entre 2001 y 4000,vacas,45274.0
+Salta,2015,Entre 21 y 100,cantidad_up,5036.0
+Salta,2015,Entre 21 y 100,establecimientos,2290.0
+Salta,2015,Entre 21 y 100,total_bovinos,228769.0
+Salta,2015,Entre 21 y 100,vacas,97075.0
+Salta,2015,Entre 251 y 500,cantidad_up,227.0
+Salta,2015,Entre 251 y 500,establecimientos,216.0
+Salta,2015,Entre 251 y 500,total_bovinos,79784.0
+Salta,2015,Entre 251 y 500,vacas,35532.0
+Salta,2015,Entre 501 y 750,cantidad_up,86.0
+Salta,2015,Entre 501 y 750,establecimientos,86.0
+Salta,2015,Entre 501 y 750,total_bovinos,52723.0
+Salta,2015,Entre 501 y 750,vacas,24135.0
+Salta,2015,Entre 751 y 1000,cantidad_up,35.0
+Salta,2015,Entre 751 y 1000,establecimientos,34.0
+Salta,2015,Entre 751 y 1000,total_bovinos,30222.0
+Salta,2015,Entre 751 y 1000,vacas,14641.0
+Salta,2015,Hasta 20,cantidad_up,3731.0
+Salta,2015,Hasta 20,establecimientos,1464.0
+Salta,2015,Hasta 20,total_bovinos,43476.0
+Salta,2015,Hasta 20,vacas,17998.0
+Salta,2015,Más de 4000,cantidad_up,22.0
+Salta,2015,Más de 4000,establecimientos,22.0
+Salta,2015,Más de 4000,total_bovinos,185183.0
+Salta,2015,Más de 4000,vacas,62984.0
+Salta,2015,Total,cantidad_up,10171.0
+Salta,2015,Total,establecimientos,4973.0
+Salta,2015,Total,total_bovinos,978809.0
+Salta,2015,Total,vacas,405960.0
+Salta,2016,Entre 1001 y 2000,cantidad_up,90.0
+Salta,2016,Entre 1001 y 2000,establecimientos,87.0
+Salta,2016,Entre 1001 y 2000,total_bovinos,124912.0
+Salta,2016,Entre 1001 y 2000,vacas,51071.0
+Salta,2016,Entre 101 y 250,cantidad_up,961.0
+Salta,2016,Entre 101 y 250,establecimientos,765.0
+Salta,2016,Entre 101 y 250,total_bovinos,143599.0
+Salta,2016,Entre 101 y 250,vacas,62690.0
+Salta,2016,Entre 2001 y 4000,cantidad_up,47.0
+Salta,2016,Entre 2001 y 4000,establecimientos,45.0
+Salta,2016,Entre 2001 y 4000,total_bovinos,130355.0
+Salta,2016,Entre 2001 y 4000,vacas,53461.0
+Salta,2016,Entre 21 y 100,cantidad_up,4947.0
+Salta,2016,Entre 21 y 100,establecimientos,2276.0
+Salta,2016,Entre 21 y 100,total_bovinos,226139.0
+Salta,2016,Entre 21 y 100,vacas,97036.0
+Salta,2016,Entre 251 y 500,cantidad_up,240.0
+Salta,2016,Entre 251 y 500,establecimientos,223.0
+Salta,2016,Entre 251 y 500,total_bovinos,85678.0
+Salta,2016,Entre 251 y 500,vacas,35983.0
+Salta,2016,Entre 501 y 750,cantidad_up,86.0
+Salta,2016,Entre 501 y 750,establecimientos,81.0
+Salta,2016,Entre 501 y 750,total_bovinos,53944.0
+Salta,2016,Entre 501 y 750,vacas,24140.0
+Salta,2016,Entre 751 y 1000,cantidad_up,46.0
+Salta,2016,Entre 751 y 1000,establecimientos,43.0
+Salta,2016,Entre 751 y 1000,total_bovinos,40110.0
+Salta,2016,Entre 751 y 1000,vacas,15950.0
+Salta,2016,Hasta 20,cantidad_up,3604.0
+Salta,2016,Hasta 20,establecimientos,1441.0
+Salta,2016,Hasta 20,total_bovinos,41525.0
+Salta,2016,Hasta 20,vacas,17716.0
+Salta,2016,Más de 4000,cantidad_up,25.0
+Salta,2016,Más de 4000,establecimientos,25.0
+Salta,2016,Más de 4000,total_bovinos,241224.0
+Salta,2016,Más de 4000,vacas,67275.0
+Salta,2016,Total,cantidad_up,10046.0
+Salta,2016,Total,establecimientos,4986.0
+Salta,2016,Total,total_bovinos,1087486.0
+Salta,2016,Total,vacas,425322.0
+Salta,2017,Entre 1001 y 2000,cantidad_up,95.0
+Salta,2017,Entre 1001 y 2000,establecimientos,92.0
+Salta,2017,Entre 1001 y 2000,total_bovinos,135346.0
+Salta,2017,Entre 1001 y 2000,vacas,50011.0
+Salta,2017,Entre 101 y 250,cantidad_up,943.0
+Salta,2017,Entre 101 y 250,establecimientos,757.0
+Salta,2017,Entre 101 y 250,total_bovinos,142557.0
+Salta,2017,Entre 101 y 250,vacas,60982.0
+Salta,2017,Entre 2001 y 4000,cantidad_up,48.0
+Salta,2017,Entre 2001 y 4000,establecimientos,46.0
+Salta,2017,Entre 2001 y 4000,total_bovinos,139766.0
+Salta,2017,Entre 2001 y 4000,vacas,56007.0
+Salta,2017,Entre 21 y 100,cantidad_up,4932.0
+Salta,2017,Entre 21 y 100,establecimientos,2272.0
+Salta,2017,Entre 21 y 100,total_bovinos,226702.0
+Salta,2017,Entre 21 y 100,vacas,95492.0
+Salta,2017,Entre 251 y 500,cantidad_up,231.0
+Salta,2017,Entre 251 y 500,establecimientos,217.0
+Salta,2017,Entre 251 y 500,total_bovinos,81091.0
+Salta,2017,Entre 251 y 500,vacas,33414.0
+Salta,2017,Entre 501 y 750,cantidad_up,101.0
+Salta,2017,Entre 501 y 750,establecimientos,97.0
+Salta,2017,Entre 501 y 750,total_bovinos,63333.0
+Salta,2017,Entre 501 y 750,vacas,28486.0
+Salta,2017,Entre 751 y 1000,cantidad_up,39.0
+Salta,2017,Entre 751 y 1000,establecimientos,39.0
+Salta,2017,Entre 751 y 1000,total_bovinos,33576.0
+Salta,2017,Entre 751 y 1000,vacas,16561.0
+Salta,2017,Hasta 20,cantidad_up,3498.0
+Salta,2017,Hasta 20,establecimientos,1438.0
+Salta,2017,Hasta 20,total_bovinos,40019.0
+Salta,2017,Hasta 20,vacas,17120.0
+Salta,2017,Más de 4000,cantidad_up,27.0
+Salta,2017,Más de 4000,establecimientos,27.0
+Salta,2017,Más de 4000,total_bovinos,278178.0
+Salta,2017,Más de 4000,vacas,79242.0
+Salta,2017,Total,cantidad_up,9914.0
+Salta,2017,Total,establecimientos,4985.0
+Salta,2017,Total,total_bovinos,1140568.0
+Salta,2017,Total,vacas,437315.0
+Salta,2018,Entre 1001 y 2000,cantidad_up,93.0
+Salta,2018,Entre 1001 y 2000,establecimientos,92.0
+Salta,2018,Entre 1001 y 2000,total_bovinos,128270.0
+Salta,2018,Entre 1001 y 2000,vacas,47697.0
+Salta,2018,Entre 101 y 250,cantidad_up,928.0
+Salta,2018,Entre 101 y 250,establecimientos,740.0
+Salta,2018,Entre 101 y 250,total_bovinos,138729.0
+Salta,2018,Entre 101 y 250,vacas,59800.0
+Salta,2018,Entre 2001 y 4000,cantidad_up,62.0
+Salta,2018,Entre 2001 y 4000,establecimientos,61.0
+Salta,2018,Entre 2001 y 4000,total_bovinos,181021.0
+Salta,2018,Entre 2001 y 4000,vacas,75989.0
+Salta,2018,Entre 21 y 100,cantidad_up,4629.0
+Salta,2018,Entre 21 y 100,establecimientos,2134.0
+Salta,2018,Entre 21 y 100,total_bovinos,215315.0
+Salta,2018,Entre 21 y 100,vacas,92857.0
+Salta,2018,Entre 251 y 500,cantidad_up,233.0
+Salta,2018,Entre 251 y 500,establecimientos,220.0
+Salta,2018,Entre 251 y 500,total_bovinos,81264.0
+Salta,2018,Entre 251 y 500,vacas,39885.0
+Salta,2018,Entre 501 y 750,cantidad_up,87.0
+Salta,2018,Entre 501 y 750,establecimientos,82.0
+Salta,2018,Entre 501 y 750,total_bovinos,53268.0
+Salta,2018,Entre 501 y 750,vacas,20600.0
+Salta,2018,Entre 751 y 1000,cantidad_up,56.0
+Salta,2018,Entre 751 y 1000,establecimientos,56.0
+Salta,2018,Entre 751 y 1000,total_bovinos,48027.0
+Salta,2018,Entre 751 y 1000,vacas,21410.0
+Salta,2018,Hasta 20,cantidad_up,3233.0
+Salta,2018,Hasta 20,establecimientos,1360.0
+Salta,2018,Hasta 20,total_bovinos,37429.0
+Salta,2018,Hasta 20,vacas,15962.0
+Salta,2018,Más de 4000,cantidad_up,34.0
+Salta,2018,Más de 4000,establecimientos,34.0
+Salta,2018,Más de 4000,total_bovinos,329922.0
+Salta,2018,Más de 4000,vacas,88926.0
+Salta,2018,Total,cantidad_up,9355.0
+Salta,2018,Total,establecimientos,4779.0
+Salta,2018,Total,total_bovinos,1213245.0
+Salta,2018,Total,vacas,463126.0
+Salta,2019,Entre 1001 y 2000,cantidad_up,100.0
+Salta,2019,Entre 1001 y 2000,establecimientos,97.0
+Salta,2019,Entre 1001 y 2000,total_bovinos,143464.0
+Salta,2019,Entre 1001 y 2000,vacas,58115.0
+Salta,2019,Entre 101 y 250,cantidad_up,681.0
+Salta,2019,Entre 101 y 250,establecimientos,596.0
+Salta,2019,Entre 101 y 250,total_bovinos,101191.0
+Salta,2019,Entre 101 y 250,vacas,45770.0
+Salta,2019,Entre 2001 y 4000,cantidad_up,46.0
+Salta,2019,Entre 2001 y 4000,establecimientos,44.0
+Salta,2019,Entre 2001 y 4000,total_bovinos,128288.0
+Salta,2019,Entre 2001 y 4000,vacas,54518.0
+Salta,2019,Entre 21 y 100,cantidad_up,4575.0
+Salta,2019,Entre 21 y 100,establecimientos,2187.0
+Salta,2019,Entre 21 y 100,total_bovinos,207569.0
+Salta,2019,Entre 21 y 100,vacas,91894.0
+Salta,2019,Entre 251 y 500,cantidad_up,229.0
+Salta,2019,Entre 251 y 500,establecimientos,204.0
+Salta,2019,Entre 251 y 500,total_bovinos,81173.0
+Salta,2019,Entre 251 y 500,vacas,37376.0
+Salta,2019,Entre 501 y 750,cantidad_up,77.0
+Salta,2019,Entre 501 y 750,establecimientos,72.0
+Salta,2019,Entre 501 y 750,total_bovinos,47166.0
+Salta,2019,Entre 501 y 750,vacas,21301.0
+Salta,2019,Entre 751 y 1000,cantidad_up,45.0
+Salta,2019,Entre 751 y 1000,establecimientos,44.0
+Salta,2019,Entre 751 y 1000,total_bovinos,39375.0
+Salta,2019,Entre 751 y 1000,vacas,16259.0
+Salta,2019,Hasta 20,cantidad_up,3362.0
+Salta,2019,Hasta 20,establecimientos,1486.0
+Salta,2019,Hasta 20,total_bovinos,38581.0
+Salta,2019,Hasta 20,vacas,17181.0
+Salta,2019,Más de 4000,cantidad_up,42.0
+Salta,2019,Más de 4000,establecimientos,41.0
+Salta,2019,Más de 4000,total_bovinos,364629.0
+Salta,2019,Más de 4000,vacas,101163.0
+Salta,2019,Total,cantidad_up,9157.0
+Salta,2019,Total,establecimientos,4771.0
+Salta,2019,Total,total_bovinos,1151436.0
+Salta,2019,Total,vacas,443577.0
+Salta,2020,Entre 1001 y 2000,cantidad_up,391.0
+Salta,2020,Entre 1001 y 2000,establecimientos,106.0
+Salta,2020,Entre 1001 y 2000,total_bovinos,149508.0
+Salta,2020,Entre 1001 y 2000,vacas,67017.0
+Salta,2020,Entre 101 y 250,cantidad_up,2332.0
+Salta,2020,Entre 101 y 250,establecimientos,715.0
+Salta,2020,Entre 101 y 250,total_bovinos,112468.0
+Salta,2020,Entre 101 y 250,vacas,51149.0
+Salta,2020,Entre 2001 y 4000,cantidad_up,104.0
+Salta,2020,Entre 2001 y 4000,establecimientos,54.0
+Salta,2020,Entre 2001 y 4000,total_bovinos,156610.0
+Salta,2020,Entre 2001 y 4000,vacas,62659.0
+Salta,2020,Entre 21 y 100,cantidad_up,2158.0
+Salta,2020,Entre 21 y 100,establecimientos,1263.0
+Salta,2020,Entre 21 y 100,total_bovinos,67068.0
+Salta,2020,Entre 21 y 100,vacas,29934.0
+Salta,2020,Entre 251 y 500,cantidad_up,1495.0
+Salta,2020,Entre 251 y 500,establecimientos,324.0
+Salta,2020,Entre 251 y 500,total_bovinos,112954.0
+Salta,2020,Entre 251 y 500,vacas,51661.0
+Salta,2020,Entre 501 y 750,cantidad_up,498.0
+Salta,2020,Entre 501 y 750,establecimientos,111.0
+Salta,2020,Entre 501 y 750,total_bovinos,68407.0
+Salta,2020,Entre 501 y 750,vacas,33417.0
+Salta,2020,Entre 751 y 1000,cantidad_up,446.0
+Salta,2020,Entre 751 y 1000,establecimientos,57.0
+Salta,2020,Entre 751 y 1000,total_bovinos,49267.0
+Salta,2020,Entre 751 y 1000,vacas,21865.0
+Salta,2020,Hasta 20,cantidad_up,524.0
+Salta,2020,Hasta 20,establecimientos,478.0
+Salta,2020,Hasta 20,total_bovinos,5586.0
+Salta,2020,Hasta 20,vacas,2550.0
+Salta,2020,Más de 4000,cantidad_up,57.0
+Salta,2020,Más de 4000,establecimientos,42.0
+Salta,2020,Más de 4000,total_bovinos,348466.0
+Salta,2020,Más de 4000,vacas,101940.0
+Salta,2020,Total,cantidad_up,8005.0
+Salta,2020,Total,establecimientos,3150.0
+Salta,2020,Total,total_bovinos,1070334.0
+Salta,2020,Total,vacas,422192.0
+Salta,2021,Entre 1001 y 2000,cantidad_up,529.0
+Salta,2021,Entre 1001 y 2000,establecimientos,96.0
+Salta,2021,Entre 1001 y 2000,total_bovinos,133495.56
+Salta,2021,Entre 1001 y 2000,vacas,59413.560000000005
+Salta,2021,Entre 101 y 250,cantidad_up,2626.0
+Salta,2021,Entre 101 y 250,establecimientos,740.0
+Salta,2021,Entre 101 y 250,total_bovinos,116950.43000000004
+Salta,2021,Entre 101 y 250,vacas,53721.43000000004
+Salta,2021,Entre 2001 y 4000,cantidad_up,103.0
+Salta,2021,Entre 2001 y 4000,establecimientos,60.0
+Salta,2021,Entre 2001 y 4000,total_bovinos,173147.5
+Salta,2021,Entre 2001 y 4000,vacas,69002.5
+Salta,2021,Entre 21 y 100,cantidad_up,2674.0
+Salta,2021,Entre 21 y 100,establecimientos,1481.0
+Salta,2021,Entre 21 y 100,total_bovinos,79145.25500000008
+Salta,2021,Entre 21 y 100,vacas,36475.25500000004
+Salta,2021,Entre 251 y 500,cantidad_up,1568.0
+Salta,2021,Entre 251 y 500,establecimientos,312.0
+Salta,2021,Entre 251 y 500,total_bovinos,108462.29500000004
+Salta,2021,Entre 251 y 500,vacas,54677.29500000002
+Salta,2021,Entre 501 y 750,cantidad_up,588.0
+Salta,2021,Entre 501 y 750,establecimientos,122.0
+Salta,2021,Entre 501 y 750,total_bovinos,74928.835
+Salta,2021,Entre 501 y 750,vacas,35532.835
+Salta,2021,Entre 751 y 1000,cantidad_up,393.0
+Salta,2021,Entre 751 y 1000,establecimientos,68.0
+Salta,2021,Entre 751 y 1000,total_bovinos,58833.81
+Salta,2021,Entre 751 y 1000,vacas,25784.81
+Salta,2021,Hasta 20,cantidad_up,568.0
+Salta,2021,Hasta 20,establecimientos,523.0
+Salta,2021,Hasta 20,total_bovinos,6355.445000000001
+Salta,2021,Hasta 20,vacas,3008.4449999999997
+Salta,2021,Más de 4000,cantidad_up,66.0
+Salta,2021,Más de 4000,establecimientos,38.0
+Salta,2021,Más de 4000,total_bovinos,326566.12
+Salta,2021,Más de 4000,vacas,93790.12000000001
+Salta,2021,Total,cantidad_up,9115.0
+Salta,2021,Total,establecimientos,3440.0
+Salta,2021,Total,total_bovinos,1077885.2499999988
+Salta,2021,Total,vacas,431406.24999999884
+Salta,2022,Entre 1001 y 2000,cantidad_up,709.0
+Salta,2022,Entre 1001 y 2000,establecimientos,119.0
+Salta,2022,Entre 1001 y 2000,total_bovinos,166066.0
+Salta,2022,Entre 1001 y 2000,vacas,76089.0
+Salta,2022,Entre 101 y 250,cantidad_up,2877.0
+Salta,2022,Entre 101 y 250,establecimientos,791.0
+Salta,2022,Entre 101 y 250,total_bovinos,125421.0
+Salta,2022,Entre 101 y 250,vacas,58620.0
+Salta,2022,Entre 2001 y 4000,cantidad_up,93.0
+Salta,2022,Entre 2001 y 4000,establecimientos,50.0
+Salta,2022,Entre 2001 y 4000,total_bovinos,144835.0
+Salta,2022,Entre 2001 y 4000,vacas,56296.0
+Salta,2022,Entre 21 y 100,cantidad_up,2776.0
+Salta,2022,Entre 21 y 100,establecimientos,1544.0
+Salta,2022,Entre 21 y 100,total_bovinos,80839.0
+Salta,2022,Entre 21 y 100,vacas,37693.0
+Salta,2022,Entre 251 y 500,cantidad_up,1896.0
+Salta,2022,Entre 251 y 500,establecimientos,320.0
+Salta,2022,Entre 251 y 500,total_bovinos,112195.0
+Salta,2022,Entre 251 y 500,vacas,54767.0
+Salta,2022,Entre 501 y 750,cantidad_up,694.0
+Salta,2022,Entre 501 y 750,establecimientos,122.0
+Salta,2022,Entre 501 y 750,total_bovinos,74593.0
+Salta,2022,Entre 501 y 750,vacas,35029.0
+Salta,2022,Entre 751 y 1000,cantidad_up,323.0
+Salta,2022,Entre 751 y 1000,establecimientos,55.0
+Salta,2022,Entre 751 y 1000,total_bovinos,47423.0
+Salta,2022,Entre 751 y 1000,vacas,19797.0
+Salta,2022,Hasta 20,cantidad_up,647.0
+Salta,2022,Hasta 20,establecimientos,591.0
+Salta,2022,Hasta 20,total_bovinos,6719.0
+Salta,2022,Hasta 20,vacas,3123.0
+Salta,2022,Más de 4000,cantidad_up,64.0
+Salta,2022,Más de 4000,establecimientos,38.0
+Salta,2022,Más de 4000,total_bovinos,318857.0
+Salta,2022,Más de 4000,vacas,90301.0
+Salta,2022,Total,cantidad_up,10079.0
+Salta,2022,Total,establecimientos,3630.0
+Salta,2022,Total,total_bovinos,1076948.0
+Salta,2022,Total,vacas,431715.0
+Salta,2023,Entre 1001 y 2000,cantidad_up,748.0
+Salta,2023,Entre 1001 y 2000,establecimientos,105.0
+Salta,2023,Entre 1001 y 2000,total_bovinos,145113.0
+Salta,2023,Entre 1001 y 2000,vacas,62084.0
+Salta,2023,Entre 101 y 250,cantidad_up,3072.0
+Salta,2023,Entre 101 y 250,establecimientos,830.0
+Salta,2023,Entre 101 y 250,total_bovinos,131766.0
+Salta,2023,Entre 101 y 250,vacas,62475.0
+Salta,2023,Entre 2001 y 4000,cantidad_up,123.0
+Salta,2023,Entre 2001 y 4000,establecimientos,65.0
+Salta,2023,Entre 2001 y 4000,total_bovinos,180915.0
+Salta,2023,Entre 2001 y 4000,vacas,73123.0
+Salta,2023,Entre 21 y 100,cantidad_up,2768.0
+Salta,2023,Entre 21 y 100,establecimientos,1566.0
+Salta,2023,Entre 21 y 100,total_bovinos,82758.0
+Salta,2023,Entre 21 y 100,vacas,38352.0
+Salta,2023,Entre 251 y 500,cantidad_up,1883.0
+Salta,2023,Entre 251 y 500,establecimientos,326.0
+Salta,2023,Entre 251 y 500,total_bovinos,115800.0
+Salta,2023,Entre 251 y 500,vacas,57606.0
+Salta,2023,Entre 501 y 750,cantidad_up,850.0
+Salta,2023,Entre 501 y 750,establecimientos,120.0
+Salta,2023,Entre 501 y 750,total_bovinos,72374.0
+Salta,2023,Entre 501 y 750,vacas,32222.0
+Salta,2023,Entre 751 y 1000,cantidad_up,420.0
+Salta,2023,Entre 751 y 1000,establecimientos,71.0
+Salta,2023,Entre 751 y 1000,total_bovinos,61635.0
+Salta,2023,Entre 751 y 1000,vacas,24419.0
+Salta,2023,Hasta 20,cantidad_up,702.0
+Salta,2023,Hasta 20,establecimientos,643.0
+Salta,2023,Hasta 20,total_bovinos,7251.0
+Salta,2023,Hasta 20,vacas,3364.0
+Salta,2023,Más de 4000,cantidad_up,61.0
+Salta,2023,Más de 4000,establecimientos,38.0
+Salta,2023,Más de 4000,total_bovinos,332506.0
+Salta,2023,Más de 4000,vacas,94116.0
+Salta,2023,Total,cantidad_up,10627.0
+Salta,2023,Total,establecimientos,3764.0
+Salta,2023,Total,total_bovinos,1130118.0
+Salta,2023,Total,vacas,447761.0
+Salta,2024,Entre 1001 y 2000,cantidad_up,802.0
+Salta,2024,Entre 1001 y 2000,establecimientos,109.0
+Salta,2024,Entre 1001 y 2000,total_bovinos,153197.0
+Salta,2024,Entre 1001 y 2000,vacas,58711.0
+Salta,2024,Entre 101 y 250,cantidad_up,3052.0
+Salta,2024,Entre 101 y 250,establecimientos,813.0
+Salta,2024,Entre 101 y 250,total_bovinos,127848.0
+Salta,2024,Entre 101 y 250,vacas,61362.0
+Salta,2024,Entre 2001 y 4000,cantidad_up,118.0
+Salta,2024,Entre 2001 y 4000,establecimientos,64.0
+Salta,2024,Entre 2001 y 4000,total_bovinos,176681.0
+Salta,2024,Entre 2001 y 4000,vacas,74693.0
+Salta,2024,Entre 21 y 100,cantidad_up,2934.0
+Salta,2024,Entre 21 y 100,establecimientos,1617.0
+Salta,2024,Entre 21 y 100,total_bovinos,84695.0
+Salta,2024,Entre 21 y 100,vacas,40285.0
+Salta,2024,Entre 251 y 500,cantidad_up,2001.0
+Salta,2024,Entre 251 y 500,establecimientos,348.0
+Salta,2024,Entre 251 y 500,total_bovinos,122071.0
+Salta,2024,Entre 251 y 500,vacas,60084.0
+Salta,2024,Entre 501 y 750,cantidad_up,865.0
+Salta,2024,Entre 501 y 750,establecimientos,119.0
+Salta,2024,Entre 501 y 750,total_bovinos,71940.0
+Salta,2024,Entre 501 y 750,vacas,37927.0
+Salta,2024,Entre 751 y 1000,cantidad_up,414.0
+Salta,2024,Entre 751 y 1000,establecimientos,43.0
+Salta,2024,Entre 751 y 1000,total_bovinos,36940.0
+Salta,2024,Entre 751 y 1000,vacas,14760.0
+Salta,2024,Hasta 20,cantidad_up,780.0
+Salta,2024,Hasta 20,establecimientos,711.0
+Salta,2024,Hasta 20,total_bovinos,8055.0
+Salta,2024,Hasta 20,vacas,3705.0
+Salta,2024,Más de 4000,cantidad_up,68.0
+Salta,2024,Más de 4000,establecimientos,39.0
+Salta,2024,Más de 4000,total_bovinos,302190.0
+Salta,2024,Más de 4000,vacas,84702.0
+Salta,2024,Total,cantidad_up,11034.0
+Salta,2024,Total,establecimientos,3863.0
+Salta,2024,Total,total_bovinos,1083617.0
+Salta,2024,Total,vacas,436229.0
+Salta,2025,Entre 1001 y 2000,cantidad_up,711.0
+Salta,2025,Entre 1001 y 2000,establecimientos,95.0
+Salta,2025,Entre 1001 y 2000,total_bovinos,139011.0
+Salta,2025,Entre 1001 y 2000,vacas,56699.0
+Salta,2025,Entre 101 y 250,cantidad_up,3090.0
+Salta,2025,Entre 101 y 250,establecimientos,806.0
+Salta,2025,Entre 101 y 250,total_bovinos,127001.0
+Salta,2025,Entre 101 y 250,vacas,61992.0
+Salta,2025,Entre 2001 y 4000,cantidad_up,199.0
+Salta,2025,Entre 2001 y 4000,establecimientos,67.0
+Salta,2025,Entre 2001 y 4000,total_bovinos,194757.0
+Salta,2025,Entre 2001 y 4000,vacas,70168.0
+Salta,2025,Entre 21 y 100,cantidad_up,3049.0
+Salta,2025,Entre 21 y 100,establecimientos,1651.0
+Salta,2025,Entre 21 y 100,total_bovinos,85747.0
+Salta,2025,Entre 21 y 100,vacas,42135.0
+Salta,2025,Entre 251 y 500,cantidad_up,1994.0
+Salta,2025,Entre 251 y 500,establecimientos,347.0
+Salta,2025,Entre 251 y 500,total_bovinos,120901.0
+Salta,2025,Entre 251 y 500,vacas,61637.0
+Salta,2025,Entre 501 y 750,cantidad_up,816.0
+Salta,2025,Entre 501 y 750,establecimientos,105.0
+Salta,2025,Entre 501 y 750,total_bovinos,63806.0
+Salta,2025,Entre 501 y 750,vacas,33451.0
+Salta,2025,Entre 751 y 1000,cantidad_up,565.0
+Salta,2025,Entre 751 y 1000,establecimientos,59.0
+Salta,2025,Entre 751 y 1000,total_bovinos,51212.0
+Salta,2025,Entre 751 y 1000,vacas,20659.0
+Salta,2025,Hasta 20,cantidad_up,849.0
+Salta,2025,Hasta 20,establecimientos,768.0
+Salta,2025,Hasta 20,total_bovinos,8576.0
+Salta,2025,Hasta 20,vacas,4034.0
+Salta,2025,Más de 4000,cantidad_up,60.0
+Salta,2025,Más de 4000,establecimientos,34.0
+Salta,2025,Más de 4000,total_bovinos,282521.0
+Salta,2025,Más de 4000,vacas,73075.0
+Salta,2025,Total,cantidad_up,11333.0
+Salta,2025,Total,establecimientos,3932.0
+Salta,2025,Total,total_bovinos,1073532.0
+Salta,2025,Total,vacas,423850.0

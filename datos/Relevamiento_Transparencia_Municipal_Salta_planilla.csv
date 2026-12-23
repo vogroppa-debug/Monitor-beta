@@ -1,0 +1,661 @@
+﻿fecha_verificacion;municipio;criterio;valor;url_evidencia;nota
+2026-11-04;Aguaray;(sitio);;https://aguaray.gob.ar/;El sitio oficial aguaray.gob.ar no respondió (ERR_CONNECTION_TIMED_OUT) el 2026-11-04, ni desde el navegador ni desde el rastreador. La ficha del Concejo en Legislaturas Conectadas no tiene normas cargadas. No se puede concluir sobre ningún criterio.
+2026-11-04;Aguaray;presupuesto_vigente;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;ejecucion_presupuestaria;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;planta_personal_sueldos;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;compras_contrataciones;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;declaraciones_juradas;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;boletin_oficial;no_verificado;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTFxd2VydHk=;BO provincial: 5 normas del municipio, la última de 2016. El sitio propio, donde estaría el boletín, no respondió.
+2026-11-04;Aguaray;canal_acceso_informacion;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;datos_abiertos;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;publica_adjudicaciones;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Aguaray;declara_empleados;no_verificado;;Sitio oficial inaccesible en la fecha de verificación.
+2026-11-04;Cafayate;(sitio);;https://www.municipalidaddecafayate.gob.ar/;Sitio institucional y de noticias, sin sección de transparencia. Búsqueda interna (/search/node) por licitación, contratación, adjudicación, presupuesto y ordenanza. 'Boletines oficiales' solo remite al BO provincial.
+2026-11-04;Cafayate;presupuesto_vigente;no;;Solo noticias sobre los presupuestos 2022 y 2023, sin presupuesto 2026.
+2026-11-04;Cafayate;ejecucion_presupuestaria;no;;Sin ejecución publicada.
+2026-11-04;Cafayate;planta_personal_sueldos;no;;Sin nómina ni escalas.
+2026-11-04;Cafayate;compras_contrataciones;parcial;https://www.municipalidaddecafayate.gob.ar/content/apertura-sobres-la-licitacion-publica-no-022026;Llamados publicados como noticias (Licitación Pública 02/2026, 05/25, contrataciones abreviadas de 2025), sin sección de compras ni registro.
+2026-11-04;Cafayate;declaraciones_juradas;no;;Sin DDJJ.
+2026-11-04;Cafayate;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPThxd2VydHk=;Sin boletín propio, la sección remite al BO provincial, donde la última norma del municipio es del 31/10/2024 y las 58 'normas internas' cargadas llegan a 2023 (más de 12 meses).
+2026-11-04;Cafayate;canal_acceso_informacion;no;;Sin canal.
+2026-11-04;Cafayate;datos_abiertos;no;;Sin sección.
+2026-11-04;Cafayate;publica_adjudicaciones;parcial;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPThxd2VydHk=;Solo la Resolución 169/24 (adjudica la Contratación Abreviada 09/24), publicada en el BO provincial el 31/10/2024: antigua y aislada.
+2026-11-04;Cafayate;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;Campo Quijano;(sitio);;https://municipalidadcampoquijano.com/;Sitio oficial hallado por búsqueda (dominio .com, se identifica como Municipalidad de Campo Quijano, 25 de Mayo 499). Menú: Inicio, Gobierno, Noticias, Galería, Cultura y Turismo, sin sección de transparencia. Búsqueda interna por los criterios sin documentos.
+2026-11-04;Campo Quijano;presupuesto_vigente;no;;Sin presupuesto publicado.
+2026-11-04;Campo Quijano;ejecucion_presupuestaria;no;https://municipalidadcampoquijano.com/informe-de-gestion-2024-municipalidad-de-campo-quijano/;Solo un 'Informe de Gestión 2024' con montos de obras, no es un estado de ejecución de recursos y gastos.
+2026-11-04;Campo Quijano;planta_personal_sueldos;no;;Sin nómina ni escalas (la sección Gobierno tiene autoridades y organigrama).
+2026-11-04;Campo Quijano;compras_contrataciones;no;;Sin llamados publicados.
+2026-11-04;Campo Quijano;declaraciones_juradas;no;;Sin DDJJ.
+2026-11-04;Campo Quijano;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTlxd2VydHk=;Sin boletín propio. En el BO provincial solo figura la Ley de Carta Municipal (25/08/2026), que es una ley provincial, no una publicación del municipio.
+2026-11-04;Campo Quijano;canal_acceso_informacion;no;;Sin canal.
+2026-11-04;Campo Quijano;datos_abiertos;no;;Sin sección.
+2026-11-04;Campo Quijano;publica_adjudicaciones;no;;Sin adjudicaciones.
+2026-11-04;Campo Quijano;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;San José de los Cerrillos;(sitio);;https://cerrillos.gob.ar/;Sitio propio (PHP, sin buscador). Lo sustancial está en 'Boletines Oficiales' (993 publicaciones desde 2015): boletín mensual más suplementos y ordenanzas sueltas cuyo título no indica el tema. Se revisó el texto de los 23 boletines nov-2025 a oct-2026 y de las 20 ordenanzas de 2025, el presupuesto 2026 solo apareció al abrir un PDF escaneado.
+2026-11-04;San José de los Cerrillos;presupuesto_vigente;si;https://cerrillos.gob.ar/boletines/95808025.pdf;Ordenanza N° 659/2025 (Sanción 042/2025): Presupuesto General 2026, erogaciones $10.662.613.456,96, con planillas de gastos por estructura programática. Suplemento B.O. N° 01, diciembre 2025 (PDF escaneado, título genérico).
+2026-11-04;San José de los Cerrillos;ejecucion_presupuestaria;no;;Sin ejecución ni cuenta general en los boletines revisados ni en el sitio.
+2026-11-04;San José de los Cerrillos;planta_personal_sueldos;no;;Las planillas del presupuesto no incluyen planta de cargos, sin nómina ni escalas.
+2026-11-04;San José de los Cerrillos;compras_contrataciones;si;https://cerrillos.gob.ar/boletines/412284795.pdf;Los boletines mensuales publican decenas de actos de contratación por mes (Adjudicación Simple, Ley 8072), p. ej. septiembre 2026.
+2026-11-04;San José de los Cerrillos;declaraciones_juradas;no;;Sin DDJJ patrimoniales en boletines ni sitio.
+2026-11-04;San José de los Cerrillos;boletin_oficial;si;https://cerrillos.gob.ar/boletines.php;Boletín Oficial Electrónico propio, mensual, última edición 'Octubre N° 2' de 2026.
+2026-11-04;San José de los Cerrillos;canal_acceso_informacion;parcial;https://cerrillos.gob.ar/boletines/1476786485.pdf;Adhesión a la Ley Nacional 27.275 de Acceso a la Información Pública (boletín mayo 2026), sin formulario ni procedimiento de pedido en el sitio (solo contacto genérico).
+2026-11-04;San José de los Cerrillos;datos_abiertos;no;;Sin sección de datos abiertos.
+2026-11-04;San José de los Cerrillos;publica_adjudicaciones;si;https://cerrillos.gob.ar/boletines/412284795.pdf;Resoluciones completas 'ADJUDICAR ... en el Proceso de Contratación por Adjudicación Simple N° 41/2026' (septiembre 2026) y otras.
+2026-11-04;San José de los Cerrillos;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;Colonia Santa Rosa;(sitio);;;Sin sitio oficial hallado. Los resultados con nombre parecido son homónimos: concejosantarosa.gob.ar es de Santa Rosa (La Pampa) y santarosactes.gob.ar de Santa Rosa (Corrientes).
+2026-11-04;Colonia Santa Rosa;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTEzcXdlcnR5;BO provincial: dos ordenanzas de 2006 y 2008 y la Ley de Carta Municipal (19/10/2026), que es provincial.
+2026-11-04;Colonia Santa Rosa;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Colonia Santa Rosa;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;(sitio);;;Sin sitio oficial hallado. hipolitoyrigoyen.gob.ar es del partido homónimo de Buenos Aires (sede Henderson, CP 6465) y hipolitoyrigoyen.net del homónimo de Misiones, ambos verificados por su domicilio el 2026-11-04. Solo se halló una página de Facebook (no es canal válido). El Boletín Oficial provincial no registra normas del municipio.
+2026-11-04;Hipólito Yrigoyen;presupuesto_vigente;no;;Sin canal oficial hallado (sitio y BO provincial).
+2026-11-04;Hipólito Yrigoyen;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI2cXdlcnR5;BO provincial, apartado Municipios: 0 normas del municipio.
+2026-11-04;Hipólito Yrigoyen;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Hipólito Yrigoyen;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;(sitio);;;Sin sitio oficial hallado. Solo un sitio del Concejo en GitHub Pages (stopo2312.github.io/ProyectoWebHCD), sin dominio oficial, que no se toma como canal oficial, y el portal de pago de Rentas provincial.
+2026-11-04;Joaquín V. González;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI5cXdlcnR5;BO provincial: 0 normas del municipio.
+2026-11-04;Joaquín V. González;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Joaquín V. González;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;La Caldera;(sitio);;https://municipalidaddelacaldera.gob.ar/;Sitio Drupal institucional y de noticias (misma plantilla que Cafayate), sin sección de transparencia. Búsqueda interna por licitación, contratación, adjudicación, presupuesto y ordenanza sin documentos de gestión.
+2026-11-04;La Caldera;presupuesto_vigente;no;;Solo noticias sobre gestiones de obras para el presupuesto provincial.
+2026-11-04;La Caldera;ejecucion_presupuestaria;no;;Sin ejecución publicada.
+2026-11-04;La Caldera;planta_personal_sueldos;no;;Sin nómina ni escalas (solo organigrama).
+2026-11-04;La Caldera;compras_contrataciones;no;;La única nota de contratación (09/09/2024) se refiere a una adjudicación simple de la Provincia para un colegio, no del municipio.
+2026-11-04;La Caldera;declaraciones_juradas;no;;Sin DDJJ.
+2026-11-04;La Caldera;boletin_oficial;parcial;https://municipalidaddelacaldera.gob.ar/boletines-oficiales;Sección propia con 6 boletines, de abril 2021 a mayo 2022: desactualizado. 0 normas en el BO provincial.
+2026-11-04;La Caldera;canal_acceso_informacion;no;;Sin canal.
+2026-11-04;La Caldera;datos_abiertos;no;;Sin sección.
+2026-11-04;La Caldera;publica_adjudicaciones;no;;Sin adjudicaciones del municipio.
+2026-11-04;La Caldera;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;San Ramón de la Nueva Orán;(sitio);;https://oran.gob.ar/;Sitio oficial con portal de Transparencia (/transparencia/). Ojo: los listados por sección muestran solo lo 'vigente', documentos más viejos aparecen solo por el buscador interno.
+2026-11-04;San Ramón de la Nueva Orán;presupuesto_vigente;parcial;https://oran.gob.ar/wp-content/uploads/2026/10/Proyecto-Presupuesto-2026.pdf;Solo el Proyecto de Presupuesto 2026 (publicado 15/10/2026), no se halló la ordenanza sancionada.
+2026-11-04;San Ramón de la Nueva Orán;ejecucion_presupuestaria;si;https://oran.gob.ar/wp-content/uploads/2026/08/Ejecucion-presupuestaria-2025.pdf;Ejecución presupuestaria 2025 al cuarto trimestre, recursos y gastos (PDF escaneado de 9 páginas, verificado visualmente).
+2026-11-04;San Ramón de la Nueva Orán;planta_personal_sueldos;si;https://oran.gob.ar/wp-content/uploads/2026/10/PERSONAL-EFECTIVOS-Y-CONTRATADOS-15-10-2026.pdf;Nómina de personal efectivo y contratado al 15/10/2026 (27 págs., legajo, nombre y sector) y escalas de haberes de funcionarios 2025-2026. Los sueldos publicados son solo de funcionarios.
+2026-11-04;San Ramón de la Nueva Orán;compras_contrataciones;si;https://oran.gob.ar/documentos-categoria/hacienda/?vigencia=all&post_type=documentos;Convocatorias de Adjudicación Simple (N° 081 a 088/2026) y Licitaciones Públicas 2026 con pliegos, última del 03/11/2026.
+2026-11-04;San Ramón de la Nueva Orán;declaraciones_juradas;no;;Búsqueda interna ('declaración jurada', 'declaraciones juradas') sin DDJJ patrimoniales de funcionarios.
+2026-11-04;San Ramón de la Nueva Orán;boletin_oficial;parcial;https://oran.gob.ar/boletin-oficial/;Boletín Informativo Municipal propio, pero la última edición es la N° 104 del 21/11/2024 (más de 12 meses).
+2026-11-04;San Ramón de la Nueva Orán;canal_acceso_informacion;si;https://oran.gob.ar/transparencia/canal-acceso-informacion/;Formulario online específico de solicitud de información pública, con plazo de respuesta de 15 días hábiles y constancia de registro.
+2026-11-04;San Ramón de la Nueva Orán;datos_abiertos;parcial;https://oran.gob.ar/datos-abiertos/;Sección 'Datos Abiertos' con unos 45 documentos, todos en PDF (relevamientos, ejecuciones, código tributario), ningún formato reutilizable.
+2026-11-04;San Ramón de la Nueva Orán;publica_adjudicaciones;no;;Lo rotulado 'Adjudicaciones Públicas' son convocatorias del procedimiento 'Adjudicación Simple', no resultados. No se hallaron resoluciones que adjudiquen.
+2026-11-04;San Ramón de la Nueva Orán;declara_empleados;si;https://oran.gob.ar/wp-content/uploads/2026/10/PERSONAL-EFECTIVOS-Y-CONTRATADOS-15-10-2026.pdf;La nómina numerada permite conocer la cantidad de agentes (la regla admite agentes o nómina).
+2026-11-04;Rosario de la Frontera;(sitio);;https://cdrosariodelafrontera.gob.ar/;El sitio del Departamento Ejecutivo (munirfrontera.com) tiene certificado TLS inválido (ERR_CERT_AUTHORITY_INVALID) el 2026-11-04: no se pudo leer y no se forzó el acceso. Se usó el sitio oficial del Concejo Deliberante (órgano del municipio), que publica sus 1.027 normas aprobadas con PDF. Lo que depende del sitio del Ejecutivo queda 'no_verificado'.
+2026-11-04;Rosario de la Frontera;presupuesto_vigente;si;https://cdrosariodelafrontera.gob.ar/api/public/doc/proyectos/d7f5afad-a5d6-4254-8c70-151c9f0e0324.pdf;Ordenanza N° 4571/26: Cálculo de Recursos y Presupuesto de Gastos 2026 (gastos $17.068.088.636), promulgada por Res. 121/26 del 27/01/2026, 52 págs. escaneadas con anexos.
+2026-11-04;Rosario de la Frontera;ejecucion_presupuestaria;no_verificado;;No está en el sitio del Concejo (la última Cuenta General aprobada allí es la de 2020). La ejecución la publicaría el Ejecutivo, cuyo sitio no se pudo leer.
+2026-11-04;Rosario de la Frontera;planta_personal_sueldos;parcial;https://cdrosariodelafrontera.gob.ar/api/public/doc/proyectos/d7f5afad-a5d6-4254-8c70-151c9f0e0324.pdf;La ordenanza de presupuesto fija la planta en 340 cargos (art. 5, con anexo). Sin nómina ni escalas.
+2026-11-04;Rosario de la Frontera;compras_contrataciones;no_verificado;;No corresponde al Concejo, sitio del Ejecutivo ilegible.
+2026-11-04;Rosario de la Frontera;declaraciones_juradas;no_verificado;;Sitio del Ejecutivo ilegible, no hay DDJJ en el del Concejo.
+2026-11-04;Rosario de la Frontera;boletin_oficial;parcial;https://cdrosariodelafrontera.gob.ar/proyectos;Sin boletín oficial, el Concejo publica sus normas aprobadas sueltas y al día (2026). En el BO provincial, la última norma es de 2012.
+2026-11-04;Rosario de la Frontera;canal_acceso_informacion;parcial;https://cdrosariodelafrontera.gob.ar/proyectos;Ordenanza N° 4564/25 'Establecer el estándar mínimo de Acceso a la Información Pública'. No se pudo verificar si el Ejecutivo habilitó un canal de pedido.
+2026-11-04;Rosario de la Frontera;datos_abiertos;no_verificado;;Sitio del Ejecutivo ilegible.
+2026-11-04;Rosario de la Frontera;publica_adjudicaciones;no_verificado;;Sitio del Ejecutivo ilegible.
+2026-11-04;Rosario de la Frontera;declara_empleados;parcial;https://cdrosariodelafrontera.gob.ar/api/public/doc/proyectos/d7f5afad-a5d6-4254-8c70-151c9f0e0324.pdf;Solo cargos presupuestados (340) en la ordenanza de presupuesto: 'parcial' según la regla.
+2026-11-04;Rosario de Lerma;(sitio);;;Sin sitio oficial hallado. rosariodelerma.com.ar es un portal de noticias, municipios.dgrsalta.gov.ar/rosariodelerma es el portal de pago de tasas de Rentas provincial, sin información de gestión. No se halló sitio del Concejo.
+2026-11-04;Rosario de Lerma;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQ3cXdlcnR5;BO provincial: la última ordenanza del municipio es la N° 3363/2025, publicada el 30/10/2025, cinco días antes de la ventana de 12 meses, lo posterior es la Ley de Carta Municipal (provincial).
+2026-11-04;Rosario de Lerma;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Rosario de Lerma;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Salta;(sitio);;https://municipalidadsalta.gob.ar/;Sitio oficial con menú 'Gobierno Abierto' (Boletín Oficial, Oficina Central de Contrataciones, IDEMSa, Información de Gestión, Ordenamiento Legal). La mayor parte de la información está dentro del Boletín Oficial Municipal semanal, el buscador del sitio indexa su sumario.
+2026-11-04;Salta;presupuesto_vigente;si;https://municipalidadsalta.gob.ar/wp-content/uploads/2025/12/BOLETIN-No-2.753-Fecha-de-Edicion-Viernes-19-Diciembre-2025-SEPARATA-I-PRESUPUESTO-CON-FIRMA-DIGITAL.pdf;Ordenanza N° 16.499, Presupuesto General 2026, publicada como Separata I del Boletín Oficial Municipal N° 2.753 (edición especial, 19/12/2025).
+2026-11-04;Salta;ejecucion_presupuestaria;no;https://municipalidadsalta.gob.ar/boletin/boletin-oficial-municipal-n-2-830-con-firma-digital/;Solo se publica la resolución del Concejo que aprueba la Cuenta General del Ejercicio 2025 (Boletín N° 2.830, 19/08/2026), la cuenta en sí no está en el boletín de 192 páginas ni en el sitio.
+2026-11-04;Salta;planta_personal_sueldos;parcial;https://municipalidadsalta.gob.ar/wp-content/uploads/2025/12/BOLETIN-No-2.753-Fecha-de-Edicion-Viernes-19-Diciembre-2025-SEPARATA-I-PRESUPUESTO-CON-FIRMA-DIGITAL.pdf;La ordenanza de presupuesto fija la planta en 4.284 cargos (art. 4, distribución en Anexo IV). No hay nómina ni escalas salariales, el Portal del Empleado exige login.
+2026-11-04;Salta;compras_contrataciones;si;https://municipalidadsalta.gob.ar/oficina-contrataciones/;Oficina Central de Contrataciones con pliegos y llamados vigentes (p. ej. Adjudicación Simple N° 321/26).
+2026-11-04;Salta;declaraciones_juradas;no;;Búsqueda interna sin DDJJ patrimoniales publicadas, los resultados remiten a normas sobre el régimen, no a declaraciones.
+2026-11-04;Salta;boletin_oficial;si;https://municipalidadsalta.gob.ar/boletin-oficial/;Boletín Oficial Municipal semanal con firma digital, última edición verificada N° 2.856 del 28/10/2026.
+2026-11-04;Salta;canal_acceso_informacion;no;;Sin sección ni formulario de acceso a la información pública. 'Información de Gestión' son informes de gestión 2019-2023, no un canal de pedido.
+2026-11-04;Salta;datos_abiertos;parcial;http://idemsa.municipalidadsalta.gob.ar/datos-abiertos.php;IDEMSa lista 10 capas con descarga en CSV, GeoJSON y KML, pero las 10 devuelven error ('Feature type ... unknown', HTTP 400) el 2026-11-04. Hay visor de mapas y servicios WMS.
+2026-11-04;Salta;publica_adjudicaciones;si;https://municipalidadsalta.gob.ar/wp-content/uploads/2026/10/BOLETIN-No-2.856-Fecha-de-Edicion-Miercoles-28-de-Octubre-de-2026-CONTIENE-FIRMA-DIGITAL.pdf;El boletín publica las resoluciones completas ('ADJUDICAR la presente Contratación a la firma ... por la suma de $ ...'), 97 menciones en la edición del 28/10/2026.
+2026-11-04;Salta;declara_empleados;parcial;https://municipalidadsalta.gob.ar/wp-content/uploads/2025/12/BOLETIN-No-2.753-Fecha-de-Edicion-Viernes-19-Diciembre-2025-SEPARATA-I-PRESUPUESTO-CON-FIRMA-DIGITAL.pdf;Solo cargos presupuestados (4.284, planta con vacantes): es 'parcial' según la regla.
+2026-11-04;San Lorenzo;(sitio);;https://munisanlorenzo.gob.ar/;Sitio WordPress de noticias con categoría 'Contrataciones' activa. La categoría 'Boletín Municipal' contiene una nota de prensa, no un boletín oficial. Búsqueda interna por presupuesto, ejecución, ordenanza, nómina, DDJJ, acceso, datos abiertos y transparencia sin documentos pertinentes.
+2026-11-04;San Lorenzo;presupuesto_vigente;no;;Sin presupuesto publicado, 'presupuesto' solo aparece como presupuesto oficial de cada contratación.
+2026-11-04;San Lorenzo;ejecucion_presupuestaria;no;;Sin ejecución publicada.
+2026-11-04;San Lorenzo;planta_personal_sueldos;no;;Sin nómina ni escalas.
+2026-11-04;San Lorenzo;compras_contrataciones;si;https://munisanlorenzo.gob.ar/category/contrataciones/;Categoría Contrataciones con llamados y pliegos 2026 (Adjudicación Simple N° 62 a 70/26, Licitación Pública N° 09/2026, Contratación Abreviada 10/26), último del 29/10/2026.
+2026-11-04;San Lorenzo;declaraciones_juradas;no;https://munisanlorenzo.gob.ar/docs/Formulario_DDJJ_BLANCO.pdf;El único 'Formulario DDJJ' es un formulario tributario en blanco, no DDJJ de funcionarios.
+2026-11-04;San Lorenzo;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTUycXdlcnR5;Sin boletín propio (la categoría 'Boletín Municipal' es una noticia de enero 2025). En el BO provincial, 32 normas del municipio, la última del 02/10/2024 (más de 12 meses).
+2026-11-04;San Lorenzo;canal_acceso_informacion;no;;Sin sección ni formulario de acceso a la información.
+2026-11-04;San Lorenzo;datos_abiertos;no;;Sin sección de datos abiertos.
+2026-11-04;San Lorenzo;publica_adjudicaciones;no;;Se publican convocatorias, no resultados de adjudicación.
+2026-11-04;San Lorenzo;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;Tartagal;(sitio);;https://tartagal.gob.ar/sitio/;Sitio institucional y de noticias (WordPress). Es el Tartagal de Salta (menciona el dique Itiyuro y su Carta Orgánica). Publica Ordenanza Tarifaria 2026, Código Tributario y Carta Orgánica, sin sección de transparencia. Búsqueda interna por los 10 criterios sin documentos.
+2026-11-04;Tartagal;presupuesto_vigente;no;https://tartagal.gob.ar/sitio/reunion-presupuesto-2026/;Solo una nota de prensa sobre la presentación del presupuesto 2026 (26/11/2025), sin cifras ni documento. La Ordenanza Tarifaria 2026 es tributaria, no presupuestaria.
+2026-11-04;Tartagal;ejecucion_presupuestaria;no;;Búsqueda interna 'ejecución' solo devuelve noticias de obras.
+2026-11-04;Tartagal;planta_personal_sueldos;no;https://recibos.tartagal.gob.ar/;Solo un portal de recibos de sueldo con ingreso de usuario: no es publicación.
+2026-11-04;Tartagal;compras_contrataciones;no;;Sin sección de compras, la búsqueda 'licitación' no devuelve llamados.
+2026-11-04;Tartagal;declaraciones_juradas;no;;Sin DDJJ publicadas.
+2026-11-04;Tartagal;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU3cXdlcnR5;Sin boletín propio. En el BO provincial, 6 normas del municipio, la última de 2016.
+2026-11-04;Tartagal;canal_acceso_informacion;no;;Sin sección ni formulario de acceso a la información.
+2026-11-04;Tartagal;datos_abiertos;no;;Sin sección de datos abiertos.
+2026-11-04;Tartagal;publica_adjudicaciones;no;;Sin adjudicaciones publicadas.
+2026-11-04;Tartagal;declara_empleados;no;;Sin dotación publicada.
+2026-11-04;Aguas Blancas;(sitio);;https://muniaguasblancas.com.ar/;Sitio oficial con «Portal de Transparencia» de seis categorías: Ordenanzas (2 documentos), y Resoluciones, Presupuesto, Licitaciones, Boletín Oficial y Organigrama con la leyenda «Sin documentos publicados» (verificado 2026-11-04). El acceso a la información remite a un contacto genérico.
+2026-11-04;Aguas Blancas;presupuesto_vigente;no;https://muniaguasblancas.com.ar/#transparencia;Categoría «Presupuesto» sin documentos publicados.
+2026-11-04;Aguas Blancas;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;compras_contrataciones;no;https://muniaguasblancas.com.ar/#transparencia;Categoría «Licitaciones» sin documentos publicados.
+2026-11-04;Aguas Blancas;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;boletin_oficial;parcial;https://muniaguasblancas.com.ar/#transparencia;Sin boletín (la categoría está vacía), pero publica ordenanzas sueltas recientes: Ord. 199/26 Código Tributario (08/10/2026) y otra.
+2026-11-04;Aguas Blancas;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Aguas Blancas;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Angastaco;(sitio);;;Solo un portal turístico (angastacosalta.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;Angastaco;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTNxd2VydHk=;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Angastaco;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Angastaco;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Animaná;(sitio);;https://animanasalta.com.ar/;La prensa informó el lanzamiento del sitio oficial (animanasalta.com.ar), pero el 2026-11-04 el dominio muestra la página por defecto del proveedor de hosting: el canal existe y no se pudo leer.
+2026-11-04;Animaná;presupuesto_vigente;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;ejecucion_presupuestaria;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;planta_personal_sueldos;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;compras_contrataciones;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;declaraciones_juradas;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;boletin_oficial;no_verificado;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTRxd2VydHk=;Sitio oficial ilegible en la fecha. Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Animaná;canal_acceso_informacion;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;datos_abiertos;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;publica_adjudicaciones;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Animaná;declara_empleados;no_verificado;;Sitio oficial ilegible en la fecha.
+2026-11-04;Apolinario Saravia;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Apolinario Saravia;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTVxd2VydHk=;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Apolinario Saravia;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Apolinario Saravia;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;(sitio);;;Solo un portal turístico (cachisalta.com.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;Cachi;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTdxd2VydHk=;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Cachi;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Cachi;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Campo Santo;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTEwcXdlcnR5;Sin boletín propio. BO provincial: 3 normas del municipio, la última del 2020-03-11 (fuera de la ventana de 12 meses).
+2026-11-04;Campo Santo;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Campo Santo;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;(sitio);;;Solo un portal turístico (chicoana.tur.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;Chicoana;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTEycXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Chicoana;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Chicoana;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;(sitio);;;Sin sitio oficial hallado. Descartados por domicilio, por ser homónimos de otra provincia: cmoldes.com.ar (Coronel Moldes, Córdoba, característica 03582).
+2026-11-04;Coronel Moldes;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;boletin_oficial;parcial;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE0cXdlcnR5;Sin boletín propio, en el BO provincial publicó la Res. 107/2026 (08/06/2026), que promulga la Ord. 06/2026 (disposición de inmuebles municipales).
+2026-11-04;Coronel Moldes;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Coronel Moldes;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;El Bordo;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE1cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;El Bordo;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Bordo;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Carril;(sitio);;https://municipioelcarril.blogspot.com/;El único canal propio es un blog «Municipalidad de El Carril» sin publicaciones posteriores a 2015.
+2026-11-04;El Carril;presupuesto_vigente;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;compras_contrataciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE2cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;El Carril;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Carril;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;El Galpón;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;El Galpón;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE3cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;El Galpón;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Galpón;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;El Jardín;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE4cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;El Jardín;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Jardín;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;El Potrero;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTE5cXdlcnR5;Sin boletín propio. BO provincial: 1 normas del municipio, la última del 2012-10-15 (fuera de la ventana de 12 meses).
+2026-11-04;El Potrero;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Potrero;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;El Quebrachal;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTIwcXdlcnR5;Sin boletín propio. BO provincial: 4 normas del municipio, la última del 2012-05-08 (fuera de la ventana de 12 meses).
+2026-11-04;El Quebrachal;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Quebrachal;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;(sitio);;;Sin sitio oficial hallado. eltala.ar es un sitio personal y eltalasalta.blogspot.com un blog particular (2007-2018).
+2026-11-04;El Tala;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTIxcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;El Tala;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;El Tala;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;(sitio);;;Sin sitio oficial hallado. El directorio de Edusalta enlaza a un blog («Embarcacion - Salta», ciudaddeembarcacion.blogspot.com) que no se identifica como municipal.
+2026-11-04;Embarcación;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTIycXdlcnR5;Sin boletín propio. BO provincial: 17 normas del municipio, la última del 2018-11-06 (fuera de la ventana de 12 meses).
+2026-11-04;Embarcación;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Embarcación;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;General Ballivián;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTZxd2VydHk=;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;General Ballivián;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;General Ballivián;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;(sitio);;;Sin sitio público. Solo un acceso con usuario y contraseña al Sistema Integral de Gestión Municipal (muni.guemes.sigm.ar, «versión para testing»), que no es un canal de publicación.
+2026-11-04;General Güemes;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTIzcXdlcnR5;Sin boletín propio. BO provincial: 12 normas del municipio, la última del 2023-10-20 (fuera de la ventana de 12 meses).
+2026-11-04;General Güemes;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;General Güemes;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;General Mosconi;(sitio);;https://mosconi.gob.ar/wp/;Sitio oficial (Provincia de Salta). Tiene páginas «Transparencia», «Presupuesto anual», «Licitaciones y concursos» y «Ordenanzas y normativas» fuera del menú, pero las cuatro están vacías (solo el título, verificado 2026-11-04). «Empleados» remite a un sistema con login (NAPSIS). El blog del Concejo Deliberante se dejó de actualizar en 2013.
+2026-11-04;General Mosconi;presupuesto_vigente;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;compras_contrataciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM5cXdlcnR5;Sin boletín propio. BO provincial: 3 normas del municipio, la última del 2018-05-11 (fuera de la ventana de 12 meses).
+2026-11-04;General Mosconi;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Mosconi;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;General Pizarro;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;General Pizarro;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI0cXdlcnR5;Sin boletín propio. BO provincial: 4 normas del municipio, la última del 2017-04-07 (fuera de la ventana de 12 meses).
+2026-11-04;General Pizarro;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;General Pizarro;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04). pgpgestionpublica.com.ar es solo una plataforma de recaudación.
+2026-11-04;Guachipas;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI1cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Guachipas;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Guachipas;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Iruya;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI3cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Iruya;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Iruya;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Isla de Cañas;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTI4cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Isla de Cañas;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Isla de Cañas;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;(sitio);;;Sin sitio oficial hallado. Descartados por domicilio, por ser homónimos de otra provincia: municipdecandelaria.com y candelaria.gob.ar (Candelaria, Misiones).
+2026-11-04;La Candelaria;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTMxcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;La Candelaria;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;La Candelaria;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;La Merced;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;boletin_oficial;parcial;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTMycXdlcnR5;Sin boletín propio, en el BO provincial publicó en los últimos 12 meses la Ord. 11/2026 (juicio político, 29/05/2026) y resoluciones que promulgan la tarifaria 2026 y una ordenanza de 2022.
+2026-11-04;La Merced;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;La Merced;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;(sitio);;;Solo un portal turístico (lapoma.com.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;La Poma;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTMzcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;La Poma;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;La Poma;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;La Viña;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM0cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;La Viña;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;La Viña;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Las Lajitas;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM1cXdlcnR5;Sin boletín propio. BO provincial: 8 normas del municipio, la última del 2023-07-13 (fuera de la ventana de 12 meses).
+2026-11-04;Las Lajitas;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Las Lajitas;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;(sitio);;;Sin sitio oficial operativo. lostoldossalta.com es una plantilla en construcción con texto de relleno.
+2026-11-04;Los Toldos;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM2cXdlcnR5;Sin boletín propio. BO provincial: 1 normas del municipio, la última del 2004-08-09 (fuera de la ventana de 12 meses).
+2026-11-04;Los Toldos;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Los Toldos;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;(sitio);;;Solo un portal turístico (molinos-salta.com.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;Molinos;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM4cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Molinos;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Molinos;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Nazareno;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQwcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Nazareno;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Nazareno;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Payogasta;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQxcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Payogasta;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Payogasta;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Pichanal;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQycXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Pichanal;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Pichanal;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Profesor Salvador Mazza;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;boletin_oficial;parcial;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQ5cXdlcnR5;Sin boletín propio, en el BO provincial publicó la Res. 500/2026 (09/06/2026), que promulga la Ordenanza Tributaria 255/2026.
+2026-11-04;Profesor Salvador Mazza;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Profesor Salvador Mazza;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;(sitio);;;Sin sitio oficial hallado. Descartados por domicilio, por ser homónimos de otra provincia: munirivadavia.gob.ar y hcdrivadavia.gob.ar (Rivadavia, Buenos Aires) y rivadavia.gob.ar (Rivadavia, San Juan).
+2026-11-04;Rivadavia Banda Norte;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQ0cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Rivadavia Banda Norte;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Norte;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;(sitio);;;Sin sitio oficial hallado. Descartados por domicilio, por ser homónimos de otra provincia: munirivadavia.gob.ar y hcdrivadavia.gob.ar (Rivadavia, Buenos Aires) y rivadavia.gob.ar (Rivadavia, San Juan).
+2026-11-04;Rivadavia Banda Sur;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQ1cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Rivadavia Banda Sur;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Rivadavia Banda Sur;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Río Piedras;(sitio);;https://www.municipalidadriopiedras.online/;Sitio oficial de noticias y servicios (Gobierno, Noticias, Trámites, Deportes, FM), sin documentos de gestión.
+2026-11-04;Río Piedras;presupuesto_vigente;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;compras_contrataciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTQzcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Río Piedras;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Río Piedras;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;San Antonio de los Cobres;(sitio);;;Solo un portal turístico (sanantoniodeloscobres.com.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado.
+2026-11-04;San Antonio de los Cobres;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTUwcXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;San Antonio de los Cobres;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;San Antonio de los Cobres;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;(sitio);;;Solo un portal turístico (sancarlossalta.ar, plataforma Itinere: destinos, alojamientos, eventos), sin información de gestión, no se confirmó que lo administre el municipio. Sin otro sitio oficial hallado. sancarlos.gob.ar es de San Carlos (Mendoza).
+2026-11-04;San Carlos;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTUxcXdlcnR5;Sin boletín propio. BO provincial: 1 normas del municipio, la última del 2019-10-16 (fuera de la ventana de 12 meses).
+2026-11-04;San Carlos;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;San Carlos;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;(sitio);;;Sin sitio público. Solo un acceso con usuario y contraseña al Sistema Integral de Gestión Municipal (muni.metan.sigm.ar, «versión para testing»), que no es un canal de publicación.
+2026-11-04;San José de Metán;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTM3cXdlcnR5;Sin boletín propio. BO provincial: 3 normas del municipio, la última del 2018-08-09 (fuera de la ventana de 12 meses).
+2026-11-04;San José de Metán;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;San José de Metán;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;(sitio);;;Sin sitio oficial hallado. Hay un sitio sobre la municipalidad en GitHub Pages (vitolop1.github.io), sin dominio oficial, que no se toma como canal oficial.
+2026-11-04;Santa Victoria Este;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU0cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Santa Victoria Este;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Este;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Santa Victoria Oeste;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU1cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Santa Victoria Oeste;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Santa Victoria Oeste;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Seclantás;(sitio);;https://www.seclantas.gob.ar/;El único sitio con dominio oficial es un portal turístico (plataforma Itinere), sin información de gestión.
+2026-11-04;Seclantás;presupuesto_vigente;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;compras_contrataciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU2cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Seclantás;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Seclantás;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;(sitio);;https://tolargrande.com.ar/;Sitio oficial de noticias, turismo y venta de pasajes, sin información de gestión.
+2026-11-04;Tolar Grande;presupuesto_vigente;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;ejecucion_presupuestaria;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;planta_personal_sueldos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;compras_contrataciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;declaraciones_juradas;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU4cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Tolar Grande;canal_acceso_informacion;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;datos_abiertos;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;publica_adjudicaciones;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Tolar Grande;declara_empleados;no;;Sin publicación hallada en canales oficiales.
+2026-11-04;Urundel;(sitio);;;Sin sitio oficial hallado (búsqueda web en el navegador, 2026-11-04).
+2026-11-04;Urundel;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTU5cXdlcnR5;Sin boletín propio. BO provincial: 0 normas del municipio.
+2026-11-04;Urundel;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Urundel;declara_empleados;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;(sitio);;;Sin sitio oficial hallado. visitvaqueros.ar muestra la página por defecto del hosting.
+2026-11-04;Vaqueros;presupuesto_vigente;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;ejecucion_presupuestaria;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;planta_personal_sueldos;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;compras_contrataciones;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;declaraciones_juradas;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;boletin_oficial;no;https://boletinoficialsalta.gob.ar/Detalle_Municipio.php?cXdlcnR5Y29kaWdvPTYwcXdlcnR5;Sin boletín propio. BO provincial: 18 normas del municipio, la última del 2021-06-11 (fuera de la ventana de 12 meses).
+2026-11-04;Vaqueros;canal_acceso_informacion;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;datos_abiertos;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;publica_adjudicaciones;no;;Sin canal oficial hallado.
+2026-11-04;Vaqueros;declara_empleados;no;;Sin canal oficial hallado.

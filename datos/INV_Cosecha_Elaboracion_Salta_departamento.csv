@@ -1,0 +1,75 @@
+﻿categoria,nivel,unidad_geografica,anio,metrica,unidad,valor
+cosecha_elaboracion,departamento,Cachi,2018,elaboracion_total,hectolitros,873.0
+cosecha_elaboracion,departamento,Cafayate,2018,elaboracion_total,hectolitros,231664.0
+cosecha_elaboracion,departamento,La Viña,2018,elaboracion_total,hectolitros,98.0
+cosecha_elaboracion,departamento,Molinos,2018,elaboracion_total,hectolitros,6860.0
+cosecha_elaboracion,departamento,San Carlos,2018,elaboracion_total,hectolitros,18035.0
+cosecha_elaboracion,departamento,Cachi,2019,elaboracion_total,hectolitros,1123.0
+cosecha_elaboracion,departamento,Cafayate,2019,elaboracion_total,hectolitros,234636.0
+cosecha_elaboracion,departamento,La Viña,2019,elaboracion_total,hectolitros,78.0
+cosecha_elaboracion,departamento,Molinos,2019,elaboracion_total,hectolitros,6921.0
+cosecha_elaboracion,departamento,San Carlos,2019,elaboracion_total,hectolitros,23125.0
+cosecha_elaboracion,departamento,Cachi,2020,elaboracion_total,hectolitros,1598.0
+cosecha_elaboracion,departamento,Cafayate,2020,elaboracion_total,hectolitros,204696.0
+cosecha_elaboracion,departamento,La Viña,2020,elaboracion_total,hectolitros,60.0
+cosecha_elaboracion,departamento,Molinos,2020,elaboracion_total,hectolitros,6737.0
+cosecha_elaboracion,departamento,San Carlos,2020,elaboracion_total,hectolitros,12922.0
+cosecha_elaboracion,departamento,Cachi,2021,elaboracion_total,hectolitros,1416.0
+cosecha_elaboracion,departamento,Cafayate,2021,elaboracion_total,hectolitros,216539.0
+cosecha_elaboracion,departamento,La Viña,2021,elaboracion_total,hectolitros,69.0
+cosecha_elaboracion,departamento,Molinos,2021,elaboracion_total,hectolitros,5769.0
+cosecha_elaboracion,departamento,San Carlos,2021,elaboracion_total,hectolitros,8484.0
+cosecha_elaboracion,departamento,Cachi,2022,elaboracion_total,hectolitros,1778.0
+cosecha_elaboracion,departamento,Cafayate,2022,elaboracion_total,hectolitros,239589.0
+cosecha_elaboracion,departamento,La Viña,2022,elaboracion_total,hectolitros,21.0
+cosecha_elaboracion,departamento,Molinos,2022,elaboracion_total,hectolitros,6238.0
+cosecha_elaboracion,departamento,San Carlos,2022,elaboracion_total,hectolitros,13981.0
+cosecha_elaboracion,departamento,Cachi,2023,elaboracion_total,hectolitros,1624.0
+cosecha_elaboracion,departamento,Cafayate,2023,elaboracion_total,hectolitros,195029.0
+cosecha_elaboracion,departamento,Molinos,2023,elaboracion_total,hectolitros,5238.0
+cosecha_elaboracion,departamento,San Carlos,2023,elaboracion_total,hectolitros,12935.0
+cosecha_elaboracion,departamento,Cachi,2024,elaboracion_total,hectolitros,1362.0
+cosecha_elaboracion,departamento,Cafayate,2024,elaboracion_total,hectolitros,161567.0
+cosecha_elaboracion,departamento,Molinos,2024,elaboracion_total,hectolitros,3891.0
+cosecha_elaboracion,departamento,San Carlos,2024,elaboracion_total,hectolitros,11310.0
+cosecha_elaboracion,departamento,Cachi,2025,elaboracion_total,hectolitros,3098.0
+cosecha_elaboracion,departamento,Cafayate,2025,elaboracion_total,hectolitros,197143.0
+cosecha_elaboracion,departamento,Molinos,2025,elaboracion_total,hectolitros,6379.0
+cosecha_elaboracion,departamento,San Carlos,2025,elaboracion_total,hectolitros,13363.0
+cosecha_elaboracion,departamento,Cachi,2018,produccion_uva,quintales,5219.0
+cosecha_elaboracion,departamento,Cafayate,2018,produccion_uva,quintales,279877.0
+cosecha_elaboracion,departamento,La Viña,2018,produccion_uva,quintales,151.0
+cosecha_elaboracion,departamento,Molinos,2018,produccion_uva,quintales,6871.0
+cosecha_elaboracion,departamento,San Carlos,2018,produccion_uva,quintales,56555.0
+cosecha_elaboracion,departamento,Cachi,2019,produccion_uva,quintales,5386.0
+cosecha_elaboracion,departamento,Cafayate,2019,produccion_uva,quintales,277086.0
+cosecha_elaboracion,departamento,La Viña,2019,produccion_uva,quintales,117.0
+cosecha_elaboracion,departamento,Molinos,2019,produccion_uva,quintales,7224.0
+cosecha_elaboracion,departamento,San Carlos,2019,produccion_uva,quintales,58086.0
+cosecha_elaboracion,departamento,Cachi,2020,produccion_uva,quintales,4961.0
+cosecha_elaboracion,departamento,Cafayate,2020,produccion_uva,quintales,256094.0
+cosecha_elaboracion,departamento,La Viña,2020,produccion_uva,quintales,90.0
+cosecha_elaboracion,departamento,Molinos,2020,produccion_uva,quintales,8009.0
+cosecha_elaboracion,departamento,San Carlos,2020,produccion_uva,quintales,43421.0
+cosecha_elaboracion,departamento,Cachi,2021,produccion_uva,quintales,4725.0
+cosecha_elaboracion,departamento,Cafayate,2021,produccion_uva,quintales,256187.0
+cosecha_elaboracion,departamento,La Viña,2021,produccion_uva,quintales,95.0
+cosecha_elaboracion,departamento,Molinos,2021,produccion_uva,quintales,6118.0
+cosecha_elaboracion,departamento,San Carlos,2021,produccion_uva,quintales,43585.0
+cosecha_elaboracion,departamento,Cachi,2022,produccion_uva,quintales,5516.0
+cosecha_elaboracion,departamento,Cafayate,2022,produccion_uva,quintales,275500.0
+cosecha_elaboracion,departamento,La Viña,2022,produccion_uva,quintales,30.0
+cosecha_elaboracion,departamento,Molinos,2022,produccion_uva,quintales,6437.0
+cosecha_elaboracion,departamento,San Carlos,2022,produccion_uva,quintales,51379.0
+cosecha_elaboracion,departamento,Cachi,2023,produccion_uva,quintales,3361.0
+cosecha_elaboracion,departamento,Cafayate,2023,produccion_uva,quintales,230908.0
+cosecha_elaboracion,departamento,Molinos,2023,produccion_uva,quintales,6154.0
+cosecha_elaboracion,departamento,San Carlos,2023,produccion_uva,quintales,49649.0
+cosecha_elaboracion,departamento,Cachi,2024,produccion_uva,quintales,3644.0
+cosecha_elaboracion,departamento,Cafayate,2024,produccion_uva,quintales,186095.0
+cosecha_elaboracion,departamento,Molinos,2024,produccion_uva,quintales,4452.0
+cosecha_elaboracion,departamento,San Carlos,2024,produccion_uva,quintales,36627.0
+cosecha_elaboracion,departamento,Cachi,2025,produccion_uva,quintales,7817.0
+cosecha_elaboracion,departamento,Cafayate,2025,produccion_uva,quintales,220476.0
+cosecha_elaboracion,departamento,Molinos,2025,produccion_uva,quintales,6161.0
+cosecha_elaboracion,departamento,San Carlos,2025,produccion_uva,quintales,42699.0
