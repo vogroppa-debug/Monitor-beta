@@ -3729,103 +3729,179 @@
 2026,7,2026-07-01,2026-07,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,"RANCAGUA S,A,",DEFINITIVO,pasajeros,1
 2026,7,2026-07-01,2026-07,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,vuelos,67
 2026,7,2026-07-01,2026-07,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,pasajeros,1540
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,vuelos,13
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,pasajeros,133
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,BAIRES FLY SA,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,BAIRES FLY SA,PROVISORIO,pasajeros,3
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,vuelos,40
-2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,pasajeros,167
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,vuelos,219
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,pasajeros,28748
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,vuelos,117
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,pasajeros,23288
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,vuelos,79
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,pasajeros,10
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,PROVISORIO,pasajeros,0
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,BVR ACM AIR,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,BVR ACM AIR,PROVISORIO,pasajeros,7
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VEST CASA PARAGUAY EAS,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VEST CASA PARAGUAY EAS,PROVISORIO,pasajeros,5
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,150
-2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,230
-2026,8,2026-08-01,2026-08,SAL,Internacional,No Regular,Sin informar,PROVISORIO,vuelos,62
-2026,8,2026-08-01,2026-08,SAL,Internacional,No Regular,Sin informar,PROVISORIO,pasajeros,1012
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,vuelos,13
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,pasajeros,1435
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,PROVISORIO,vuelos,3
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,PROVISORIO,pasajeros,72
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,LAN PERU,PROVISORIO,vuelos,14
-2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,LAN PERU,PROVISORIO,pasajeros,846
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AERO SHOP S.A,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AERO SHOP S.A,PROVISORIO,pasajeros,2
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,INVERSIONES PUNTA BRAVA,PROVISORIO,vuelos,2
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,INVERSIONES PUNTA BRAVA,PROVISORIO,pasajeros,2
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,SURJET MANAGEMENT LLC,PROVISORIO,vuelos,1
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,SURJET MANAGEMENT LLC,PROVISORIO,pasajeros,2
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,63
-2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,1445
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AEROVIDA S.A.,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AEROVIDA S.A.,PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,vuelos,39
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,pasajeros,346
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,182
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,BAIRES FLY SA,PROVISORIO,vuelos,2
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,BAIRES FLY SA,PROVISORIO,pasajeros,5
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,INQUIMA,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,INQUIMA,PROVISORIO,pasajeros,3
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,J Y B GLOBAL,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,J Y B GLOBAL,PROVISORIO,pasajeros,2
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,JETSMART AIRLINES S.A.,PROVISORIO,vuelos,2
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,JETSMART AIRLINES S.A.,PROVISORIO,pasajeros,385
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,vuelos,50
-2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,pasajeros,284
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,vuelos,268
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,pasajeros,34463
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,9
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,1018
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,vuelos,163
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,pasajeros,32672
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,vuelos,116
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,pasajeros,4
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,PROVISORIO,pasajeros,4
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VALINOTTI SERGIO (PARAGUAY),PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VALINOTTI SERGIO (PARAGUAY),PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,EDITORIAL AZTECA,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,EDITORIAL AZTECA,PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,121
-2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,463
-2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,Sin informar,PROVISORIO,vuelos,96
-2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,Sin informar,PROVISORIO,pasajeros,1855
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,vuelos,13
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,pasajeros,1693
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,PROVISORIO,vuelos,4
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,PROVISORIO,pasajeros,96
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,LAN PERU,PROVISORIO,vuelos,13
-2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,LAN PERU,PROVISORIO,pasajeros,1280
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Extranjero,FUERZA AEREA PARAGUAYA,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Extranjero,FUERZA AEREA PARAGUAYA,PROVISORIO,pasajeros,2
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),PROVISORIO,pasajeros,33
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AEROCARDAL LTDA. (CHILE),PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AEROCARDAL LTDA. (CHILE),PROVISORIO,pasajeros,0
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,PROVISORIO,pasajeros,2
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,PROVISORIO,vuelos,2
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,PROVISORIO,pasajeros,8
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,UNICRUZ INDUSTRIA E COMERCIO DE YABACO L,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,UNICRUZ INDUSTRIA E COMERCIO DE YABACO L,PROVISORIO,pasajeros,3
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,VETORE IND.E COM. DE AUTOPECAS LTDA,PROVISORIO,vuelos,1
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,VETORE IND.E COM. DE AUTOPECAS LTDA,PROVISORIO,pasajeros,4
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,72
-2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,2065
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,AMERICAN JET S.A.,DEFINITIVO,vuelos,13
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,AMERICAN JET S.A.,DEFINITIVO,pasajeros,133
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,BAIRES FLY SA,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,BAIRES FLY SA,DEFINITIVO,pasajeros,3
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,Sin informar,DEFINITIVO,vuelos,40
+2026,8,2026-08-01,2026-08,SAL,Doméstico,No Regular,Sin informar,DEFINITIVO,pasajeros,167
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,DEFINITIVO,vuelos,219
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,DEFINITIVO,pasajeros,28748
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,pasajeros,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,DEFINITIVO,vuelos,117
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,DEFINITIVO,pasajeros,23288
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Escuela,Sin informar,DEFINITIVO,vuelos,79
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Escuela,Sin informar,DEFINITIVO,pasajeros,10
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,DEFINITIVO,pasajeros,0
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,BVR ACM AIR,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,BVR ACM AIR,DEFINITIVO,pasajeros,7
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VEST CASA PARAGUAY EAS,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VEST CASA PARAGUAY EAS,DEFINITIVO,pasajeros,5
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,vuelos,150
+2026,8,2026-08-01,2026-08,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,pasajeros,230
+2026,8,2026-08-01,2026-08,SAL,Internacional,No Regular,Sin informar,DEFINITIVO,vuelos,62
+2026,8,2026-08-01,2026-08,SAL,Internacional,No Regular,Sin informar,DEFINITIVO,pasajeros,1012
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,vuelos,13
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,pasajeros,1435
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,DEFINITIVO,vuelos,3
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,DEFINITIVO,pasajeros,72
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,LAN PERU,DEFINITIVO,vuelos,14
+2026,8,2026-08-01,2026-08,SAL,Internacional,Regular,LAN PERU,DEFINITIVO,pasajeros,846
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AERO SHOP S.A,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AERO SHOP S.A,DEFINITIVO,pasajeros,2
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,INVERSIONES PUNTA BRAVA,DEFINITIVO,vuelos,2
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,INVERSIONES PUNTA BRAVA,DEFINITIVO,pasajeros,2
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,SURJET MANAGEMENT LLC,DEFINITIVO,vuelos,1
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,SURJET MANAGEMENT LLC,DEFINITIVO,pasajeros,2
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,vuelos,63
+2026,8,2026-08-01,2026-08,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,pasajeros,1445
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AEROVIDA S.A.,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AEROVIDA S.A.,DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AMERICAN JET S.A.,DEFINITIVO,vuelos,40
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,AMERICAN JET S.A.,DEFINITIVO,pasajeros,358
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,pasajeros,182
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,BAIRES FLY SA,DEFINITIVO,vuelos,2
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,BAIRES FLY SA,DEFINITIVO,pasajeros,5
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,INQUIMA,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,INQUIMA,DEFINITIVO,pasajeros,3
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,J Y B GLOBAL,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,J Y B GLOBAL,DEFINITIVO,pasajeros,2
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,JETSMART AIRLINES S.A.,DEFINITIVO,vuelos,2
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,JETSMART AIRLINES S.A.,DEFINITIVO,pasajeros,385
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,Sin informar,DEFINITIVO,vuelos,54
+2026,9,2026-09-01,2026-09,SAL,Doméstico,No Regular,Sin informar,DEFINITIVO,pasajeros,288
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,DEFINITIVO,vuelos,268
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,DEFINITIVO,pasajeros,34463
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,vuelos,9
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,DEFINITIVO,pasajeros,1018
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,DEFINITIVO,vuelos,163
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,DEFINITIVO,pasajeros,32673
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Escuela,Sin informar,DEFINITIVO,vuelos,119
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Escuela,Sin informar,DEFINITIVO,pasajeros,4
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,DEFINITIVO,pasajeros,4
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VALINOTTI SERGIO (PARAGUAY),DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,VALINOTTI SERGIO (PARAGUAY),DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,EDITORIAL AZTECA,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,EDITORIAL AZTECA,DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,vuelos,125
+2026,9,2026-09-01,2026-09,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,pasajeros,473
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,AEROVIDA S.A.,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,AEROVIDA S.A.,DEFINITIVO,pasajeros,3
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,JETPAR LLC,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,JETPAR LLC,DEFINITIVO,pasajeros,7
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,Sin informar,DEFINITIVO,vuelos,99
+2026,9,2026-09-01,2026-09,SAL,Internacional,No Regular,Sin informar,DEFINITIVO,pasajeros,1932
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,vuelos,13
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,DEFINITIVO,pasajeros,1693
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,DEFINITIVO,vuelos,4
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,COMPAÑÍA DE AVIACIÓN PARAGUAYA S.A.,DEFINITIVO,pasajeros,96
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,LAN PERU,DEFINITIVO,vuelos,13
+2026,9,2026-09-01,2026-09,SAL,Internacional,Regular,LAN PERU,DEFINITIVO,pasajeros,1280
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Extranjero,FUERZA AEREA PARAGUAYA,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Extranjero,FUERZA AEREA PARAGUAYA,DEFINITIVO,pasajeros,2
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),DEFINITIVO,pasajeros,33
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AEROCARDAL LTDA. (CHILE),DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,AEROCARDAL LTDA. (CHILE),DEFINITIVO,pasajeros,0
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,J Y B GLOBAL,DEFINITIVO,pasajeros,2
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,DEFINITIVO,vuelos,2
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,LA TROPA S.A.E.,DEFINITIVO,pasajeros,8
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,UNICRUZ INDUSTRIA E COMERCIO DE YABACO L,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,UNICRUZ INDUSTRIA E COMERCIO DE YABACO L,DEFINITIVO,pasajeros,3
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,VETORE IND.E COM. DE AUTOPECAS LTDA,DEFINITIVO,vuelos,1
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,VETORE IND.E COM. DE AUTOPECAS LTDA,DEFINITIVO,pasajeros,4
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,vuelos,75
+2026,9,2026-09-01,2026-09,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,DEFINITIVO,pasajeros,2086
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,vuelos,20
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,pasajeros,177
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,PAUL GABEL,PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,PAUL GABEL,PROVISORIO,pasajeros,0
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,vuelos,51
+2026,10,2026-10-01,2026-10,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,pasajeros,503
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,vuelos,277
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,pasajeros,35828
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,3
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,496
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,vuelos,158
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,pasajeros,30897
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,vuelos,73
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,pasajeros,11
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Extranjero,Sin informar,PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Extranjero,Sin informar,PROVISORIO,pasajeros,14
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Nacional,FUERZA AEREA ARGENTINA (FAA),PROVISORIO,pasajeros,17
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,PROVISORIO,vuelos,5
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Oficial Nacional,Sin informar,PROVISORIO,pasajeros,144
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,"EXECUTIVE JET MANAGEMENT, INC",PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,"EXECUTIVE JET MANAGEMENT, INC",PROVISORIO,pasajeros,0
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,PAUL GABEL,PROVISORIO,vuelos,2
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Extranjera,PAUL GABEL,PROVISORIO,pasajeros,0
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,89
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,164
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo de Adiestramiento,Sin informar,PROVISORIO,vuelos,2
+2026,10,2026-10-01,2026-10,SAL,Doméstico,Vuelo de Adiestramiento,Sin informar,PROVISORIO,pasajeros,1
+2026,10,2026-10-01,2026-10,SAL,Internacional,No Regular,SEARCA LTDA.,PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Internacional,No Regular,SEARCA LTDA.,PROVISORIO,pasajeros,3
+2026,10,2026-10-01,2026-10,SAL,Internacional,No Regular,Sin informar,PROVISORIO,vuelos,113
+2026,10,2026-10-01,2026-10,SAL,Internacional,No Regular,Sin informar,PROVISORIO,pasajeros,2962
+2026,10,2026-10-01,2026-10,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,vuelos,13
+2026,10,2026-10-01,2026-10,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,pasajeros,1906
+2026,10,2026-10-01,2026-10,SAL,Internacional,Regular,LAN PERU,PROVISORIO,vuelos,14
+2026,10,2026-10-01,2026-10,SAL,Internacional,Regular,LAN PERU,PROVISORIO,pasajeros,1380
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Oficial Nacional,Sin informar,PROVISORIO,vuelos,2
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Oficial Nacional,Sin informar,PROVISORIO,pasajeros,78
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Privado con Matrícula Nacional,SERVICIO AGRICOLA DEL SUR S.A,PROVISORIO,vuelos,1
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Privado con Matrícula Nacional,SERVICIO AGRICOLA DEL SUR S.A,PROVISORIO,pasajeros,4
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,51
+2026,10,2026-10-01,2026-10,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,568
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,vuelos,36
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,AMERICAN JET S.A.,PROVISORIO,pasajeros,293
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,1
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,0
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,vuelos,40
+2026,11,2026-11-01,2026-11,SAL,Doméstico,No Regular,Sin informar,PROVISORIO,pasajeros,130
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,vuelos,259
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Regular,AEROLINEAS ARGENTINAS SA,PROVISORIO,pasajeros,34000
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,vuelos,126
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Regular,JETSMART AIRLINES S.A.,PROVISORIO,pasajeros,24259
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,vuelos,75
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Escuela,Sin informar,PROVISORIO,pasajeros,7
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,PROVISORIO,vuelos,2
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Oficial Nacional,EJERCITO ARGENTINO,PROVISORIO,pasajeros,0
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,86
+2026,11,2026-11-01,2026-11,SAL,Doméstico,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,102
+2026,11,2026-11-01,2026-11,SAL,Internacional,No Regular,Sin informar,PROVISORIO,vuelos,113
+2026,11,2026-11-01,2026-11,SAL,Internacional,No Regular,Sin informar,PROVISORIO,pasajeros,3220
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,vuelos,1
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,ANDES LÍNEAS AÉREAS S.A.,PROVISORIO,pasajeros,0
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,vuelos,13
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,COMPAÑIA PANAMEÑA DE AVIACION,PROVISORIO,pasajeros,1872
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,LAN PERU,PROVISORIO,vuelos,18
+2026,11,2026-11-01,2026-11,SAL,Internacional,Regular,LAN PERU,PROVISORIO,pasajeros,2120
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,ACI JET,PROVISORIO,vuelos,1
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,ACI JET,PROVISORIO,pasajeros,0
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,OPERADORA E AGT DE VIAGENS CVC TUR LTDA,PROVISORIO,vuelos,1
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Extranjera,OPERADORA E AGT DE VIAGENS CVC TUR LTDA,PROVISORIO,pasajeros,1
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,vuelos,53
+2026,11,2026-11-01,2026-11,SAL,Internacional,Vuelo Privado con Matrícula Nacional,Sin informar,PROVISORIO,pasajeros,567
