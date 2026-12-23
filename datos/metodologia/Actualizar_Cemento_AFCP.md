@@ -78,7 +78,12 @@ meses nuevos.
   ```
 
   Así entra agosto de 2022 y así van a entrar los meses nuevos sin tocar el script. Un 404 después
-  del último mes publicado es normal y no es incidencia; **un hueco en el medio sí lo es**.
+  del último mes publicado es normal y no es incidencia; **un hueco en el medio corta la corrida
+  sin escribir**.
+- **Errores del servidor.** `afcp.info` devuelve 503 cuando recibe muchos pedidos. Cada página se
+  reintenta y, si no baja, se usa la copia en caché; si tampoco hay copia, el script termina con
+  error y **no escribe el CSV**. En ese caso, volver a correr más tarde sin `--refrescar`: retoma
+  desde lo ya bajado.
 - **Caché permanente** en `fuentes/afcp_cemento/{AAAAMM}.html`, con los bytes originales. Los datos
   son definitivos y están verificados como no reescritos —0 discrepancias en 2.106 celdas releídas
   entre páginas publicadas con un año de diferencia—, así que un mes ya bajado no se vuelve a
@@ -202,6 +207,8 @@ import os
 import re
 import statistics
 import sys
+import time
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 
@@ -275,10 +282,25 @@ def inc(msg):
 
 # --------------------------------------------------------------------------- descarga y escritura
 
+ESPERAS = (3, 10, 25)                       # segundos entre reintentos
+sin_bajar = []                              # meses que fallaron por un error que no es 404
+
+
 def bajar_bytes(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    """Bytes de la url, o None si no existe (404). El servidor corta conexiones y devuelve 503 cuando
+    recibe muchos pedidos: cualquier otro error se reintenta y, si sigue, se propaga. No se puede
+    leer como «mes no publicado»: la serie saldria recortada sin aviso."""
+    for espera in ESPERAS + (None,):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as e:
+            if isinstance(e, urllib.error.HTTPError) and e.code == 404:
+                return None
+            if espera is None:
+                raise
+            time.sleep(espera)
 
 
 def pagina(ym, destino, refrescar=False):
@@ -291,10 +313,14 @@ def pagina(ym, destino, refrescar=False):
     dest = os.path.join(destino, "%s.html" % ym)
     if os.path.exists(dest) and not refrescar:
         return open(dest, "rb").read()
+    error = None
     for pat in PATRONES:
         try:
             b = bajar_bytes(BASE % (pat % ym))
-        except Exception:
+        except Exception as e:
+            error = e
+            continue
+        if b is None:
             continue
         os.makedirs(destino, exist_ok=True)
         tmp = dest + ".tmp"
@@ -303,6 +329,12 @@ def pagina(ym, destino, refrescar=False):
         os.replace(tmp, dest)
         print("   bajado %s" % ym)
         return b
+    if error is not None:
+        if os.path.exists(dest):            # los datos son definitivos: sirve la copia guardada
+            print("   %s no se pudo bajar (%s): se usa la copia en cache" % (ym, error))
+            return open(dest, "rb").read()
+        print("   %s NO SE PUDO BAJAR: %s" % (ym, error))
+        sin_bajar.append(ym)
     return None
 
 
@@ -558,12 +590,18 @@ def main():
     bajadas = []
     for ym in meses:
         b = pagina(ym, args.fuentes, args.refrescar)
+        if len(sin_bajar) >= 3:
+            break                           # el servidor no responde: no tiene sentido insistir
         if b is None:
             continue
         bajadas.append(ym)
         for per, bloque in leer_pagina(b, ym).items():
             if bloque:
                 lecturas[per].append((ym, bloque))
+    if sin_bajar:
+        raise SystemExit("la AFCP no respondio para %s: no se escribe nada, para no recortar la serie. "
+                         "Volver a correr mas tarde SIN --refrescar: retoma desde lo ya bajado."
+                         % ", ".join(sin_bajar))
     if not bajadas:
         raise SystemExit("no se pudo leer ninguna pagina de la AFCP")
     print("   %d paginas leidas, de %s a %s" % (len(bajadas), bajadas[0], bajadas[-1]))
@@ -572,7 +610,8 @@ def main():
     huecos = [x for x in meses[meses.index(bajadas[0]):meses.index(bajadas[-1]) + 1]
               if x not in bajadas]
     if huecos:
-        inc("faltan paginas en el medio de la serie: %s" % ", ".join(huecos))
+        raise SystemExit("faltan paginas en el medio de la serie: %s. No se escribe nada."
+                         % ", ".join(huecos))
     pendientes = meses[meses.index(bajadas[-1]) + 1:]
     if pendientes:
         print("   sin publicar todavia: %d meses, de %s a %s"
