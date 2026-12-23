@@ -1,285 +1,361 @@
-# Actualización — Concentración de las exportaciones de Salta (índice HHI)
+# Actualización — Concentración de las exportaciones de Salta (índice de Herfindahl-Hirschman)
 
-Calcula el **índice de Herfindahl-Hirschman normalizado** de las exportaciones de Salta, por año,
-en dos dimensiones: **rubro** (qué se exporta) y **país de destino** (a quién se le vende).
+Calcula, para cada año desde **2002**, el índice de Herfindahl-Hirschman (IHH) de las
+exportaciones de Salta en dos dimensiones: **país de destino** (a quién se le vende) y **rubro**
+(qué se vende). El tablero **Exportaciones** grafica la de destinos.
 
-> **Este proceso es derivado: no descarga nada.** Lee el CSV que genera
-> `Actualizar_Salta_exportaciones_INDEC.md`. El orden es siempre: primero ése, después éste.
+Metodología, resultados y verificaciones: `Metodologia_Salta_exportaciones_HHI.md`.
 
-> Tres cosas que hay que saber antes de usar esto:
-> 1. **La serie por rubro está condicionada por el secreto estadístico**, que pasó del 20 % al 46 %
->    del valor exportado entre 2022 y 2024. En 2024 y 2025 la categoría más grande *es* el agregado
->    confidencial. Un movimiento de esa serie puede reflejar un cambio en la política de
->    confidencialidad del INDEC antes que un cambio real en la canasta exportadora.
-> 2. **La serie por destino no tiene ese problema** y es la más sólida de las dos: las filas
->    confidenciales conservan el país.
-> 3. **No es un capítulo NCM.** La apertura por capítulo no existe con desagregación provincial; el
->    máximo detalle de producto es el rubro del INDEC (ver la metodología).
-
-Metodología y verificaciones: `Metodologia_Salta_exportaciones_HHI.md`.
+> Antes de usarlo:
+> 1. **Destinos**: se excluyen los «Indeterminado (continente)», que no son países; su peso va en
+>    `fob_indeterminado_pct` (0 % hasta 2017, 3-12 % desde 2018).
+> 2. **Rubros**: desde 2018 el INDEC oculta por secreto estadístico el producto de 20-46 % del
+>    valor, agrupado en cuatro rubros confidenciales. La serie por rubro **no es comparable antes y
+>    después de 2018**.
+> 3. El rubro es el máximo detalle de producto con apertura provincial: no hay capítulos NCM por
+>    provincia.
 
 ## Qué genera (en `datos-drive/`)
 
-**`Salta_exportaciones_HHI_rubro_destino_anual.csv`** — una fila por año y dimensión (10 filas para
-2021–2025).
+**`Salta_exportaciones_HHI_rubro_destino_anual.csv`**: una fila por año y dimensión (48 filas para
+2002-2025). Separador `,`, decimal `.`, `utf-8-sig`.
 
 | Columna | Contenido |
 |---|---|
-| `provincia` | Siempre `Salta`. |
-| `anio` | 2021–2025. |
-| `dimension` | `Rubro` o `País de destino`. |
-| `n_categorias` | Categorías con FOB > 0 ese año. **Varía entre años** (27→31 en rubro). |
-| `hhi` | Σ sᵢ² sin normalizar. |
-| `hhi_normalizado` | El índice pedido, escala **0–1**. |
-| `hhi_normalizado_base100` | El mismo índice ×100. Es el que hay que graficar (ver abajo). |
-| `top1_categoria` | Categoría líder del año — explica el movimiento de la serie. |
-| `top1_share_pct` | Su participación en el FOB. |
-| `fob_usd_total` | FOB total del año, denominador de las participaciones. Permite auditar la fila. |
-
-Separador `,`, decimal `.`, codificación `utf-8-sig`.
-
-> **Usar `hhi_normalizado_base100` para el tablero, no `hhi_normalizado`.** El front-end formatea
-> los tooltips con `maximumFractionDigits: 0` (`assets/js/charts.js`), de modo que un valor como
-> `0,1242` se muestra literalmente como **`0`**. Todos los índices del Monitor están en escala
-> 0–100 por esta razón. La columna 0–1 se conserva porque es la fórmula tal como se pidió.
-
-## La fórmula
-
-```
-HHI  = Σ sᵢ²                        sᵢ = participación de la categoría i en el FOB del año
-HHI* = (HHI − 1/n) / (1 − 1/n)      n  = categorías con FOB > 0 en ese año
-```
-
-`HHI*` vale **0** si todas las categorías pesan lo mismo y tiende a **1** si una sola concentra
-todo. `n` es el número de categorías **observadas cada año**, no una constante: es la definición
-estándar y la que implica la fórmula, pero significa que el denominador de la normalización cambia
-de un año a otro.
+| `provincia`, `anio`, `dimension` | `Salta`; año; `País de destino` o `Rubro` |
+| `n_categorias` | destinos o rubros con FOB > 0 ese año |
+| `hhi` | Σ sᵢ², escala 0-1 |
+| `hhi_normalizado`, `hhi_normalizado_base100` | (IHH − 1/n) / (1 − 1/n), en 0-1 y 0-100 |
+| `hhi_10000` | IHH en escala 0-10.000 (umbrales: 1.500 moderado, 2.500 alto) |
+| `n_equivalente` | 1 / IHH: cantidad de destinos iguales con la misma concentración |
+| `top1_categoria`, `top1_share_pct`, `top3_share_pct` | principal categoría, su peso y el de las tres primeras |
+| `fob_usd_total` | FOB total de Salta en el año |
+| `fob_usd_base` | FOB sobre el que se calculan las participaciones (en destino, sin indeterminados) |
+| `fob_indeterminado_pct`, `fob_confidencial_pct` | % del FOB con país oculto y con producto oculto |
 
 ## 1. Requisitos
 
-```bash
-pip install pandas
+```
+pip install pandas pyxlsb
 ```
 
-## 2. Actualizar primero la base de origen
+## 2. De dónde lee
 
-El índice se recalcula entero en cada corrida, así que alcanza con que
-`Salta_exportaciones_INDEC_rubro_destino_desde_2021.csv` tenga el año nuevo. Ese paso está en
-`Actualizar_Salta_exportaciones_INDEC.md` y es anual (el INDEC publica la base provincial una vez
-por año).
+De la base del INDEC por provincia de origen (`Datos_origen_2002_AAAA.xlsb`) que deja en
+`fuentes\indec_comex\` el script de exportaciones (`Actualizar_Salta_exportaciones_INDEC.md`). Usa
+sus funciones para ubicar el paquete más reciente con el último año completo; si falta un paquete,
+lo baja igual que ese script. Sin ninguna base, sale con código 3 (`actualizar_todo.py` lo marca
+como **pendiente**). El orden es siempre: primero exportaciones del INDEC, después éste.
 
 ## 3. Correr el script
 
-Guardar el bloque de abajo como `actualizar_exportaciones_hhi.py` **dentro de `datos-drive/`**
-(lee y escribe en su propia carpeta) y correr:
-
-```bash
+```powershell
+cd G:\Documents\CESS\Indicadores\datos-drive
 python actualizar_exportaciones_hhi.py
 ```
 
-Tarda menos de un segundo. Imprime las dos series completas y las incidencias.
+Tarda medio minuto (lee las tres hojas del `.xlsb`). Imprime las dos series con el IHH, el número
+equivalente y el peso de lo oculto. Termina con `Sin incidencias.` o con la lista `Incidencias:`.
+Puede mostrar un **aviso** si un año tiene menos del 80 % de los destinos de sus vecinos: hoy sale
+2013, que está revisado (es un dato real, ver la metodología).
 
 ## 4. Verificar antes de dar por buena la actualización
 
-1. **Los años ya publicados no deben moverse.** El índice se recalcula completo; si 2021–2025
-   cambian respecto de la corrida anterior, cambió la base de origen y hay que entender por qué
-   antes de publicar. Valores de referencia:
+1. **Los años ya publicados no deberían moverse.** Si cambian, el INDEC revisó la base: hay que
+   entender qué cambió antes de publicar. Valores de referencia (destino):
 
-   | Año | Rubro n | Rubro HHI* | Destino n | Destino HHI* |
-   |---|---|---|---|---|
-   | 2021 | 27 | 0,124246 | 139 | 0,051047 |
-   | 2022 | 31 | 0,107040 | 133 | 0,057906 |
-   | 2023 | 31 | 0,108020 | 129 | 0,061758 |
-   | 2024 | 29 | 0,106366 | 132 | 0,077121 |
-   | 2025 | 29 | 0,109507 | 139 | 0,083964 |
+   | Año | Destinos | IHH (0-10.000) | n equivalente |
+   |---|---|---|---|
+   | 2002 | 114 | 1.270,0 | 7,87 |
+   | 2012 | 142 | 838,8 | 11,92 |
+   | 2020 | 128 | 446,7 | 22,39 |
+   | 2025 | 133 | 993,6 | 10,06 |
 
-2. **`fob_usd_total` debe coincidir** con los totales anuales que declara
-   `Metodologia_Salta_exportaciones_INDEC_rubro_destino.md` (1.262.871.152 en 2021 …
-   1.447.687.147 en 2025), y debe ser **idéntico entre las dos dimensiones** del mismo año: las dos
-   reparten el mismo total.
-3. **Recalcular el % confidencial del año nuevo** y actualizarlo en la metodología. Si volvió a
-   subir, el salto de la serie por rubro hay que atribuirlo ahí antes que a la economía real.
-4. **El script aborta solo** si las participaciones no suman 1, si el índice cae fuera de `[0, 1]`
-   o si algún año queda con una sola categoría (la fórmula dividiría por cero). Que termine sin
-   `ERROR:` ya es un control pasado.
-
-## Cuando se arme el tablero (todavía no existe)
-
-El Monitor **no descubre archivos solos**: hay que declarar el dataset. Notas para ese momento:
-
-- Alta en `adapters.py` (función + registro en `ADAPTERS`) y en `catalog.py` (entrada en `TEMAS`).
-- Conviene un **tema propio**, no colgarlo del adapter `exportaciones()`: sus filas tienen 7
-  posiciones y sus `dims` se arman con `sorted({...})` sobre todas las filas, así que rellenar las
-  dimensiones con `""` inyectaría una opción en blanco en los selects de ranking y en el buscador.
-- La métrica se declara con **`agg: "mean"`**, nunca `"sum"`: es un índice, no un stock.
-- `sentido: "menor_mejor"` es lo semánticamente correcto para una medida de concentración.
-- Las fichas V.1–V.4 ya están tomadas; la nueva sería **V.5**, si no el control `qc_fichas` del
-  build aborta.
-
----
+2. El script coteja el FOB anual 2021 en adelante contra
+   `Salta_exportaciones_INDEC_rubro_destino_desde_2021.csv` y lo anota como incidencia si no coincide.
+3. Con un año nuevo, actualizar en la metodología la tabla del secreto estadístico y la lectura.
 
 ## Script completo
 
 ```python
 # -*- coding: utf-8 -*-
 """
-Indice de concentracion Herfindahl-Hirschman (HHI) de las exportaciones de Salta.
+Indice de concentracion Herfindahl-Hirschman (IHH) de las exportaciones de Salta, por anio desde
+2002, por pais de destino y por rubro.
 
-DERIVADO: no descarga nada. Lee el CSV de exportaciones del INDEC que ya genera
-`Actualizar_Salta_exportaciones_INDEC.md` y calcula, por anio, la concentracion de la
-canasta exportadora por rubro y por pais de destino.
+    python actualizar_exportaciones_hhi.py                 # paquete del INDEC en cache
+    python actualizar_exportaciones_hhi.py RUTA_AL_XLSB    # una base Datos_origen_*.xlsb dada
 
-    HHI  = suma de s_i^2                    (s_i = participacion en el FOB del anio)
-    HHI* = (HHI - 1/n) / (1 - 1/n)          (normalizado, 0 = equidistribucion, 1 = monopolio)
+DERIVADO: lee la base anual del INDEC por provincia de origen (Datos_origen_2002_AAAA.xlsb) que
+deja en fuentes/indec_comex/ el script actualizar_salta_exportaciones_indec.py (se reutilizan
+sus funciones para ubicarla; si falta un paquete lo baja igual que ese script).
 
-n = categorias con FOB > 0 en ese anio (no es fijo: varia entre anios).
+    IHH  = suma de s_i^2                     (s_i = participacion en el FOB del anio)
+    IHH* = (IHH - 1/n) / (1 - 1/n)           (normalizado: 0 = equidistribucion, 1 = un solo destino)
+    n equivalente = 1 / IHH                  (cantidad de destinos iguales con la misma concentracion)
+
+n = categorias con FOB > 0 en ese anio (varia entre anios).
+Destinos: se excluyen los "Indeterminado (continente)" (codigos x98): no son paises. Su peso se
+informa en fob_indeterminado_pct.
+Rubros: desde 2018 el INDEC agrupa por secreto estadistico parte del valor en cuatro rubros
+"(confidencial)" (codigos x9899). Se conservan como categorias: la serie por rubro tiene un corte
+en 2018 (ver fob_confidencial_pct y la metodologia).
+Salida: Salta_exportaciones_HHI_rubro_destino_anual.csv (carpeta del script).
 """
-import os
-import sys
+import argparse
 import csv
+import os
+import re
+import sys
 
 import pandas as pd
-
-if hasattr(sys.stdout, 'reconfigure'):
-    sys.stdout.reconfigure(encoding='utf-8')
+from pyxlsb import open_workbook
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ENTRADA = os.path.join(HERE, 'Salta_exportaciones_INDEC_rubro_destino_desde_2021.csv')
-SALIDA = os.path.join(HERE, 'Salta_exportaciones_HHI_rubro_destino_anual.csv')
+sys.path.insert(0, HERE)
+# lectura de la base del INDEC compartida con el script de exportaciones
+from actualizar_salta_exportaciones_indec import anio_completo, candidatos, hojas_desde  # noqa: E402
 
-# (etiqueta de la dimension, columna de codigo, columna de descripcion)
-# Se agrupa por CODIGO, no por descripcion: es la clave estable de la fuente.
-DIMENSIONES = [
-    ('Rubro', 'rubro_cod', 'rubro'),
-    ('País de destino', 'pais_cod', 'pais_destino'),
-]
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
-COLUMNAS = ['provincia', 'anio', 'dimension', 'n_categorias', 'hhi', 'hhi_normalizado',
-            'hhi_normalizado_base100', 'top1_categoria', 'top1_share_pct', 'fob_usd_total']
+SALIDA = os.path.join(HERE, "Salta_exportaciones_HHI_rubro_destino_anual.csv")
+CONTROL = os.path.join(HERE, "Salta_exportaciones_INDEC_rubro_destino_desde_2021.csv")
+DESDE = 2002
+PROVINCIA = "SA"
+INDETERMINADO = re.compile(r"^\d98$")      # 198, 298, 398, 498, 598 y 998
+CONFIDENCIAL = re.compile(r"9899$")        # 19899, 29899, 39899, 49899
+CAIDA_DESTINOS = 0.8   # aviso si un anio tiene menos del 80 % de los destinos de sus vecinos
 
-NOTAS = []
+COLUMNAS = ["provincia", "anio", "dimension", "n_categorias", "hhi", "hhi_normalizado",
+            "hhi_normalizado_base100", "hhi_10000", "n_equivalente", "top1_categoria",
+            "top1_share_pct", "top3_share_pct", "fob_usd_total", "fob_usd_base",
+            "fob_indeterminado_pct", "fob_confidencial_pct"]
+
+INCIDENCIAS = []
+
+
+def inc(msg):
+    INCIDENCIAS.append(msg)
+    print("  ! " + msg)
+
+
+def cod(x):
+    """Codigo como texto: pyxlsb puede devolver 212.0 en vez de '212'."""
+    if isinstance(x, float) and x.is_integer():
+        return str(int(x))
+    return str(x).strip()
 
 
 def hhi(participaciones):
-    """Devuelve (HHI, HHI normalizado). `participaciones` suma 1."""
+    """(IHH, IHH normalizado). `participaciones` suma 1."""
     n = len(participaciones)
     if n < 2:
-        raise SystemExit('ERROR: una sola categoria con FOB > 0; la formula divide por 1 - 1/n '
-                         '= 0. Revisar la base de origen antes de seguir.')
+        raise SystemExit("ERROR: una sola categoria con FOB > 0; la normalizacion divide por "
+                         "1 - 1/n = 0. Revisar la base de origen.")
     h = float((participaciones ** 2).sum())
     hn = (h - 1.0 / n) / (1.0 - 1.0 / n)
-    # Con categorias casi equidistribuidas el redondeo de punto flotante devuelve un negativo
-    # minusculo (-1e-17): es cero, no un error. Se recorta antes de validar el rango.
+    # con categorias casi equidistribuidas el punto flotante da -1e-17: es cero
     if -1e-9 < hn < 0.0:
         hn = 0.0
     return h, hn
 
 
-def leer():
-    if not os.path.exists(ENTRADA):
-        raise SystemExit(
-            'ERROR: no se encontro %s.\n'
-            'Este script es derivado: primero hay que generar el dataset de exportaciones '
-            'con Actualizar_Salta_exportaciones_INDEC.md.' % os.path.basename(ENTRADA))
+# ------------------------------------------------------------------ lectura
 
-    # rubro_cod es TEXTO ('104A', '106ZD'): leerlo como numero lo destruye.
-    df = pd.read_csv(ENTRADA, encoding='utf-8-sig', dtype={'rubro_cod': str})
-    for col in ('anio', 'pais_cod'):
-        df[col] = pd.to_numeric(df[col], errors='coerce').astype('Int64')
-    df['fob_usd'] = pd.to_numeric(df['fob_usd'], errors='coerce')
-    df = df.dropna(subset=['anio', 'pais_cod', 'fob_usd'])
-    df['anio'] = df['anio'].astype(int)
+def leer(xlsb):
+    """Filas de Salta desde DESDE: DataFrame anio, rubro_cod, rubro, pais_cod, pais, fob_usd."""
+    filas, meses, malos = [], {}, 0
+    with open_workbook(xlsb) as wb:
+        hojas = hojas_desde(wb, DESDE)
+        print("Hojas:", ", ".join(hojas))
+        for hoja in hojas:
+            with wb.get_sheet(hoja) as sh:
+                for i, row in enumerate(sh.rows()):
+                    if i == 0:
+                        continue
+                    v = [c.v for c in row]
+                    if len(v) < 10 or str(v[2]).strip().upper() != PROVINCIA:
+                        continue
+                    anio = int(cod(v[0]))
+                    if anio < DESDE:
+                        continue
+                    meses.setdefault(anio, set()).add(cod(v[1]))
+                    try:
+                        fob = float(v[8])
+                    except (TypeError, ValueError):
+                        malos += 1
+                        continue
+                    filas.append((anio, cod(v[4]), " ".join(str(v[5]).split()),
+                                  cod(v[6]), " ".join(str(v[7]).split()), fob))
+    df = pd.DataFrame(filas, columns=["anio", "rubro_cod", "rubro", "pais_cod", "pais", "fob_usd"])
+    return df, meses, malos
 
-    # Sin FOB positivo no hay participacion que calcular. Hoy no hay ceros ni negativos,
-    # pero si la fuente los introduce el indice no debe romperse en silencio.
-    descartadas = int((df['fob_usd'] <= 0).sum())
-    if descartadas:
-        NOTAS.append('se descartaron %d filas con fob_usd <= 0 antes de calcular '
-                     'participaciones.' % descartadas)
-    return df[df['fob_usd'] > 0].copy()
+
+def base_del_indec(ruta):
+    """(DataFrame, meses, malos) de la primera base con el ultimo anio completo."""
+    if ruta:
+        df, meses, malos = leer(ruta)
+        if df.empty or not anio_completo(meses, int(df["anio"].max())):
+            raise SystemExit("La base indicada no trae el ultimo anio completo")
+        return df, meses, malos
+    for xlsb, _etotna in candidatos(False):
+        print("Base:", xlsb)
+        df, meses, malos = leer(xlsb)
+        if not df.empty and anio_completo(meses, int(df["anio"].max())):
+            return df, meses, malos
+        print("  el ultimo anio esta incompleto: pruebo el paquete anterior")
+    print("No hay una base del INDEC por provincia de origen en fuentes/indec_comex/.")
+    print("Correr antes actualizar_salta_exportaciones_indec.py (Actualizar_Salta_exportaciones_INDEC.md).")
+    sys.exit(3)   # actualizar_todo.py lo marca como pendiente
+
+
+# ------------------------------------------------------------------ calculo
+
+def nombres_recientes(df, c_cod, c_nom):
+    """Nombre de cada codigo en su anio mas reciente (la fuente cambia grafias: Japon/Japon)."""
+    ult = df.sort_values("anio").groupby(c_cod)[c_nom].last()
+    return ult.to_dict()
 
 
 def calcular(df):
+    df = df[df["fob_usd"] > 0].copy()
+    df["indeterminado"] = df["pais_cod"].str.match(INDETERMINADO)
+    df["confidencial"] = df["rubro_cod"].str.contains(CONFIDENCIAL)
+    raros = sorted(set(df.loc[df["indeterminado"], "pais"]) - {p for p in df["pais"]
+                                                                if "ndeterminado" in p})
+    if raros:
+        inc("codigos x98 que no dicen 'Indeterminado': %s" % ", ".join(raros))
+
+    tot = df.groupby("anio")["fob_usd"].sum()
+    ind = df[df["indeterminado"]].groupby("anio")["fob_usd"].sum().reindex(tot.index, fill_value=0)
+    conf = df[df["confidencial"]].groupby("anio")["fob_usd"].sum().reindex(tot.index, fill_value=0)
+
+    dimensiones = [
+        ("País de destino", df[~df["indeterminado"]], "pais_cod",
+         nombres_recientes(df, "pais_cod", "pais")),
+        ("Rubro", df, "rubro_cod", nombres_recientes(df, "rubro_cod", "rubro")),
+    ]
     filas = []
-    for etiqueta, cod, desc in DIMENSIONES:
-        # Una descripcion por codigo: se toma la primera y se avisa si hay mas de una.
-        nombres = df.groupby(cod)[desc].agg(lambda s: s.iloc[0]).to_dict()
-        ambiguos = df.groupby(cod)[desc].nunique()
-        ambiguos = ambiguos[ambiguos > 1]
-        if len(ambiguos):
-            NOTAS.append('%s: %d codigo(s) con mas de una descripcion (%s); se usa la primera.'
-                         % (etiqueta, len(ambiguos), ', '.join(map(str, ambiguos.index[:5]))))
-
-        for anio, g in df.groupby('anio'):
-            total = g.groupby(cod)['fob_usd'].sum().sort_values(ascending=False)
-            fob_total = float(total.sum())
-            s = total / fob_total
-
+    for etiqueta, sub, c_cod, nombres in dimensiones:
+        for anio, g in sub.groupby("anio"):
+            total = g.groupby(c_cod)["fob_usd"].sum().sort_values(ascending=False)
+            base = float(total.sum())
+            s = total / base
             if abs(float(s.sum()) - 1.0) > 1e-9:
-                raise SystemExit('ERROR: las participaciones de %s %d suman %.12f, no 1.'
+                raise SystemExit("ERROR: las participaciones de %s %d suman %.12f, no 1."
                                  % (etiqueta, anio, s.sum()))
             h, hn = hhi(s)
-            if not (0.0 <= hn <= 1.0):
-                raise SystemExit('ERROR: HHI normalizado fuera de [0, 1] en %s %d: %.6f'
+            if not 0.0 <= hn <= 1.0:
+                raise SystemExit("ERROR: IHH normalizado fuera de [0, 1] en %s %d: %.6f"
                                  % (etiqueta, anio, hn))
-
             filas.append({
-                'provincia': 'Salta',
-                'anio': anio,
-                'dimension': etiqueta,
-                'n_categorias': len(total),
-                'hhi': round(h, 6),
-                'hhi_normalizado': round(hn, 6),
-                'hhi_normalizado_base100': round(hn * 100, 4),
-                'top1_categoria': nombres[total.index[0]],
-                'top1_share_pct': round(100.0 * float(total.iloc[0]) / fob_total, 1),
-                'fob_usd_total': round(fob_total, 2),
+                "provincia": "Salta",
+                "anio": int(anio),
+                "dimension": etiqueta,
+                "n_categorias": len(total),
+                "hhi": round(h, 6),
+                "hhi_normalizado": round(hn, 6),
+                "hhi_normalizado_base100": round(hn * 100, 4),
+                "hhi_10000": round(h * 10000, 1),
+                "n_equivalente": round(1.0 / h, 2),
+                "top1_categoria": nombres[total.index[0]],
+                "top1_share_pct": round(100.0 * float(s.iloc[0]), 1),
+                "top3_share_pct": round(100.0 * float(s.iloc[:3].sum()), 1),
+                "fob_usd_total": round(float(tot[anio]), 2),
+                "fob_usd_base": round(base, 2),
+                "fob_indeterminado_pct": round(100.0 * float(ind[anio] / tot[anio]), 2),
+                "fob_confidencial_pct": round(100.0 * float(conf[anio] / tot[anio]), 2),
             })
     return filas
 
 
+# ------------------------------------------------------------------ controles
+
+def controlar(df, meses, malos, filas):
+    if malos:
+        inc("%d filas de Salta con FOB no numerico (descartadas)" % malos)
+    anios = sorted(meses)
+    faltan = sorted(set(range(DESDE, anios[-1] + 1)) - set(anios))
+    if faltan:
+        inc("anios sin filas de Salta: %s" % ", ".join(map(str, faltan)))
+    for a in anios:
+        if not anio_completo(meses, a):
+            inc("%d trae CMES distinto de 12 (%s): base no anual" % (a, ", ".join(sorted(meses[a]))))
+    neg = int((df["fob_usd"] < 0).sum())
+    if neg:
+        inc("%d filas con fob_usd negativo (no entran en las participaciones)" % neg)
+    cero = int((df["fob_usd"] == 0).sum())
+    if cero:
+        print("  %d fila(s) con FOB 0: no aportan participacion" % cero)
+
+    # el FOB anual tiene que coincidir con el CSV del INDEC desde 2021 (mismo archivo de origen)
+    if os.path.exists(CONTROL):
+        c = pd.read_csv(CONTROL, encoding="utf-8-sig", usecols=["anio", "fob_usd"])
+        c = c.groupby("anio")["fob_usd"].sum()
+        mio = df[df["fob_usd"] > 0].groupby("anio")["fob_usd"].sum()
+        for a, v in c.items():
+            if a in mio.index and abs(mio[a] - v) > 1.0:
+                inc("%d: FOB %.2f distinto del de %s (%.2f)" % (a, mio[a], os.path.basename(CONTROL), v))
+        print("Cotejo con %s: %d anios" % (os.path.basename(CONTROL), len(c)))
+
+    # caida brusca en la cantidad de destinos: puede ser real, pero hay que mirarla
+    n = {f["anio"]: f["n_categorias"] for f in filas if f["dimension"] == "País de destino"}
+    for a in sorted(n):
+        vec = [n[x] for x in (a - 1, a + 1) if x in n]
+        if vec and n[a] < CAIDA_DESTINOS * min(vec):
+            print("  aviso: %d tiene %d destinos (vecinos: %s); ver la metodologia"
+                  % (a, n[a], ", ".join(map(str, vec))))
+
+
 def escribir(filas):
-    with open(SALIDA, 'w', encoding='utf-8-sig', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=COLUMNAS)
+    filas.sort(key=lambda f: (f["dimension"] != "País de destino", f["anio"]))
+    with open(SALIDA, "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=COLUMNAS)
         w.writeheader()
-        for fila in filas:
-            w.writerow(fila)
+        w.writerows(filas)
+    # relectura: todo numerico y sin celdas vacias
+    ctl = pd.read_csv(SALIDA, encoding="utf-8-sig")
+    num = [c for c in COLUMNAS if c not in ("provincia", "dimension", "top1_categoria")]
+    malas = [c for c in num if not pd.api.types.is_numeric_dtype(ctl[c])]
+    if malas:
+        raise SystemExit("ERROR: columnas que no releen como numero: %s" % ", ".join(malas))
+    if int(ctl.isna().sum().sum()):
+        raise SystemExit("ERROR: el CSV escrito tiene celdas vacias.")
+    return ctl
 
 
 def main():
-    filas = calcular(leer())
-    escribir(filas)
+    ap = argparse.ArgumentParser(description=__doc__.strip().split("\n")[0])
+    ap.add_argument("xlsb", nargs="?", help="ruta a un Datos_origen_*.xlsb")
+    args = ap.parse_args()
 
-    # Relectura de control: mismas opciones que usa adapters.py.
-    ctl = pd.read_csv(SALIDA, encoding='utf-8-sig')
-    num = ['n_categorias', 'hhi', 'hhi_normalizado', 'hhi_normalizado_base100',
-           'top1_share_pct', 'fob_usd_total']
-    malas = [c for c in num if not pd.api.types.is_numeric_dtype(ctl[c])]
-    if malas:
-        raise SystemExit('ERROR: columnas que no releen como numero: %s' % ', '.join(malas))
-    if int(ctl.isna().sum().sum()):
-        raise SystemExit('ERROR: el CSV escrito tiene celdas vacias.')
+    df, meses, malos = base_del_indec(args.xlsb)
+    filas = calcular(df)
+    controlar(df, meses, malos, filas)
+    ctl = escribir(filas)
 
-    print('escrito: %s' % SALIDA)
-    print('  %d filas | %d columnas\n' % (len(ctl), len(COLUMNAS)))
-    for etiqueta, _, _ in DIMENSIONES:
-        sub = ctl[ctl['dimension'] == etiqueta]
-        print('  %s' % etiqueta)
-        print('    %-6s %5s %9s %9s  %s' % ('anio', 'n', 'HHI', 'HHI*', 'categoria principal'))
+    print("%d filas -> %s\n" % (len(ctl), SALIDA))
+    for dim in ("País de destino", "Rubro"):
+        sub = ctl[ctl["dimension"] == dim]
+        print("  %s" % dim)
+        print("    %-5s %4s %8s %7s %6s %6s %6s  %s"
+              % ("anio", "n", "IHH", "IHH*", "n_eq", "indet", "conf", "categoria principal"))
         for r in sub.itertuples(index=False):
-            print('    %-6d %5d %9.4f %9.4f  %s (%.1f%%)'
-                  % (r.anio, r.n_categorias, r.hhi, r.hhi_normalizado,
-                     r.top1_categoria, r.top1_share_pct))
+            print("    %-5d %4d %8.0f %7.4f %6.1f %5.1f%% %5.1f%%  %s (%.1f%%)"
+                  % (r.anio, r.n_categorias, r.hhi_10000, r.hhi_normalizado, r.n_equivalente,
+                     r.fob_indeterminado_pct, r.fob_confidencial_pct, r.top1_categoria,
+                     r.top1_share_pct))
         print()
 
-    if NOTAS:
-        print('Incidencias:')
-        for n in NOTAS:
-            print('  -', n)
+    if INCIDENCIAS:
+        print("Incidencias:")
+        for m in INCIDENCIAS:
+            print(" - " + m)
     else:
-        print('Incidencias: ninguna.')
+        print("Sin incidencias.")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
 ```

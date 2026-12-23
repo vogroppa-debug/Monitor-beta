@@ -65,7 +65,7 @@ python actualizar_supermercados_indec.py
 |---|---|
 | `--salida DIR` | Carpeta de salida. Por defecto, `datos-drive/` |
 | `--fuentes DIR` | Caché de los archivos originales |
-| `--ipc PATH` | CSV del deflactor. Por defecto, `sitio-indicadores/datos/ipc_noa_mensual.csv` |
+| `--ipc PATH` | CSV del deflactor. Por defecto, `datos/ipc_noa_mensual.csv` del sitio, que se busca solo (variable `CESS_SITIO`, o la carpeta con `build.py` hacia arriba del script); `actualizar_todo.py` se lo pasa |
 | `--actualizar-ipc` | Refresca el IPC NOA desde datos.gob.ar |
 | `--sin-historico` | Saltea el control cruzado contra la serie histórica |
 
@@ -206,6 +206,30 @@ except Exception:
     pass
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
+
+
+def _carpeta_sitio(desde):
+    """Carpeta del sitio (la que tiene build.py), sin rutas fijas: la variable CESS_SITIO (la
+    fija actualizar_todo.py); si no, la primera carpeta hacia arriba de `desde` con build.py y
+    catalog.py (Monitor-beta/datos/metodologia -> Monitor-beta/); si no, una carpeta hermana
+    sitio-indicadores o Monitor-beta (el esquema viejo datos-drive/ + sitio-indicadores/)."""
+    if os.environ.get("CESS_SITIO"):
+        return os.path.abspath(os.environ["CESS_SITIO"])
+
+    def es_sitio(d):
+        return os.path.isfile(os.path.join(d, "build.py")) and os.path.isfile(os.path.join(d, "catalog.py"))
+    d = os.path.abspath(desde)
+    while True:
+        if es_sitio(d):
+            return d
+        if os.path.dirname(d) == d:
+            break
+        d = os.path.dirname(d)
+    for nombre in ("sitio-indicadores", "Monitor-beta"):
+        d = os.path.join(os.path.dirname(os.path.abspath(desde)), nombre)
+        if es_sitio(d):
+            return d
+    return os.path.join(os.path.dirname(os.path.abspath(desde)), "sitio-indicadores")
 
 URL_XLSX = "https://www.indec.gob.ar/ftp/cuadros/economia/serie_supermercados.xlsx"
 URL_HIST = "https://www.indec.gob.ar/ftp/cuadros/economia/sh_super_mayoristas.xls"
@@ -604,12 +628,11 @@ def armar_filas(datos, jurs, ipc):
 def main():
     ap = argparse.ArgumentParser(
         description="Ventas y operaciones de supermercados por jurisdiccion (INDEC)")
-    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, datos-drive/)")
+    ap.add_argument("--salida", default=RAIZ, help="Carpeta de salida (por defecto, la del script)")
     ap.add_argument("--fuentes", default=os.path.join(RAIZ, "fuentes", "indec_supermercados"),
                     help="Cache de los archivos originales")
-    ap.add_argument("--ipc", default=os.path.join(os.path.dirname(RAIZ), "sitio-indicadores",
-                                                  "datos", "ipc_noa_mensual.csv"),
-                    help="CSV del IPC NOA que se usa como deflactor")
+    ap.add_argument("--ipc", default=os.path.join(_carpeta_sitio(RAIZ), "datos", "ipc_noa_mensual.csv"),
+                    help="CSV del IPC NOA que se usa como deflactor (por defecto, el de datos/ del sitio)")
     ap.add_argument("--actualizar-ipc", action="store_true",
                     help="Refresca el IPC NOA desde datos.gob.ar (archivo compartido por el sitio)")
     ap.add_argument("--sin-historico", action="store_true",

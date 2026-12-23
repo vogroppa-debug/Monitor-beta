@@ -504,8 +504,10 @@ def argumentos(e, args):
     a = list(e["args"])
     if e["refresco"] == "flag" and not args.sin_refrescar:
         a.append("--refrescar")
-    if e["clave"] == "supermercados" and not (args.sin_ipc or args.sin_copiar):
-        a.append("--actualizar-ipc")
+    if e["clave"] == "supermercados":
+        a += ["--ipc", IPC_SITIO]
+        if not (args.sin_ipc or args.sin_copiar):
+            a.append("--actualizar-ipc")
     if e["clave"] == "bosques":
         a += ["--proyecto", gee_proyecto(args)] if gee_proyecto(args) else ["--solo-oficial"]
     return a
@@ -662,7 +664,9 @@ def actualizar(args):
         movidos = apartar(rutas_a_apartar(e, args), ya_apartado)
         sembrados = sembrar(e)
         cmd = [sys.executable, os.path.join(AQUI, e["script"])] + argumentos(e, args)
-        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
+        # CESS_SITIO: los scripts que leen algo del sitio (el IPC, una serie para continuar) usan la
+        # misma carpeta que este proceso.
+        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1", CESS_SITIO=SITIO)
         t0 = time.time()
         with open(r["log"], "wb") as log:
             log.write(("$ %s\n(cwd %s)\n%s\n" % (" ".join(cmd), cwd, "".join(
